@@ -21,22 +21,34 @@ class ShowInstanceArtifactManifestResponse implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * body  body
+    * schemaVersion  Manifest的schema版本号
+    * mediaType  Manifest的MIME类型
+    * config  config
+    * layers  Manifest引用的镜像层描述信息列表
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'body' => 'string'
+            'schemaVersion' => 'int',
+            'mediaType' => 'string',
+            'config' => '\HuaweiCloud\SDK\Swr\V2\Model\ManifestDescriptor',
+            'layers' => '\HuaweiCloud\SDK\Swr\V2\Model\ManifestDescriptor[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * body  body
+    * schemaVersion  Manifest的schema版本号
+    * mediaType  Manifest的MIME类型
+    * config  config
+    * layers  Manifest引用的镜像层描述信息列表
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'body' => null
+        'schemaVersion' => null,
+        'mediaType' => null,
+        'config' => null,
+        'layers' => null
     ];
 
     /**
@@ -62,32 +74,50 @@ class ShowInstanceArtifactManifestResponse implements ModelInterface, ArrayAcces
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * body  body
+    * schemaVersion  Manifest的schema版本号
+    * mediaType  Manifest的MIME类型
+    * config  config
+    * layers  Manifest引用的镜像层描述信息列表
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'body' => 'body'
+            'schemaVersion' => 'schemaVersion',
+            'mediaType' => 'mediaType',
+            'config' => 'config',
+            'layers' => 'layers'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * body  body
+    * schemaVersion  Manifest的schema版本号
+    * mediaType  Manifest的MIME类型
+    * config  config
+    * layers  Manifest引用的镜像层描述信息列表
     *
     * @var string[]
     */
     protected static $setters = [
-            'body' => 'setBody'
+            'schemaVersion' => 'setSchemaVersion',
+            'mediaType' => 'setMediaType',
+            'config' => 'setConfig',
+            'layers' => 'setLayers'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * body  body
+    * schemaVersion  Manifest的schema版本号
+    * mediaType  Manifest的MIME类型
+    * config  config
+    * layers  Manifest引用的镜像层描述信息列表
     *
     * @var string[]
     */
     protected static $getters = [
-            'body' => 'getBody'
+            'schemaVersion' => 'getSchemaVersion',
+            'mediaType' => 'getMediaType',
+            'config' => 'getConfig',
+            'layers' => 'getLayers'
     ];
 
     /**
@@ -148,7 +178,10 @@ class ShowInstanceArtifactManifestResponse implements ModelInterface, ArrayAcces
     */
     public function __construct(array $data = null)
     {
-        $this->container['body'] = isset($data['body']) ? $data['body'] : null;
+        $this->container['schemaVersion'] = isset($data['schemaVersion']) ? $data['schemaVersion'] : null;
+        $this->container['mediaType'] = isset($data['mediaType']) ? $data['mediaType'] : null;
+        $this->container['config'] = isset($data['config']) ? $data['config'] : null;
+        $this->container['layers'] = isset($data['layers']) ? $data['layers'] : null;
     }
 
     /**
@@ -174,26 +207,98 @@ class ShowInstanceArtifactManifestResponse implements ModelInterface, ArrayAcces
     }
 
     /**
-    * Gets body
-    *  body
+    * Gets schemaVersion
+    *  Manifest的schema版本号
     *
-    * @return string|null
+    * @return int|null
     */
-    public function getBody()
+    public function getSchemaVersion()
     {
-        return $this->container['body'];
+        return $this->container['schemaVersion'];
     }
 
     /**
-    * Sets body
+    * Sets schemaVersion
     *
-    * @param string|null $body body
+    * @param int|null $schemaVersion Manifest的schema版本号
     *
     * @return $this
     */
-    public function setBody($body)
+    public function setSchemaVersion($schemaVersion)
     {
-        $this->container['body'] = $body;
+        $this->container['schemaVersion'] = $schemaVersion;
+        return $this;
+    }
+
+    /**
+    * Gets mediaType
+    *  Manifest的MIME类型
+    *
+    * @return string|null
+    */
+    public function getMediaType()
+    {
+        return $this->container['mediaType'];
+    }
+
+    /**
+    * Sets mediaType
+    *
+    * @param string|null $mediaType Manifest的MIME类型
+    *
+    * @return $this
+    */
+    public function setMediaType($mediaType)
+    {
+        $this->container['mediaType'] = $mediaType;
+        return $this;
+    }
+
+    /**
+    * Gets config
+    *  config
+    *
+    * @return \HuaweiCloud\SDK\Swr\V2\Model\ManifestDescriptor|null
+    */
+    public function getConfig()
+    {
+        return $this->container['config'];
+    }
+
+    /**
+    * Sets config
+    *
+    * @param \HuaweiCloud\SDK\Swr\V2\Model\ManifestDescriptor|null $config config
+    *
+    * @return $this
+    */
+    public function setConfig($config)
+    {
+        $this->container['config'] = $config;
+        return $this;
+    }
+
+    /**
+    * Gets layers
+    *  Manifest引用的镜像层描述信息列表
+    *
+    * @return \HuaweiCloud\SDK\Swr\V2\Model\ManifestDescriptor[]|null
+    */
+    public function getLayers()
+    {
+        return $this->container['layers'];
+    }
+
+    /**
+    * Sets layers
+    *
+    * @param \HuaweiCloud\SDK\Swr\V2\Model\ManifestDescriptor[]|null $layers Manifest引用的镜像层描述信息列表
+    *
+    * @return $this
+    */
+    public function setLayers($layers)
+    {
+        $this->container['layers'] = $layers;
         return $this;
     }
 

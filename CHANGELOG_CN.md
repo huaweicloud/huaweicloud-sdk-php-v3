@@ -1,3 +1,106 @@
+# 3.1.211 2026-12-03
+
+### HuaweiCloud SDK GaussDBforNoSQL
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 支持接口`BatchDeleteEnlargeFailedNodes`、`ShowColdVolume`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 无
+
+### HuaweiCloud SDK HSS
+
+- _接口版本_
+  - V5
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListServerlessAssetDetail**
+    - 响应参数变更
+      - `+ protect_status`
+  - **ListServerlessAsset**
+    - 请求参数变更
+      - `+ protect_status`
+    - 响应参数变更
+      - `+ data_list.protect_status`
+
+### HuaweiCloud SDK IoTEdge
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowPoints**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeSoftwareVersion**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ShowProductConfig**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListRoutes**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListPropertyActiveControls**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeHostsInfo**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK IoTEdge
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListAppInstances**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNamespaces**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNodes**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK SWR
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **StopGcTask**
+    - 请求参数变更
+      - `* gc_id: int32 -> string`
+  - **ShowGcTask**
+    - 请求参数变更
+      - `* gc_id: int32 -> string`
+
 # 3.1.210 2026-11-26
 
 ### HuaweiCloud SDK CDN

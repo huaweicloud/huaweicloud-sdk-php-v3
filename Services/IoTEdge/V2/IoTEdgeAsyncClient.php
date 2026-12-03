@@ -553,6 +553,12 @@ class IoTEdgeAsyncClient extends Client
             $value = $request->$getter();
             $localVarParams[$k] = $value;
         }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
         if ($localVarParams['edgeNodeId'] !== null) {
             $pathParams['edge_node_id'] = $localVarParams['edgeNodeId'];
         }
@@ -824,6 +830,12 @@ class IoTEdgeAsyncClient extends Client
             $getter = $request::getters()[$k];
             $value = $request->$getter();
             $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
         }
         if ($localVarParams['edgeNodeId'] !== null) {
             $pathParams['edge_node_id'] = $localVarParams['edgeNodeId'];
@@ -1105,6 +1117,12 @@ class IoTEdgeAsyncClient extends Client
         }
         if ($localVarParams['property'] !== null) {
             $queryParams['property'] = $localVarParams['property'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
         }
         if ($localVarParams['edgeNodeId'] !== null) {
             $pathParams['edge_node_id'] = $localVarParams['edgeNodeId'];
@@ -1463,6 +1481,12 @@ class IoTEdgeAsyncClient extends Client
         }
         if ($localVarParams['protocolType'] !== null) {
             $queryParams['protocol_type'] = $localVarParams['protocolType'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
         }
 
         if ($multipart) {
@@ -4514,6 +4538,12 @@ class IoTEdgeAsyncClient extends Client
         if ($localVarParams['parsed'] !== null) {
             $queryParams['parsed'] = $localVarParams['parsed'];
         }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
         if ($localVarParams['edgeNodeId'] !== null) {
             $pathParams['edge_node_id'] = $localVarParams['edgeNodeId'];
         }
@@ -5118,6 +5148,12 @@ class IoTEdgeAsyncClient extends Client
             $getter = $request::getters()[$k];
             $value = $request->$getter();
             $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
         }
         if ($localVarParams['edgeNodeId'] !== null) {
             $pathParams['edge_node_id'] = $localVarParams['edgeNodeId'];

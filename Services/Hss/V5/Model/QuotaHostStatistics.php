@@ -20,11 +20,11 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
-    * totalNum  **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
-    * aboutToExpireNum  **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
-    * idleNum  **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
-    * hostNum  **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
+    * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
+    * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
+    * hostNum  **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @var string[]
     */
@@ -38,11 +38,11 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
-    * totalNum  **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
-    * aboutToExpireNum  **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
-    * idleNum  **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
-    * hostNum  **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
+    * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
+    * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
+    * hostNum  **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @var string[]
     */
@@ -77,11 +77,11 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
-    * totalNum  **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
-    * aboutToExpireNum  **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
-    * idleNum  **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
-    * hostNum  **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
+    * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
+    * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
+    * hostNum  **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @var string[]
     */
@@ -95,11 +95,11 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
-    * totalNum  **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
-    * aboutToExpireNum  **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
-    * idleNum  **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
-    * hostNum  **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
+    * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
+    * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
+    * hostNum  **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @var string[]
     */
@@ -113,11 +113,11 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
-    * totalNum  **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
-    * aboutToExpireNum  **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
-    * idleNum  **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
-    * hostNum  **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
+    * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
+    * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
+    * hostNum  **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @var string[]
     */
@@ -202,11 +202,29 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-            if (!is_null($this->container['version']) && (mb_strlen($this->container['version']) > 64)) {
-                $invalidProperties[] = "invalid value for 'version', the character length must be smaller than or equal to 64.";
+            if (!is_null($this->container['totalNum']) && ($this->container['totalNum'] > 2147483647)) {
+                $invalidProperties[] = "invalid value for 'totalNum', must be smaller than or equal to 2147483647.";
             }
-            if (!is_null($this->container['version']) && (mb_strlen($this->container['version']) < 1)) {
-                $invalidProperties[] = "invalid value for 'version', the character length must be bigger than or equal to 1.";
+            if (!is_null($this->container['totalNum']) && ($this->container['totalNum'] < 0)) {
+                $invalidProperties[] = "invalid value for 'totalNum', must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['aboutToExpireNum']) && ($this->container['aboutToExpireNum'] > 2147483647)) {
+                $invalidProperties[] = "invalid value for 'aboutToExpireNum', must be smaller than or equal to 2147483647.";
+            }
+            if (!is_null($this->container['aboutToExpireNum']) && ($this->container['aboutToExpireNum'] < 0)) {
+                $invalidProperties[] = "invalid value for 'aboutToExpireNum', must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['idleNum']) && ($this->container['idleNum'] > 2147483647)) {
+                $invalidProperties[] = "invalid value for 'idleNum', must be smaller than or equal to 2147483647.";
+            }
+            if (!is_null($this->container['idleNum']) && ($this->container['idleNum'] < 0)) {
+                $invalidProperties[] = "invalid value for 'idleNum', must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['hostNum']) && ($this->container['hostNum'] > 2000000)) {
+                $invalidProperties[] = "invalid value for 'hostNum', must be smaller than or equal to 2000000.";
+            }
+            if (!is_null($this->container['hostNum']) && ($this->container['hostNum'] < 0)) {
+                $invalidProperties[] = "invalid value for 'hostNum', must be bigger than or equal to 0.";
             }
         return $invalidProperties;
     }
@@ -224,7 +242,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets version
-    *  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
+    *  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
     *
     * @return string|null
     */
@@ -236,7 +254,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets version
     *
-    * @param string|null $version **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：高级版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container_wtp：容器网页防篡改版
+    * @param string|null $version **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
     *
     * @return $this
     */
@@ -248,7 +266,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets totalNum
-    *  **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
+    *  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     *
     * @return int|null
     */
@@ -260,7 +278,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets totalNum
     *
-    * @param int|null $totalNum **参数解释**: 该版本配额总数 **取值范围**: 最小值0，最大值2147483647
+    * @param int|null $totalNum **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     *
     * @return $this
     */
@@ -272,7 +290,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets aboutToExpireNum
-    *  **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
+    *  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     *
     * @return int|null
     */
@@ -284,7 +302,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets aboutToExpireNum
     *
-    * @param int|null $aboutToExpireNum **参数解释**: 即将过期的配额数量 **取值范围**: 最小值0，最大值2147483647
+    * @param int|null $aboutToExpireNum **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     *
     * @return $this
     */
@@ -296,7 +314,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets idleNum
-    *  **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
+    *  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
     *
     * @return int|null
     */
@@ -308,7 +326,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets idleNum
     *
-    * @param int|null $idleNum **参数解释**: 空闲配额数量 **取值范围**: 最小值0，最大值2147483647
+    * @param int|null $idleNum **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
     *
     * @return $this
     */
@@ -320,7 +338,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets hostNum
-    *  **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    *  **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @return int|null
     */
@@ -332,7 +350,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets hostNum
     *
-    * @param int|null $hostNum **参数解释**: 已使用该版本配额的主机数量 **取值范围**: 最小值0，最大值2147483647
+    * @param int|null $hostNum **参数解释**: 防护主机数量。 **取值范围**: 最小值1，最大值2000000
     *
     * @return $this
     */

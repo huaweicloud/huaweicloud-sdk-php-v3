@@ -27,7 +27,7 @@ class ShowGcTaskRequest implements ModelInterface, ArrayAccess
     */
     protected static $openAPITypes = [
             'instanceId' => 'string',
-            'gcId' => 'int'
+            'gcId' => 'string'
     ];
 
     /**
@@ -217,7 +217,7 @@ class ShowGcTaskRequest implements ModelInterface, ArrayAccess
     * Gets gcId
     *  任务ID
     *
-    * @return int
+    * @return string
     */
     public function getGcId()
     {
@@ -227,7 +227,7 @@ class ShowGcTaskRequest implements ModelInterface, ArrayAccess
     /**
     * Sets gcId
     *
-    * @param int $gcId 任务ID
+    * @param string $gcId 任务ID
     *
     * @return $this
     */

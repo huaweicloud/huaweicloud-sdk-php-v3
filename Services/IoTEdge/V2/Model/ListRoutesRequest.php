@@ -22,24 +22,32 @@ class ListRoutesRequest implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * edgeNodeId  边缘节点ID
     * parsed  是否解析路由
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'edgeNodeId' => 'string',
-            'parsed' => 'bool'
+            'parsed' => 'bool',
+            'limit' => 'int',
+            'offset' => 'int'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * edgeNodeId  边缘节点ID
     * parsed  是否解析路由
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'edgeNodeId' => null,
-        'parsed' => null
+        'parsed' => null,
+        'limit' => 'int32',
+        'offset' => 'int32'
     ];
 
     /**
@@ -67,36 +75,48 @@ class ListRoutesRequest implements ModelInterface, ArrayAccess
     * and the value is the original name
     * edgeNodeId  边缘节点ID
     * parsed  是否解析路由
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'edgeNodeId' => 'edge_node_id',
-            'parsed' => 'parsed'
+            'parsed' => 'parsed',
+            'limit' => 'limit',
+            'offset' => 'offset'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * edgeNodeId  边缘节点ID
     * parsed  是否解析路由
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
     protected static $setters = [
             'edgeNodeId' => 'setEdgeNodeId',
-            'parsed' => 'setParsed'
+            'parsed' => 'setParsed',
+            'limit' => 'setLimit',
+            'offset' => 'setOffset'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * edgeNodeId  边缘节点ID
     * parsed  是否解析路由
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
     protected static $getters = [
             'edgeNodeId' => 'getEdgeNodeId',
-            'parsed' => 'getParsed'
+            'parsed' => 'getParsed',
+            'limit' => 'getLimit',
+            'offset' => 'getOffset'
     ];
 
     /**
@@ -159,6 +179,8 @@ class ListRoutesRequest implements ModelInterface, ArrayAccess
     {
         $this->container['edgeNodeId'] = isset($data['edgeNodeId']) ? $data['edgeNodeId'] : null;
         $this->container['parsed'] = isset($data['parsed']) ? $data['parsed'] : null;
+        $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
+        $this->container['offset'] = isset($data['offset']) ? $data['offset'] : null;
     }
 
     /**
@@ -180,6 +202,18 @@ class ListRoutesRequest implements ModelInterface, ArrayAccess
             }
             if (!preg_match("/^[a-zA-Z0-9_-]*$/", $this->container['edgeNodeId'])) {
                 $invalidProperties[] = "invalid value for 'edgeNodeId', must be conform to the pattern /^[a-zA-Z0-9_-]*$/.";
+            }
+            if (!is_null($this->container['limit']) && ($this->container['limit'] > 1000)) {
+                $invalidProperties[] = "invalid value for 'limit', must be smaller than or equal to 1000.";
+            }
+            if (!is_null($this->container['limit']) && ($this->container['limit'] < 1)) {
+                $invalidProperties[] = "invalid value for 'limit', must be bigger than or equal to 1.";
+            }
+            if (!is_null($this->container['offset']) && ($this->container['offset'] > 1000000)) {
+                $invalidProperties[] = "invalid value for 'offset', must be smaller than or equal to 1000000.";
+            }
+            if (!is_null($this->container['offset']) && ($this->container['offset'] < 0)) {
+                $invalidProperties[] = "invalid value for 'offset', must be bigger than or equal to 0.";
             }
         return $invalidProperties;
     }
@@ -240,6 +274,54 @@ class ListRoutesRequest implements ModelInterface, ArrayAccess
     public function setParsed($parsed)
     {
         $this->container['parsed'] = $parsed;
+        return $this;
+    }
+
+    /**
+    * Gets limit
+    *  每页记录数，默认值为10，取值区间为1-1000
+    *
+    * @return int|null
+    */
+    public function getLimit()
+    {
+        return $this->container['limit'];
+    }
+
+    /**
+    * Sets limit
+    *
+    * @param int|null $limit 每页记录数，默认值为10，取值区间为1-1000
+    *
+    * @return $this
+    */
+    public function setLimit($limit)
+    {
+        $this->container['limit'] = $limit;
+        return $this;
+    }
+
+    /**
+    * Gets offset
+    *  查询的起始位置，取值范围为非负整数，默认为0
+    *
+    * @return int|null
+    */
+    public function getOffset()
+    {
+        return $this->container['offset'];
+    }
+
+    /**
+    * Sets offset
+    *
+    * @param int|null $offset 查询的起始位置，取值范围为非负整数，默认为0
+    *
+    * @return $this
+    */
+    public function setOffset($offset)
+    {
+        $this->container['offset'] = $offset;
         return $this;
     }
 

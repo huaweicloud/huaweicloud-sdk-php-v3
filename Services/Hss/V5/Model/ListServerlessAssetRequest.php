@@ -21,9 +21,10 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * limit  **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
-    * offset  **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    * limit  **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
+    * offset  **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     * category  **参数解释**： 资产维度 **约束限制**： 不涉及 **取值范围**： - container: 容器维度 - pod: pod实例维度  **默认取值**： container
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
     *
     * @var string[]
     */
@@ -31,15 +32,17 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
             'enterpriseProjectId' => 'string',
             'limit' => 'int',
             'offset' => 'int',
-            'category' => 'string'
+            'category' => 'string',
+            'protectStatus' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * limit  **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
-    * offset  **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    * limit  **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
+    * offset  **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     * category  **参数解释**： 资产维度 **约束限制**： 不涉及 **取值范围**： - container: 容器维度 - pod: pod实例维度  **默认取值**： container
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
     *
     * @var string[]
     */
@@ -47,7 +50,8 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
         'enterpriseProjectId' => null,
         'limit' => 'int32',
         'offset' => 'int32',
-        'category' => null
+        'category' => null,
+        'protectStatus' => null
     ];
 
     /**
@@ -74,9 +78,10 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * limit  **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
-    * offset  **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    * limit  **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
+    * offset  **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     * category  **参数解释**： 资产维度 **约束限制**： 不涉及 **取值范围**： - container: 容器维度 - pod: pod实例维度  **默认取值**： container
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
     *
     * @var string[]
     */
@@ -84,15 +89,17 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
             'enterpriseProjectId' => 'enterprise_project_id',
             'limit' => 'limit',
             'offset' => 'offset',
-            'category' => 'category'
+            'category' => 'category',
+            'protectStatus' => 'protect_status'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * limit  **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
-    * offset  **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    * limit  **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
+    * offset  **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     * category  **参数解释**： 资产维度 **约束限制**： 不涉及 **取值范围**： - container: 容器维度 - pod: pod实例维度  **默认取值**： container
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
     *
     * @var string[]
     */
@@ -100,15 +107,17 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
             'enterpriseProjectId' => 'setEnterpriseProjectId',
             'limit' => 'setLimit',
             'offset' => 'setOffset',
-            'category' => 'setCategory'
+            'category' => 'setCategory',
+            'protectStatus' => 'setProtectStatus'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * limit  **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
-    * offset  **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    * limit  **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
+    * offset  **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     * category  **参数解释**： 资产维度 **约束限制**： 不涉及 **取值范围**： - container: 容器维度 - pod: pod实例维度  **默认取值**： container
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
     *
     * @var string[]
     */
@@ -116,7 +125,8 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
             'enterpriseProjectId' => 'getEnterpriseProjectId',
             'limit' => 'getLimit',
             'offset' => 'getOffset',
-            'category' => 'getCategory'
+            'category' => 'getCategory',
+            'protectStatus' => 'getProtectStatus'
     ];
 
     /**
@@ -181,6 +191,7 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
         $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
         $this->container['offset'] = isset($data['offset']) ? $data['offset'] : null;
         $this->container['category'] = isset($data['category']) ? $data['category'] : null;
+        $this->container['protectStatus'] = isset($data['protectStatus']) ? $data['protectStatus'] : null;
     }
 
     /**
@@ -224,6 +235,15 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
             if (!preg_match("/^(container|pod)$/", $this->container['category'])) {
                 $invalidProperties[] = "invalid value for 'category', must be conform to the pattern /^(container|pod)$/.";
             }
+            if (!is_null($this->container['protectStatus']) && (mb_strlen($this->container['protectStatus']) > 32)) {
+                $invalidProperties[] = "invalid value for 'protectStatus', the character length must be smaller than or equal to 32.";
+            }
+            if (!is_null($this->container['protectStatus']) && (mb_strlen($this->container['protectStatus']) < 1)) {
+                $invalidProperties[] = "invalid value for 'protectStatus', the character length must be bigger than or equal to 1.";
+            }
+            if (!is_null($this->container['protectStatus']) && !preg_match("/^(protecting|unprotect|abnormal_protection|degradation_protection|interruption_protection)$/", $this->container['protectStatus'])) {
+                $invalidProperties[] = "invalid value for 'protectStatus', must be conform to the pattern /^(protecting|unprotect|abnormal_protection|degradation_protection|interruption_protection)$/.";
+            }
         return $invalidProperties;
     }
 
@@ -264,7 +284,7 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets limit
-    *  **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
+    *  **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
     *
     * @return int|null
     */
@@ -276,7 +296,7 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
     /**
     * Sets limit
     *
-    * @param int|null $limit **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10
+    * @param int|null $limit **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10
     *
     * @return $this
     */
@@ -288,7 +308,7 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets offset
-    *  **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    *  **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     *
     * @return int|null
     */
@@ -300,7 +320,7 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
     /**
     * Sets offset
     *
-    * @param int|null $offset **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0
+    * @param int|null $offset **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0
     *
     * @return $this
     */
@@ -331,6 +351,30 @@ class ListServerlessAssetRequest implements ModelInterface, ArrayAccess
     public function setCategory($category)
     {
         $this->container['category'] = $category;
+        return $this;
+    }
+
+    /**
+    * Gets protectStatus
+    *  **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
+    *
+    * @return string|null
+    */
+    public function getProtectStatus()
+    {
+        return $this->container['protectStatus'];
+    }
+
+    /**
+    * Sets protectStatus
+    *
+    * @param string|null $protectStatus **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及
+    *
+    * @return $this
+    */
+    public function setProtectStatus($protectStatus)
+    {
+        $this->container['protectStatus'] = $protectStatus;
         return $this;
     }
 

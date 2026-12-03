@@ -3110,11 +3110,11 @@ class SwrClient extends Client
         }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
-                ['text/plain; charset=utf-8']
+                ['application/json']
             );
         } else {
             $headers = $this->headerSelector->selectHeaders(
-                ['text/plain; charset=utf-8'],
+                ['application/json'],
                 []
             );
         }
@@ -10051,11 +10051,11 @@ class SwrClient extends Client
         }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
-                ['text/plain; charset=utf-8']
+                ['application/json']
             );
         } else {
             $headers = $this->headerSelector->selectHeaders(
-                ['text/plain; charset=utf-8'],
+                ['application/json'],
                 []
             );
         }

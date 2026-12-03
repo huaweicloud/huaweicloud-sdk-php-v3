@@ -24,6 +24,8 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
     * deviceId  设备ID
     * serviceId  设备服务id。可选，在属性平铺场景不需要填，如果不填则表示service_id为空字符串
     * property  设备属性。必选
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
@@ -31,7 +33,9 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
             'edgeNodeId' => 'string',
             'deviceId' => 'string',
             'serviceId' => 'string',
-            'property' => 'string'
+            'property' => 'string',
+            'limit' => 'int',
+            'offset' => 'int'
     ];
 
     /**
@@ -40,6 +44,8 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
     * deviceId  设备ID
     * serviceId  设备服务id。可选，在属性平铺场景不需要填，如果不填则表示service_id为空字符串
     * property  设备属性。必选
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
@@ -47,7 +53,9 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
         'edgeNodeId' => null,
         'deviceId' => null,
         'serviceId' => null,
-        'property' => null
+        'property' => null,
+        'limit' => 'int32',
+        'offset' => 'int32'
     ];
 
     /**
@@ -77,6 +85,8 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
     * deviceId  设备ID
     * serviceId  设备服务id。可选，在属性平铺场景不需要填，如果不填则表示service_id为空字符串
     * property  设备属性。必选
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
@@ -84,7 +94,9 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
             'edgeNodeId' => 'edge_node_id',
             'deviceId' => 'device_id',
             'serviceId' => 'service_id',
-            'property' => 'property'
+            'property' => 'property',
+            'limit' => 'limit',
+            'offset' => 'offset'
     ];
 
     /**
@@ -93,6 +105,8 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
     * deviceId  设备ID
     * serviceId  设备服务id。可选，在属性平铺场景不需要填，如果不填则表示service_id为空字符串
     * property  设备属性。必选
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
@@ -100,7 +114,9 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
             'edgeNodeId' => 'setEdgeNodeId',
             'deviceId' => 'setDeviceId',
             'serviceId' => 'setServiceId',
-            'property' => 'setProperty'
+            'property' => 'setProperty',
+            'limit' => 'setLimit',
+            'offset' => 'setOffset'
     ];
 
     /**
@@ -109,6 +125,8 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
     * deviceId  设备ID
     * serviceId  设备服务id。可选，在属性平铺场景不需要填，如果不填则表示service_id为空字符串
     * property  设备属性。必选
+    * limit  每页记录数，默认值为10，取值区间为1-1000
+    * offset  查询的起始位置，取值范围为非负整数，默认为0
     *
     * @var string[]
     */
@@ -116,7 +134,9 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
             'edgeNodeId' => 'getEdgeNodeId',
             'deviceId' => 'getDeviceId',
             'serviceId' => 'getServiceId',
-            'property' => 'getProperty'
+            'property' => 'getProperty',
+            'limit' => 'getLimit',
+            'offset' => 'getOffset'
     ];
 
     /**
@@ -181,6 +201,8 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
         $this->container['deviceId'] = isset($data['deviceId']) ? $data['deviceId'] : null;
         $this->container['serviceId'] = isset($data['serviceId']) ? $data['serviceId'] : null;
         $this->container['property'] = isset($data['property']) ? $data['property'] : null;
+        $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
+        $this->container['offset'] = isset($data['offset']) ? $data['offset'] : null;
     }
 
     /**
@@ -223,6 +245,18 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
         }
             if (!preg_match("/^[一-龥a-zA-Z0-9_?\/'#().,&%@!-]{1,128}$/", $this->container['property'])) {
                 $invalidProperties[] = "invalid value for 'property', must be conform to the pattern /^[一-龥a-zA-Z0-9_?\/'#().,&%@!-]{1,128}$/.";
+            }
+            if (!is_null($this->container['limit']) && ($this->container['limit'] > 1000)) {
+                $invalidProperties[] = "invalid value for 'limit', must be smaller than or equal to 1000.";
+            }
+            if (!is_null($this->container['limit']) && ($this->container['limit'] < 1)) {
+                $invalidProperties[] = "invalid value for 'limit', must be bigger than or equal to 1.";
+            }
+            if (!is_null($this->container['offset']) && ($this->container['offset'] > 1000000)) {
+                $invalidProperties[] = "invalid value for 'offset', must be smaller than or equal to 1000000.";
+            }
+            if (!is_null($this->container['offset']) && ($this->container['offset'] < 0)) {
+                $invalidProperties[] = "invalid value for 'offset', must be bigger than or equal to 0.";
             }
         return $invalidProperties;
     }
@@ -331,6 +365,54 @@ class ListPropertyActiveControlsRequest implements ModelInterface, ArrayAccess
     public function setProperty($property)
     {
         $this->container['property'] = $property;
+        return $this;
+    }
+
+    /**
+    * Gets limit
+    *  每页记录数，默认值为10，取值区间为1-1000
+    *
+    * @return int|null
+    */
+    public function getLimit()
+    {
+        return $this->container['limit'];
+    }
+
+    /**
+    * Sets limit
+    *
+    * @param int|null $limit 每页记录数，默认值为10，取值区间为1-1000
+    *
+    * @return $this
+    */
+    public function setLimit($limit)
+    {
+        $this->container['limit'] = $limit;
+        return $this;
+    }
+
+    /**
+    * Gets offset
+    *  查询的起始位置，取值范围为非负整数，默认为0
+    *
+    * @return int|null
+    */
+    public function getOffset()
+    {
+        return $this->container['offset'];
+    }
+
+    /**
+    * Sets offset
+    *
+    * @param int|null $offset 查询的起始位置，取值范围为非负整数，默认为0
+    *
+    * @return $this
+    */
+    public function setOffset($offset)
+    {
+        $this->container['offset'] = $offset;
         return $this;
     }
 

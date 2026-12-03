@@ -33,6 +33,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
     * podId  **参数解释**: pod id **取值范围**: 字符长度0-64位
     * podName  **参数解释**: 实例名称 **取值范围**: 字符长度0-255位
     * podIp  **参数解释**: 实例ip **取值范围**: 字符长度0-255位
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
     * imageId  **参数解释**: 镜像id **取值范围**: 字符长度0-255位
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-255位
     * createTime  **参数解释**: 创建时间 **取值范围**: 取值0-4071095999000
@@ -60,6 +61,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
             'podId' => 'string',
             'podName' => 'string',
             'podIp' => 'string',
+            'protectStatus' => 'string',
             'imageId' => 'string',
             'imageName' => 'string',
             'createTime' => 'int',
@@ -87,6 +89,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
     * podId  **参数解释**: pod id **取值范围**: 字符长度0-64位
     * podName  **参数解释**: 实例名称 **取值范围**: 字符长度0-255位
     * podIp  **参数解释**: 实例ip **取值范围**: 字符长度0-255位
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
     * imageId  **参数解释**: 镜像id **取值范围**: 字符长度0-255位
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-255位
     * createTime  **参数解释**: 创建时间 **取值范围**: 取值0-4071095999000
@@ -114,6 +117,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
         'podId' => null,
         'podName' => null,
         'podIp' => null,
+        'protectStatus' => null,
         'imageId' => null,
         'imageName' => null,
         'createTime' => 'int64',
@@ -162,6 +166,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
     * podId  **参数解释**: pod id **取值范围**: 字符长度0-64位
     * podName  **参数解释**: 实例名称 **取值范围**: 字符长度0-255位
     * podIp  **参数解释**: 实例ip **取值范围**: 字符长度0-255位
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
     * imageId  **参数解释**: 镜像id **取值范围**: 字符长度0-255位
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-255位
     * createTime  **参数解释**: 创建时间 **取值范围**: 取值0-4071095999000
@@ -189,6 +194,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
             'podId' => 'pod_id',
             'podName' => 'pod_name',
             'podIp' => 'pod_ip',
+            'protectStatus' => 'protect_status',
             'imageId' => 'image_id',
             'imageName' => 'image_name',
             'createTime' => 'create_time',
@@ -216,6 +222,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
     * podId  **参数解释**: pod id **取值范围**: 字符长度0-64位
     * podName  **参数解释**: 实例名称 **取值范围**: 字符长度0-255位
     * podIp  **参数解释**: 实例ip **取值范围**: 字符长度0-255位
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
     * imageId  **参数解释**: 镜像id **取值范围**: 字符长度0-255位
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-255位
     * createTime  **参数解释**: 创建时间 **取值范围**: 取值0-4071095999000
@@ -243,6 +250,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
             'podId' => 'setPodId',
             'podName' => 'setPodName',
             'podIp' => 'setPodIp',
+            'protectStatus' => 'setProtectStatus',
             'imageId' => 'setImageId',
             'imageName' => 'setImageName',
             'createTime' => 'setCreateTime',
@@ -270,6 +278,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
     * podId  **参数解释**: pod id **取值范围**: 字符长度0-64位
     * podName  **参数解释**: 实例名称 **取值范围**: 字符长度0-255位
     * podIp  **参数解释**: 实例ip **取值范围**: 字符长度0-255位
+    * protectStatus  **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
     * imageId  **参数解释**: 镜像id **取值范围**: 字符长度0-255位
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-255位
     * createTime  **参数解释**: 创建时间 **取值范围**: 取值0-4071095999000
@@ -297,6 +306,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
             'podId' => 'getPodId',
             'podName' => 'getPodName',
             'podIp' => 'getPodIp',
+            'protectStatus' => 'getProtectStatus',
             'imageId' => 'getImageId',
             'imageName' => 'getImageName',
             'createTime' => 'getCreateTime',
@@ -380,6 +390,7 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
         $this->container['podId'] = isset($data['podId']) ? $data['podId'] : null;
         $this->container['podName'] = isset($data['podName']) ? $data['podName'] : null;
         $this->container['podIp'] = isset($data['podIp']) ? $data['podIp'] : null;
+        $this->container['protectStatus'] = isset($data['protectStatus']) ? $data['protectStatus'] : null;
         $this->container['imageId'] = isset($data['imageId']) ? $data['imageId'] : null;
         $this->container['imageName'] = isset($data['imageName']) ? $data['imageName'] : null;
         $this->container['createTime'] = isset($data['createTime']) ? $data['createTime'] : null;
@@ -472,6 +483,12 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
             }
             if (!is_null($this->container['podIp']) && (mb_strlen($this->container['podIp']) < 0)) {
                 $invalidProperties[] = "invalid value for 'podIp', the character length must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['protectStatus']) && (mb_strlen($this->container['protectStatus']) > 32)) {
+                $invalidProperties[] = "invalid value for 'protectStatus', the character length must be smaller than or equal to 32.";
+            }
+            if (!is_null($this->container['protectStatus']) && (mb_strlen($this->container['protectStatus']) < 1)) {
+                $invalidProperties[] = "invalid value for 'protectStatus', the character length must be bigger than or equal to 1.";
             }
             if (!is_null($this->container['imageId']) && (mb_strlen($this->container['imageId']) > 255)) {
                 $invalidProperties[] = "invalid value for 'imageId', the character length must be smaller than or equal to 255.";
@@ -826,6 +843,30 @@ class ListServerlessAssetDetailResponse implements ModelInterface, ArrayAccess
     public function setPodIp($podIp)
     {
         $this->container['podIp'] = $podIp;
+        return $this;
+    }
+
+    /**
+    * Gets protectStatus
+    *  **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
+    *
+    * @return string|null
+    */
+    public function getProtectStatus()
+    {
+        return $this->container['protectStatus'];
+    }
+
+    /**
+    * Sets protectStatus
+    *
+    * @param string|null $protectStatus **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断
+    *
+    * @return $this
+    */
+    public function setProtectStatus($protectStatus)
+    {
+        $this->container['protectStatus'] = $protectStatus;
         return $this;
     }
 

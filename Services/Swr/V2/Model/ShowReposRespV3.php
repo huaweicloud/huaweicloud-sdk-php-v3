@@ -32,7 +32,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
     * updatedAt  仓库更新时间，UTC日期格式，时间为UTC标准时间，用户需要根据本地时间计算偏移量；如东8区需要+8:00
     * domainName  仓库所属租户
     * namespaceName  租户的组织名称
-    * status  查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    * status  查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @var string[]
     */
@@ -66,7 +66,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
     * updatedAt  仓库更新时间，UTC日期格式，时间为UTC标准时间，用户需要根据本地时间计算偏移量；如东8区需要+8:00
     * domainName  仓库所属租户
     * namespaceName  租户的组织名称
-    * status  查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    * status  查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @var string[]
     */
@@ -121,7 +121,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
     * updatedAt  仓库更新时间，UTC日期格式，时间为UTC标准时间，用户需要根据本地时间计算偏移量；如东8区需要+8:00
     * domainName  仓库所属租户
     * namespaceName  租户的组织名称
-    * status  查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    * status  查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @var string[]
     */
@@ -155,7 +155,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
     * updatedAt  仓库更新时间，UTC日期格式，时间为UTC标准时间，用户需要根据本地时间计算偏移量；如东8区需要+8:00
     * domainName  仓库所属租户
     * namespaceName  租户的组织名称
-    * status  查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    * status  查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @var string[]
     */
@@ -189,7 +189,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
     * updatedAt  仓库更新时间，UTC日期格式，时间为UTC标准时间，用户需要根据本地时间计算偏移量；如东8区需要+8:00
     * domainName  仓库所属租户
     * namespaceName  租户的组织名称
-    * status  查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    * status  查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @var string[]
     */
@@ -630,7 +630,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    *  查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @return bool|null
     */
@@ -642,7 +642,7 @@ class ShowReposRespV3 implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param bool|null $status 查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+    * @param bool|null $status 查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
     *
     * @return $this
     */

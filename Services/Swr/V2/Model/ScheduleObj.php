@@ -20,7 +20,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     * cron  cron表达式，一种基于时间的任务调度器，type设置为Custom时，需要配置此值。
     *
     * @var string[]
@@ -32,7 +32,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     * cron  cron表达式，一种基于时间的任务调度器，type设置为Custom时，需要配置此值。
     *
     * @var string[]
@@ -65,7 +65,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     * cron  cron表达式，一种基于时间的任务调度器，type设置为Custom时，需要配置此值。
     *
     * @var string[]
@@ -77,7 +77,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     * cron  cron表达式，一种基于时间的任务调度器，type设置为Custom时，需要配置此值。
     *
     * @var string[]
@@ -89,7 +89,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    * type  计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     * cron  cron表达式，一种基于时间的任务调度器，type设置为Custom时，需要配置此值。
     *
     * @var string[]
@@ -211,7 +211,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    *  计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     *
     * @return string
     */
@@ -223,7 +223,7 @@ class ScheduleObj implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type 计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
+    * @param string $type 计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。
     *
     * @return $this
     */

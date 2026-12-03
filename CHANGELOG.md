@@ -1,3 +1,106 @@
+# 3.1.211 2026-12-03
+
+### HuaweiCloud SDK GaussDBforNoSQL
+
+- _API Version_
+  - V3
+- _Features_
+  - Support the APIs `BatchDeleteEnlargeFailedNodes`, `ShowColdVolume`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK HSS
+
+- _API Version_
+  - V5
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListServerlessAssetDetail**
+    - changes of response param
+      - `+ protect_status`
+  - **ListServerlessAsset**
+    - changes of request param
+      - `+ protect_status`
+    - changes of response param
+      - `+ data_list.protect_status`
+
+### HuaweiCloud SDK IoTEdge
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowPoints**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeSoftwareVersion**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ShowProductConfig**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListRoutes**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListPropertyActiveControls**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeHostsInfo**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK IoTEdge
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListAppInstances**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNamespaces**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNodes**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK SWR
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **StopGcTask**
+    - changes of request param
+      - `* gc_id: int32 -> string`
+  - **ShowGcTask**
+    - changes of request param
+      - `* gc_id: int32 -> string`
+
 # 3.1.210 2026-11-26
 
 ### HuaweiCloud SDK CDN
