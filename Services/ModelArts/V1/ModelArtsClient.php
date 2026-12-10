@@ -15684,6 +15684,65 @@ class ModelArtsClient extends Client
     }
 
     /**
+     * 查询用户角色信息
+     *
+     * 查询用户角色信息接口用于获取指定用户在系统中的角色信息。该接口适用于以下场景：当需要了解用户在系统中的权限和角色时，管理员或系统可以通过此接口查询用户的角色信息。使用该接口的前提条件是用户已存在且系统中已定义了角色信息。查询操作完成后，接口将返回用户的角色列表；若用户不存在或系统中未定义角色信息，接口将返回相应的错误信息。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showWorkspaceUserRolesDetail($request)
+    {
+        return $this->showWorkspaceUserRolesDetailWithHttpInfo($request);
+    }
+
+    public function showWorkspaceUserRolesDetailWithHttpInfo($request)
+    {
+        $resourcePath = '/v1/{project_id}/workspaces/users/roles';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8', 'application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowWorkspaceUserRolesDetailResponse',
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowWorkspaceUserRolesDetailRequest');
+    }
+
+    /**
      * 启动Lite Server实例
      *
      * 启动Lite Server实例接口用于启动已创建但未运行的Lite Server实例。该接口适用于以下场景：当用户需要开始使用Lite Server实例进行开发或测试时，可以通过此接口启动指定的Lite Server实例。使用该接口的前提条件是Lite Server实例已创建且处于停止状态，用户具有启动实例的权限。若Lite Server实例不存在、已处于运行状态或用户无权限操作，接口将返回相应的错误信息。

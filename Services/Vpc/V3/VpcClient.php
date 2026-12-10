@@ -3008,12 +3008,6 @@ class VpcClient extends Client
         if ($localVarParams['description'] !== null) {
             $queryParams['description'] = $localVarParams['description'];
         }
-        if ($localVarParams['createdAt'] !== null) {
-            $queryParams['created_at'] = $localVarParams['createdAt'];
-        }
-        if ($localVarParams['updatedAt'] !== null) {
-            $queryParams['updated_at'] = $localVarParams['updatedAt'];
-        }
         if ($localVarParams['limit'] !== null) {
             $queryParams['limit'] = $localVarParams['limit'];
         }
@@ -3114,12 +3108,6 @@ class VpcClient extends Client
         }
         if ($localVarParams['type'] !== null) {
             $queryParams['type'] = $localVarParams['type'];
-        }
-        if ($localVarParams['createdAt'] !== null) {
-            $queryParams['created_at'] = $localVarParams['createdAt'];
-        }
-        if ($localVarParams['updatedAt'] !== null) {
-            $queryParams['updated_at'] = $localVarParams['updatedAt'];
         }
         if ($localVarParams['limit'] !== null) {
             $queryParams['limit'] = $localVarParams['limit'];

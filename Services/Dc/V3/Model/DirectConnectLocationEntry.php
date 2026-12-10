@@ -20,20 +20,23 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  专线接入站点资源的ID
-    * name  专线接入点的名称
-    * regionId  Location所属Region
-    * siteCode  专线接入点对应的站点编码
+    * id  **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
+    * name  **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
+    * regionId  **参数解释：** Location所属Region **取值范围：** 不涉及
+    * siteCode  **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     * address  address
     * locales  locales
     * providerList  可支持的运营商列表。
-    * publicBorderGroup  专线接入点所属public_border_group
-    * latitude  地理位置纬度
-    * longitude  地理位置经度
-    * description  描述信息。
-    * createdTime  创建时间。
-    * updatedTime  更新时间。
-    * availablePortSpeeds  接入点内设备可选的端口类型
+    * publicBorderGroup  **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
+    * latitude  **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
+    * longitude  **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
+    * description  **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
+    * createdTime  **参数解释：** 创建时间。
+    * updatedTime  **参数解释：** 更新时间。
+    * availablePortSpeeds  **参数解释：** 接入点内设备可选的端口类型
+    * locationType  **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    * city  **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    * supportRegionType  **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
     *
     * @var string[]
     */
@@ -51,25 +54,31 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
             'description' => 'string',
             'createdTime' => '\DateTime',
             'updatedTime' => '\DateTime',
-            'availablePortSpeeds' => 'string[]'
+            'availablePortSpeeds' => 'string[]',
+            'locationType' => 'string',
+            'city' => 'string',
+            'supportRegionType' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  专线接入站点资源的ID
-    * name  专线接入点的名称
-    * regionId  Location所属Region
-    * siteCode  专线接入点对应的站点编码
+    * id  **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
+    * name  **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
+    * regionId  **参数解释：** Location所属Region **取值范围：** 不涉及
+    * siteCode  **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     * address  address
     * locales  locales
     * providerList  可支持的运营商列表。
-    * publicBorderGroup  专线接入点所属public_border_group
-    * latitude  地理位置纬度
-    * longitude  地理位置经度
-    * description  描述信息。
-    * createdTime  创建时间。
-    * updatedTime  更新时间。
-    * availablePortSpeeds  接入点内设备可选的端口类型
+    * publicBorderGroup  **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
+    * latitude  **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
+    * longitude  **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
+    * description  **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
+    * createdTime  **参数解释：** 创建时间。
+    * updatedTime  **参数解释：** 更新时间。
+    * availablePortSpeeds  **参数解释：** 接入点内设备可选的端口类型
+    * locationType  **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    * city  **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    * supportRegionType  **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
     *
     * @var string[]
     */
@@ -87,7 +96,10 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
         'description' => null,
         'createdTime' => 'date-time',
         'updatedTime' => 'date-time',
-        'availablePortSpeeds' => null
+        'availablePortSpeeds' => null,
+        'locationType' => null,
+        'city' => null,
+        'supportRegionType' => null
     ];
 
     /**
@@ -113,20 +125,23 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  专线接入站点资源的ID
-    * name  专线接入点的名称
-    * regionId  Location所属Region
-    * siteCode  专线接入点对应的站点编码
+    * id  **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
+    * name  **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
+    * regionId  **参数解释：** Location所属Region **取值范围：** 不涉及
+    * siteCode  **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     * address  address
     * locales  locales
     * providerList  可支持的运营商列表。
-    * publicBorderGroup  专线接入点所属public_border_group
-    * latitude  地理位置纬度
-    * longitude  地理位置经度
-    * description  描述信息。
-    * createdTime  创建时间。
-    * updatedTime  更新时间。
-    * availablePortSpeeds  接入点内设备可选的端口类型
+    * publicBorderGroup  **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
+    * latitude  **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
+    * longitude  **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
+    * description  **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
+    * createdTime  **参数解释：** 创建时间。
+    * updatedTime  **参数解释：** 更新时间。
+    * availablePortSpeeds  **参数解释：** 接入点内设备可选的端口类型
+    * locationType  **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    * city  **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    * supportRegionType  **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
     *
     * @var string[]
     */
@@ -144,25 +159,31 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
             'description' => 'description',
             'createdTime' => 'created_time',
             'updatedTime' => 'updated_time',
-            'availablePortSpeeds' => 'available_port_speeds'
+            'availablePortSpeeds' => 'available_port_speeds',
+            'locationType' => 'location_type',
+            'city' => 'city',
+            'supportRegionType' => 'support_region_type'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  专线接入站点资源的ID
-    * name  专线接入点的名称
-    * regionId  Location所属Region
-    * siteCode  专线接入点对应的站点编码
+    * id  **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
+    * name  **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
+    * regionId  **参数解释：** Location所属Region **取值范围：** 不涉及
+    * siteCode  **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     * address  address
     * locales  locales
     * providerList  可支持的运营商列表。
-    * publicBorderGroup  专线接入点所属public_border_group
-    * latitude  地理位置纬度
-    * longitude  地理位置经度
-    * description  描述信息。
-    * createdTime  创建时间。
-    * updatedTime  更新时间。
-    * availablePortSpeeds  接入点内设备可选的端口类型
+    * publicBorderGroup  **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
+    * latitude  **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
+    * longitude  **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
+    * description  **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
+    * createdTime  **参数解释：** 创建时间。
+    * updatedTime  **参数解释：** 更新时间。
+    * availablePortSpeeds  **参数解释：** 接入点内设备可选的端口类型
+    * locationType  **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    * city  **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    * supportRegionType  **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
     *
     * @var string[]
     */
@@ -180,25 +201,31 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
             'description' => 'setDescription',
             'createdTime' => 'setCreatedTime',
             'updatedTime' => 'setUpdatedTime',
-            'availablePortSpeeds' => 'setAvailablePortSpeeds'
+            'availablePortSpeeds' => 'setAvailablePortSpeeds',
+            'locationType' => 'setLocationType',
+            'city' => 'setCity',
+            'supportRegionType' => 'setSupportRegionType'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  专线接入站点资源的ID
-    * name  专线接入点的名称
-    * regionId  Location所属Region
-    * siteCode  专线接入点对应的站点编码
+    * id  **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
+    * name  **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
+    * regionId  **参数解释：** Location所属Region **取值范围：** 不涉及
+    * siteCode  **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     * address  address
     * locales  locales
     * providerList  可支持的运营商列表。
-    * publicBorderGroup  专线接入点所属public_border_group
-    * latitude  地理位置纬度
-    * longitude  地理位置经度
-    * description  描述信息。
-    * createdTime  创建时间。
-    * updatedTime  更新时间。
-    * availablePortSpeeds  接入点内设备可选的端口类型
+    * publicBorderGroup  **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
+    * latitude  **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
+    * longitude  **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
+    * description  **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
+    * createdTime  **参数解释：** 创建时间。
+    * updatedTime  **参数解释：** 更新时间。
+    * availablePortSpeeds  **参数解释：** 接入点内设备可选的端口类型
+    * locationType  **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    * city  **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    * supportRegionType  **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
     *
     * @var string[]
     */
@@ -216,7 +243,10 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
             'description' => 'getDescription',
             'createdTime' => 'getCreatedTime',
             'updatedTime' => 'getUpdatedTime',
-            'availablePortSpeeds' => 'getAvailablePortSpeeds'
+            'availablePortSpeeds' => 'getAvailablePortSpeeds',
+            'locationType' => 'getLocationType',
+            'city' => 'getCity',
+            'supportRegionType' => 'getSupportRegionType'
     ];
 
     /**
@@ -291,6 +321,9 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
         $this->container['createdTime'] = isset($data['createdTime']) ? $data['createdTime'] : null;
         $this->container['updatedTime'] = isset($data['updatedTime']) ? $data['updatedTime'] : null;
         $this->container['availablePortSpeeds'] = isset($data['availablePortSpeeds']) ? $data['availablePortSpeeds'] : null;
+        $this->container['locationType'] = isset($data['locationType']) ? $data['locationType'] : null;
+        $this->container['city'] = isset($data['city']) ? $data['city'] : null;
+        $this->container['supportRegionType'] = isset($data['supportRegionType']) ? $data['supportRegionType'] : null;
     }
 
     /**
@@ -349,6 +382,24 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
             if (!is_null($this->container['description']) && (mb_strlen($this->container['description']) < 0)) {
                 $invalidProperties[] = "invalid value for 'description', the character length must be bigger than or equal to 0.";
             }
+            if (!is_null($this->container['locationType']) && (mb_strlen($this->container['locationType']) > 64)) {
+                $invalidProperties[] = "invalid value for 'locationType', the character length must be smaller than or equal to 64.";
+            }
+            if (!is_null($this->container['locationType']) && (mb_strlen($this->container['locationType']) < 0)) {
+                $invalidProperties[] = "invalid value for 'locationType', the character length must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['city']) && (mb_strlen($this->container['city']) > 64)) {
+                $invalidProperties[] = "invalid value for 'city', the character length must be smaller than or equal to 64.";
+            }
+            if (!is_null($this->container['city']) && (mb_strlen($this->container['city']) < 0)) {
+                $invalidProperties[] = "invalid value for 'city', the character length must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['supportRegionType']) && (mb_strlen($this->container['supportRegionType']) > 64)) {
+                $invalidProperties[] = "invalid value for 'supportRegionType', the character length must be smaller than or equal to 64.";
+            }
+            if (!is_null($this->container['supportRegionType']) && (mb_strlen($this->container['supportRegionType']) < 0)) {
+                $invalidProperties[] = "invalid value for 'supportRegionType', the character length must be bigger than or equal to 0.";
+            }
         return $invalidProperties;
     }
 
@@ -365,7 +416,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  专线接入站点资源的ID
+    *  **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
     *
     * @return string|null
     */
@@ -377,7 +428,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 专线接入站点资源的ID
+    * @param string|null $id **参数解释：** 专线接入站点资源的ID **取值范围：** 长度不超过36个字符
     *
     * @return $this
     */
@@ -389,7 +440,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  专线接入点的名称
+    *  **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
     *
     * @return string|null
     */
@@ -401,7 +452,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 专线接入点的名称
+    * @param string|null $name **参数解释：** 专线接入点的名称 **取值范围：** 长度不超过64个字符
     *
     * @return $this
     */
@@ -413,7 +464,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets regionId
-    *  Location所属Region
+    *  **参数解释：** Location所属Region **取值范围：** 不涉及
     *
     * @return string|null
     */
@@ -425,7 +476,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets regionId
     *
-    * @param string|null $regionId Location所属Region
+    * @param string|null $regionId **参数解释：** Location所属Region **取值范围：** 不涉及
     *
     * @return $this
     */
@@ -437,7 +488,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets siteCode
-    *  专线接入点对应的站点编码
+    *  **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     *
     * @return string|null
     */
@@ -449,7 +500,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets siteCode
     *
-    * @param string|null $siteCode 专线接入点对应的站点编码
+    * @param string|null $siteCode **参数解释：** 专线接入点对应的站点编码 **取值范围：** 长度不超过64个字符
     *
     * @return $this
     */
@@ -533,7 +584,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicBorderGroup
-    *  专线接入点所属public_border_group
+    *  **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
     *
     * @return string|null
     */
@@ -545,7 +596,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets publicBorderGroup
     *
-    * @param string|null $publicBorderGroup 专线接入点所属public_border_group
+    * @param string|null $publicBorderGroup **参数解释：** 专线接入点所属public_border_group **取值范围：** 长度不超过64个字符
     *
     * @return $this
     */
@@ -557,7 +608,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets latitude
-    *  地理位置纬度
+    *  **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
     *
     * @return string|null
     */
@@ -569,7 +620,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets latitude
     *
-    * @param string|null $latitude 地理位置纬度
+    * @param string|null $latitude **参数解释：** 地理位置纬度 **取值范围：** 长度不超过36个字符
     *
     * @return $this
     */
@@ -581,7 +632,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets longitude
-    *  地理位置经度
+    *  **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
     *
     * @return string|null
     */
@@ -593,7 +644,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets longitude
     *
-    * @param string|null $longitude 地理位置经度
+    * @param string|null $longitude **参数解释：** 地理位置经度 **取值范围：** 长度不超过36个字符
     *
     * @return $this
     */
@@ -605,7 +656,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  描述信息。
+    *  **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
     *
     * @return string|null
     */
@@ -617,7 +668,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 描述信息。
+    * @param string|null $description **参数解释：** 描述信息。 **取值范围：** 长度不超过255个字符
     *
     * @return $this
     */
@@ -629,7 +680,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdTime
-    *  创建时间。
+    *  **参数解释：** 创建时间。
     *
     * @return \DateTime|null
     */
@@ -641,7 +692,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets createdTime
     *
-    * @param \DateTime|null $createdTime 创建时间。
+    * @param \DateTime|null $createdTime **参数解释：** 创建时间。
     *
     * @return $this
     */
@@ -653,7 +704,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedTime
-    *  更新时间。
+    *  **参数解释：** 更新时间。
     *
     * @return \DateTime|null
     */
@@ -665,7 +716,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets updatedTime
     *
-    * @param \DateTime|null $updatedTime 更新时间。
+    * @param \DateTime|null $updatedTime **参数解释：** 更新时间。
     *
     * @return $this
     */
@@ -677,7 +728,7 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
 
     /**
     * Gets availablePortSpeeds
-    *  接入点内设备可选的端口类型
+    *  **参数解释：** 接入点内设备可选的端口类型
     *
     * @return string[]|null
     */
@@ -689,13 +740,85 @@ class DirectConnectLocationEntry implements ModelInterface, ArrayAccess
     /**
     * Sets availablePortSpeeds
     *
-    * @param string[]|null $availablePortSpeeds 接入点内设备可选的端口类型
+    * @param string[]|null $availablePortSpeeds **参数解释：** 接入点内设备可选的端口类型
     *
     * @return $this
     */
     public function setAvailablePortSpeeds($availablePortSpeeds)
     {
         $this->container['availablePortSpeeds'] = $availablePortSpeeds;
+        return $this;
+    }
+
+    /**
+    * Gets locationType
+    *  **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    *
+    * @return string|null
+    */
+    public function getLocationType()
+    {
+        return $this->container['locationType'];
+    }
+
+    /**
+    * Sets locationType
+    *
+    * @param string|null $locationType **参数解释：** 位置类型 **取值范围：** 长度不超过64个字符
+    *
+    * @return $this
+    */
+    public function setLocationType($locationType)
+    {
+        $this->container['locationType'] = $locationType;
+        return $this;
+    }
+
+    /**
+    * Gets city
+    *  **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    *
+    * @return string|null
+    */
+    public function getCity()
+    {
+        return $this->container['city'];
+    }
+
+    /**
+    * Sets city
+    *
+    * @param string|null $city **参数解释：** 城市 **取值范围：** 长度不超过64个字符
+    *
+    * @return $this
+    */
+    public function setCity($city)
+    {
+        $this->container['city'] = $city;
+        return $this;
+    }
+
+    /**
+    * Gets supportRegionType
+    *  **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
+    *
+    * @return string|null
+    */
+    public function getSupportRegionType()
+    {
+        return $this->container['supportRegionType'];
+    }
+
+    /**
+    * Sets supportRegionType
+    *
+    * @param string|null $supportRegionType **参数解释：** 支持的region类型 **取值范围：** 长度不超过64个字符
+    *
+    * @return $this
+    */
+    public function setSupportRegionType($supportRegionType)
+    {
+        $this->container['supportRegionType'] = $supportRegionType;
         return $this;
     }
 

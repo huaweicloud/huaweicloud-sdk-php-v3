@@ -61,7 +61,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
     * infogpus  该规格的GPU卡信息。  name：GPU名称 memory_mb：GPU显存大小 count：GPU显卡数量 alias_prefix：GPU显卡内部别名
     * infoasicAccelerators  该规格的加速器信息。  name：加速器名称 memory_mb：加速器显存大小 count：加速器显卡数量 alias_prefix：加速器显卡内部别名
     * infofeatures  规格特性
-    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     * hwcpuThreads  规格的CPU超线程数（每核线程数）。（该字段是否返回根据云服务器规格而定）  - 1，每核1线程，未开启超线程。 - 2，每核2线程，开启超线程。
     *
     * @var string[]
@@ -155,7 +155,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
     * infogpus  该规格的GPU卡信息。  name：GPU名称 memory_mb：GPU显存大小 count：GPU显卡数量 alias_prefix：GPU显卡内部别名
     * infoasicAccelerators  该规格的加速器信息。  name：加速器名称 memory_mb：加速器显存大小 count：加速器显卡数量 alias_prefix：加速器显卡内部别名
     * infofeatures  规格特性
-    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     * hwcpuThreads  规格的CPU超线程数（每核线程数）。（该字段是否返回根据云服务器规格而定）  - 1，每核1线程，未开启超线程。 - 2，每核2线程，开启超线程。
     *
     * @var string[]
@@ -270,7 +270,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
     * infogpus  该规格的GPU卡信息。  name：GPU名称 memory_mb：GPU显存大小 count：GPU显卡数量 alias_prefix：GPU显卡内部别名
     * infoasicAccelerators  该规格的加速器信息。  name：加速器名称 memory_mb：加速器显存大小 count：加速器显卡数量 alias_prefix：加速器显卡内部别名
     * infofeatures  规格特性
-    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     * hwcpuThreads  规格的CPU超线程数（每核线程数）。（该字段是否返回根据云服务器规格而定）  - 1，每核1线程，未开启超线程。 - 2，每核2线程，开启超线程。
     *
     * @var string[]
@@ -364,7 +364,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
     * infogpus  该规格的GPU卡信息。  name：GPU名称 memory_mb：GPU显存大小 count：GPU显卡数量 alias_prefix：GPU显卡内部别名
     * infoasicAccelerators  该规格的加速器信息。  name：加速器名称 memory_mb：加速器显存大小 count：加速器显卡数量 alias_prefix：加速器显卡内部别名
     * infofeatures  规格特性
-    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     * hwcpuThreads  规格的CPU超线程数（每核线程数）。（该字段是否返回根据云服务器规格而定）  - 1，每核1线程，未开启超线程。 - 2，每核2线程，开启超线程。
     *
     * @var string[]
@@ -458,7 +458,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
     * infogpus  该规格的GPU卡信息。  name：GPU名称 memory_mb：GPU显存大小 count：GPU显卡数量 alias_prefix：GPU显卡内部别名
     * infoasicAccelerators  该规格的加速器信息。  name：加速器名称 memory_mb：加速器显存大小 count：加速器显卡数量 alias_prefix：加速器显卡内部别名
     * infofeatures  规格特性
-    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    * hwcpuPolicy  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     * hwcpuThreads  规格的CPU超线程数（每核线程数）。（该字段是否返回根据云服务器规格而定）  - 1，每核1线程，未开启超线程。 - 2，每核2线程，开启超线程。
     *
     * @var string[]
@@ -1620,7 +1620,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets hwcpuPolicy
-    *  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    *  规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     *
     * @return string|null
     */
@@ -1632,7 +1632,7 @@ class FlavorExtraSpec implements ModelInterface, ArrayAccess
     /**
     * Sets hwcpuPolicy
     *
-    * @param string|null $hwcpuPolicy 规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+    * @param string|null $hwcpuPolicy 规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
     *
     * @return $this
     */

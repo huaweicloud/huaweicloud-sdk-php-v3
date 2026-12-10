@@ -158,9 +158,6 @@ class TrafficMirrorSourcesOption implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-        if ($this->container['trafficMirrorSources'] === null) {
-            $invalidProperties[] = "'trafficMirrorSources' can't be null";
-        }
         return $invalidProperties;
     }
 
@@ -179,7 +176,7 @@ class TrafficMirrorSourcesOption implements ModelInterface, ArrayAccess
     * Gets trafficMirrorSources
     *  功能说明：镜像源ID列表
     *
-    * @return string[]
+    * @return string[]|null
     */
     public function getTrafficMirrorSources()
     {
@@ -189,7 +186,7 @@ class TrafficMirrorSourcesOption implements ModelInterface, ArrayAccess
     /**
     * Sets trafficMirrorSources
     *
-    * @param string[] $trafficMirrorSources 功能说明：镜像源ID列表
+    * @param string[]|null $trafficMirrorSources 功能说明：镜像源ID列表
     *
     * @return $this
     */

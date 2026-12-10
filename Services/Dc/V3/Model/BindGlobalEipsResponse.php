@@ -28,7 +28,7 @@ class BindGlobalEipsResponse implements ModelInterface, ArrayAccess
     */
     protected static $openAPITypes = [
             'requestId' => 'string',
-            'globalEips' => '\HuaweiCloud\SDK\Dc\V3\Model\ListBindingGeip'
+            'globalEips' => '\HuaweiCloud\SDK\Dc\V3\Model\ListBindingGeip[]'
     ];
 
     /**
@@ -212,7 +212,7 @@ class BindGlobalEipsResponse implements ModelInterface, ArrayAccess
     * Gets globalEips
     *  globalEips
     *
-    * @return \HuaweiCloud\SDK\Dc\V3\Model\ListBindingGeip|null
+    * @return \HuaweiCloud\SDK\Dc\V3\Model\ListBindingGeip[]|null
     */
     public function getGlobalEips()
     {
@@ -222,7 +222,7 @@ class BindGlobalEipsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets globalEips
     *
-    * @param \HuaweiCloud\SDK\Dc\V3\Model\ListBindingGeip|null $globalEips globalEips
+    * @param \HuaweiCloud\SDK\Dc\V3\Model\ListBindingGeip[]|null $globalEips globalEips
     *
     * @return $this
     */

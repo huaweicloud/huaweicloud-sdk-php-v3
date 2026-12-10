@@ -32,8 +32,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * priority  使用镜像会话优先级过滤
     * enabled  使用enabled过滤
     * type  使用镜像源类型过滤
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -52,8 +50,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
             'priority' => 'string',
             'enabled' => 'string',
             'type' => 'string',
-            'createdAt' => 'string',
-            'updatedAt' => 'string',
             'limit' => 'int',
             'marker' => 'string'
     ];
@@ -72,8 +68,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * priority  使用镜像会话优先级过滤
     * enabled  使用enabled过滤
     * type  使用镜像源类型过滤
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -92,8 +86,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
         'priority' => null,
         'enabled' => null,
         'type' => null,
-        'createdAt' => null,
-        'updatedAt' => null,
         'limit' => 'int32',
         'marker' => null
     ];
@@ -133,8 +125,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * priority  使用镜像会话优先级过滤
     * enabled  使用enabled过滤
     * type  使用镜像源类型过滤
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -153,8 +143,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
             'priority' => 'priority',
             'enabled' => 'enabled',
             'type' => 'type',
-            'createdAt' => 'created_at',
-            'updatedAt' => 'updated_at',
             'limit' => 'limit',
             'marker' => 'marker'
     ];
@@ -173,8 +161,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * priority  使用镜像会话优先级过滤
     * enabled  使用enabled过滤
     * type  使用镜像源类型过滤
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -193,8 +179,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
             'priority' => 'setPriority',
             'enabled' => 'setEnabled',
             'type' => 'setType',
-            'createdAt' => 'setCreatedAt',
-            'updatedAt' => 'setUpdatedAt',
             'limit' => 'setLimit',
             'marker' => 'setMarker'
     ];
@@ -213,8 +197,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * priority  使用镜像会话优先级过滤
     * enabled  使用enabled过滤
     * type  使用镜像源类型过滤
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -233,8 +215,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
             'priority' => 'getPriority',
             'enabled' => 'getEnabled',
             'type' => 'getType',
-            'createdAt' => 'getCreatedAt',
-            'updatedAt' => 'getUpdatedAt',
             'limit' => 'getLimit',
             'marker' => 'getMarker'
     ];
@@ -309,8 +289,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
         $this->container['priority'] = isset($data['priority']) ? $data['priority'] : null;
         $this->container['enabled'] = isset($data['enabled']) ? $data['enabled'] : null;
         $this->container['type'] = isset($data['type']) ? $data['type'] : null;
-        $this->container['createdAt'] = isset($data['createdAt']) ? $data['createdAt'] : null;
-        $this->container['updatedAt'] = isset($data['updatedAt']) ? $data['updatedAt'] : null;
         $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
         $this->container['marker'] = isset($data['marker']) ? $data['marker'] : null;
     }
@@ -625,54 +603,6 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     public function setType($type)
     {
         $this->container['type'] = $type;
-        return $this;
-    }
-
-    /**
-    * Gets createdAt
-    *  使用创建时间戳排序
-    *
-    * @return string|null
-    */
-    public function getCreatedAt()
-    {
-        return $this->container['createdAt'];
-    }
-
-    /**
-    * Sets createdAt
-    *
-    * @param string|null $createdAt 使用创建时间戳排序
-    *
-    * @return $this
-    */
-    public function setCreatedAt($createdAt)
-    {
-        $this->container['createdAt'] = $createdAt;
-        return $this;
-    }
-
-    /**
-    * Gets updatedAt
-    *  使用更新时间戳排序
-    *
-    * @return string|null
-    */
-    public function getUpdatedAt()
-    {
-        return $this->container['updatedAt'];
-    }
-
-    /**
-    * Sets updatedAt
-    *
-    * @param string|null $updatedAt 使用更新时间戳排序
-    *
-    * @return $this
-    */
-    public function setUpdatedAt($updatedAt)
-    {
-        $this->container['updatedAt'] = $updatedAt;
         return $this;
     }
 

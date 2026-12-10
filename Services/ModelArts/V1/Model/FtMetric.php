@@ -29,7 +29,9 @@ class FtMetric implements ModelInterface, ArrayAccess
     * groupBy  指定哪些数据点字段用于分组生成多个系列（如 [\"layer\",\"feature\"]）
     * xAxis  明确指定用作 X 轴的数据点字段名（如 \"step\"、\"epoch\"、\"timestamp\"）
     * tags  逻辑分组，如 表面loss，用于前端分组或过滤
+    * tabs  **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
     * unit  单位，如 %、samples/sec，仅用于展示
+    * i18n  **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
     * data  数据点数组，严格按时间/步序升序排列
     *
     * @var string[]
@@ -44,7 +46,9 @@ class FtMetric implements ModelInterface, ArrayAccess
             'groupBy' => 'string[]',
             'xAxis' => 'string',
             'tags' => 'string[]',
+            'tabs' => 'string[]',
             'unit' => 'string',
+            'i18n' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Extend[]',
             'data' => 'object'
     ];
 
@@ -59,7 +63,9 @@ class FtMetric implements ModelInterface, ArrayAccess
     * groupBy  指定哪些数据点字段用于分组生成多个系列（如 [\"layer\",\"feature\"]）
     * xAxis  明确指定用作 X 轴的数据点字段名（如 \"step\"、\"epoch\"、\"timestamp\"）
     * tags  逻辑分组，如 表面loss，用于前端分组或过滤
+    * tabs  **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
     * unit  单位，如 %、samples/sec，仅用于展示
+    * i18n  **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
     * data  数据点数组，严格按时间/步序升序排列
     *
     * @var string[]
@@ -74,7 +80,9 @@ class FtMetric implements ModelInterface, ArrayAccess
         'groupBy' => null,
         'xAxis' => null,
         'tags' => null,
+        'tabs' => null,
         'unit' => null,
+        'i18n' => null,
         'data' => null
     ];
 
@@ -110,7 +118,9 @@ class FtMetric implements ModelInterface, ArrayAccess
     * groupBy  指定哪些数据点字段用于分组生成多个系列（如 [\"layer\",\"feature\"]）
     * xAxis  明确指定用作 X 轴的数据点字段名（如 \"step\"、\"epoch\"、\"timestamp\"）
     * tags  逻辑分组，如 表面loss，用于前端分组或过滤
+    * tabs  **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
     * unit  单位，如 %、samples/sec，仅用于展示
+    * i18n  **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
     * data  数据点数组，严格按时间/步序升序排列
     *
     * @var string[]
@@ -125,7 +135,9 @@ class FtMetric implements ModelInterface, ArrayAccess
             'groupBy' => 'group_by',
             'xAxis' => 'x_axis',
             'tags' => 'tags',
+            'tabs' => 'tabs',
             'unit' => 'unit',
+            'i18n' => 'i18n',
             'data' => 'data'
     ];
 
@@ -140,7 +152,9 @@ class FtMetric implements ModelInterface, ArrayAccess
     * groupBy  指定哪些数据点字段用于分组生成多个系列（如 [\"layer\",\"feature\"]）
     * xAxis  明确指定用作 X 轴的数据点字段名（如 \"step\"、\"epoch\"、\"timestamp\"）
     * tags  逻辑分组，如 表面loss，用于前端分组或过滤
+    * tabs  **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
     * unit  单位，如 %、samples/sec，仅用于展示
+    * i18n  **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
     * data  数据点数组，严格按时间/步序升序排列
     *
     * @var string[]
@@ -155,7 +169,9 @@ class FtMetric implements ModelInterface, ArrayAccess
             'groupBy' => 'setGroupBy',
             'xAxis' => 'setXAxis',
             'tags' => 'setTags',
+            'tabs' => 'setTabs',
             'unit' => 'setUnit',
+            'i18n' => 'setI18n',
             'data' => 'setData'
     ];
 
@@ -170,7 +186,9 @@ class FtMetric implements ModelInterface, ArrayAccess
     * groupBy  指定哪些数据点字段用于分组生成多个系列（如 [\"layer\",\"feature\"]）
     * xAxis  明确指定用作 X 轴的数据点字段名（如 \"step\"、\"epoch\"、\"timestamp\"）
     * tags  逻辑分组，如 表面loss，用于前端分组或过滤
+    * tabs  **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
     * unit  单位，如 %、samples/sec，仅用于展示
+    * i18n  **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
     * data  数据点数组，严格按时间/步序升序排列
     *
     * @var string[]
@@ -185,7 +203,9 @@ class FtMetric implements ModelInterface, ArrayAccess
             'groupBy' => 'getGroupBy',
             'xAxis' => 'getXAxis',
             'tags' => 'getTags',
+            'tabs' => 'getTabs',
             'unit' => 'getUnit',
+            'i18n' => 'getI18n',
             'data' => 'getData'
     ];
 
@@ -256,7 +276,9 @@ class FtMetric implements ModelInterface, ArrayAccess
         $this->container['groupBy'] = isset($data['groupBy']) ? $data['groupBy'] : null;
         $this->container['xAxis'] = isset($data['xAxis']) ? $data['xAxis'] : null;
         $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
+        $this->container['tabs'] = isset($data['tabs']) ? $data['tabs'] : null;
         $this->container['unit'] = isset($data['unit']) ? $data['unit'] : null;
+        $this->container['i18n'] = isset($data['i18n']) ? $data['i18n'] : null;
         $this->container['data'] = isset($data['data']) ? $data['data'] : null;
     }
 
@@ -514,6 +536,30 @@ class FtMetric implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets tabs
+    *  **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
+    *
+    * @return string[]|null
+    */
+    public function getTabs()
+    {
+        return $this->container['tabs'];
+    }
+
+    /**
+    * Sets tabs
+    *
+    * @param string[]|null $tabs **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setTabs($tabs)
+    {
+        $this->container['tabs'] = $tabs;
+        return $this;
+    }
+
+    /**
     * Gets unit
     *  单位，如 %、samples/sec，仅用于展示
     *
@@ -534,6 +580,30 @@ class FtMetric implements ModelInterface, ArrayAccess
     public function setUnit($unit)
     {
         $this->container['unit'] = $unit;
+        return $this;
+    }
+
+    /**
+    * Gets i18n
+    *  **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\Extend[]|null
+    */
+    public function getI18n()
+    {
+        return $this->container['i18n'];
+    }
+
+    /**
+    * Sets i18n
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\Extend[]|null $i18n **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setI18n($i18n)
+    {
+        $this->container['i18n'] = $i18n;
         return $this;
     }
 

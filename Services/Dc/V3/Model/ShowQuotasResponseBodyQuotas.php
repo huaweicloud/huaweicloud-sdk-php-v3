@@ -20,7 +20,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * resources  不同资源配额使用详情列表
+    * resources  **参数解释：** 不同资源配额使用详情列表
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * resources  不同资源配额使用详情列表
+    * resources  **参数解释：** 不同资源配额使用详情列表
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * resources  不同资源配额使用详情列表
+    * resources  **参数解释：** 不同资源配额使用详情列表
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * resources  不同资源配额使用详情列表
+    * resources  **参数解释：** 不同资源配额使用详情列表
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * resources  不同资源配额使用详情列表
+    * resources  **参数解释：** 不同资源配额使用详情列表
     *
     * @var string[]
     */
@@ -174,7 +174,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
 
     /**
     * Gets resources
-    *  不同资源配额使用详情列表
+    *  **参数解释：** 不同资源配额使用详情列表
     *
     * @return \HuaweiCloud\SDK\Dc\V3\Model\Info[]|null
     */
@@ -186,7 +186,7 @@ class ShowQuotasResponseBodyQuotas implements ModelInterface, ArrayAccess
     /**
     * Sets resources
     *
-    * @param \HuaweiCloud\SDK\Dc\V3\Model\Info[]|null $resources 不同资源配额使用详情列表
+    * @param \HuaweiCloud\SDK\Dc\V3\Model\Info[]|null $resources **参数解释：** 不同资源配额使用详情列表
     *
     * @return $this
     */

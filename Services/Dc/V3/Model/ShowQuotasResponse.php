@@ -21,21 +21,25 @@ class ShowQuotasResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
+    * requestId  **参数解释：** 操作请求ID **取值范围：** 不涉及
     * quotas  quotas
     *
     * @var string[]
     */
     protected static $openAPITypes = [
+            'requestId' => 'string',
             'quotas' => '\HuaweiCloud\SDK\Dc\V3\Model\ShowQuotasResponseBodyQuotas'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
+    * requestId  **参数解释：** 操作请求ID **取值范围：** 不涉及
     * quotas  quotas
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
+        'requestId' => null,
         'quotas' => null
     ];
 
@@ -62,31 +66,37 @@ class ShowQuotasResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
+    * requestId  **参数解释：** 操作请求ID **取值范围：** 不涉及
     * quotas  quotas
     *
     * @var string[]
     */
     protected static $attributeMap = [
+            'requestId' => 'request_id',
             'quotas' => 'quotas'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
+    * requestId  **参数解释：** 操作请求ID **取值范围：** 不涉及
     * quotas  quotas
     *
     * @var string[]
     */
     protected static $setters = [
+            'requestId' => 'setRequestId',
             'quotas' => 'setQuotas'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
+    * requestId  **参数解释：** 操作请求ID **取值范围：** 不涉及
     * quotas  quotas
     *
     * @var string[]
     */
     protected static $getters = [
+            'requestId' => 'getRequestId',
             'quotas' => 'getQuotas'
     ];
 
@@ -148,6 +158,7 @@ class ShowQuotasResponse implements ModelInterface, ArrayAccess
     */
     public function __construct(array $data = null)
     {
+        $this->container['requestId'] = isset($data['requestId']) ? $data['requestId'] : null;
         $this->container['quotas'] = isset($data['quotas']) ? $data['quotas'] : null;
     }
 
@@ -171,6 +182,30 @@ class ShowQuotasResponse implements ModelInterface, ArrayAccess
     public function valid()
     {
         return count($this->listInvalidProperties()) === 0;
+    }
+
+    /**
+    * Gets requestId
+    *  **参数解释：** 操作请求ID **取值范围：** 不涉及
+    *
+    * @return string|null
+    */
+    public function getRequestId()
+    {
+        return $this->container['requestId'];
+    }
+
+    /**
+    * Sets requestId
+    *
+    * @param string|null $requestId **参数解释：** 操作请求ID **取值范围：** 不涉及
+    *
+    * @return $this
+    */
+    public function setRequestId($requestId)
+    {
+        $this->container['requestId'] = $requestId;
+        return $this;
     }
 
     /**

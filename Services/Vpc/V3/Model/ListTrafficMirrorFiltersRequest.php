@@ -24,8 +24,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
     * id  使用ID过滤查询或排序
     * name  使用name过滤或排序
     * description  使用description过滤查询
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -36,8 +34,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
             'id' => 'string',
             'name' => 'string',
             'description' => 'string',
-            'createdAt' => 'string',
-            'updatedAt' => 'string',
             'limit' => 'int',
             'marker' => 'string'
     ];
@@ -48,8 +44,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
     * id  使用ID过滤查询或排序
     * name  使用name过滤或排序
     * description  使用description过滤查询
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -60,8 +54,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
         'id' => null,
         'name' => null,
         'description' => null,
-        'createdAt' => null,
-        'updatedAt' => null,
         'limit' => 'int32',
         'marker' => null
     ];
@@ -93,8 +85,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
     * id  使用ID过滤查询或排序
     * name  使用name过滤或排序
     * description  使用description过滤查询
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -105,8 +95,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
             'id' => 'id',
             'name' => 'name',
             'description' => 'description',
-            'createdAt' => 'created_at',
-            'updatedAt' => 'updated_at',
             'limit' => 'limit',
             'marker' => 'marker'
     ];
@@ -117,8 +105,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
     * id  使用ID过滤查询或排序
     * name  使用name过滤或排序
     * description  使用description过滤查询
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -129,8 +115,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
             'id' => 'setId',
             'name' => 'setName',
             'description' => 'setDescription',
-            'createdAt' => 'setCreatedAt',
-            'updatedAt' => 'setUpdatedAt',
             'limit' => 'setLimit',
             'marker' => 'setMarker'
     ];
@@ -141,8 +125,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
     * id  使用ID过滤查询或排序
     * name  使用name过滤或排序
     * description  使用description过滤查询
-    * createdAt  使用创建时间戳排序
-    * updatedAt  使用更新时间戳排序
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
     *
@@ -153,8 +135,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
             'id' => 'getId',
             'name' => 'getName',
             'description' => 'getDescription',
-            'createdAt' => 'getCreatedAt',
-            'updatedAt' => 'getUpdatedAt',
             'limit' => 'getLimit',
             'marker' => 'getMarker'
     ];
@@ -221,8 +201,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
         $this->container['id'] = isset($data['id']) ? $data['id'] : null;
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
         $this->container['description'] = isset($data['description']) ? $data['description'] : null;
-        $this->container['createdAt'] = isset($data['createdAt']) ? $data['createdAt'] : null;
-        $this->container['updatedAt'] = isset($data['updatedAt']) ? $data['updatedAt'] : null;
         $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
         $this->container['marker'] = isset($data['marker']) ? $data['marker'] : null;
     }
@@ -345,54 +323,6 @@ class ListTrafficMirrorFiltersRequest implements ModelInterface, ArrayAccess
     public function setDescription($description)
     {
         $this->container['description'] = $description;
-        return $this;
-    }
-
-    /**
-    * Gets createdAt
-    *  使用创建时间戳排序
-    *
-    * @return string|null
-    */
-    public function getCreatedAt()
-    {
-        return $this->container['createdAt'];
-    }
-
-    /**
-    * Sets createdAt
-    *
-    * @param string|null $createdAt 使用创建时间戳排序
-    *
-    * @return $this
-    */
-    public function setCreatedAt($createdAt)
-    {
-        $this->container['createdAt'] = $createdAt;
-        return $this;
-    }
-
-    /**
-    * Gets updatedAt
-    *  使用更新时间戳排序
-    *
-    * @return string|null
-    */
-    public function getUpdatedAt()
-    {
-        return $this->container['updatedAt'];
-    }
-
-    /**
-    * Sets updatedAt
-    *
-    * @param string|null $updatedAt 使用更新时间戳排序
-    *
-    * @return $this
-    */
-    public function setUpdatedAt($updatedAt)
-    {
-        $this->container['updatedAt'] = $updatedAt;
         return $this;
     }
 

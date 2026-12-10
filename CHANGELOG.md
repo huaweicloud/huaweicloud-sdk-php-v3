@@ -1,3 +1,96 @@
+# 3.1.212 2026-12-10
+
+### HuaweiCloud SDK DC
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowQuotas**
+    - changes of response param
+      - `+ request_id`
+  - **BindGlobalEips**
+    - changes of response param
+      - `* global_eips: object<ListBindingGeip> -> list<ListBindingGeip>`
+  - **UnbindGlobalEips**
+    - changes of response param
+      - `* global_eips: object<ListBindingGeip> -> list<ListBindingGeip>`
+  - **ListDirectConnectLocations**
+    - changes of response param
+      - `+ direct_connect_locations.location_type`
+      - `+ direct_connect_locations.city`
+      - `+ direct_connect_locations.support_region_type`
+  - **ShowDirectConnectLocation**
+    - changes of response param
+      - `+ direct_connect_location.location_type`
+      - `+ direct_connect_location.city`
+      - `+ direct_connect_location.support_region_type`
+
+### HuaweiCloud SDK IMS
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - Deprecate the following APIs:
+    - `DeleteImageTag`
+    - `ListTags`
+    - `CreateOrUpdateTags`
+    - `AddImageTag`
+    - `BatchDeleteTags`
+
+### HuaweiCloud SDK ModelArts
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the API `ShowWorkspaceUserRolesDetail`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowFtMetrics**
+    - changes of response param
+      - `+ data.metrics.tabs`
+      - `+ data.metrics.i18n`
+
+### HuaweiCloud SDK RDS
+
+- _API Version_
+  - V3
+- _Features_
+  - Support the API `ListAvailableManagementIpCidr`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK VPC
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListTrafficMirrorSessions**
+    - changes of request param
+      - `- created_at`
+      - `- updated_at`
+  - **BatchCreateSubNetworkInterface**
+    - changes of request param
+      - `+ sub_network_interface.tags`
+  - **ListTrafficMirrorFilters**
+    - changes of request param
+      - `- created_at`
+      - `- updated_at`
+
 # 3.1.211 2026-12-03
 
 ### HuaweiCloud SDK GaussDBforNoSQL
