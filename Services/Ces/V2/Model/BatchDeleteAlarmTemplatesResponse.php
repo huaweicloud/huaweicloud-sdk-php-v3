@@ -21,7 +21,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * templateIds  成功删除的告警模板ID列表
+    * templateIds  **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @var string[]
     */
@@ -31,7 +31,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * templateIds  成功删除的告警模板ID列表
+    * templateIds  **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @var string[]
     */
@@ -62,7 +62,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * templateIds  成功删除的告警模板ID列表
+    * templateIds  **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @var string[]
     */
@@ -72,7 +72,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * templateIds  成功删除的告警模板ID列表
+    * templateIds  **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @var string[]
     */
@@ -82,7 +82,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * templateIds  成功删除的告警模板ID列表
+    * templateIds  **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @var string[]
     */
@@ -175,7 +175,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets templateIds
-    *  成功删除的告警模板ID列表
+    *  **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @return string[]|null
     */
@@ -187,7 +187,7 @@ class BatchDeleteAlarmTemplatesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets templateIds
     *
-    * @param string[]|null $templateIds 成功删除的告警模板ID列表
+    * @param string[]|null $templateIds **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。
     *
     * @return $this
     */

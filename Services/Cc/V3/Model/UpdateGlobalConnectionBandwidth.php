@@ -27,6 +27,7 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
     * slaLevel  功能说明：描述网络等级，从高到低分为铂金、金、银。默认金，其余租户白名单控制。 - Pt: 铂金 - Au: 金 - Ag: 银
     * bindingService  功能说明：绑定的服务类型。实例类型： - CC: 云连接 - GEIP: 全域弹性公网IP - GCN: 中心网络 - GSN: 分支网络 - ALL: 所有实例类型
     * specCodeId  功能说明：线路规格编码UUID。
+    * notify  功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
     *
     * @var string[]
     */
@@ -37,7 +38,8 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
             'chargeMode' => 'string',
             'slaLevel' => 'string',
             'bindingService' => 'string',
-            'specCodeId' => 'string'
+            'specCodeId' => 'string',
+            'notify' => 'bool'
     ];
 
     /**
@@ -49,6 +51,7 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
     * slaLevel  功能说明：描述网络等级，从高到低分为铂金、金、银。默认金，其余租户白名单控制。 - Pt: 铂金 - Au: 金 - Ag: 银
     * bindingService  功能说明：绑定的服务类型。实例类型： - CC: 云连接 - GEIP: 全域弹性公网IP - GCN: 中心网络 - GSN: 分支网络 - ALL: 所有实例类型
     * specCodeId  功能说明：线路规格编码UUID。
+    * notify  功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
     *
     * @var string[]
     */
@@ -59,7 +62,8 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
         'chargeMode' => null,
         'slaLevel' => null,
         'bindingService' => null,
-        'specCodeId' => null
+        'specCodeId' => null,
+        'notify' => null
     ];
 
     /**
@@ -92,6 +96,7 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
     * slaLevel  功能说明：描述网络等级，从高到低分为铂金、金、银。默认金，其余租户白名单控制。 - Pt: 铂金 - Au: 金 - Ag: 银
     * bindingService  功能说明：绑定的服务类型。实例类型： - CC: 云连接 - GEIP: 全域弹性公网IP - GCN: 中心网络 - GSN: 分支网络 - ALL: 所有实例类型
     * specCodeId  功能说明：线路规格编码UUID。
+    * notify  功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
     *
     * @var string[]
     */
@@ -102,7 +107,8 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
             'chargeMode' => 'charge_mode',
             'slaLevel' => 'sla_level',
             'bindingService' => 'binding_service',
-            'specCodeId' => 'spec_code_id'
+            'specCodeId' => 'spec_code_id',
+            'notify' => 'notify'
     ];
 
     /**
@@ -114,6 +120,7 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
     * slaLevel  功能说明：描述网络等级，从高到低分为铂金、金、银。默认金，其余租户白名单控制。 - Pt: 铂金 - Au: 金 - Ag: 银
     * bindingService  功能说明：绑定的服务类型。实例类型： - CC: 云连接 - GEIP: 全域弹性公网IP - GCN: 中心网络 - GSN: 分支网络 - ALL: 所有实例类型
     * specCodeId  功能说明：线路规格编码UUID。
+    * notify  功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
     *
     * @var string[]
     */
@@ -124,7 +131,8 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
             'chargeMode' => 'setChargeMode',
             'slaLevel' => 'setSlaLevel',
             'bindingService' => 'setBindingService',
-            'specCodeId' => 'setSpecCodeId'
+            'specCodeId' => 'setSpecCodeId',
+            'notify' => 'setNotify'
     ];
 
     /**
@@ -136,6 +144,7 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
     * slaLevel  功能说明：描述网络等级，从高到低分为铂金、金、银。默认金，其余租户白名单控制。 - Pt: 铂金 - Au: 金 - Ag: 银
     * bindingService  功能说明：绑定的服务类型。实例类型： - CC: 云连接 - GEIP: 全域弹性公网IP - GCN: 中心网络 - GSN: 分支网络 - ALL: 所有实例类型
     * specCodeId  功能说明：线路规格编码UUID。
+    * notify  功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
     *
     * @var string[]
     */
@@ -146,7 +155,8 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
             'chargeMode' => 'getChargeMode',
             'slaLevel' => 'getSlaLevel',
             'bindingService' => 'getBindingService',
-            'specCodeId' => 'getSpecCodeId'
+            'specCodeId' => 'getSpecCodeId',
+            'notify' => 'getNotify'
     ];
 
     /**
@@ -269,6 +279,7 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
         $this->container['slaLevel'] = isset($data['slaLevel']) ? $data['slaLevel'] : null;
         $this->container['bindingService'] = isset($data['bindingService']) ? $data['bindingService'] : null;
         $this->container['specCodeId'] = isset($data['specCodeId']) ? $data['specCodeId'] : null;
+        $this->container['notify'] = isset($data['notify']) ? $data['notify'] : null;
     }
 
     /**
@@ -518,6 +529,30 @@ class UpdateGlobalConnectionBandwidth implements ModelInterface, ArrayAccess
     public function setSpecCodeId($specCodeId)
     {
         $this->container['specCodeId'] = $specCodeId;
+        return $this;
+    }
+
+    /**
+    * Gets notify
+    *  功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
+    *
+    * @return bool|null
+    */
+    public function getNotify()
+    {
+        return $this->container['notify'];
+    }
+
+    /**
+    * Sets notify
+    *
+    * @param bool|null $notify 功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调
+    *
+    * @return $this
+    */
+    public function setNotify($notify)
+    {
+        $this->container['notify'] = $notify;
         return $this;
     }
 

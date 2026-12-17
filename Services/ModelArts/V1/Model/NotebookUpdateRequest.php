@@ -32,6 +32,7 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
     * dewSecretName  **参数解释**：DEW存储的用户AKSK凭据名称。 **参数约束**：当category为OBS时必填，仅支持大小写字母、数字、中划线、下划线，长度 1-64 字符。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * dataVolumes  **参数解释**：扩展存储信息。 **约束限制**：不涉及。
     * publicNetworkConfig  publicNetworkConfig
+    * volume  volume
     *
     * @var string[]
     */
@@ -47,7 +48,8 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
             'affinity' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AffinityType',
             'dewSecretName' => 'string',
             'dataVolumes' => '\HuaweiCloud\SDK\ModelArts\V1\Model\VolumeMountRequest[]',
-            'publicNetworkConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PublicNetworkConfig'
+            'publicNetworkConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PublicNetworkConfig',
+            'volume' => '\HuaweiCloud\SDK\ModelArts\V1\Model\VolumeUpdateRequest'
     ];
 
     /**
@@ -64,6 +66,7 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
     * dewSecretName  **参数解释**：DEW存储的用户AKSK凭据名称。 **参数约束**：当category为OBS时必填，仅支持大小写字母、数字、中划线、下划线，长度 1-64 字符。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * dataVolumes  **参数解释**：扩展存储信息。 **约束限制**：不涉及。
     * publicNetworkConfig  publicNetworkConfig
+    * volume  volume
     *
     * @var string[]
     */
@@ -79,7 +82,8 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
         'affinity' => null,
         'dewSecretName' => null,
         'dataVolumes' => null,
-        'publicNetworkConfig' => null
+        'publicNetworkConfig' => null,
+        'volume' => null
     ];
 
     /**
@@ -117,6 +121,7 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
     * dewSecretName  **参数解释**：DEW存储的用户AKSK凭据名称。 **参数约束**：当category为OBS时必填，仅支持大小写字母、数字、中划线、下划线，长度 1-64 字符。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * dataVolumes  **参数解释**：扩展存储信息。 **约束限制**：不涉及。
     * publicNetworkConfig  publicNetworkConfig
+    * volume  volume
     *
     * @var string[]
     */
@@ -132,7 +137,8 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
             'affinity' => 'affinity',
             'dewSecretName' => 'dew_secret_name',
             'dataVolumes' => 'data_volumes',
-            'publicNetworkConfig' => 'public_network_config'
+            'publicNetworkConfig' => 'public_network_config',
+            'volume' => 'volume'
     ];
 
     /**
@@ -149,6 +155,7 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
     * dewSecretName  **参数解释**：DEW存储的用户AKSK凭据名称。 **参数约束**：当category为OBS时必填，仅支持大小写字母、数字、中划线、下划线，长度 1-64 字符。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * dataVolumes  **参数解释**：扩展存储信息。 **约束限制**：不涉及。
     * publicNetworkConfig  publicNetworkConfig
+    * volume  volume
     *
     * @var string[]
     */
@@ -164,7 +171,8 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
             'affinity' => 'setAffinity',
             'dewSecretName' => 'setDewSecretName',
             'dataVolumes' => 'setDataVolumes',
-            'publicNetworkConfig' => 'setPublicNetworkConfig'
+            'publicNetworkConfig' => 'setPublicNetworkConfig',
+            'volume' => 'setVolume'
     ];
 
     /**
@@ -181,6 +189,7 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
     * dewSecretName  **参数解释**：DEW存储的用户AKSK凭据名称。 **参数约束**：当category为OBS时必填，仅支持大小写字母、数字、中划线、下划线，长度 1-64 字符。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * dataVolumes  **参数解释**：扩展存储信息。 **约束限制**：不涉及。
     * publicNetworkConfig  publicNetworkConfig
+    * volume  volume
     *
     * @var string[]
     */
@@ -196,7 +205,8 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
             'affinity' => 'getAffinity',
             'dewSecretName' => 'getDewSecretName',
             'dataVolumes' => 'getDataVolumes',
-            'publicNetworkConfig' => 'getPublicNetworkConfig'
+            'publicNetworkConfig' => 'getPublicNetworkConfig',
+            'volume' => 'getVolume'
     ];
 
     /**
@@ -269,6 +279,7 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
         $this->container['dewSecretName'] = isset($data['dewSecretName']) ? $data['dewSecretName'] : null;
         $this->container['dataVolumes'] = isset($data['dataVolumes']) ? $data['dataVolumes'] : null;
         $this->container['publicNetworkConfig'] = isset($data['publicNetworkConfig']) ? $data['publicNetworkConfig'] : null;
+        $this->container['volume'] = isset($data['volume']) ? $data['volume'] : null;
     }
 
     /**
@@ -590,6 +601,30 @@ class NotebookUpdateRequest implements ModelInterface, ArrayAccess
     public function setPublicNetworkConfig($publicNetworkConfig)
     {
         $this->container['publicNetworkConfig'] = $publicNetworkConfig;
+        return $this;
+    }
+
+    /**
+    * Gets volume
+    *  volume
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\VolumeUpdateRequest|null
+    */
+    public function getVolume()
+    {
+        return $this->container['volume'];
+    }
+
+    /**
+    * Sets volume
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\VolumeUpdateRequest|null $volume volume
+    *
+    * @return $this
+    */
+    public function setVolume($volume)
+    {
+        $this->container['volume'] = $volume;
         return $this;
     }
 

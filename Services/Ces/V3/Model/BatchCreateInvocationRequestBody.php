@@ -20,7 +20,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationTarget  **参数解释**: 任务对象，目前仅支持telescope **取值范围**: - telescope：主机监控插件telescope
     * invocationIds  **参数解释**: 任务ID列表（ROLLBACK和RETRY时必须） **取值范围**: 数组长度范围为[1,100]
@@ -44,7 +44,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationTarget  **参数解释**: 任务对象，目前仅支持telescope **取值范围**: - telescope：主机监控插件telescope
     * invocationIds  **参数解释**: 任务ID列表（ROLLBACK和RETRY时必须） **取值范围**: 数组长度范围为[1,100]
@@ -89,7 +89,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationTarget  **参数解释**: 任务对象，目前仅支持telescope **取值范围**: - telescope：主机监控插件telescope
     * invocationIds  **参数解释**: 任务ID列表（ROLLBACK和RETRY时必须） **取值范围**: 数组长度范围为[1,100]
@@ -113,7 +113,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationTarget  **参数解释**: 任务对象，目前仅支持telescope **取值范围**: - telescope：主机监控插件telescope
     * invocationIds  **参数解释**: 任务ID列表（ROLLBACK和RETRY时必须） **取值范围**: 数组长度范围为[1,100]
@@ -137,7 +137,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    * instanceIds  **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationTarget  **参数解释**: 任务对象，目前仅支持telescope **取值范围**: - telescope：主机监控插件telescope
     * invocationIds  **参数解释**: 任务ID列表（ROLLBACK和RETRY时必须） **取值范围**: 数组长度范围为[1,100]
@@ -363,7 +363,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceIds
-    *  **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    *  **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     *
     * @return string[]|null
     */
@@ -375,7 +375,7 @@ class BatchCreateInvocationRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceIds
     *
-    * @param string[]|null $instanceIds **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100]
+    * @param string[]|null $instanceIds **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100]
     *
     * @return $this
     */

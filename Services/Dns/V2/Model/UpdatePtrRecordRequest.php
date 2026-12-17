@@ -20,8 +20,8 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * region  域名所属的区域。
-    * floatingipId  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * floatingipId  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * body  body
     *
     * @var string[]
@@ -34,8 +34,8 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * region  域名所属的区域。
-    * floatingipId  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * floatingipId  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * body  body
     *
     * @var string[]
@@ -69,8 +69,8 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * region  域名所属的区域。
-    * floatingipId  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * floatingipId  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * body  body
     *
     * @var string[]
@@ -83,8 +83,8 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * region  域名所属的区域。
-    * floatingipId  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * floatingipId  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * body  body
     *
     * @var string[]
@@ -97,8 +97,8 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * region  域名所属的区域。
-    * floatingipId  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * floatingipId  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * body  body
     *
     * @var string[]
@@ -202,7 +202,7 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets region
-    *  域名所属的区域。
+    *  **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -214,7 +214,7 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
     /**
     * Sets region
     *
-    * @param string $region 域名所属的区域。
+    * @param string $region **参数解释：** 域名所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -226,7 +226,7 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets floatingipId
-    *  弹性公网IP（EIP）的ID。
+    *  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -238,7 +238,7 @@ class UpdatePtrRecordRequest implements ModelInterface, ArrayAccess
     /**
     * Sets floatingipId
     *
-    * @param string $floatingipId 弹性公网IP（EIP）的ID。
+    * @param string $floatingipId **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

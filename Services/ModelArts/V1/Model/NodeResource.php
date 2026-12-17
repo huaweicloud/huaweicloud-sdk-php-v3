@@ -25,6 +25,8 @@ class NodeResource implements ModelInterface, ArrayAccess
     * nvidiaComGpu  **参数解释**：节点的GPU卡数。 **取值范围**：不涉及。
     * huaweiComAscendSnt3  **参数解释**：节点的snt3型NPU卡数量。 **取值范围**：不涉及。
     * huaweiComAscendSnt9  **参数解释**：节点的snt9型NPU卡数量。 **取值范围**：不涉及。
+    * huaweiComAscend1980  **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    * card  **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -33,7 +35,9 @@ class NodeResource implements ModelInterface, ArrayAccess
             'memory' => 'string',
             'nvidiaComGpu' => 'string',
             'huaweiComAscendSnt3' => 'string',
-            'huaweiComAscendSnt9' => 'string'
+            'huaweiComAscendSnt9' => 'string',
+            'huaweiComAscend1980' => 'string',
+            'card' => 'string'
     ];
 
     /**
@@ -43,6 +47,8 @@ class NodeResource implements ModelInterface, ArrayAccess
     * nvidiaComGpu  **参数解释**：节点的GPU卡数。 **取值范围**：不涉及。
     * huaweiComAscendSnt3  **参数解释**：节点的snt3型NPU卡数量。 **取值范围**：不涉及。
     * huaweiComAscendSnt9  **参数解释**：节点的snt9型NPU卡数量。 **取值范围**：不涉及。
+    * huaweiComAscend1980  **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    * card  **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -51,7 +57,9 @@ class NodeResource implements ModelInterface, ArrayAccess
         'memory' => null,
         'nvidiaComGpu' => null,
         'huaweiComAscendSnt3' => null,
-        'huaweiComAscendSnt9' => null
+        'huaweiComAscendSnt9' => null,
+        'huaweiComAscend1980' => null,
+        'card' => null
     ];
 
     /**
@@ -82,6 +90,8 @@ class NodeResource implements ModelInterface, ArrayAccess
     * nvidiaComGpu  **参数解释**：节点的GPU卡数。 **取值范围**：不涉及。
     * huaweiComAscendSnt3  **参数解释**：节点的snt3型NPU卡数量。 **取值范围**：不涉及。
     * huaweiComAscendSnt9  **参数解释**：节点的snt9型NPU卡数量。 **取值范围**：不涉及。
+    * huaweiComAscend1980  **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    * card  **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -90,7 +100,9 @@ class NodeResource implements ModelInterface, ArrayAccess
             'memory' => 'memory',
             'nvidiaComGpu' => 'nvidia.com/gpu',
             'huaweiComAscendSnt3' => 'huawei.com/ascend-snt3',
-            'huaweiComAscendSnt9' => 'huawei.com/ascend-snt9'
+            'huaweiComAscendSnt9' => 'huawei.com/ascend-snt9',
+            'huaweiComAscend1980' => 'huawei.com/ascend-1980',
+            'card' => 'card'
     ];
 
     /**
@@ -100,6 +112,8 @@ class NodeResource implements ModelInterface, ArrayAccess
     * nvidiaComGpu  **参数解释**：节点的GPU卡数。 **取值范围**：不涉及。
     * huaweiComAscendSnt3  **参数解释**：节点的snt3型NPU卡数量。 **取值范围**：不涉及。
     * huaweiComAscendSnt9  **参数解释**：节点的snt9型NPU卡数量。 **取值范围**：不涉及。
+    * huaweiComAscend1980  **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    * card  **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -108,7 +122,9 @@ class NodeResource implements ModelInterface, ArrayAccess
             'memory' => 'setMemory',
             'nvidiaComGpu' => 'setNvidiaComGpu',
             'huaweiComAscendSnt3' => 'setHuaweiComAscendSnt3',
-            'huaweiComAscendSnt9' => 'setHuaweiComAscendSnt9'
+            'huaweiComAscendSnt9' => 'setHuaweiComAscendSnt9',
+            'huaweiComAscend1980' => 'setHuaweiComAscend1980',
+            'card' => 'setCard'
     ];
 
     /**
@@ -118,6 +134,8 @@ class NodeResource implements ModelInterface, ArrayAccess
     * nvidiaComGpu  **参数解释**：节点的GPU卡数。 **取值范围**：不涉及。
     * huaweiComAscendSnt3  **参数解释**：节点的snt3型NPU卡数量。 **取值范围**：不涉及。
     * huaweiComAscendSnt9  **参数解释**：节点的snt9型NPU卡数量。 **取值范围**：不涉及。
+    * huaweiComAscend1980  **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    * card  **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -126,7 +144,9 @@ class NodeResource implements ModelInterface, ArrayAccess
             'memory' => 'getMemory',
             'nvidiaComGpu' => 'getNvidiaComGpu',
             'huaweiComAscendSnt3' => 'getHuaweiComAscendSnt3',
-            'huaweiComAscendSnt9' => 'getHuaweiComAscendSnt9'
+            'huaweiComAscendSnt9' => 'getHuaweiComAscendSnt9',
+            'huaweiComAscend1980' => 'getHuaweiComAscend1980',
+            'card' => 'getCard'
     ];
 
     /**
@@ -192,6 +212,8 @@ class NodeResource implements ModelInterface, ArrayAccess
         $this->container['nvidiaComGpu'] = isset($data['nvidiaComGpu']) ? $data['nvidiaComGpu'] : null;
         $this->container['huaweiComAscendSnt3'] = isset($data['huaweiComAscendSnt3']) ? $data['huaweiComAscendSnt3'] : null;
         $this->container['huaweiComAscendSnt9'] = isset($data['huaweiComAscendSnt9']) ? $data['huaweiComAscendSnt9'] : null;
+        $this->container['huaweiComAscend1980'] = isset($data['huaweiComAscend1980']) ? $data['huaweiComAscend1980'] : null;
+        $this->container['card'] = isset($data['card']) ? $data['card'] : null;
     }
 
     /**
@@ -339,6 +361,54 @@ class NodeResource implements ModelInterface, ArrayAccess
     public function setHuaweiComAscendSnt9($huaweiComAscendSnt9)
     {
         $this->container['huaweiComAscendSnt9'] = $huaweiComAscendSnt9;
+        return $this;
+    }
+
+    /**
+    * Gets huaweiComAscend1980
+    *  **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getHuaweiComAscend1980()
+    {
+        return $this->container['huaweiComAscend1980'];
+    }
+
+    /**
+    * Sets huaweiComAscend1980
+    *
+    * @param string|null $huaweiComAscend1980 **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setHuaweiComAscend1980($huaweiComAscend1980)
+    {
+        $this->container['huaweiComAscend1980'] = $huaweiComAscend1980;
+        return $this;
+    }
+
+    /**
+    * Gets card
+    *  **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getCard()
+    {
+        return $this->container['card'];
+    }
+
+    /**
+    * Sets card
+    *
+    * @param string|null $card **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setCard($card)
+    {
+        $this->container['card'] = $card;
         return $this;
     }
 

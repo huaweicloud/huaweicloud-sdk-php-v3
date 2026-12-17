@@ -25,6 +25,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
     * nodeName  **参数解释**：节点名称。 **取值范围**：不涉及。
     * instanceId  **参数解释**：节点ID。 **取值范围**：不涉及。
     * instanceType  **参数解释**：实例类型。 **取值范围**：不涉及。
+    * privateIp  **参数解释**：节点私有IP。 **取值范围**：不涉及。
     * underLyingInstanceId  **参数解释**：底层实例Id。 **取值范围**：不涉及。
     * flavorSupportRedeploy  **参数解释**：节点规格是否支持重部署。 **取值范围**：不涉及。
     * poolName  **参数解释**：资源池名称。 **取值范围**：不涉及。
@@ -43,6 +44,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
             'nodeName' => 'string',
             'instanceId' => 'string',
             'instanceType' => 'string',
+            'privateIp' => 'string',
             'underLyingInstanceId' => 'string',
             'flavorSupportRedeploy' => 'bool',
             'poolName' => 'string',
@@ -61,6 +63,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
     * nodeName  **参数解释**：节点名称。 **取值范围**：不涉及。
     * instanceId  **参数解释**：节点ID。 **取值范围**：不涉及。
     * instanceType  **参数解释**：实例类型。 **取值范围**：不涉及。
+    * privateIp  **参数解释**：节点私有IP。 **取值范围**：不涉及。
     * underLyingInstanceId  **参数解释**：底层实例Id。 **取值范围**：不涉及。
     * flavorSupportRedeploy  **参数解释**：节点规格是否支持重部署。 **取值范围**：不涉及。
     * poolName  **参数解释**：资源池名称。 **取值范围**：不涉及。
@@ -79,6 +82,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
         'nodeName' => null,
         'instanceId' => null,
         'instanceType' => null,
+        'privateIp' => null,
         'underLyingInstanceId' => null,
         'flavorSupportRedeploy' => null,
         'poolName' => null,
@@ -118,6 +122,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
     * nodeName  **参数解释**：节点名称。 **取值范围**：不涉及。
     * instanceId  **参数解释**：节点ID。 **取值范围**：不涉及。
     * instanceType  **参数解释**：实例类型。 **取值范围**：不涉及。
+    * privateIp  **参数解释**：节点私有IP。 **取值范围**：不涉及。
     * underLyingInstanceId  **参数解释**：底层实例Id。 **取值范围**：不涉及。
     * flavorSupportRedeploy  **参数解释**：节点规格是否支持重部署。 **取值范围**：不涉及。
     * poolName  **参数解释**：资源池名称。 **取值范围**：不涉及。
@@ -136,6 +141,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
             'nodeName' => 'nodeName',
             'instanceId' => 'instanceId',
             'instanceType' => 'instanceType',
+            'privateIp' => 'privateIp',
             'underLyingInstanceId' => 'underLyingInstanceId',
             'flavorSupportRedeploy' => 'flavorSupportRedeploy',
             'poolName' => 'poolName',
@@ -154,6 +160,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
     * nodeName  **参数解释**：节点名称。 **取值范围**：不涉及。
     * instanceId  **参数解释**：节点ID。 **取值范围**：不涉及。
     * instanceType  **参数解释**：实例类型。 **取值范围**：不涉及。
+    * privateIp  **参数解释**：节点私有IP。 **取值范围**：不涉及。
     * underLyingInstanceId  **参数解释**：底层实例Id。 **取值范围**：不涉及。
     * flavorSupportRedeploy  **参数解释**：节点规格是否支持重部署。 **取值范围**：不涉及。
     * poolName  **参数解释**：资源池名称。 **取值范围**：不涉及。
@@ -172,6 +179,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
             'nodeName' => 'setNodeName',
             'instanceId' => 'setInstanceId',
             'instanceType' => 'setInstanceType',
+            'privateIp' => 'setPrivateIp',
             'underLyingInstanceId' => 'setUnderLyingInstanceId',
             'flavorSupportRedeploy' => 'setFlavorSupportRedeploy',
             'poolName' => 'setPoolName',
@@ -190,6 +198,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
     * nodeName  **参数解释**：节点名称。 **取值范围**：不涉及。
     * instanceId  **参数解释**：节点ID。 **取值范围**：不涉及。
     * instanceType  **参数解释**：实例类型。 **取值范围**：不涉及。
+    * privateIp  **参数解释**：节点私有IP。 **取值范围**：不涉及。
     * underLyingInstanceId  **参数解释**：底层实例Id。 **取值范围**：不涉及。
     * flavorSupportRedeploy  **参数解释**：节点规格是否支持重部署。 **取值范围**：不涉及。
     * poolName  **参数解释**：资源池名称。 **取值范围**：不涉及。
@@ -208,6 +217,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
             'nodeName' => 'getNodeName',
             'instanceId' => 'getInstanceId',
             'instanceType' => 'getInstanceType',
+            'privateIp' => 'getPrivateIp',
             'underLyingInstanceId' => 'getUnderLyingInstanceId',
             'flavorSupportRedeploy' => 'getFlavorSupportRedeploy',
             'poolName' => 'getPoolName',
@@ -282,6 +292,7 @@ class NodeEvent implements ModelInterface, ArrayAccess
         $this->container['nodeName'] = isset($data['nodeName']) ? $data['nodeName'] : null;
         $this->container['instanceId'] = isset($data['instanceId']) ? $data['instanceId'] : null;
         $this->container['instanceType'] = isset($data['instanceType']) ? $data['instanceType'] : null;
+        $this->container['privateIp'] = isset($data['privateIp']) ? $data['privateIp'] : null;
         $this->container['underLyingInstanceId'] = isset($data['underLyingInstanceId']) ? $data['underLyingInstanceId'] : null;
         $this->container['flavorSupportRedeploy'] = isset($data['flavorSupportRedeploy']) ? $data['flavorSupportRedeploy'] : null;
         $this->container['poolName'] = isset($data['poolName']) ? $data['poolName'] : null;
@@ -432,6 +443,30 @@ class NodeEvent implements ModelInterface, ArrayAccess
     public function setInstanceType($instanceType)
     {
         $this->container['instanceType'] = $instanceType;
+        return $this;
+    }
+
+    /**
+    * Gets privateIp
+    *  **参数解释**：节点私有IP。 **取值范围**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getPrivateIp()
+    {
+        return $this->container['privateIp'];
+    }
+
+    /**
+    * Sets privateIp
+    *
+    * @param string|null $privateIp **参数解释**：节点私有IP。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setPrivateIp($privateIp)
+    {
+        $this->container['privateIp'] = $privateIp;
         return $this;
     }
 

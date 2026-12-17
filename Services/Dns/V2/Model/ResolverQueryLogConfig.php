@@ -20,10 +20,10 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  解析器访问日志的ID，UUID形式的一个资源标识。
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
-    * vpcIds  关联的VPC ID列表。
+    * id  **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
+    * ltsGroupId  **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
+    * vpcIds  **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  解析器访问日志的ID，UUID形式的一个资源标识。
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
-    * vpcIds  关联的VPC ID列表。
+    * id  **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
+    * ltsGroupId  **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
+    * vpcIds  **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  解析器访问日志的ID，UUID形式的一个资源标识。
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
-    * vpcIds  关联的VPC ID列表。
+    * id  **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
+    * ltsGroupId  **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
+    * vpcIds  **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  解析器访问日志的ID，UUID形式的一个资源标识。
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
-    * vpcIds  关联的VPC ID列表。
+    * id  **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
+    * ltsGroupId  **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
+    * vpcIds  **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  解析器访问日志的ID，UUID形式的一个资源标识。
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
-    * vpcIds  关联的VPC ID列表。
+    * id  **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
+    * ltsGroupId  **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
+    * vpcIds  **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @var string[]
     */
@@ -207,7 +207,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  解析器访问日志的ID，UUID形式的一个资源标识。
+    *  **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -219,7 +219,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 解析器访问日志的ID，UUID形式的一个资源标识。
+    * @param string|null $id **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -231,7 +231,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets ltsGroupId
-    *  日志组ID。
+    *  **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -243,7 +243,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
     /**
     * Sets ltsGroupId
     *
-    * @param string|null $ltsGroupId 日志组ID。
+    * @param string|null $ltsGroupId **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -255,7 +255,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets ltsTopicId
-    *  日志流ID。
+    *  **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -267,7 +267,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
     /**
     * Sets ltsTopicId
     *
-    * @param string|null $ltsTopicId 日志流ID。
+    * @param string|null $ltsTopicId **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -279,7 +279,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets vpcIds
-    *  关联的VPC ID列表。
+    *  **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @return string[]|null
     */
@@ -291,7 +291,7 @@ class ResolverQueryLogConfig implements ModelInterface, ArrayAccess
     /**
     * Sets vpcIds
     *
-    * @param string[]|null $vpcIds 关联的VPC ID列表。
+    * @param string[]|null $vpcIds **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
     *
     * @return $this
     */

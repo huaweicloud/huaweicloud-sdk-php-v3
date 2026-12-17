@@ -20,10 +20,10 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * name  规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
-    * ipaddresses  规则的目标IP地址。
+    * name  **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * domainName  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * name  规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
-    * ipaddresses  规则的目标IP地址。
+    * name  **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * domainName  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * name  规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
-    * ipaddresses  规则的目标IP地址。
+    * name  **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * domainName  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * name  规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
-    * ipaddresses  规则的目标IP地址。
+    * name  **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * domainName  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * name  规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
-    * ipaddresses  规则的目标IP地址。
+    * name  **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * domainName  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -231,7 +231,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+    *  **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -243,7 +243,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name 规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+    * @param string $name **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -255,7 +255,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets domainName
-    *  域名。
+    *  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -267,7 +267,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets domainName
     *
-    * @param string $domainName 域名。
+    * @param string $domainName **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -279,7 +279,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets endpointId
-    *  当前规则所属的终端节点ID。
+    *  **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -291,7 +291,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets endpointId
     *
-    * @param string $endpointId 当前规则所属的终端节点ID。
+    * @param string $endpointId **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -303,7 +303,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipaddresses
-    *  规则的目标IP地址。
+    *  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\IpInfo[]
     */
@@ -315,7 +315,7 @@ class CreateResolverRuleRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets ipaddresses
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\IpInfo[] $ipaddresses 规则的目标IP地址。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\IpInfo[] $ipaddresses **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
     *
     * @return $this
     */

@@ -22,7 +22,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * links  links
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -36,7 +36,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * links  links
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -71,7 +71,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * links  links
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -85,7 +85,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * links  links
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -99,7 +99,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * links  links
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -221,7 +221,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets zones
-    *  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    *  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\ZoneData[]|null
     */
@@ -233,7 +233,7 @@ class BatchSetZonesStatusResponse implements ModelInterface, ArrayAccess
     /**
     * Sets zones
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\ZoneData[]|null $zones **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\ZoneData[]|null $zones **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     *
     * @return $this
     */

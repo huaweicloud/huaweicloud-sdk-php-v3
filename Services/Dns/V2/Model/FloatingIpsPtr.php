@@ -20,15 +20,15 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ptrdnames  反向解析记录对应的域名列表，最大个数不超过10个。
-    * id  反向解析记录的ID。
+    * ptrdnames  **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     * publicip  publicip
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @var string[]
     */
@@ -46,15 +46,15 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ptrdnames  反向解析记录对应的域名列表，最大个数不超过10个。
-    * id  反向解析记录的ID。
+    * ptrdnames  **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     * publicip  publicip
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @var string[]
     */
@@ -93,15 +93,15 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ptrdnames  反向解析记录对应的域名列表，最大个数不超过10个。
-    * id  反向解析记录的ID。
+    * ptrdnames  **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     * publicip  publicip
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @var string[]
     */
@@ -119,15 +119,15 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ptrdnames  反向解析记录对应的域名列表，最大个数不超过10个。
-    * id  反向解析记录的ID。
+    * ptrdnames  **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     * publicip  publicip
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @var string[]
     */
@@ -145,15 +145,15 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ptrdnames  反向解析记录对应的域名列表，最大个数不超过10个。
-    * id  反向解析记录的ID。
+    * ptrdnames  **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     * publicip  publicip
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @var string[]
     */
@@ -262,7 +262,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Gets ptrdnames
-    *  反向解析记录对应的域名列表，最大个数不超过10个。
+    *  **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
     *
     * @return string[]|null
     */
@@ -274,7 +274,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Sets ptrdnames
     *
-    * @param string[]|null $ptrdnames 反向解析记录对应的域名列表，最大个数不超过10个。
+    * @param string[]|null $ptrdnames **参数解释：** 反向解析记录对应的域名列表，最大个数不超过10个。 该字段为字符串数组，每个元素为一个反向解析记录的域名。
     *
     * @return $this
     */
@@ -286,7 +286,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  反向解析记录的ID。
+    *  **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -298,7 +298,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 反向解析记录的ID。
+    * @param string|null $id **参数解释：** 反向解析记录的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -334,7 +334,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  对反向解析记录的描述。
+    *  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -346,7 +346,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 对反向解析记录的描述。
+    * @param string|null $description **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -358,7 +358,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Gets ttl
-    *  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    *  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     *
     * @return int|null
     */
@@ -370,7 +370,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Sets ttl
     *
-    * @param int|null $ttl 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * @param int|null $ttl **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     *
     * @return $this
     */
@@ -430,7 +430,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  反向解析关联的企业项目ID，长度不超过36个字符。
+    *  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @return string|null
     */
@@ -442,7 +442,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId 反向解析关联的企业项目ID，长度不超过36个字符。
+    * @param string|null $enterpriseProjectId **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @return $this
     */
@@ -454,7 +454,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  资源标签。
+    *  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null
     */
@@ -466,7 +466,7 @@ class FloatingIpsPtr implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null $tags 资源标签。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null $tags **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
     *
     * @return $this
     */

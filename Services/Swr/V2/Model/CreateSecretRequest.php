@@ -21,21 +21,25 @@ class CreateSecretRequest implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * projectname  项目名称，缺省值默认为区域名称，例如：cn-north-1。
+    * durationSeconds  临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'projectname' => 'string'
+            'projectname' => 'string',
+            'durationSeconds' => 'int'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * projectname  项目名称，缺省值默认为区域名称，例如：cn-north-1。
+    * durationSeconds  临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'projectname' => null
+        'projectname' => null,
+        'durationSeconds' => 'int32'
     ];
 
     /**
@@ -62,31 +66,37 @@ class CreateSecretRequest implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * projectname  项目名称，缺省值默认为区域名称，例如：cn-north-1。
+    * durationSeconds  临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'projectname' => 'projectname'
+            'projectname' => 'projectname',
+            'durationSeconds' => 'duration_seconds'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * projectname  项目名称，缺省值默认为区域名称，例如：cn-north-1。
+    * durationSeconds  临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
     *
     * @var string[]
     */
     protected static $setters = [
-            'projectname' => 'setProjectname'
+            'projectname' => 'setProjectname',
+            'durationSeconds' => 'setDurationSeconds'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * projectname  项目名称，缺省值默认为区域名称，例如：cn-north-1。
+    * durationSeconds  临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
     *
     * @var string[]
     */
     protected static $getters = [
-            'projectname' => 'getProjectname'
+            'projectname' => 'getProjectname',
+            'durationSeconds' => 'getDurationSeconds'
     ];
 
     /**
@@ -148,6 +158,7 @@ class CreateSecretRequest implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['projectname'] = isset($data['projectname']) ? $data['projectname'] : null;
+        $this->container['durationSeconds'] = isset($data['durationSeconds']) ? $data['durationSeconds'] : null;
     }
 
     /**
@@ -158,6 +169,12 @@ class CreateSecretRequest implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            if (!is_null($this->container['durationSeconds']) && ($this->container['durationSeconds'] > 86400)) {
+                $invalidProperties[] = "invalid value for 'durationSeconds', must be smaller than or equal to 86400.";
+            }
+            if (!is_null($this->container['durationSeconds']) && ($this->container['durationSeconds'] < 900)) {
+                $invalidProperties[] = "invalid value for 'durationSeconds', must be bigger than or equal to 900.";
+            }
         return $invalidProperties;
     }
 
@@ -193,6 +210,30 @@ class CreateSecretRequest implements ModelInterface, ArrayAccess
     public function setProjectname($projectname)
     {
         $this->container['projectname'] = $projectname;
+        return $this;
+    }
+
+    /**
+    * Gets durationSeconds
+    *  临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
+    *
+    * @return int|null
+    */
+    public function getDurationSeconds()
+    {
+        return $this->container['durationSeconds'];
+    }
+
+    /**
+    * Sets durationSeconds
+    *
+    * @param int|null $durationSeconds 临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。
+    *
+    * @return $this
+    */
+    public function setDurationSeconds($durationSeconds)
+    {
+        $this->container['durationSeconds'] = $durationSeconds;
         return $this;
     }
 

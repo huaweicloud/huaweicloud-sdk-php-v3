@@ -3419,6 +3419,9 @@ class DnsAsyncClient extends Client
         if ($localVarParams['routerId'] !== null) {
             $queryParams['router_id'] = $localVarParams['routerId'];
         }
+        if ($localVarParams['sharedStatus'] !== null) {
+            $queryParams['shared_status'] = $localVarParams['sharedStatus'];
+        }
 
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
@@ -3673,6 +3676,9 @@ class DnsAsyncClient extends Client
         }
         if ($localVarParams['marker'] !== null) {
             $queryParams['marker'] = $localVarParams['marker'];
+        }
+        if ($localVarParams['sharedStatus'] !== null) {
+            $queryParams['shared_status'] = $localVarParams['sharedStatus'];
         }
 
         if ($multipart) {

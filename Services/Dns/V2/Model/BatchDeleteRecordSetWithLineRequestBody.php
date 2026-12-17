@@ -20,7 +20,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * recordsetIds  **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * recordsetIds  **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * recordsetIds  **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * recordsetIds  **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * recordsetIds  **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * recordsetIds  **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * recordsetIds  **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * recordsetIds  **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * recordsetIds  **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * recordsetIds  **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Gets recordsetIds
-    *  **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @return string[]
     */
@@ -189,7 +189,7 @@ class BatchDeleteRecordSetWithLineRequestBody implements ModelInterface, ArrayAc
     /**
     * Sets recordsetIds
     *
-    * @param string[] $recordsetIds **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string[] $recordsetIds **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
     *
     * @return $this
     */

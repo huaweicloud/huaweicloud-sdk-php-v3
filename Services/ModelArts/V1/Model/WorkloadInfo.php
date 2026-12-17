@@ -22,6 +22,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * allocated  allocated
     * queue  queue
+    * runningResource  runningResource
     * timestamp  UTC时间，格式yyyy-MM-dd'T'HH:mm:ss'Z'。
     * window  统计间隔，1s表示1秒，1m表示一分钟，1h为一小时。
     *
@@ -30,6 +31,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     protected static $openAPITypes = [
             'allocated' => '\HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadStatisticsInfo',
             'queue' => '\HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadStatisticsInfo',
+            'runningResource' => '\HuaweiCloud\SDK\ModelArts\V1\Model\RunningResource',
             'timestamp' => 'string',
             'window' => 'string'
     ];
@@ -38,6 +40,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * allocated  allocated
     * queue  queue
+    * runningResource  runningResource
     * timestamp  UTC时间，格式yyyy-MM-dd'T'HH:mm:ss'Z'。
     * window  统计间隔，1s表示1秒，1m表示一分钟，1h为一小时。
     *
@@ -46,6 +49,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     protected static $openAPIFormats = [
         'allocated' => null,
         'queue' => null,
+        'runningResource' => null,
         'timestamp' => null,
         'window' => null
     ];
@@ -75,6 +79,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     * and the value is the original name
     * allocated  allocated
     * queue  queue
+    * runningResource  runningResource
     * timestamp  UTC时间，格式yyyy-MM-dd'T'HH:mm:ss'Z'。
     * window  统计间隔，1s表示1秒，1m表示一分钟，1h为一小时。
     *
@@ -83,6 +88,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     protected static $attributeMap = [
             'allocated' => 'allocated',
             'queue' => 'queue',
+            'runningResource' => 'runningResource',
             'timestamp' => 'timestamp',
             'window' => 'window'
     ];
@@ -91,6 +97,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * allocated  allocated
     * queue  queue
+    * runningResource  runningResource
     * timestamp  UTC时间，格式yyyy-MM-dd'T'HH:mm:ss'Z'。
     * window  统计间隔，1s表示1秒，1m表示一分钟，1h为一小时。
     *
@@ -99,6 +106,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     protected static $setters = [
             'allocated' => 'setAllocated',
             'queue' => 'setQueue',
+            'runningResource' => 'setRunningResource',
             'timestamp' => 'setTimestamp',
             'window' => 'setWindow'
     ];
@@ -107,6 +115,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * allocated  allocated
     * queue  queue
+    * runningResource  runningResource
     * timestamp  UTC时间，格式yyyy-MM-dd'T'HH:mm:ss'Z'。
     * window  统计间隔，1s表示1秒，1m表示一分钟，1h为一小时。
     *
@@ -115,6 +124,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     protected static $getters = [
             'allocated' => 'getAllocated',
             'queue' => 'getQueue',
+            'runningResource' => 'getRunningResource',
             'timestamp' => 'getTimestamp',
             'window' => 'getWindow'
     ];
@@ -179,6 +189,7 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     {
         $this->container['allocated'] = isset($data['allocated']) ? $data['allocated'] : null;
         $this->container['queue'] = isset($data['queue']) ? $data['queue'] : null;
+        $this->container['runningResource'] = isset($data['runningResource']) ? $data['runningResource'] : null;
         $this->container['timestamp'] = isset($data['timestamp']) ? $data['timestamp'] : null;
         $this->container['window'] = isset($data['window']) ? $data['window'] : null;
     }
@@ -250,6 +261,30 @@ class WorkloadInfo implements ModelInterface, ArrayAccess
     public function setQueue($queue)
     {
         $this->container['queue'] = $queue;
+        return $this;
+    }
+
+    /**
+    * Gets runningResource
+    *  runningResource
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\RunningResource|null
+    */
+    public function getRunningResource()
+    {
+        return $this->container['runningResource'];
+    }
+
+    /**
+    * Sets runningResource
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\RunningResource|null $runningResource runningResource
+    *
+    * @return $this
+    */
+    public function setRunningResource($runningResource)
+    {
+        $this->container['runningResource'] = $runningResource;
         return $this;
     }
 

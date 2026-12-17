@@ -20,7 +20,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseId
-    *  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    *  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @return string|null
     */
@@ -189,7 +189,7 @@ class EnterpriseIdItemResp implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseId
     *
-    * @param string|null $enterpriseId **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * @param string|null $enterpriseId **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @return $this
     */

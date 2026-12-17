@@ -20,22 +20,22 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * tags  包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * tagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTags  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * limit  分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
-    * action  操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
-    * matches  key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    * tags  **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * tagsAny  **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTags  **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTagsAny  **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
+    * matches  **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValues[]',
-            'tagsAny' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValues[]',
-            'notTags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValues[]',
-            'notTagsAny' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValues[]',
+            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]',
+            'tagsAny' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]',
+            'notTags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]',
+            'notTagsAny' => '\HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]',
             'limit' => 'int',
             'offset' => 'int',
             'action' => 'string',
@@ -44,14 +44,14 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * tags  包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * tagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTags  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * limit  分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
-    * action  操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
-    * matches  key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    * tags  **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * tagsAny  **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTags  **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTagsAny  **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
+    * matches  **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @var string[]
     */
@@ -89,14 +89,14 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * tags  包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * tagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTags  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * limit  分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
-    * action  操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
-    * matches  key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    * tags  **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * tagsAny  **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTags  **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTagsAny  **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
+    * matches  **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @var string[]
     */
@@ -113,14 +113,14 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * tags  包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * tagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTags  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * limit  分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
-    * action  操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
-    * matches  key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    * tags  **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * tagsAny  **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTags  **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTagsAny  **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
+    * matches  **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @var string[]
     */
@@ -137,14 +137,14 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * tags  包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * tagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTags  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * notTagsAny  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
-    * limit  分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
-    * action  操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
-    * matches  key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    * tags  **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * tagsAny  **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTags  **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * notTagsAny  **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
+    * matches  **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @var string[]
     */
@@ -254,9 +254,9 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    *  **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null
     */
     public function getTags()
     {
@@ -266,7 +266,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null $tags 包含标签。 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null $tags **参数解释：** 包含标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
     * @return $this
     */
@@ -278,9 +278,9 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets tagsAny
-    *  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    *  **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null
     */
     public function getTagsAny()
     {
@@ -290,7 +290,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets tagsAny
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null $tagsAny 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null $tagsAny **参数解释：** 包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"筛选含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
     * @return $this
     */
@@ -302,9 +302,9 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets notTags
-    *  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    *  **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null
     */
     public function getNotTags()
     {
@@ -314,7 +314,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets notTags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null $notTags 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null $notTags **参数解释：** 不包含标签。 该字段为数组，每个元素包含标签键和标签值数组，用于反向筛选不含指定全部标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
     * @return $this
     */
@@ -326,9 +326,9 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets notTagsAny
-    *  最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    *  **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null
     */
     public function getNotTagsAny()
     {
@@ -338,7 +338,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets notTagsAny
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValues[]|null $notTagsAny 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagValuesReq[]|null $notTagsAny **参数解释：** 不包含任意标签。 该字段为数组，每个元素包含标签键和标签值数组，用于按\"任意匹配\"反向筛选不含指定任意标签的资源。 **约束限制：** 最多包含10个key，每个key下面的value最多10个，结构体不能缺失，key不能为空或者空字符串。Key不能重复，同一个key中values不能重复。
     *
     * @return $this
     */
@@ -350,7 +350,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets limit
-    *  分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
+    *  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
     *
     * @return int|null
     */
@@ -362,7 +362,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets limit
     *
-    * @param int|null $limit 分页查询时配置每页返回的资源个数。  取值范围：1~1000  参数取值说明：  如果action为filter时，默认为1000。 如果action为count时，无此参数。
+    * @param int|null $limit **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 如果action为count时，无此参数。 **取值范围：** 1~1000。 **默认取值：** 1000（action为filter时）。
     *
     * @return $this
     */
@@ -374,7 +374,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets offset
-    *  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
+    *  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
     *
     * @return int|null
     */
@@ -386,7 +386,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets offset
     *
-    * @param int|null $offset 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  参数取值说明： 查询第一页数据时，不需要传入此参数。 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 如果action为filter时，默认为0，必须为数字，不能为负数。 如果action为count时，无此参数。
+    * @param int|null $offset **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** - 查询第一页数据时，不需要传入此参数。 - 查询后续页码数据时，将查询前一页数据时响应体中的值带入此参数。 - 如果action为filter时，默认为0，必须为数字，不能为负数。如果action为count时，无此参数。  **取值范围：** 0~2147483647。 **默认取值：** 0
     *
     * @return $this
     */
@@ -398,7 +398,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets action
-    *  操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
+    *  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -410,7 +410,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets action
     *
-    * @param string $action 操作标识（区分大小写）。  取值范围：  filter：分页过滤查询 count：查询总条数
+    * @param string $action **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - filter：分页过滤查询 - count：查询总条数  **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -422,7 +422,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets matches
-    *  key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    *  **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\Match[]|null
     */
@@ -434,7 +434,7 @@ class ListTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets matches
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Match[]|null $matches key为要匹配的字段，value为匹配的值。  如果value为空字符串则精确匹配，否则模糊匹配。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\Match[]|null $matches **参数解释：** 搜索字段。key为要匹配的字段，value为匹配的值。 该字段为数组，每个元素包含待匹配的字段名及匹配值。 **约束限制：** 如果value为空字符串则精确匹配，否则模糊匹配。
     *
     * @return $this
     */

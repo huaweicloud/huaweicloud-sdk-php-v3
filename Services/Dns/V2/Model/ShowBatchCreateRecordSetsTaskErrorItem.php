@@ -25,7 +25,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
     * line  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * weight  **参数解释：** 解析记录的权重。 **取值范围：** 0~1000。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ERROR：失败
     * errorCode  **参数解释：** 错误码。 **取值范围：** 不涉及。
     * errorMessage  **参数解释：** 错误信息。 **取值范围：** 不涉及。
@@ -51,7 +51,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
     * line  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * weight  **参数解释：** 解析记录的权重。 **取值范围：** 0~1000。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ERROR：失败
     * errorCode  **参数解释：** 错误码。 **取值范围：** 不涉及。
     * errorMessage  **参数解释：** 错误信息。 **取值范围：** 不涉及。
@@ -98,7 +98,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
     * line  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * weight  **参数解释：** 解析记录的权重。 **取值范围：** 0~1000。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ERROR：失败
     * errorCode  **参数解释：** 错误码。 **取值范围：** 不涉及。
     * errorMessage  **参数解释：** 错误信息。 **取值范围：** 不涉及。
@@ -124,7 +124,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
     * line  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * weight  **参数解释：** 解析记录的权重。 **取值范围：** 0~1000。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ERROR：失败
     * errorCode  **参数解释：** 错误码。 **取值范围：** 不涉及。
     * errorMessage  **参数解释：** 错误信息。 **取值范围：** 不涉及。
@@ -150,7 +150,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
     * line  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     * weight  **参数解释：** 解析记录的权重。 **取值范围：** 0~1000。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ERROR：失败
     * errorCode  **参数解释：** 错误码。 **取值范围：** 不涉及。
     * errorMessage  **参数解释：** 错误信息。 **取值范围：** 不涉及。
@@ -382,7 +382,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
 
     /**
     * Gets records
-    *  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    *  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     *
     * @return string[]|null
     */
@@ -394,7 +394,7 @@ class ShowBatchCreateRecordSetsTaskErrorItem implements ModelInterface, ArrayAcc
     /**
     * Sets records
     *
-    * @param string[]|null $records **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * @param string[]|null $records **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     *
     * @return $this
     */

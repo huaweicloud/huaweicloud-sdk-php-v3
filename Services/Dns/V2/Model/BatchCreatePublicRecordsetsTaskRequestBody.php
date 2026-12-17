@@ -20,7 +20,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * recordsets  批量创建记录集列表。
+    * recordsets  **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * recordsets  批量创建记录集列表。
+    * recordsets  **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * recordsets  批量创建记录集列表。
+    * recordsets  **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * recordsets  批量创建记录集列表。
+    * recordsets  **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * recordsets  批量创建记录集列表。
+    * recordsets  **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Gets recordsets
-    *  批量创建记录集列表。
+    *  **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\BatchCreatePublicRecordsetsTaskItem[]
     */
@@ -189,7 +189,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Sets recordsets
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\BatchCreatePublicRecordsetsTaskItem[] $recordsets 批量创建记录集列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\BatchCreatePublicRecordsetsTaskItem[] $recordsets **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
     *
     * @return $this
     */

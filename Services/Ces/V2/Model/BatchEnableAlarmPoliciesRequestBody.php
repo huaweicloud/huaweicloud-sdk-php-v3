@@ -20,10 +20,10 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * alarmPolicyIds  **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
-    * enabled  **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
-    * retainWhenAllDisabled  **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
-    * actionType  **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    * alarmPolicyIds  **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
+    * enabled  **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
+    * retainWhenAllDisabled  **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
+    * actionType  **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * alarmPolicyIds  **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
-    * enabled  **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
-    * retainWhenAllDisabled  **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
-    * actionType  **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    * alarmPolicyIds  **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
+    * enabled  **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
+    * retainWhenAllDisabled  **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
+    * actionType  **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * alarmPolicyIds  **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
-    * enabled  **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
-    * retainWhenAllDisabled  **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
-    * actionType  **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    * alarmPolicyIds  **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
+    * enabled  **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
+    * retainWhenAllDisabled  **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
+    * actionType  **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * alarmPolicyIds  **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
-    * enabled  **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
-    * retainWhenAllDisabled  **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
-    * actionType  **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    * alarmPolicyIds  **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
+    * enabled  **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
+    * retainWhenAllDisabled  **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
+    * actionType  **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * alarmPolicyIds  **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
-    * enabled  **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
-    * retainWhenAllDisabled  **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
-    * actionType  **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    * alarmPolicyIds  **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
+    * enabled  **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
+    * retainWhenAllDisabled  **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
+    * actionType  **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -219,7 +219,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets alarmPolicyIds
-    *  **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
+    *  **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
     *
     * @return string[]
     */
@@ -231,7 +231,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets alarmPolicyIds
     *
-    * @param string[] $alarmPolicyIds **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100
+    * @param string[] $alarmPolicyIds **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。
     *
     * @return $this
     */
@@ -243,7 +243,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets enabled
-    *  **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
+    *  **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
     *
     * @return bool
     */
@@ -255,7 +255,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets enabled
     *
-    * @param bool $enabled **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true
+    * @param bool $enabled **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true
     *
     * @return $this
     */
@@ -267,7 +267,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets retainWhenAllDisabled
-    *  **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
+    *  **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
     *
     * @return bool|null
     */
@@ -279,7 +279,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets retainWhenAllDisabled
     *
-    * @param bool|null $retainWhenAllDisabled **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false
+    * @param bool|null $retainWhenAllDisabled **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false
     *
     * @return $this
     */
@@ -291,7 +291,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets actionType
-    *  **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    *  **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -303,7 +303,7 @@ class BatchEnableAlarmPoliciesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets actionType
     *
-    * @param string|null $actionType **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及
+    * @param string|null $actionType **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及
     *
     * @return $this
     */

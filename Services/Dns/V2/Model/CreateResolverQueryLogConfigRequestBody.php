@@ -20,8 +20,8 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
+    * ltsGroupId  **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * vpc  vpc
     *
     * @var string[]
@@ -34,8 +34,8 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
+    * ltsGroupId  **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * vpc  vpc
     *
     * @var string[]
@@ -69,8 +69,8 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
+    * ltsGroupId  **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * vpc  vpc
     *
     * @var string[]
@@ -83,8 +83,8 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
+    * ltsGroupId  **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * vpc  vpc
     *
     * @var string[]
@@ -97,8 +97,8 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ltsGroupId  日志组ID。
-    * ltsTopicId  日志流ID。
+    * ltsGroupId  **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ltsTopicId  **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * vpc  vpc
     *
     * @var string[]
@@ -205,7 +205,7 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Gets ltsGroupId
-    *  日志组ID。
+    *  **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -217,7 +217,7 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
     /**
     * Sets ltsGroupId
     *
-    * @param string $ltsGroupId 日志组ID。
+    * @param string $ltsGroupId **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -229,7 +229,7 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Gets ltsTopicId
-    *  日志流ID。
+    *  **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -241,7 +241,7 @@ class CreateResolverQueryLogConfigRequestBody implements ModelInterface, ArrayAc
     /**
     * Sets ltsTopicId
     *
-    * @param string $ltsTopicId 日志流ID。
+    * @param string $ltsTopicId **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

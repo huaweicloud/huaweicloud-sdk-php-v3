@@ -20,10 +20,10 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * top  **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
-    * left  **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
-    * width  **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
-    * height  **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    * top  **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
+    * left  **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
+    * width  **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
+    * height  **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * top  **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
-    * left  **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
-    * width  **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
-    * height  **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    * top  **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
+    * left  **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
+    * width  **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
+    * height  **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * top  **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
-    * left  **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
-    * width  **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
-    * height  **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    * top  **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
+    * left  **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
+    * width  **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
+    * height  **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * top  **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
-    * left  **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
-    * width  **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
-    * height  **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    * top  **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
+    * left  **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
+    * width  **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
+    * height  **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * top  **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
-    * left  **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
-    * width  **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
-    * height  **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    * top  **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
+    * left  **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
+    * width  **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
+    * height  **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @var string[]
     */
@@ -243,7 +243,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Gets top
-    *  **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
+    *  **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
     *
     * @return int
     */
@@ -255,7 +255,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
     /**
     * Sets top
     *
-    * @param int $top **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647
+    * @param int $top **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。
     *
     * @return $this
     */
@@ -267,7 +267,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Gets left
-    *  **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
+    *  **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
     *
     * @return int
     */
@@ -279,7 +279,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
     /**
     * Sets left
     *
-    * @param int $left **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9
+    * @param int $left **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。
     *
     * @return $this
     */
@@ -291,7 +291,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Gets width
-    *  **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
+    *  **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
     *
     * @return int
     */
@@ -303,7 +303,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
     /**
     * Sets width
     *
-    * @param int $width **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12
+    * @param int $width **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。
     *
     * @return $this
     */
@@ -315,7 +315,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
 
     /**
     * Gets height
-    *  **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    *  **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @return int
     */
@@ -327,7 +327,7 @@ class BaseWidgetInfoRespLocation implements ModelInterface, ArrayAccess
     /**
     * Sets height
     *
-    * @param int $height **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647
+    * @param int $height **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。
     *
     * @return $this
     */

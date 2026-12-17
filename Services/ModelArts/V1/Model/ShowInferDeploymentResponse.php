@@ -48,12 +48,14 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * mirrorTrafficEnable  **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
     * mirrorTrafficWeight  **参数解释：** 镜像流量权重。 **取值范围：** 不涉及。
     * userName  **参数解释：** 用户名。 **取值范围：** 不涉及。
-    * agencyName  **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     * lastUsedTime  **参数解释：** 最后使用时间。 **取值范围：** 不涉及。
     * deploymentTaskLimit  deploymentTaskLimit
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +83,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
             'scheduleStrategy' => 'string',
             'unitConfigs' => '\HuaweiCloud\SDK\ModelArts\V1\Model\UnitConfig[]',
             'model' => '\HuaweiCloud\SDK\ModelArts\V1\Model\GroupModel',
-            'advancedConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig',
+            'advancedConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfigResponse',
             'mirrorTrafficEnable' => 'bool',
             'mirrorTrafficWeight' => 'int',
             'userName' => 'string',
@@ -89,8 +91,10 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
             'lastUsedTime' => '\DateTime',
             'deploymentTaskLimit' => '\HuaweiCloud\SDK\ModelArts\V1\Model\DeploymentTaskLimit',
             'frozenInfos' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FrozenInfo[]',
-            'createAt' => '\DateTime',
-            'updateAt' => '\DateTime'
+            'createAt' => 'int',
+            'updateAt' => 'int',
+            'asyncScheduling' => 'bool',
+            'schedulerOrder' => 'string'
     ];
 
     /**
@@ -122,12 +126,14 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * mirrorTrafficEnable  **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
     * mirrorTrafficWeight  **参数解释：** 镜像流量权重。 **取值范围：** 不涉及。
     * userName  **参数解释：** 用户名。 **取值范围：** 不涉及。
-    * agencyName  **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     * lastUsedTime  **参数解释：** 最后使用时间。 **取值范围：** 不涉及。
     * deploymentTaskLimit  deploymentTaskLimit
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -163,8 +169,10 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
         'lastUsedTime' => 'date-time',
         'deploymentTaskLimit' => null,
         'frozenInfos' => null,
-        'createAt' => 'date-time',
-        'updateAt' => 'date-time'
+        'createAt' => 'int64',
+        'updateAt' => 'int64',
+        'asyncScheduling' => null,
+        'schedulerOrder' => null
     ];
 
     /**
@@ -217,12 +225,14 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * mirrorTrafficEnable  **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
     * mirrorTrafficWeight  **参数解释：** 镜像流量权重。 **取值范围：** 不涉及。
     * userName  **参数解释：** 用户名。 **取值范围：** 不涉及。
-    * agencyName  **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     * lastUsedTime  **参数解释：** 最后使用时间。 **取值范围：** 不涉及。
     * deploymentTaskLimit  deploymentTaskLimit
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -259,7 +269,9 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
             'deploymentTaskLimit' => 'deployment_task_limit',
             'frozenInfos' => 'frozen_infos',
             'createAt' => 'create_at',
-            'updateAt' => 'update_at'
+            'updateAt' => 'update_at',
+            'asyncScheduling' => 'async_scheduling',
+            'schedulerOrder' => 'scheduler_order'
     ];
 
     /**
@@ -291,12 +303,14 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * mirrorTrafficEnable  **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
     * mirrorTrafficWeight  **参数解释：** 镜像流量权重。 **取值范围：** 不涉及。
     * userName  **参数解释：** 用户名。 **取值范围：** 不涉及。
-    * agencyName  **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     * lastUsedTime  **参数解释：** 最后使用时间。 **取值范围：** 不涉及。
     * deploymentTaskLimit  deploymentTaskLimit
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -333,7 +347,9 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
             'deploymentTaskLimit' => 'setDeploymentTaskLimit',
             'frozenInfos' => 'setFrozenInfos',
             'createAt' => 'setCreateAt',
-            'updateAt' => 'setUpdateAt'
+            'updateAt' => 'setUpdateAt',
+            'asyncScheduling' => 'setAsyncScheduling',
+            'schedulerOrder' => 'setSchedulerOrder'
     ];
 
     /**
@@ -365,12 +381,14 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * mirrorTrafficEnable  **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
     * mirrorTrafficWeight  **参数解释：** 镜像流量权重。 **取值范围：** 不涉及。
     * userName  **参数解释：** 用户名。 **取值范围：** 不涉及。
-    * agencyName  **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     * lastUsedTime  **参数解释：** 最后使用时间。 **取值范围：** 不涉及。
     * deploymentTaskLimit  deploymentTaskLimit
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -407,7 +425,9 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
             'deploymentTaskLimit' => 'getDeploymentTaskLimit',
             'frozenInfos' => 'getFrozenInfos',
             'createAt' => 'getCreateAt',
-            'updateAt' => 'getUpdateAt'
+            'updateAt' => 'getUpdateAt',
+            'asyncScheduling' => 'getAsyncScheduling',
+            'schedulerOrder' => 'getSchedulerOrder'
     ];
 
     /**
@@ -501,6 +521,8 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
         $this->container['frozenInfos'] = isset($data['frozenInfos']) ? $data['frozenInfos'] : null;
         $this->container['createAt'] = isset($data['createAt']) ? $data['createAt'] : null;
         $this->container['updateAt'] = isset($data['updateAt']) ? $data['updateAt'] : null;
+        $this->container['asyncScheduling'] = isset($data['asyncScheduling']) ? $data['asyncScheduling'] : null;
+        $this->container['schedulerOrder'] = isset($data['schedulerOrder']) ? $data['schedulerOrder'] : null;
     }
 
     /**
@@ -1093,7 +1115,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * Gets advancedConfig
     *  advancedConfig
     *
-    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig|null
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfigResponse|null
     */
     public function getAdvancedConfig()
     {
@@ -1103,7 +1125,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     /**
     * Sets advancedConfig
     *
-    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig|null $advancedConfig advancedConfig
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfigResponse|null $advancedConfig advancedConfig
     *
     * @return $this
     */
@@ -1187,7 +1209,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets agencyName
-    *  **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    *  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -1199,7 +1221,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     /**
     * Sets agencyName
     *
-    * @param string|null $agencyName **参数解释：** 委托名称。 **取值范围：** 不涉及。
+    * @param string|null $agencyName **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -1285,7 +1307,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * Gets createAt
     *  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     *
-    * @return \DateTime|null
+    * @return int|null
     */
     public function getCreateAt()
     {
@@ -1295,7 +1317,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createAt
     *
-    * @param \DateTime|null $createAt **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
+    * @param int|null $createAt **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     *
     * @return $this
     */
@@ -1309,7 +1331,7 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     * Gets updateAt
     *  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     *
-    * @return \DateTime|null
+    * @return int|null
     */
     public function getUpdateAt()
     {
@@ -1319,13 +1341,61 @@ class ShowInferDeploymentResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updateAt
     *
-    * @param \DateTime|null $updateAt **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
+    * @param int|null $updateAt **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     *
     * @return $this
     */
     public function setUpdateAt($updateAt)
     {
         $this->container['updateAt'] = $updateAt;
+        return $this;
+    }
+
+    /**
+    * Gets asyncScheduling
+    *  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    *
+    * @return bool|null
+    */
+    public function getAsyncScheduling()
+    {
+        return $this->container['asyncScheduling'];
+    }
+
+    /**
+    * Sets asyncScheduling
+    *
+    * @param bool|null $asyncScheduling **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAsyncScheduling($asyncScheduling)
+    {
+        $this->container['asyncScheduling'] = $asyncScheduling;
+        return $this;
+    }
+
+    /**
+    * Gets schedulerOrder
+    *  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getSchedulerOrder()
+    {
+        return $this->container['schedulerOrder'];
+    }
+
+    /**
+    * Sets schedulerOrder
+    *
+    * @param string|null $schedulerOrder **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setSchedulerOrder($schedulerOrder)
+    {
+        $this->container['schedulerOrder'] = $schedulerOrder;
         return $this;
     }
 

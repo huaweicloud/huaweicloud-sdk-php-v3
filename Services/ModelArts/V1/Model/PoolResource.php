@@ -35,6 +35,8 @@ class PoolResource implements ModelInterface, ArrayAccess
     * dataVolumes  **参数解释**：自定义数据盘（云硬盘）列表信息。
     * volumeGroupConfigs  **参数解释**：磁盘高级配置。存在自定义数据盘时必须指定对应的高级配置。
     * os  os
+    * autoRecovery  autoRecovery
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
@@ -53,7 +55,9 @@ class PoolResource implements ModelInterface, ArrayAccess
             'rootVolume' => '\HuaweiCloud\SDK\ModelArts\V1\Model\RootVolume',
             'dataVolumes' => '\HuaweiCloud\SDK\ModelArts\V1\Model\DataVolumeItem[]',
             'volumeGroupConfigs' => '\HuaweiCloud\SDK\ModelArts\V1\Model\VolumeGroupConfig[]',
-            'os' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Os'
+            'os' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Os',
+            'autoRecovery' => '\HuaweiCloud\SDK\ModelArts\V1\Model\IdleAutoRecovery',
+            'variant' => 'string'
     ];
 
     /**
@@ -73,6 +77,8 @@ class PoolResource implements ModelInterface, ArrayAccess
     * dataVolumes  **参数解释**：自定义数据盘（云硬盘）列表信息。
     * volumeGroupConfigs  **参数解释**：磁盘高级配置。存在自定义数据盘时必须指定对应的高级配置。
     * os  os
+    * autoRecovery  autoRecovery
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
@@ -91,7 +97,9 @@ class PoolResource implements ModelInterface, ArrayAccess
         'rootVolume' => null,
         'dataVolumes' => null,
         'volumeGroupConfigs' => null,
-        'os' => null
+        'os' => null,
+        'autoRecovery' => null,
+        'variant' => null
     ];
 
     /**
@@ -132,6 +140,8 @@ class PoolResource implements ModelInterface, ArrayAccess
     * dataVolumes  **参数解释**：自定义数据盘（云硬盘）列表信息。
     * volumeGroupConfigs  **参数解释**：磁盘高级配置。存在自定义数据盘时必须指定对应的高级配置。
     * os  os
+    * autoRecovery  autoRecovery
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
@@ -150,7 +160,9 @@ class PoolResource implements ModelInterface, ArrayAccess
             'rootVolume' => 'rootVolume',
             'dataVolumes' => 'dataVolumes',
             'volumeGroupConfigs' => 'volumeGroupConfigs',
-            'os' => 'os'
+            'os' => 'os',
+            'autoRecovery' => 'autoRecovery',
+            'variant' => 'variant'
     ];
 
     /**
@@ -170,6 +182,8 @@ class PoolResource implements ModelInterface, ArrayAccess
     * dataVolumes  **参数解释**：自定义数据盘（云硬盘）列表信息。
     * volumeGroupConfigs  **参数解释**：磁盘高级配置。存在自定义数据盘时必须指定对应的高级配置。
     * os  os
+    * autoRecovery  autoRecovery
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
@@ -188,7 +202,9 @@ class PoolResource implements ModelInterface, ArrayAccess
             'rootVolume' => 'setRootVolume',
             'dataVolumes' => 'setDataVolumes',
             'volumeGroupConfigs' => 'setVolumeGroupConfigs',
-            'os' => 'setOs'
+            'os' => 'setOs',
+            'autoRecovery' => 'setAutoRecovery',
+            'variant' => 'setVariant'
     ];
 
     /**
@@ -208,6 +224,8 @@ class PoolResource implements ModelInterface, ArrayAccess
     * dataVolumes  **参数解释**：自定义数据盘（云硬盘）列表信息。
     * volumeGroupConfigs  **参数解释**：磁盘高级配置。存在自定义数据盘时必须指定对应的高级配置。
     * os  os
+    * autoRecovery  autoRecovery
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
@@ -226,7 +244,9 @@ class PoolResource implements ModelInterface, ArrayAccess
             'rootVolume' => 'getRootVolume',
             'dataVolumes' => 'getDataVolumes',
             'volumeGroupConfigs' => 'getVolumeGroupConfigs',
-            'os' => 'getOs'
+            'os' => 'getOs',
+            'autoRecovery' => 'getAutoRecovery',
+            'variant' => 'getVariant'
     ];
 
     /**
@@ -302,6 +322,8 @@ class PoolResource implements ModelInterface, ArrayAccess
         $this->container['dataVolumes'] = isset($data['dataVolumes']) ? $data['dataVolumes'] : null;
         $this->container['volumeGroupConfigs'] = isset($data['volumeGroupConfigs']) ? $data['volumeGroupConfigs'] : null;
         $this->container['os'] = isset($data['os']) ? $data['os'] : null;
+        $this->container['autoRecovery'] = isset($data['autoRecovery']) ? $data['autoRecovery'] : null;
+        $this->container['variant'] = isset($data['variant']) ? $data['variant'] : null;
     }
 
     /**
@@ -692,6 +714,54 @@ class PoolResource implements ModelInterface, ArrayAccess
     public function setOs($os)
     {
         $this->container['os'] = $os;
+        return $this;
+    }
+
+    /**
+    * Gets autoRecovery
+    *  autoRecovery
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\IdleAutoRecovery|null
+    */
+    public function getAutoRecovery()
+    {
+        return $this->container['autoRecovery'];
+    }
+
+    /**
+    * Sets autoRecovery
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\IdleAutoRecovery|null $autoRecovery autoRecovery
+    *
+    * @return $this
+    */
+    public function setAutoRecovery($autoRecovery)
+    {
+        $this->container['autoRecovery'] = $autoRecovery;
+        return $this;
+    }
+
+    /**
+    * Gets variant
+    *  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getVariant()
+    {
+        return $this->container['variant'];
+    }
+
+    /**
+    * Sets variant
+    *
+    * @param string|null $variant **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return $this
+    */
+    public function setVariant($variant)
+    {
+        $this->container['variant'] = $variant;
         return $this;
     }
 

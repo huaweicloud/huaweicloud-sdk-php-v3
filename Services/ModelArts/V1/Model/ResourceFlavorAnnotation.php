@@ -21,21 +21,25 @@ class ResourceFlavorAnnotation implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * osModelartsFlavorImageFilter  **参数解释**：资源规格支持的私有镜像的过滤条件。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsResourceflavorVolumeConfigs  **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'osModelartsFlavorImageFilter' => 'string'
+            'osModelartsFlavorImageFilter' => 'string',
+            'osModelartsResourceflavorVolumeConfigs' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * osModelartsFlavorImageFilter  **参数解释**：资源规格支持的私有镜像的过滤条件。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsResourceflavorVolumeConfigs  **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'osModelartsFlavorImageFilter' => null
+        'osModelartsFlavorImageFilter' => null,
+        'osModelartsResourceflavorVolumeConfigs' => null
     ];
 
     /**
@@ -62,31 +66,37 @@ class ResourceFlavorAnnotation implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * osModelartsFlavorImageFilter  **参数解释**：资源规格支持的私有镜像的过滤条件。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsResourceflavorVolumeConfigs  **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'osModelartsFlavorImageFilter' => 'os.modelarts.flavor/image.filter'
+            'osModelartsFlavorImageFilter' => 'os.modelarts.flavor/image.filter',
+            'osModelartsResourceflavorVolumeConfigs' => 'os.modelarts.resourceflavor/volume.configs'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * osModelartsFlavorImageFilter  **参数解释**：资源规格支持的私有镜像的过滤条件。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsResourceflavorVolumeConfigs  **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
     protected static $setters = [
-            'osModelartsFlavorImageFilter' => 'setOsModelartsFlavorImageFilter'
+            'osModelartsFlavorImageFilter' => 'setOsModelartsFlavorImageFilter',
+            'osModelartsResourceflavorVolumeConfigs' => 'setOsModelartsResourceflavorVolumeConfigs'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * osModelartsFlavorImageFilter  **参数解释**：资源规格支持的私有镜像的过滤条件。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsResourceflavorVolumeConfigs  **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
     * @var string[]
     */
     protected static $getters = [
-            'osModelartsFlavorImageFilter' => 'getOsModelartsFlavorImageFilter'
+            'osModelartsFlavorImageFilter' => 'getOsModelartsFlavorImageFilter',
+            'osModelartsResourceflavorVolumeConfigs' => 'getOsModelartsResourceflavorVolumeConfigs'
     ];
 
     /**
@@ -148,6 +158,7 @@ class ResourceFlavorAnnotation implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['osModelartsFlavorImageFilter'] = isset($data['osModelartsFlavorImageFilter']) ? $data['osModelartsFlavorImageFilter'] : null;
+        $this->container['osModelartsResourceflavorVolumeConfigs'] = isset($data['osModelartsResourceflavorVolumeConfigs']) ? $data['osModelartsResourceflavorVolumeConfigs'] : null;
     }
 
     /**
@@ -193,6 +204,30 @@ class ResourceFlavorAnnotation implements ModelInterface, ArrayAccess
     public function setOsModelartsFlavorImageFilter($osModelartsFlavorImageFilter)
     {
         $this->container['osModelartsFlavorImageFilter'] = $osModelartsFlavorImageFilter;
+        return $this;
+    }
+
+    /**
+    * Gets osModelartsResourceflavorVolumeConfigs
+    *  **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getOsModelartsResourceflavorVolumeConfigs()
+    {
+        return $this->container['osModelartsResourceflavorVolumeConfigs'];
+    }
+
+    /**
+    * Sets osModelartsResourceflavorVolumeConfigs
+    *
+    * @param string|null $osModelartsResourceflavorVolumeConfigs **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return $this
+    */
+    public function setOsModelartsResourceflavorVolumeConfigs($osModelartsResourceflavorVolumeConfigs)
+    {
+        $this->container['osModelartsResourceflavorVolumeConfigs'] = $osModelartsResourceflavorVolumeConfigs;
         return $this;
     }
 

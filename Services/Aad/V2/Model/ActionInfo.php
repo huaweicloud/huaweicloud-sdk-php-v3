@@ -20,7 +20,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * category  动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    * category  防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     * detail  detail
     *
     * @var string[]
@@ -32,7 +32,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * category  动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    * category  防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     * detail  detail
     *
     * @var string[]
@@ -65,7 +65,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * category  动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    * category  防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     * detail  detail
     *
     * @var string[]
@@ -77,7 +77,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * category  动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    * category  防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     * detail  detail
     *
     * @var string[]
@@ -89,7 +89,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * category  动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    * category  防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     * detail  detail
     *
     * @var string[]
@@ -185,7 +185,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets category
-    *  动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    *  防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     *
     * @return string|null
     */
@@ -197,7 +197,7 @@ class ActionInfo implements ModelInterface, ArrayAccess
     /**
     * Sets category
     *
-    * @param string|null $category 动作类型：block:阻断,captcha:人机验证;log: 仅记录;dynamic_block:动态阻断
+    * @param string|null $category 防护动作类型。源限速-其他模式下，不支持人机验证（captcha）和仅记录（log）。 - captcha：人机验证。 - block：阻断。 - dynamic_block：动态阻断。 - log：仅记录。 - js_challenge：JS挑战。
     *
     * @return $this
     */

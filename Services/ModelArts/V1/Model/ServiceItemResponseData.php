@@ -23,7 +23,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **取值范围：** 服务ID。
     * name  **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     * versionCount  **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
     * description  **参数解释：** 服务描述，由用户[创建服务](CreateInferService.xml)时自行填写。 **取值范围：** 不涉及
     * type  **参数解释：** 推理服务类型。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
@@ -37,6 +37,10 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * tags  **参数解释：** 在线服务标签数据。
     * schedule  **参数解释：** 定时停止配置。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * deploymentCount  **参数解释：** 部署总数 **取值范围：** 不涉及。
+    * resources  resources
+    * resourceDetails  **参数解释：** 资源用量明细。
+    * deploymentStatusCount  **参数解释：** 按部署状态统计数量。
     *
     * @var string[]
     */
@@ -57,7 +61,11 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
             'taskType' => 'string',
             'tags' => '\HuaweiCloud\SDK\ModelArts\V1\Model\TagsResponse[]',
             'schedule' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ScheduleConfigResponse[]',
-            'frozenInfos' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FrozenInfo[]'
+            'frozenInfos' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FrozenInfo[]',
+            'deploymentCount' => 'int',
+            'resources' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ResourceSummary',
+            'resourceDetails' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ResourceUsageDetail[]',
+            'deploymentStatusCount' => '\HuaweiCloud\SDK\ModelArts\V1\Model\DeploymentStatusCount[]'
     ];
 
     /**
@@ -65,7 +73,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **取值范围：** 服务ID。
     * name  **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     * versionCount  **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
     * description  **参数解释：** 服务描述，由用户[创建服务](CreateInferService.xml)时自行填写。 **取值范围：** 不涉及
     * type  **参数解释：** 推理服务类型。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
@@ -79,6 +87,10 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * tags  **参数解释：** 在线服务标签数据。
     * schedule  **参数解释：** 定时停止配置。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * deploymentCount  **参数解释：** 部署总数 **取值范围：** 不涉及。
+    * resources  resources
+    * resourceDetails  **参数解释：** 资源用量明细。
+    * deploymentStatusCount  **参数解释：** 按部署状态统计数量。
     *
     * @var string[]
     */
@@ -99,7 +111,11 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
         'taskType' => null,
         'tags' => null,
         'schedule' => null,
-        'frozenInfos' => null
+        'frozenInfos' => null,
+        'deploymentCount' => 'int32',
+        'resources' => null,
+        'resourceDetails' => null,
+        'deploymentStatusCount' => null
     ];
 
     /**
@@ -128,7 +144,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **取值范围：** 服务ID。
     * name  **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     * versionCount  **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
     * description  **参数解释：** 服务描述，由用户[创建服务](CreateInferService.xml)时自行填写。 **取值范围：** 不涉及
     * type  **参数解释：** 推理服务类型。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
@@ -142,6 +158,10 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * tags  **参数解释：** 在线服务标签数据。
     * schedule  **参数解释：** 定时停止配置。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * deploymentCount  **参数解释：** 部署总数 **取值范围：** 不涉及。
+    * resources  resources
+    * resourceDetails  **参数解释：** 资源用量明细。
+    * deploymentStatusCount  **参数解释：** 按部署状态统计数量。
     *
     * @var string[]
     */
@@ -162,7 +182,11 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
             'taskType' => 'task_type',
             'tags' => 'tags',
             'schedule' => 'schedule',
-            'frozenInfos' => 'frozen_infos'
+            'frozenInfos' => 'frozen_infos',
+            'deploymentCount' => 'deployment_count',
+            'resources' => 'resources',
+            'resourceDetails' => 'resource_details',
+            'deploymentStatusCount' => 'deployment_status_count'
     ];
 
     /**
@@ -170,7 +194,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **取值范围：** 服务ID。
     * name  **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     * versionCount  **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
     * description  **参数解释：** 服务描述，由用户[创建服务](CreateInferService.xml)时自行填写。 **取值范围：** 不涉及
     * type  **参数解释：** 推理服务类型。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
@@ -184,6 +208,10 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * tags  **参数解释：** 在线服务标签数据。
     * schedule  **参数解释：** 定时停止配置。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * deploymentCount  **参数解释：** 部署总数 **取值范围：** 不涉及。
+    * resources  resources
+    * resourceDetails  **参数解释：** 资源用量明细。
+    * deploymentStatusCount  **参数解释：** 按部署状态统计数量。
     *
     * @var string[]
     */
@@ -204,7 +232,11 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
             'taskType' => 'setTaskType',
             'tags' => 'setTags',
             'schedule' => 'setSchedule',
-            'frozenInfos' => 'setFrozenInfos'
+            'frozenInfos' => 'setFrozenInfos',
+            'deploymentCount' => 'setDeploymentCount',
+            'resources' => 'setResources',
+            'resourceDetails' => 'setResourceDetails',
+            'deploymentStatusCount' => 'setDeploymentStatusCount'
     ];
 
     /**
@@ -212,7 +244,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **取值范围：** 服务ID。
     * name  **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     * versionCount  **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
     * description  **参数解释：** 服务描述，由用户[创建服务](CreateInferService.xml)时自行填写。 **取值范围：** 不涉及
     * type  **参数解释：** 推理服务类型。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
@@ -226,6 +258,10 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     * tags  **参数解释：** 在线服务标签数据。
     * schedule  **参数解释：** 定时停止配置。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * deploymentCount  **参数解释：** 部署总数 **取值范围：** 不涉及。
+    * resources  resources
+    * resourceDetails  **参数解释：** 资源用量明细。
+    * deploymentStatusCount  **参数解释：** 按部署状态统计数量。
     *
     * @var string[]
     */
@@ -246,7 +282,11 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
             'taskType' => 'getTaskType',
             'tags' => 'getTags',
             'schedule' => 'getSchedule',
-            'frozenInfos' => 'getFrozenInfos'
+            'frozenInfos' => 'getFrozenInfos',
+            'deploymentCount' => 'getDeploymentCount',
+            'resources' => 'getResources',
+            'resourceDetails' => 'getResourceDetails',
+            'deploymentStatusCount' => 'getDeploymentStatusCount'
     ];
 
     /**
@@ -324,6 +364,10 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
         $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
         $this->container['schedule'] = isset($data['schedule']) ? $data['schedule'] : null;
         $this->container['frozenInfos'] = isset($data['frozenInfos']) ? $data['frozenInfos'] : null;
+        $this->container['deploymentCount'] = isset($data['deploymentCount']) ? $data['deploymentCount'] : null;
+        $this->container['resources'] = isset($data['resources']) ? $data['resources'] : null;
+        $this->container['resourceDetails'] = isset($data['resourceDetails']) ? $data['resourceDetails'] : null;
+        $this->container['deploymentStatusCount'] = isset($data['deploymentStatusCount']) ? $data['deploymentStatusCount'] : null;
     }
 
     /**
@@ -425,7 +469,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
 
     /**
     * Gets version
-    *  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    *  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     *
     * @return string|null
     */
@@ -437,7 +481,7 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     /**
     * Sets version
     *
-    * @param string|null $version **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+    * @param string|null $version **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
     *
     * @return $this
     */
@@ -756,6 +800,102 @@ class ServiceItemResponseData implements ModelInterface, ArrayAccess
     public function setFrozenInfos($frozenInfos)
     {
         $this->container['frozenInfos'] = $frozenInfos;
+        return $this;
+    }
+
+    /**
+    * Gets deploymentCount
+    *  **参数解释：** 部署总数 **取值范围：** 不涉及。
+    *
+    * @return int|null
+    */
+    public function getDeploymentCount()
+    {
+        return $this->container['deploymentCount'];
+    }
+
+    /**
+    * Sets deploymentCount
+    *
+    * @param int|null $deploymentCount **参数解释：** 部署总数 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setDeploymentCount($deploymentCount)
+    {
+        $this->container['deploymentCount'] = $deploymentCount;
+        return $this;
+    }
+
+    /**
+    * Gets resources
+    *  resources
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\ResourceSummary|null
+    */
+    public function getResources()
+    {
+        return $this->container['resources'];
+    }
+
+    /**
+    * Sets resources
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\ResourceSummary|null $resources resources
+    *
+    * @return $this
+    */
+    public function setResources($resources)
+    {
+        $this->container['resources'] = $resources;
+        return $this;
+    }
+
+    /**
+    * Gets resourceDetails
+    *  **参数解释：** 资源用量明细。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\ResourceUsageDetail[]|null
+    */
+    public function getResourceDetails()
+    {
+        return $this->container['resourceDetails'];
+    }
+
+    /**
+    * Sets resourceDetails
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\ResourceUsageDetail[]|null $resourceDetails **参数解释：** 资源用量明细。
+    *
+    * @return $this
+    */
+    public function setResourceDetails($resourceDetails)
+    {
+        $this->container['resourceDetails'] = $resourceDetails;
+        return $this;
+    }
+
+    /**
+    * Gets deploymentStatusCount
+    *  **参数解释：** 按部署状态统计数量。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\DeploymentStatusCount[]|null
+    */
+    public function getDeploymentStatusCount()
+    {
+        return $this->container['deploymentStatusCount'];
+    }
+
+    /**
+    * Sets deploymentStatusCount
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\DeploymentStatusCount[]|null $deploymentStatusCount **参数解释：** 按部署状态统计数量。
+    *
+    * @return $this
+    */
+    public function setDeploymentStatusCount($deploymentStatusCount)
+    {
+        $this->container['deploymentStatusCount'] = $deploymentStatusCount;
         return $this;
     }
 

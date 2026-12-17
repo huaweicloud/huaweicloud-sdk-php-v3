@@ -20,8 +20,8 @@ class Vpc implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * vpcId  关联VPC的ID。
-    * vpcRegion  关联VPC所在的region。
+    * vpcId  **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * vpcRegion  **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class Vpc implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * vpcId  关联VPC的ID。
-    * vpcRegion  关联VPC所在的region。
+    * vpcId  **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * vpcRegion  **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class Vpc implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * vpcId  关联VPC的ID。
-    * vpcRegion  关联VPC所在的region。
+    * vpcId  **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * vpcRegion  **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class Vpc implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * vpcId  关联VPC的ID。
-    * vpcRegion  关联VPC所在的region。
+    * vpcId  **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * vpcRegion  **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class Vpc implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * vpcId  关联VPC的ID。
-    * vpcRegion  关联VPC所在的region。
+    * vpcId  **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * vpcRegion  **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -188,7 +188,7 @@ class Vpc implements ModelInterface, ArrayAccess
 
     /**
     * Gets vpcId
-    *  关联VPC的ID。
+    *  **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -200,7 +200,7 @@ class Vpc implements ModelInterface, ArrayAccess
     /**
     * Sets vpcId
     *
-    * @param string $vpcId 关联VPC的ID。
+    * @param string $vpcId **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -212,7 +212,7 @@ class Vpc implements ModelInterface, ArrayAccess
 
     /**
     * Gets vpcRegion
-    *  关联VPC所在的region。
+    *  **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -224,7 +224,7 @@ class Vpc implements ModelInterface, ArrayAccess
     /**
     * Sets vpcRegion
     *
-    * @param string|null $vpcRegion 关联VPC所在的region。
+    * @param string|null $vpcRegion **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

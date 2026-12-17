@@ -22,7 +22,7 @@ class PageInfo implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * nextMarker  **参数解释：** 下一页的页面标识。 **取值范围：** 不涉及。
     * previousMarker  **参数解释：** 上一页的页面标识。 **取值范围：** 不涉及。
-    * currentCount  **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    * currentCount  **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -36,7 +36,7 @@ class PageInfo implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * nextMarker  **参数解释：** 下一页的页面标识。 **取值范围：** 不涉及。
     * previousMarker  **参数解释：** 上一页的页面标识。 **取值范围：** 不涉及。
-    * currentCount  **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    * currentCount  **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class PageInfo implements ModelInterface, ArrayAccess
     * and the value is the original name
     * nextMarker  **参数解释：** 下一页的页面标识。 **取值范围：** 不涉及。
     * previousMarker  **参数解释：** 上一页的页面标识。 **取值范围：** 不涉及。
-    * currentCount  **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    * currentCount  **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -85,7 +85,7 @@ class PageInfo implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * nextMarker  **参数解释：** 下一页的页面标识。 **取值范围：** 不涉及。
     * previousMarker  **参数解释：** 上一页的页面标识。 **取值范围：** 不涉及。
-    * currentCount  **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    * currentCount  **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -99,7 +99,7 @@ class PageInfo implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * nextMarker  **参数解释：** 下一页的页面标识。 **取值范围：** 不涉及。
     * previousMarker  **参数解释：** 上一页的页面标识。 **取值范围：** 不涉及。
-    * currentCount  **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    * currentCount  **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -244,7 +244,7 @@ class PageInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets currentCount
-    *  **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    *  **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -256,7 +256,7 @@ class PageInfo implements ModelInterface, ArrayAccess
     /**
     * Sets currentCount
     *
-    * @param int|null $currentCount **参数解释：** 页面数量。 **取值范围：** 不涉及。
+    * @param int|null $currentCount **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
     *
     * @return $this
     */

@@ -25,7 +25,7 @@ class CreateTagReq implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $openAPITypes = [
-            'tag' => '\HuaweiCloud\SDK\Dns\V2\Model\Tag'
+            'tag' => '\HuaweiCloud\SDK\Dns\V2\Model\TagReq'
     ];
 
     /**
@@ -179,7 +179,7 @@ class CreateTagReq implements ModelInterface, ArrayAccess
     * Gets tag
     *  tag
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\Tag
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagReq
     */
     public function getTag()
     {
@@ -189,7 +189,7 @@ class CreateTagReq implements ModelInterface, ArrayAccess
     /**
     * Sets tag
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag $tag tag
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagReq $tag tag
     *
     * @return $this
     */

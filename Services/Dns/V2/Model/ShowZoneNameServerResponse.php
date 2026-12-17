@@ -21,10 +21,10 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
-    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
-    * dnsServers  **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
-    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
+    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
+    * dnsServers  **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
+    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     * domainName  **参数解释：** 公网域名。 **取值范围：** 不涉及。
     *
     * @var string[]
@@ -39,10 +39,10 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
-    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
-    * dnsServers  **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
-    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
+    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
+    * dnsServers  **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
+    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     * domainName  **参数解释：** 公网域名。 **取值范围：** 不涉及。
     *
     * @var string[]
@@ -78,10 +78,10 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
-    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
-    * dnsServers  **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
-    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
+    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
+    * dnsServers  **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
+    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     * domainName  **参数解释：** 公网域名。 **取值范围：** 不涉及。
     *
     * @var string[]
@@ -96,10 +96,10 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
-    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
-    * dnsServers  **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
-    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
+    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
+    * dnsServers  **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
+    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     * domainName  **参数解释：** 公网域名。 **取值范围：** 不涉及。
     *
     * @var string[]
@@ -114,10 +114,10 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
-    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
-    * dnsServers  **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
-    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    * allHwDns  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
+    * includeHwDns  **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
+    * dnsServers  **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
+    * expectedDnsServers  **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     * domainName  **参数解释：** 公网域名。 **取值范围：** 不涉及。
     *
     * @var string[]
@@ -219,7 +219,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets allHwDns
-    *  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
+    *  **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
     *
     * @return bool|null
     */
@@ -231,7 +231,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets allHwDns
     *
-    * @param bool|null $allHwDns **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
+    * @param bool|null $allHwDns **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
     *
     * @return $this
     */
@@ -243,7 +243,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets includeHwDns
-    *  **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
+    *  **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
     *
     * @return bool|null
     */
@@ -255,7 +255,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets includeHwDns
     *
-    * @param bool|null $includeHwDns **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
+    * @param bool|null $includeHwDns **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
     *
     * @return $this
     */
@@ -267,7 +267,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets dnsServers
-    *  **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
+    *  **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
     *
     * @return string[]|null
     */
@@ -279,7 +279,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets dnsServers
     *
-    * @param string[]|null $dnsServers **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
+    * @param string[]|null $dnsServers **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
     *
     * @return $this
     */
@@ -291,7 +291,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets expectedDnsServers
-    *  **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    *  **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     *
     * @return string[]|null
     */
@@ -303,7 +303,7 @@ class ShowZoneNameServerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets expectedDnsServers
     *
-    * @param string[]|null $expectedDnsServers **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+    * @param string[]|null $expectedDnsServers **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
     *
     * @return $this
     */

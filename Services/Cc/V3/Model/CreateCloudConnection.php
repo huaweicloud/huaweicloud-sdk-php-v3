@@ -23,13 +23,19 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     * name  实例名称。
     * description  实例描述。不支持 <>。
     * enterpriseProjectId  实例所属企业项目ID。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * tags  实例标签。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'name' => 'string',
             'description' => 'string',
-            'enterpriseProjectId' => 'string'
+            'enterpriseProjectId' => 'string',
+            'usedScene' => 'string',
+            'tags' => '\HuaweiCloud\SDK\Cc\V3\Model\Tag[]',
+            'syncTag' => 'string[]'
     ];
 
     /**
@@ -37,13 +43,19 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     * name  实例名称。
     * description  实例描述。不支持 <>。
     * enterpriseProjectId  实例所属企业项目ID。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * tags  实例标签。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'name' => null,
         'description' => null,
-        'enterpriseProjectId' => null
+        'enterpriseProjectId' => null,
+        'usedScene' => null,
+        'tags' => null,
+        'syncTag' => null
     ];
 
     /**
@@ -72,13 +84,19 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     * name  实例名称。
     * description  实例描述。不支持 <>。
     * enterpriseProjectId  实例所属企业项目ID。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * tags  实例标签。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'name' => 'name',
             'description' => 'description',
-            'enterpriseProjectId' => 'enterprise_project_id'
+            'enterpriseProjectId' => 'enterprise_project_id',
+            'usedScene' => 'used_scene',
+            'tags' => 'tags',
+            'syncTag' => 'sync_tag'
     ];
 
     /**
@@ -86,13 +104,19 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     * name  实例名称。
     * description  实例描述。不支持 <>。
     * enterpriseProjectId  实例所属企业项目ID。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * tags  实例标签。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $setters = [
             'name' => 'setName',
             'description' => 'setDescription',
-            'enterpriseProjectId' => 'setEnterpriseProjectId'
+            'enterpriseProjectId' => 'setEnterpriseProjectId',
+            'usedScene' => 'setUsedScene',
+            'tags' => 'setTags',
+            'syncTag' => 'setSyncTag'
     ];
 
     /**
@@ -100,13 +124,19 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     * name  实例名称。
     * description  实例描述。不支持 <>。
     * enterpriseProjectId  实例所属企业项目ID。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * tags  实例标签。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $getters = [
             'name' => 'getName',
             'description' => 'getDescription',
-            'enterpriseProjectId' => 'getEnterpriseProjectId'
+            'enterpriseProjectId' => 'getEnterpriseProjectId',
+            'usedScene' => 'getUsedScene',
+            'tags' => 'getTags',
+            'syncTag' => 'getSyncTag'
     ];
 
     /**
@@ -149,7 +179,35 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const USED_SCENE_VPC = 'vpc';
+    const USED_SCENE_ER = 'er';
+    const SYNC_TAG_GCB = 'gcb';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getUsedSceneAllowableValues()
+    {
+        return [
+            self::USED_SCENE_VPC,
+            self::USED_SCENE_ER,
+        ];
+    }
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getSyncTagAllowableValues()
+    {
+        return [
+            self::SYNC_TAG_GCB,
+        ];
+    }
 
 
     /**
@@ -170,6 +228,9 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
         $this->container['description'] = isset($data['description']) ? $data['description'] : null;
         $this->container['enterpriseProjectId'] = isset($data['enterpriseProjectId']) ? $data['enterpriseProjectId'] : null;
+        $this->container['usedScene'] = isset($data['usedScene']) ? $data['usedScene'] : null;
+        $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
+        $this->container['syncTag'] = isset($data['syncTag']) ? $data['syncTag'] : null;
     }
 
     /**
@@ -210,6 +271,14 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
             if (!is_null($this->container['enterpriseProjectId']) && !preg_match("/0|[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}/", $this->container['enterpriseProjectId'])) {
                 $invalidProperties[] = "invalid value for 'enterpriseProjectId', must be conform to the pattern /0|[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}/.";
             }
+            $allowedValues = $this->getUsedSceneAllowableValues();
+                if (!is_null($this->container['usedScene']) && !in_array($this->container['usedScene'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'usedScene', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
         return $invalidProperties;
     }
 
@@ -293,6 +362,78 @@ class CreateCloudConnection implements ModelInterface, ArrayAccess
     public function setEnterpriseProjectId($enterpriseProjectId)
     {
         $this->container['enterpriseProjectId'] = $enterpriseProjectId;
+        return $this;
+    }
+
+    /**
+    * Gets usedScene
+    *  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    *
+    * @return string|null
+    */
+    public function getUsedScene()
+    {
+        return $this->container['usedScene'];
+    }
+
+    /**
+    * Sets usedScene
+    *
+    * @param string|null $usedScene - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    *
+    * @return $this
+    */
+    public function setUsedScene($usedScene)
+    {
+        $this->container['usedScene'] = $usedScene;
+        return $this;
+    }
+
+    /**
+    * Gets tags
+    *  实例标签。
+    *
+    * @return \HuaweiCloud\SDK\Cc\V3\Model\Tag[]|null
+    */
+    public function getTags()
+    {
+        return $this->container['tags'];
+    }
+
+    /**
+    * Sets tags
+    *
+    * @param \HuaweiCloud\SDK\Cc\V3\Model\Tag[]|null $tags 实例标签。
+    *
+    * @return $this
+    */
+    public function setTags($tags)
+    {
+        $this->container['tags'] = $tags;
+        return $this;
+    }
+
+    /**
+    * Gets syncTag
+    *  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+    *
+    * @return string[]|null
+    */
+    public function getSyncTag()
+    {
+        return $this->container['syncTag'];
+    }
+
+    /**
+    * Sets syncTag
+    *
+    * @param string[]|null $syncTag - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+    *
+    * @return $this
+    */
+    public function setSyncTag($syncTag)
+    {
+        $this->container['syncTag'] = $syncTag;
         return $this;
     }
 

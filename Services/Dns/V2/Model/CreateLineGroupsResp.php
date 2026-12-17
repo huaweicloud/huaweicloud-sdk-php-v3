@@ -20,13 +20,13 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * name  线路分组名称。
-    * lines  线路分组包含的线路列表。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
+    * lines  **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  线路分组的描述信息
-    * lineId  线路分组的ID。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * description  **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
+    * lineId  **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -42,13 +42,13 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * name  线路分组名称。
-    * lines  线路分组包含的线路列表。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
+    * lines  **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  线路分组的描述信息
-    * lineId  线路分组的ID。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * description  **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
+    * lineId  **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -85,13 +85,13 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * name  线路分组名称。
-    * lines  线路分组包含的线路列表。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
+    * lines  **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  线路分组的描述信息
-    * lineId  线路分组的ID。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * description  **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
+    * lineId  **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -107,13 +107,13 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * name  线路分组名称。
-    * lines  线路分组包含的线路列表。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
+    * lines  **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  线路分组的描述信息
-    * lineId  线路分组的ID。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * description  **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
+    * lineId  **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -129,13 +129,13 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * name  线路分组名称。
-    * lines  线路分组包含的线路列表。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
+    * lines  **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  线路分组的描述信息
-    * lineId  线路分组的ID。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * description  **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
+    * lineId  **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -240,7 +240,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  线路分组名称。
+    *  **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -252,7 +252,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 线路分组名称。
+    * @param string|null $name **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -264,7 +264,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets lines
-    *  线路分组包含的线路列表。 解析线路ID。
+    *  **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     *
     * @return string[]|null
     */
@@ -276,7 +276,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Sets lines
     *
-    * @param string[]|null $lines 线路分组包含的线路列表。 解析线路ID。
+    * @param string[]|null $lines **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
     *
     * @return $this
     */
@@ -312,7 +312,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  线路分组的描述信息
+    *  **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -324,7 +324,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 线路分组的描述信息
+    * @param string|null $description **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -336,7 +336,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets lineId
-    *  线路分组的ID。
+    *  **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -348,7 +348,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Sets lineId
     *
-    * @param string|null $lineId 线路分组的ID。
+    * @param string|null $lineId **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -360,7 +360,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -372,7 +372,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $createdAt **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -384,7 +384,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -396,7 +396,7 @@ class CreateLineGroupsResp implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $updatedAt **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

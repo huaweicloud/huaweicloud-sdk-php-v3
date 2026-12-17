@@ -20,9 +20,9 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * name  线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * description  线路分组的描述信息。 长度不超过255个字符。默认值为空。
-    * lines  线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * description  **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
+    * lines  **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * name  线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * description  线路分组的描述信息。 长度不超过255个字符。默认值为空。
-    * lines  线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * description  **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
+    * lines  **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * name  线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * description  线路分组的描述信息。 长度不超过255个字符。默认值为空。
-    * lines  线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * description  **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
+    * lines  **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * name  线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * description  线路分组的描述信息。 长度不超过255个字符。默认值为空。
-    * lines  线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * description  **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
+    * lines  **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * name  线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
-    * description  线路分组的描述信息。 长度不超过255个字符。默认值为空。
-    * lines  线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    * name  **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
+    * description  **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
+    * lines  **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @var string[]
     */
@@ -208,7 +208,7 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+    *  **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -220,7 +220,7 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name 线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+    * @param string $name **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -232,7 +232,7 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  线路分组的描述信息。 长度不超过255个字符。默认值为空。
+    *  **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
     *
     * @return string|null
     */
@@ -244,7 +244,7 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 线路分组的描述信息。 长度不超过255个字符。默认值为空。
+    * @param string|null $description **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 默认为空。
     *
     * @return $this
     */
@@ -256,7 +256,7 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets lines
-    *  线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    *  **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @return string[]
     */
@@ -268,7 +268,7 @@ class CreateLineGroupsReq implements ModelInterface, ArrayAccess
     /**
     * Sets lines
     *
-    * @param string[] $lines 线路分组包含的线路列表。最少为2个线路。 解析线路ID。
+    * @param string[] $lines **参数解释：** 线路分组包含的线路列表，每个元素为一条解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 最少为2个线路，最多不超过500个线路。
     *
     * @return $this
     */

@@ -27,6 +27,9 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间 **取值范围：** 不涉及。
     * updateAt  **参数解释：** 更新时间 **取值范围：** 不涉及。
     * deployType  **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
+    * status  **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -35,9 +38,12 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
             'version' => 'string',
             'versionStatus' => 'string',
             'description' => 'string',
-            'createAt' => '\DateTime',
-            'updateAt' => '\DateTime',
-            'deployType' => 'string'
+            'createAt' => 'int',
+            'updateAt' => 'int',
+            'deployType' => 'string',
+            'status' => 'string',
+            'asyncScheduling' => 'bool',
+            'schedulerOrder' => 'string'
     ];
 
     /**
@@ -49,6 +55,9 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间 **取值范围：** 不涉及。
     * updateAt  **参数解释：** 更新时间 **取值范围：** 不涉及。
     * deployType  **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
+    * status  **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -57,9 +66,12 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
         'version' => null,
         'versionStatus' => null,
         'description' => null,
-        'createAt' => 'date-time',
-        'updateAt' => 'date-time',
-        'deployType' => null
+        'createAt' => 'int64',
+        'updateAt' => 'int64',
+        'deployType' => null,
+        'status' => null,
+        'asyncScheduling' => null,
+        'schedulerOrder' => null
     ];
 
     /**
@@ -92,6 +104,9 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间 **取值范围：** 不涉及。
     * updateAt  **参数解释：** 更新时间 **取值范围：** 不涉及。
     * deployType  **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
+    * status  **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -102,7 +117,10 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
             'description' => 'description',
             'createAt' => 'create_at',
             'updateAt' => 'update_at',
-            'deployType' => 'deploy_type'
+            'deployType' => 'deploy_type',
+            'status' => 'status',
+            'asyncScheduling' => 'async_scheduling',
+            'schedulerOrder' => 'scheduler_order'
     ];
 
     /**
@@ -114,6 +132,9 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间 **取值范围：** 不涉及。
     * updateAt  **参数解释：** 更新时间 **取值范围：** 不涉及。
     * deployType  **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
+    * status  **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -124,7 +145,10 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
             'description' => 'setDescription',
             'createAt' => 'setCreateAt',
             'updateAt' => 'setUpdateAt',
-            'deployType' => 'setDeployType'
+            'deployType' => 'setDeployType',
+            'status' => 'setStatus',
+            'asyncScheduling' => 'setAsyncScheduling',
+            'schedulerOrder' => 'setSchedulerOrder'
     ];
 
     /**
@@ -136,6 +160,9 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间 **取值范围：** 不涉及。
     * updateAt  **参数解释：** 更新时间 **取值范围：** 不涉及。
     * deployType  **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
+    * status  **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -146,7 +173,10 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
             'description' => 'getDescription',
             'createAt' => 'getCreateAt',
             'updateAt' => 'getUpdateAt',
-            'deployType' => 'getDeployType'
+            'deployType' => 'getDeployType',
+            'status' => 'getStatus',
+            'asyncScheduling' => 'getAsyncScheduling',
+            'schedulerOrder' => 'getSchedulerOrder'
     ];
 
     /**
@@ -214,6 +244,9 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
         $this->container['createAt'] = isset($data['createAt']) ? $data['createAt'] : null;
         $this->container['updateAt'] = isset($data['updateAt']) ? $data['updateAt'] : null;
         $this->container['deployType'] = isset($data['deployType']) ? $data['deployType'] : null;
+        $this->container['status'] = isset($data['status']) ? $data['status'] : null;
+        $this->container['asyncScheduling'] = isset($data['asyncScheduling']) ? $data['asyncScheduling'] : null;
+        $this->container['schedulerOrder'] = isset($data['schedulerOrder']) ? $data['schedulerOrder'] : null;
     }
 
     /**
@@ -338,7 +371,7 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * Gets createAt
     *  **参数解释：** 创建时间 **取值范围：** 不涉及。
     *
-    * @return \DateTime|null
+    * @return int|null
     */
     public function getCreateAt()
     {
@@ -348,7 +381,7 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     /**
     * Sets createAt
     *
-    * @param \DateTime|null $createAt **参数解释：** 创建时间 **取值范围：** 不涉及。
+    * @param int|null $createAt **参数解释：** 创建时间 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -362,7 +395,7 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     * Gets updateAt
     *  **参数解释：** 更新时间 **取值范围：** 不涉及。
     *
-    * @return \DateTime|null
+    * @return int|null
     */
     public function getUpdateAt()
     {
@@ -372,7 +405,7 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     /**
     * Sets updateAt
     *
-    * @param \DateTime|null $updateAt **参数解释：** 更新时间 **取值范围：** 不涉及。
+    * @param int|null $updateAt **参数解释：** 更新时间 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -403,6 +436,78 @@ class InferDeploymentVersionItemResp implements ModelInterface, ArrayAccess
     public function setDeployType($deployType)
     {
         $this->container['deployType'] = $deployType;
+        return $this;
+    }
+
+    /**
+    * Gets status
+    *  **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getStatus()
+    {
+        return $this->container['status'];
+    }
+
+    /**
+    * Sets status
+    *
+    * @param string|null $status **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setStatus($status)
+    {
+        $this->container['status'] = $status;
+        return $this;
+    }
+
+    /**
+    * Gets asyncScheduling
+    *  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    *
+    * @return bool|null
+    */
+    public function getAsyncScheduling()
+    {
+        return $this->container['asyncScheduling'];
+    }
+
+    /**
+    * Sets asyncScheduling
+    *
+    * @param bool|null $asyncScheduling **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAsyncScheduling($asyncScheduling)
+    {
+        $this->container['asyncScheduling'] = $asyncScheduling;
+        return $this;
+    }
+
+    /**
+    * Gets schedulerOrder
+    *  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getSchedulerOrder()
+    {
+        return $this->container['schedulerOrder'];
+    }
+
+    /**
+    * Sets schedulerOrder
+    *
+    * @param string|null $schedulerOrder **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setSchedulerOrder($schedulerOrder)
+    {
+        $this->container['schedulerOrder'] = $schedulerOrder;
         return $this;
     }
 

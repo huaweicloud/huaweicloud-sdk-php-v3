@@ -61,8 +61,8 @@ class CreateInferIntranetConnectionResponse implements ModelInterface, ArrayAcce
             'maosNetworkName' => 'string',
             'serviceType' => 'string',
             'poolId' => 'string',
-            'createAt' => 'string',
-            'updateAt' => 'string'
+            'createAt' => 'int',
+            'updateAt' => 'int'
     ];
 
     /**
@@ -107,8 +107,8 @@ class CreateInferIntranetConnectionResponse implements ModelInterface, ArrayAcce
         'maosNetworkName' => null,
         'serviceType' => null,
         'poolId' => null,
-        'createAt' => null,
-        'updateAt' => null
+        'createAt' => 'int64',
+        'updateAt' => 'int64'
     ];
 
     /**
@@ -806,7 +806,7 @@ class CreateInferIntranetConnectionResponse implements ModelInterface, ArrayAcce
     * Gets createAt
     *  **参数解释：** 创建时间。 **取值范围：** 不涉及。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getCreateAt()
     {
@@ -816,7 +816,7 @@ class CreateInferIntranetConnectionResponse implements ModelInterface, ArrayAcce
     /**
     * Sets createAt
     *
-    * @param string|null $createAt **参数解释：** 创建时间。 **取值范围：** 不涉及。
+    * @param int|null $createAt **参数解释：** 创建时间。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -830,7 +830,7 @@ class CreateInferIntranetConnectionResponse implements ModelInterface, ArrayAcce
     * Gets updateAt
     *  **参数解释：** 修改时间。 **取值范围：** 不涉及。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getUpdateAt()
     {
@@ -840,7 +840,7 @@ class CreateInferIntranetConnectionResponse implements ModelInterface, ArrayAcce
     /**
     * Sets updateAt
     *
-    * @param string|null $updateAt **参数解释：** 修改时间。 **取值范围：** 不涉及。
+    * @param int|null $updateAt **参数解释：** 修改时间。 **取值范围：** 不涉及。
     *
     * @return $this
     */

@@ -30,7 +30,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
     * container  需更新的container名，默认为所有container
     * enable  是否生效
     * name  触发器名
-    * triggerMode  触发器类型，cce、cci，默认为cce
+    * triggerMode  触发器类型，cce、cci、cce-autopilot，默认为cce
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -62,7 +62,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
     * container  需更新的container名，默认为所有container
     * enable  是否生效
     * name  触发器名
-    * triggerMode  触发器类型，cce、cci，默认为cce
+    * triggerMode  触发器类型，cce、cci、cce-autopilot，默认为cce
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -115,7 +115,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
     * container  需更新的container名，默认为所有container
     * enable  是否生效
     * name  触发器名
-    * triggerMode  触发器类型，cce、cci，默认为cce
+    * triggerMode  触发器类型，cce、cci、cce-autopilot，默认为cce
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -147,7 +147,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
     * container  需更新的container名，默认为所有container
     * enable  是否生效
     * name  触发器名
-    * triggerMode  触发器类型，cce、cci，默认为cce
+    * triggerMode  触发器类型，cce、cci、cce-autopilot，默认为cce
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -179,7 +179,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
     * container  需更新的container名，默认为所有container
     * enable  是否生效
     * name  触发器名
-    * triggerMode  触发器类型，cce、cci，默认为cce
+    * triggerMode  触发器类型，cce、cci、cce-autopilot，默认为cce
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -559,7 +559,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets triggerMode
-    *  触发器类型，cce、cci，默认为cce
+    *  触发器类型，cce、cci、cce-autopilot，默认为cce
     *
     * @return string|null
     */
@@ -571,7 +571,7 @@ class CreateTriggerRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets triggerMode
     *
-    * @param string|null $triggerMode 触发器类型，cce、cci，默认为cce
+    * @param string|null $triggerMode 触发器类型，cce、cci、cce-autopilot，默认为cce
     *
     * @return $this
     */

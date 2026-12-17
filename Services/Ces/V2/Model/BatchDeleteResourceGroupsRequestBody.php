@@ -20,7 +20,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * groupIds  需要批量删除的资源分组ID列表
+    * groupIds  **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * groupIds  需要批量删除的资源分组ID列表
+    * groupIds  **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * groupIds  需要批量删除的资源分组ID列表
+    * groupIds  **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * groupIds  需要批量删除的资源分组ID列表
+    * groupIds  **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * groupIds  需要批量删除的资源分组ID列表
+    * groupIds  **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Gets groupIds
-    *  需要批量删除的资源分组ID列表
+    *  **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @return string[]
     */
@@ -189,7 +189,7 @@ class BatchDeleteResourceGroupsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Sets groupIds
     *
-    * @param string[] $groupIds 需要批量删除的资源分组ID列表
+    * @param string[] $groupIds **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。
     *
     * @return $this
     */

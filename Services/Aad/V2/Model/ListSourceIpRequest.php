@@ -20,20 +20,22 @@ class ListSourceIpRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * 
+    * overseasType  防护区域，0-大陆，1-海外
     *
     * @var string[]
     */
     protected static $openAPITypes = [
+            'overseasType' => 'int'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * 
+    * overseasType  防护区域，0-大陆，1-海外
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
+        'overseasType' => 'int32'
     ];
 
     /**
@@ -59,29 +61,32 @@ class ListSourceIpRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * 
+    * overseasType  防护区域，0-大陆，1-海外
     *
     * @var string[]
     */
     protected static $attributeMap = [
+            'overseasType' => 'overseas_type'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * 
+    * overseasType  防护区域，0-大陆，1-海外
     *
     * @var string[]
     */
     protected static $setters = [
+            'overseasType' => 'setOverseasType'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * 
+    * overseasType  防护区域，0-大陆，1-海外
     *
     * @var string[]
     */
     protected static $getters = [
+            'overseasType' => 'getOverseasType'
     ];
 
     /**
@@ -142,6 +147,7 @@ class ListSourceIpRequest implements ModelInterface, ArrayAccess
     */
     public function __construct(array $data = null)
     {
+        $this->container['overseasType'] = isset($data['overseasType']) ? $data['overseasType'] : null;
     }
 
     /**
@@ -164,6 +170,30 @@ class ListSourceIpRequest implements ModelInterface, ArrayAccess
     public function valid()
     {
         return count($this->listInvalidProperties()) === 0;
+    }
+
+    /**
+    * Gets overseasType
+    *  防护区域，0-大陆，1-海外
+    *
+    * @return int|null
+    */
+    public function getOverseasType()
+    {
+        return $this->container['overseasType'];
+    }
+
+    /**
+    * Sets overseasType
+    *
+    * @param int|null $overseasType 防护区域，0-大陆，1-海外
+    *
+    * @return $this
+    */
+    public function setOverseasType($overseasType)
+    {
+        $this->container['overseasType'] = $overseasType;
+        return $this;
     }
 
     /**

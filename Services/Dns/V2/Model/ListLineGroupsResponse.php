@@ -21,7 +21,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * linegroups  列表对象。
+    * linegroups  **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * linegroups  列表对象。
+    * linegroups  **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * linegroups  列表对象。
+    * linegroups  **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * linegroups  列表对象。
+    * linegroups  **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * linegroups  列表对象。
+    * linegroups  **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -186,7 +186,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets linegroups
-    *  列表对象。
+    *  **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\CreateLineGroupsResp[]|null
     */
@@ -198,7 +198,7 @@ class ListLineGroupsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets linegroups
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\CreateLineGroupsResp[]|null $linegroups 列表对象。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\CreateLineGroupsResp[]|null $linegroups **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
     *
     * @return $this
     */

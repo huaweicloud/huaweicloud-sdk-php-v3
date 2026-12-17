@@ -20,8 +20,8 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
-    * conditions  **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
+    * conditions  **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
-    * conditions  **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
+    * conditions  **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
-    * conditions  **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
+    * conditions  **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
-    * conditions  **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
+    * conditions  **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
-    * conditions  **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * relation  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
+    * conditions  **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -194,7 +194,7 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
 
     /**
     * Gets relation
-    *  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
+    *  **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -206,7 +206,7 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
     /**
     * Sets relation
     *
-    * @param string $relation **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
+    * @param string $relation **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -218,7 +218,7 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
 
     /**
     * Gets conditions
-    *  **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\BatchUpdatePublicRecordsetsConditionvalue[]
     */
@@ -230,7 +230,7 @@ class BatchUpdatePublicRecordsetsFilter implements ModelInterface, ArrayAccess
     /**
     * Sets conditions
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\BatchUpdatePublicRecordsetsConditionvalue[] $conditions **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\BatchUpdatePublicRecordsetsConditionvalue[] $conditions **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
     *
     * @return $this
     */

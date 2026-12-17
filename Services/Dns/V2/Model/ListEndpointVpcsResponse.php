@@ -21,7 +21,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * vpcs  终端节点VPC列表。
+    * vpcs  **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     * metadata  metadata
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * vpcs  终端节点VPC列表。
+    * vpcs  **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     * metadata  metadata
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * vpcs  终端节点VPC列表。
+    * vpcs  **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     * metadata  metadata
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * vpcs  终端节点VPC列表。
+    * vpcs  **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     * metadata  metadata
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * vpcs  终端节点VPC列表。
+    * vpcs  **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     * metadata  metadata
     *
     * @var string[]
@@ -186,7 +186,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets vpcs
-    *  终端节点VPC列表。
+    *  **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\VpcsData[]|null
     */
@@ -198,7 +198,7 @@ class ListEndpointVpcsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets vpcs
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\VpcsData[]|null $vpcs 终端节点VPC列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\VpcsData[]|null $vpcs **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
     *
     * @return $this
     */

@@ -20,7 +20,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * floatingipIds  待删除反向解析记录ID列表。 最多支持50个。
+    * floatingipIds  **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * floatingipIds  待删除反向解析记录ID列表。 最多支持50个。
+    * floatingipIds  **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * floatingipIds  待删除反向解析记录ID列表。 最多支持50个。
+    * floatingipIds  **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * floatingipIds  待删除反向解析记录ID列表。 最多支持50个。
+    * floatingipIds  **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * floatingipIds  待删除反向解析记录ID列表。 最多支持50个。
+    * floatingipIds  **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @var string[]
     */
@@ -174,7 +174,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets floatingipIds
-    *  待删除反向解析记录ID列表。 最多支持50个。
+    *  **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @return string[]|null
     */
@@ -186,7 +186,7 @@ class BatchDeletePtrRecordsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets floatingipIds
     *
-    * @param string[]|null $floatingipIds 待删除反向解析记录ID列表。 最多支持50个。
+    * @param string[]|null $floatingipIds **参数解释：** 待删除反向解析记录ID列表。该字段为字符串数组，每个元素为一个弹性公网IP对应的反向解析记录ID。获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 最多支持50个。
     *
     * @return $this
     */

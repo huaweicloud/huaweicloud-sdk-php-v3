@@ -20,7 +20,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ptrId  反向解析ID。
+    * ptrId  **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ptrId  反向解析ID。
+    * ptrId  **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ptrId  反向解析ID。
+    * ptrId  **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ptrId  反向解析ID。
+    * ptrId  **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ptrId  反向解析ID。
+    * ptrId  **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -183,7 +183,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets ptrId
-    *  反向解析ID。
+    *  **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -195,7 +195,7 @@ class DeletePtrRequest implements ModelInterface, ArrayAccess
     /**
     * Sets ptrId
     *
-    * @param string $ptrId 反向解析ID。
+    * @param string $ptrId **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

@@ -26,6 +26,7 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
     * regionId  RegionID。
     * asn  网络实例BGP协议的AS号。
     * siteCode  站点编码。
+    * state  state
     *
     * @var string[]
     */
@@ -35,7 +36,8 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
             'projectId' => 'string',
             'regionId' => 'string',
             'asn' => 'int',
-            'siteCode' => 'string'
+            'siteCode' => 'string',
+            'state' => '\HuaweiCloud\SDK\Cc\V3\Model\CentralNetworkErInstanceStateEnum'
     ];
 
     /**
@@ -46,6 +48,7 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
     * regionId  RegionID。
     * asn  网络实例BGP协议的AS号。
     * siteCode  站点编码。
+    * state  state
     *
     * @var string[]
     */
@@ -55,7 +58,8 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
         'projectId' => null,
         'regionId' => null,
         'asn' => 'int64',
-        'siteCode' => null
+        'siteCode' => null,
+        'state' => null
     ];
 
     /**
@@ -87,6 +91,7 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
     * regionId  RegionID。
     * asn  网络实例BGP协议的AS号。
     * siteCode  站点编码。
+    * state  state
     *
     * @var string[]
     */
@@ -96,7 +101,8 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
             'projectId' => 'project_id',
             'regionId' => 'region_id',
             'asn' => 'asn',
-            'siteCode' => 'site_code'
+            'siteCode' => 'site_code',
+            'state' => 'state'
     ];
 
     /**
@@ -107,6 +113,7 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
     * regionId  RegionID。
     * asn  网络实例BGP协议的AS号。
     * siteCode  站点编码。
+    * state  state
     *
     * @var string[]
     */
@@ -116,7 +123,8 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
             'projectId' => 'setProjectId',
             'regionId' => 'setRegionId',
             'asn' => 'setAsn',
-            'siteCode' => 'setSiteCode'
+            'siteCode' => 'setSiteCode',
+            'state' => 'setState'
     ];
 
     /**
@@ -127,6 +135,7 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
     * regionId  RegionID。
     * asn  网络实例BGP协议的AS号。
     * siteCode  站点编码。
+    * state  state
     *
     * @var string[]
     */
@@ -136,7 +145,8 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
             'projectId' => 'getProjectId',
             'regionId' => 'getRegionId',
             'asn' => 'getAsn',
-            'siteCode' => 'getSiteCode'
+            'siteCode' => 'getSiteCode',
+            'state' => 'getState'
     ];
 
     /**
@@ -203,6 +213,7 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
         $this->container['regionId'] = isset($data['regionId']) ? $data['regionId'] : null;
         $this->container['asn'] = isset($data['asn']) ? $data['asn'] : null;
         $this->container['siteCode'] = isset($data['siteCode']) ? $data['siteCode'] : null;
+        $this->container['state'] = isset($data['state']) ? $data['state'] : null;
     }
 
     /**
@@ -279,6 +290,9 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
             if (!preg_match("/^[0-9a-zA-Z_.]+(-[0-9a-zA-Z_.]+){0,2}$/", $this->container['siteCode'])) {
                 $invalidProperties[] = "invalid value for 'siteCode', must be conform to the pattern /^[0-9a-zA-Z_.]+(-[0-9a-zA-Z_.]+){0,2}$/.";
             }
+        if ($this->container['state'] === null) {
+            $invalidProperties[] = "'state' can't be null";
+        }
         return $invalidProperties;
     }
 
@@ -434,6 +448,30 @@ class CentralNetworkErInstance implements ModelInterface, ArrayAccess
     public function setSiteCode($siteCode)
     {
         $this->container['siteCode'] = $siteCode;
+        return $this;
+    }
+
+    /**
+    * Gets state
+    *  state
+    *
+    * @return \HuaweiCloud\SDK\Cc\V3\Model\CentralNetworkErInstanceStateEnum
+    */
+    public function getState()
+    {
+        return $this->container['state'];
+    }
+
+    /**
+    * Sets state
+    *
+    * @param \HuaweiCloud\SDK\Cc\V3\Model\CentralNetworkErInstanceStateEnum $state state
+    *
+    * @return $this
+    */
+    public function setState($state)
+    {
+        $this->container['state'] = $state;
         return $this;
     }
 

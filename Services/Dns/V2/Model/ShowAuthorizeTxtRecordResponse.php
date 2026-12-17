@@ -21,13 +21,13 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
-    * zoneName  **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    * id  **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    * status  **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     * secondLevelZoneName  **参数解释：** 子域名所属的二级域名。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -43,13 +43,13 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
-    * zoneName  **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    * id  **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    * status  **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     * secondLevelZoneName  **参数解释：** 子域名所属的二级域名。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -86,13 +86,13 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
-    * zoneName  **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    * id  **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    * status  **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     * secondLevelZoneName  **参数解释：** 子域名所属的二级域名。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -108,13 +108,13 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
-    * zoneName  **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    * id  **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    * status  **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     * secondLevelZoneName  **参数解释：** 子域名所属的二级域名。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -130,13 +130,13 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
-    * zoneName  **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    * id  **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    * status  **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     * secondLevelZoneName  **参数解释：** 子域名所属的二级域名。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -241,7 +241,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
+    *  **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -253,7 +253,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
+    * @param string|null $id **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -265,7 +265,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets zoneName
-    *  **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    *  **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -277,7 +277,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
     /**
     * Sets zoneName
     *
-    * @param string|null $zoneName **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+    * @param string|null $zoneName **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -313,7 +313,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    *  **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     *
     * @return string|null
     */
@@ -325,7 +325,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param string|null $status **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+    * @param string|null $status **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
     *
     * @return $this
     */
@@ -361,7 +361,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -373,7 +373,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $createdAt **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -385,7 +385,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -397,7 +397,7 @@ class ShowAuthorizeTxtRecordResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt **参数解释：** 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $updatedAt **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

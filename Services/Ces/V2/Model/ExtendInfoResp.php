@@ -20,17 +20,17 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * filter  **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
-    * period  **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
-    * displayTime  **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
-    * refreshTime  **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
-    * from  **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * to  **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * screenColor  **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
-    * enableScreenAutoPlay  **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
-    * timeInterval  **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
-    * enableLegend  **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
-    * fullScreenWidgetNum  **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    * filter  **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
+    * period  **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
+    * displayTime  **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
+    * refreshTime  **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
+    * from  **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * to  **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * screenColor  **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
+    * enableScreenAutoPlay  **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
+    * timeInterval  **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
+    * enableLegend  **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
+    * fullScreenWidgetNum  **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @var string[]
     */
@@ -50,17 +50,17 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * filter  **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
-    * period  **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
-    * displayTime  **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
-    * refreshTime  **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
-    * from  **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * to  **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * screenColor  **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
-    * enableScreenAutoPlay  **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
-    * timeInterval  **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
-    * enableLegend  **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
-    * fullScreenWidgetNum  **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    * filter  **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
+    * period  **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
+    * displayTime  **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
+    * refreshTime  **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
+    * from  **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * to  **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * screenColor  **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
+    * enableScreenAutoPlay  **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
+    * timeInterval  **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
+    * enableLegend  **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
+    * fullScreenWidgetNum  **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @var string[]
     */
@@ -101,17 +101,17 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * filter  **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
-    * period  **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
-    * displayTime  **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
-    * refreshTime  **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
-    * from  **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * to  **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * screenColor  **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
-    * enableScreenAutoPlay  **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
-    * timeInterval  **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
-    * enableLegend  **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
-    * fullScreenWidgetNum  **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    * filter  **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
+    * period  **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
+    * displayTime  **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
+    * refreshTime  **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
+    * from  **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * to  **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * screenColor  **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
+    * enableScreenAutoPlay  **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
+    * timeInterval  **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
+    * enableLegend  **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
+    * fullScreenWidgetNum  **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @var string[]
     */
@@ -131,17 +131,17 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * filter  **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
-    * period  **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
-    * displayTime  **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
-    * refreshTime  **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
-    * from  **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * to  **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * screenColor  **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
-    * enableScreenAutoPlay  **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
-    * timeInterval  **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
-    * enableLegend  **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
-    * fullScreenWidgetNum  **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    * filter  **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
+    * period  **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
+    * displayTime  **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
+    * refreshTime  **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
+    * from  **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * to  **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * screenColor  **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
+    * enableScreenAutoPlay  **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
+    * timeInterval  **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
+    * enableLegend  **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
+    * fullScreenWidgetNum  **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @var string[]
     */
@@ -161,17 +161,17 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * filter  **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
-    * period  **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
-    * displayTime  **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
-    * refreshTime  **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
-    * from  **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * to  **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
-    * screenColor  **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
-    * enableScreenAutoPlay  **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
-    * timeInterval  **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
-    * enableLegend  **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
-    * fullScreenWidgetNum  **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    * filter  **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
+    * period  **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
+    * displayTime  **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
+    * refreshTime  **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
+    * from  **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * to  **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
+    * screenColor  **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
+    * enableScreenAutoPlay  **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
+    * timeInterval  **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
+    * enableLegend  **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
+    * fullScreenWidgetNum  **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @var string[]
     */
@@ -436,7 +436,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets filter
-    *  **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
+    *  **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
     *
     * @return string|null
     */
@@ -448,7 +448,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets filter
     *
-    * @param string|null $filter **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值
+    * @param string|null $filter **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值
     *
     * @return $this
     */
@@ -460,7 +460,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets period
-    *  **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
+    *  **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
     *
     * @return string|null
     */
@@ -472,7 +472,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets period
     *
-    * @param string|null $period **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天
+    * @param string|null $period **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天
     *
     * @return $this
     */
@@ -484,7 +484,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets displayTime
-    *  **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
+    *  **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
     *
     * @return int|null
     */
@@ -496,7 +496,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets displayTime
     *
-    * @param int|null $displayTime **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天
+    * @param int|null $displayTime **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天
     *
     * @return $this
     */
@@ -508,7 +508,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets refreshTime
-    *  **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
+    *  **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
     *
     * @return int|null
     */
@@ -520,7 +520,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets refreshTime
     *
-    * @param int|null $refreshTime **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟
+    * @param int|null $refreshTime **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟
     *
     * @return $this
     */
@@ -532,7 +532,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets from
-    *  **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
+    *  **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
     *
     * @return int|null
     */
@@ -544,7 +544,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets from
     *
-    * @param int|null $from **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999]
+    * @param int|null $from **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。
     *
     * @return $this
     */
@@ -556,7 +556,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets to
-    *  **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
+    *  **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
     *
     * @return int|null
     */
@@ -568,7 +568,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets to
     *
-    * @param int|null $to **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999]
+    * @param int|null $to **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。
     *
     * @return $this
     */
@@ -580,7 +580,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets screenColor
-    *  **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
+    *  **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
     *
     * @return string|null
     */
@@ -592,7 +592,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets screenColor
     *
-    * @param string|null $screenColor **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符
+    * @param string|null $screenColor **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。
     *
     * @return $this
     */
@@ -604,7 +604,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets enableScreenAutoPlay
-    *  **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
+    *  **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
     *
     * @return bool|null
     */
@@ -616,7 +616,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets enableScreenAutoPlay
     *
-    * @param bool|null $enableScreenAutoPlay **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否
+    * @param bool|null $enableScreenAutoPlay **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否
     *
     * @return $this
     */
@@ -628,7 +628,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets timeInterval
-    *  **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
+    *  **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
     *
     * @return int|null
     */
@@ -640,7 +640,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets timeInterval
     *
-    * @param int|null $timeInterval **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟
+    * @param int|null $timeInterval **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟
     *
     * @return $this
     */
@@ -652,7 +652,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets enableLegend
-    *  **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
+    *  **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
     *
     * @return bool|null
     */
@@ -664,7 +664,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets enableLegend
     *
-    * @param bool|null $enableLegend **参数解释** 是否开启图例 **取值范围** - true 是 - false 否
+    * @param bool|null $enableLegend **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否
     *
     * @return $this
     */
@@ -676,7 +676,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets fullScreenWidgetNum
-    *  **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    *  **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @return int|null
     */
@@ -688,7 +688,7 @@ class ExtendInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets fullScreenWidgetNum
     *
-    * @param int|null $fullScreenWidgetNum **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535]
+    * @param int|null $fullScreenWidgetNum **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。
     *
     * @return $this
     */

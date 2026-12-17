@@ -21,24 +21,28 @@ class BatchDeleteRecordSetsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * recordsets  **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    * links  links
+    * recordsets  **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     * metadata  metadata
     *
     * @var string[]
     */
     protected static $openAPITypes = [
+            'links' => '\HuaweiCloud\SDK\Dns\V2\Model\Link',
             'recordsets' => '\HuaweiCloud\SDK\Dns\V2\Model\RecordsetData[]',
             'metadata' => '\HuaweiCloud\SDK\Dns\V2\Model\Metadata'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * recordsets  **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    * links  links
+    * recordsets  **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     * metadata  metadata
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
+        'links' => null,
         'recordsets' => null,
         'metadata' => null
     ];
@@ -66,36 +70,42 @@ class BatchDeleteRecordSetsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * recordsets  **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    * links  links
+    * recordsets  **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     * metadata  metadata
     *
     * @var string[]
     */
     protected static $attributeMap = [
+            'links' => 'links',
             'recordsets' => 'recordsets',
             'metadata' => 'metadata'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * recordsets  **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    * links  links
+    * recordsets  **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     * metadata  metadata
     *
     * @var string[]
     */
     protected static $setters = [
+            'links' => 'setLinks',
             'recordsets' => 'setRecordsets',
             'metadata' => 'setMetadata'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * recordsets  **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    * links  links
+    * recordsets  **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     * metadata  metadata
     *
     * @var string[]
     */
     protected static $getters = [
+            'links' => 'getLinks',
             'recordsets' => 'getRecordsets',
             'metadata' => 'getMetadata'
     ];
@@ -158,6 +168,7 @@ class BatchDeleteRecordSetsResponse implements ModelInterface, ArrayAccess
     */
     public function __construct(array $data = null)
     {
+        $this->container['links'] = isset($data['links']) ? $data['links'] : null;
         $this->container['recordsets'] = isset($data['recordsets']) ? $data['recordsets'] : null;
         $this->container['metadata'] = isset($data['metadata']) ? $data['metadata'] : null;
     }
@@ -185,8 +196,32 @@ class BatchDeleteRecordSetsResponse implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets links
+    *  links
+    *
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\Link|null
+    */
+    public function getLinks()
+    {
+        return $this->container['links'];
+    }
+
+    /**
+    * Sets links
+    *
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\Link|null $links links
+    *
+    * @return $this
+    */
+    public function setLinks($links)
+    {
+        $this->container['links'] = $links;
+        return $this;
+    }
+
+    /**
     * Gets recordsets
-    *  **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    *  **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\RecordsetData[]|null
     */
@@ -198,7 +233,7 @@ class BatchDeleteRecordSetsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets recordsets
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\RecordsetData[]|null $recordsets **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\RecordsetData[]|null $recordsets **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
     *
     * @return $this
     */

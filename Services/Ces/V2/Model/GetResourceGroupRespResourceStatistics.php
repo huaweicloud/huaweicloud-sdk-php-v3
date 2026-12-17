@@ -20,10 +20,10 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * unhealthy  **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * unhealthy  **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * unhealthy  **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * unhealthy  **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * unhealthy  **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -231,7 +231,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Gets unhealthy
-    *  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
+    *  **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -243,7 +243,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
     /**
     * Sets unhealthy
     *
-    * @param int|null $unhealthy **参数解释** 告警中的资源数。 **取值范围** 0-9999999
+    * @param int|null $unhealthy **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return $this
     */
@@ -255,7 +255,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Gets total
-    *  **参数解释** 资源总数。 **取值范围** 0-9999999
+    *  **参数解释**： 资源总数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -267,7 +267,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
     /**
     * Sets total
     *
-    * @param int|null $total **参数解释** 资源总数。 **取值范围** 0-9999999
+    * @param int|null $total **参数解释**： 资源总数。 **取值范围**： 0-9999999
     *
     * @return $this
     */
@@ -279,7 +279,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Gets eventUnhealthy
-    *  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
+    *  **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -291,7 +291,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
     /**
     * Sets eventUnhealthy
     *
-    * @param int|null $eventUnhealthy **参数解释** 已触发的资源数。 **取值范围** 0-9999999
+    * @param int|null $eventUnhealthy **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return $this
     */
@@ -303,7 +303,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
 
     /**
     * Gets namespaces
-    *  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    *  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -315,7 +315,7 @@ class GetResourceGroupRespResourceStatistics implements ModelInterface, ArrayAcc
     /**
     * Sets namespaces
     *
-    * @param int|null $namespaces **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * @param int|null $namespaces **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @return $this
     */

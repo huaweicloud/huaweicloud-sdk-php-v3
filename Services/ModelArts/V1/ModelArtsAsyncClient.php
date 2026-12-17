@@ -578,6 +578,80 @@ class ModelArtsAsyncClient extends Client
     }
 
     /**
+     * 批量删除Pod
+     *
+     * 本接口用于批量删除同个实例下指定的多个Pod，适用于需要清理或释放不再使用的Pod资源的场景。调用此接口前，确保已具备相应的删除权限，并提供有效的Pod ID列表。删除成功后，指定的Pod将被彻底移除，不再对任何服务请求生效。如果提供的Pod ID无效、Pod已删除或权限不足，将返回相应的异常信息，提示用户检查输入数据的有效性和权限。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchDeleteInferDeploymentPodAsync($request)
+    {
+        return $this->batchDeleteInferDeploymentPodAsyncWithHttpInfo($request);
+    }
+    
+    public function batchDeleteInferDeploymentPodAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/services/{service_id}/deployments/{deployment_name}/instances/{instance_name}/pods/batch-delete';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['serviceId'] !== null) {
+            $pathParams['service_id'] = $localVarParams['serviceId'];
+        }
+        if ($localVarParams['deploymentName'] !== null) {
+            $pathParams['deployment_name'] = $localVarParams['deploymentName'];
+        }
+        if ($localVarParams['instanceName'] !== null) {
+            $pathParams['instance_name'] = $localVarParams['instanceName'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=utf-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=utf-8', 'application/json'],
+                ['application/json;charset=utf-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\BatchDeleteInferDeploymentPodResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\BatchDeleteInferDeploymentPodRequest',
+            $asyncRequest = true);
+    }
+
+    /**
      * 批量删除内网接入
      *
      * 本接口用于批量删除指定的内网接入点，适用于需要清理多个不再使用的内网接入点的场景。调用此接口前，确保已具备相应的删除权限，并提供一个有效的内网接入点ID列表。删除成功后，所指定的内网接入点将被彻底移除，不再对任何服务生效。如果提供的内网接入点ID列表中包含无效或已删除的ID，将返回相应的异常信息，提示用户检查ID的有效性。此外，如果调用时出现权限不足或其他系统异常，也将返回相应的异常信息，提示用户检查权限或联系技术支持。
@@ -1314,6 +1388,74 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\BatchResetPoolNodesResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\BatchResetPoolNodesRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 节点规格变更评估
+     *
+     * 节点规格变更评估接口用于根据资源池的超节点批次信息，评估并返回当前超节点可扩缩容的资源规格步长列表。该接口适用于以下场景：当用户需规划A3超节点的纵向扩缩容方案、评估不同规格的可行性或优化资源利用率时，可通过此接口获取符合资源池约束条件的规格选项。使用该接口的前提条件包括：目标资源池已存在且用户具备管理员权限，超节点批次信息完整且资源池配置支持目标规格（如硬件兼容性、网络策略匹配），同时需提供有效的资源池标识符及超节点批次ID作为输入参数。操作完成后，接口将返回可选规格步长列表，包含最大/最小规格范围及变更约束说明。若资源池不存在、用户权限不足、超节点批次信息缺失或资源池配置不支持目标规格，接口将返回对应错误信息（如404未找到资源池、403权限拒绝、400参数校验失败等）。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchResizeEvaluatePoolNodesAsync($request)
+    {
+        return $this->batchResizeEvaluatePoolNodesAsyncWithHttpInfo($request);
+    }
+    
+    public function batchResizeEvaluatePoolNodesAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/pools/{pool_name}/nodes/batch-resize-evaluation';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\BatchResizeEvaluatePoolNodesResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\BatchResizeEvaluatePoolNodesRequest',
             $asyncRequest = true);
     }
 
@@ -5283,7 +5425,7 @@ class ModelArtsAsyncClient extends Client
     
     public function deleteInferDeploymentPodAsyncWithHttpInfo($request){
         $collection_formats = [];
-        $resourcePath = '/v2/{project_id}/services/{id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}';
+        $resourcePath = '/v2/{project_id}/services/{service_id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}';
         $formParams = [];
         $queryParams = [];
         $headerParams = [];
@@ -5300,8 +5442,8 @@ class ModelArtsAsyncClient extends Client
         if ($localVarParams['force'] !== null) {
             $queryParams['force'] = $localVarParams['force'];
         }
-        if ($localVarParams['id'] !== null) {
-            $pathParams['id'] = $localVarParams['id'];
+        if ($localVarParams['serviceId'] !== null) {
+            $pathParams['service_id'] = $localVarParams['serviceId'];
         }
         if ($localVarParams['deploymentName'] !== null) {
             $pathParams['deployment_name'] = $localVarParams['deploymentName'];
@@ -5621,6 +5763,74 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\DeleteNodePoolResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\DeleteNodePoolRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 删除插件
+     *
+     * 删除插件接口用于移除已部署的插件实例。该接口适用于以下场景：当插件功能不再需要、需要升级替换旧版本插件或插件配置错误需清理时，管理员可通过此接口删除指定插件。使用该接口的前提条件是目标插件实例必须已存在且处于可删除状态，调用者需具备系统管理员权限，且插件未被其他服务或配置依赖。删除操作完成后，插件实例及其关联的配置数据、运行时资源将被永久清除。若插件实例不存在、用户权限不足或插件存在依赖关系，接口将返回对应的错误信息（如\&quot;404 Not Found\&quot;、\&quot;403 Forbidden\&quot;或\&quot;409 Conflict\&quot;）。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function deletePluginAsync($request)
+    {
+        return $this->deletePluginAsyncWithHttpInfo($request);
+    }
+    
+    public function deletePluginAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/pools/{pool_name}/plugins/{template_name}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+        if ($localVarParams['templateName'] !== null) {
+            $pathParams['template_name'] = $localVarParams['templateName'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8', 'application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='DELETE',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\DeletePluginResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\DeletePluginRequest',
             $asyncRequest = true);
     }
 
@@ -9032,7 +9242,7 @@ class ModelArtsAsyncClient extends Client
     
     public function listInferDeploymentInstancesAsyncWithHttpInfo($request){
         $collection_formats = [];
-        $resourcePath = '/v2/{project_id}/services/{id}/deployments/{name}/instances';
+        $resourcePath = '/v2/{project_id}/services/{service_id}/deployments/{deployment_id}/instances';
         $formParams = [];
         $queryParams = [];
         $headerParams = [];
@@ -9058,11 +9268,11 @@ class ModelArtsAsyncClient extends Client
         if ($localVarParams['instanceName'] !== null) {
             $queryParams['instance_name'] = $localVarParams['instanceName'];
         }
-        if ($localVarParams['id'] !== null) {
-            $pathParams['id'] = $localVarParams['id'];
+        if ($localVarParams['serviceId'] !== null) {
+            $pathParams['service_id'] = $localVarParams['serviceId'];
         }
-        if ($localVarParams['name'] !== null) {
-            $pathParams['name'] = $localVarParams['name'];
+        if ($localVarParams['deploymentId'] !== null) {
+            $pathParams['deployment_id'] = $localVarParams['deploymentId'];
         }
 
         if ($multipart) {
@@ -9112,7 +9322,7 @@ class ModelArtsAsyncClient extends Client
     
     public function listInferDeploymentPodEventsAsyncWithHttpInfo($request){
         $collection_formats = [];
-        $resourcePath = '/v2/{project_id}/services/{id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}/events';
+        $resourcePath = '/v2/{project_id}/services/{service_id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}/events';
         $formParams = [];
         $queryParams = [];
         $headerParams = [];
@@ -9132,8 +9342,8 @@ class ModelArtsAsyncClient extends Client
         if ($localVarParams['endTime'] !== null) {
             $queryParams['end_time'] = $localVarParams['endTime'];
         }
-        if ($localVarParams['id'] !== null) {
-            $pathParams['id'] = $localVarParams['id'];
+        if ($localVarParams['serviceId'] !== null) {
+            $pathParams['service_id'] = $localVarParams['serviceId'];
         }
         if ($localVarParams['deploymentName'] !== null) {
             $pathParams['deployment_name'] = $localVarParams['deploymentName'];
@@ -9192,7 +9402,7 @@ class ModelArtsAsyncClient extends Client
     
     public function listInferDeploymentPodsAsyncWithHttpInfo($request){
         $collection_formats = [];
-        $resourcePath = '/v2/{project_id}/services/{id}/deployments/{deployment_name}/instances/{name}/pods';
+        $resourcePath = '/v2/{project_id}/services/{service_id}/deployments/{deployment_id}/instances/{name}/pods';
         $formParams = [];
         $queryParams = [];
         $headerParams = [];
@@ -9230,11 +9440,14 @@ class ModelArtsAsyncClient extends Client
         if ($localVarParams['podRoleName'] !== null) {
             $queryParams['pod_role_name'] = $localVarParams['podRoleName'];
         }
-        if ($localVarParams['id'] !== null) {
-            $pathParams['id'] = $localVarParams['id'];
+        if ($localVarParams['podIp'] !== null) {
+            $queryParams['pod_ip'] = $localVarParams['podIp'];
         }
-        if ($localVarParams['deploymentName'] !== null) {
-            $pathParams['deployment_name'] = $localVarParams['deploymentName'];
+        if ($localVarParams['serviceId'] !== null) {
+            $pathParams['service_id'] = $localVarParams['serviceId'];
+        }
+        if ($localVarParams['deploymentId'] !== null) {
+            $pathParams['deployment_id'] = $localVarParams['deploymentId'];
         }
         if ($localVarParams['name'] !== null) {
             $pathParams['name'] = $localVarParams['name'];
@@ -9870,6 +10083,21 @@ class ModelArtsAsyncClient extends Client
         }
         if ($localVarParams['nodeIp'] !== null) {
             $queryParams['node_ip'] = $localVarParams['nodeIp'];
+        }
+        if ($localVarParams['osWarmUpTaskName'] !== null) {
+            $queryParams['os_warm_up_task_name'] = $localVarParams['osWarmUpTaskName'];
+        }
+        if ($localVarParams['serviceAccessType'] !== null) {
+            $queryParams['service_access_type'] = $localVarParams['serviceAccessType'];
+        }
+        if ($localVarParams['taskType'] !== null) {
+            $queryParams['task_type'] = $localVarParams['taskType'];
+        }
+        if ($localVarParams['userId'] !== null) {
+            $queryParams['user_id'] = $localVarParams['userId'];
+        }
+        if ($localVarParams['deployStatus'] !== null) {
+            $queryParams['deploy_status'] = $localVarParams['deployStatus'];
         }
         if ($localVarParams['sortDir'] !== null) {
             $queryParams['sort_dir'] = $localVarParams['sortDir'];
@@ -11425,7 +11653,7 @@ class ModelArtsAsyncClient extends Client
     }
 
     /**
-     * 查询资源池作业列表
+     * 查询专属资源池作业列表
      *
      * 查询专属资源池作业列表接口用于获取指定专属资源池中的作业信息列表。该接口适用于以下场景：当需要监控专属资源池的资源使用情况、查看作业状态或管理资源分配时，用户可通过此接口获取专属资源池中作业的详细信息。使用该接口的前提条件是专属资源池已存在且用户具有相应的权限（如管理员权限或资源管理权限）。调用接口成功后，系统将返回专属资源池中作业的列表，包括作业ID、名称、状态、资源使用情况等详细信息。若专属资源池不存在、用户无权限操作或资源池当前不可用，接口将返回相应的错误信息。
      * 
@@ -11460,6 +11688,9 @@ class ModelArtsAsyncClient extends Client
         }
         if ($localVarParams['type'] !== null) {
             $queryParams['type'] = $localVarParams['type'];
+        }
+        if ($localVarParams['userName'] !== null) {
+            $queryParams['user_name'] = $localVarParams['userName'];
         }
         if ($localVarParams['status'] !== null) {
             $queryParams['status'] = $localVarParams['status'];
@@ -12015,6 +12246,80 @@ class ModelArtsAsyncClient extends Client
     }
 
     /**
+     * 更新插件
+     *
+     * 更新插件接口用于对已注册的插件实例进行配置修改或版本升级。该接口适用于以下场景：当用户需要修复插件缺陷、升级功能模块、调整运行参数或适配新业务需求时，可通过此接口提交更新请求并触发插件配置的热更新。使用该接口的前提条件是目标插件已存在且处于启用状态，用户需具备插件管理权限，且更新包或配置文件需通过格式校验。更新完成后，插件将应用新配置并保持运行状态，原有配置将被覆盖，系统会记录更新操作日志。若目标插件不存在、用户权限不足、更新文件校验失败或插件处于维护锁定状态，接口将返回对应的错误码及详细失败原因。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function patchPluginAsync($request)
+    {
+        return $this->patchPluginAsyncWithHttpInfo($request);
+    }
+    
+    public function patchPluginAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/pools/{pool_name}/plugins/{template_name}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['contentType'] !== null) {
+            $headerParams['content_type'] = $localVarParams['contentType'];
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+        if ($localVarParams['templateName'] !== null) {
+            $pathParams['template_name'] = $localVarParams['templateName'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8', 'application/json'],
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PATCH',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\PatchPluginResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\PatchPluginRequest',
+            $asyncRequest = true);
+    }
+
+    /**
      * 更新资源池
      *
      * 更新资源池接口用于修改指定资源池的配置和容量。该接口适用于以下场景：当资源池需要扩展容量、调整配置或优化性能时，用户可通过此接口更新资源池的相关信息。使用该接口的前提条件是资源池已存在且用户具有管理员权限。更新操作完成后，资源池的配置和容量将被更新，相关资源和配置也将被调整。若资源池不存在、用户无权限操作或资源池处于不可更新状态，接口将返回相应的错误信息。
@@ -12416,6 +12721,74 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ReinstallDevServerOSResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ReinstallDevServerOSRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 重试启用失败的作业类型
+     *
+     * 重试启用失败的作业类型接口用于重新尝试启动因异常中断的作业类型。该接口适用于以下场景：当作业类型首次启用失败（如因临时网络波动、资源冲突或配置校验异常）且用户已修复相关问题（如调整资源配置、补充依赖项）时，可通过此接口触发重试流程。使用本接口的前提条件是目标作业类型处于\&quot;启用失败\&quot;状态且用户具备作业管理权限，系统需支持该作业类型的重试机制。操作成功后，系统将重新执行启用流程并更新作业状态为\&quot;启用中\&quot;，同时记录重试日志；若重试成功，作业将进入正常运行状态。若作业类型状态非\&quot;启用失败\&quot;、用户权限不足、系统资源仍不足或重试次数超过限制，接口将返回对应错误信息，且原失败状态保持不变。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function retryEnablePoolScopeAsync($request)
+    {
+        return $this->retryEnablePoolScopeAsyncWithHttpInfo($request);
+    }
+    
+    public function retryEnablePoolScopeAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/pools/{pool_name}/retry-scope';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8', 'application/json'],
+                ['application/json;charset=UTF-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\RetryEnablePoolScopeResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\RetryEnablePoolScopeRequest',
             $asyncRequest = true);
     }
 
@@ -14184,6 +14557,83 @@ class ModelArtsAsyncClient extends Client
     }
 
     /**
+     * 查询服务exec登录信息
+     *
+     * 该接口适用于需要获取容器登录信息的场景，例如用户希望通过exec命令登录到在线服务的容器中进行调试或查看操作。通过调用此接口，用户可以获取到必要的登录信息，如容器ID、登录命令等。用户必须具有足够的权限，且目标容器需处于运行状态。查询成功后，返回容器的exec登录信息；若失败，返回具体的错误信息。常见异常包括权限验证错误、容器状态错误和参数验证错误。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showInferServiceExecutionAsync($request)
+    {
+        return $this->showInferServiceExecutionAsyncWithHttpInfo($request);
+    }
+    
+    public function showInferServiceExecutionAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/services/{service_id}/exec';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['instanceGroup'] !== null) {
+            $queryParams['instance_group'] = $localVarParams['instanceGroup'];
+        }
+        if ($localVarParams['instanceName'] !== null) {
+            $queryParams['instance_name'] = $localVarParams['instanceName'];
+        }
+        if ($localVarParams['podName'] !== null) {
+            $queryParams['pod_name'] = $localVarParams['podName'];
+        }
+        if ($localVarParams['contentType'] !== null) {
+            $headerParams['content_type'] = $localVarParams['contentType'];
+        }
+        if ($localVarParams['serviceId'] !== null) {
+            $pathParams['service_id'] = $localVarParams['serviceId'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8', 'application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowInferServiceExecutionResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowInferServiceExecutionRequest',
+            $asyncRequest = true);
+    }
+
+    /**
      * 查询资源标签
      *
      * 该接口适用于需要获取资源（如模型、数据集、服务等）的标签信息的场景，例如在资源管理或分类中，用户可以通过查询标签来了解资源的用途、状态或其他属性。通过调用此接口，用户可以通过资源ID获取指定资源的所有标签列表。用户必须具有足够的权限，且目标资源需存在。查询成功后，返回资源的标签列表；若失败，返回具体的错误信息。常见异常包括权限验证错误、资源不存在错误和参数验证错误。
@@ -14251,6 +14701,71 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowInferServiceTagsResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowInferServiceTagsRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 查询任务详情
+     *
+     * 查询任务详情接口用于获取指定任务的完整信息及状态数据。该接口适用于以下场景：当用户需要查看任务的具体配置参数、执行进度、日志记录或排查任务异常时，可通过此接口获取包含任务ID、状态、创建时间、执行结果、关联资源等字段的详细信息。使用该接口的前提条件是用户已通过身份验证且具有该任务的查看权限，且目标任务在系统中已存在。接口调用后将返回任务全量数据，若任务不存在或用户无权限访问，将返回404或403错误码及对应描述。异常情况包括任务ID格式错误、数据库查询超时或权限验证失败，此时接口将返回明确的错误提示及状态码（如400 Bad Request、503 Service Unavailable）。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showJobAsync($request)
+    {
+        return $this->showJobAsyncWithHttpInfo($request);
+    }
+    
+    public function showJobAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/jobs/{job_id}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['jobId'] !== null) {
+            $pathParams['job_id'] = $localVarParams['jobId'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowJobResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowJobRequest',
             $asyncRequest = true);
     }
 
@@ -14716,6 +15231,77 @@ class ModelArtsAsyncClient extends Client
     }
 
     /**
+     * 查询指定插件详情
+     *
+     * 查询插件详情接口用于获取指定插件实例的完整配置与状态信息。该接口适用于以下场景：当需要检查插件运行状态、验证配置参数是否生效、排查插件异常问题或进行版本兼容性核对时，管理员可通过此接口获取插件的详细信息（如版本号、依赖关系、资源占用情况等）。使用该接口的前提条件是目标插件实例必须已成功部署且处于可查询状态，调用者需具备系统查看权限。查询操作完成后，系统将返回插件的实时配置数据、运行状态及元信息，且不会对插件运行状态产生影响。若插件实例不存在、用户权限不足或接口服务不可用，接口将返回对应的错误信息（如\&quot;404 Not Found\&quot;、\&quot;403 Forbidden\&quot;或\&quot;503 Service Unavailable\&quot;）。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showPluginAsync($request)
+    {
+        return $this->showPluginAsyncWithHttpInfo($request);
+    }
+    
+    public function showPluginAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/pools/{pool_name}/plugins/{template_name}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['detail'] !== null) {
+            $queryParams['detail'] = $localVarParams['detail'];
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+        if ($localVarParams['templateName'] !== null) {
+            $pathParams['template_name'] = $localVarParams['templateName'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8', 'application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8', 'application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPluginResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPluginRequest',
+            $asyncRequest = true);
+    }
+
+    /**
      * 查询插件模板
      *
      * 查询插件模板接口用于获取指定插件模板的详细信息。该接口适用于以下场景：当需要了解特定插件模板的配置、功能或使用方式时，用户可通过此接口查询插件模板的详细信息。使用该接口的前提条件是插件模板已存在且用户具有访问权限。查询操作完成后，用户将获得指定插件模板的详细信息，包括模板的配置参数、功能描述等，便于后续的插件开发或配置管理。若插件模板不存在或用户无权限访问，接口将返回相应的错误信息。
@@ -14919,6 +15505,71 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPoolMonitorResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPoolMonitorRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 查询资源池网络拓扑
+     *
+     * 查询指定资源池的网络拓扑信息，展示资源池内节点的网络拓扑层级关系。超平面网络互通场景下，按资源规格分组，按网络标签层级聚合展示节点拓扑树。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showPoolNetworkTopologyAsync($request)
+    {
+        return $this->showPoolNetworkTopologyAsyncWithHttpInfo($request);
+    }
+    
+    public function showPoolNetworkTopologyAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v2/{project_id}/pools/{pool_name}/networktopology';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPoolNetworkTopologyResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPoolNetworkTopologyRequest',
             $asyncRequest = true);
     }
 
@@ -15309,6 +15960,77 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPoolTagsResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowPoolTagsRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 查询资源规格
+     *
+     * 查询资源规格详情接口用于获取特定资源规格的完整参数及状态信息。该接口适用于以下场景：当用户需要确认资源规格的具体配置（如CPU/内存/存储参数）、验证资源规格的可用性、监控资源规格的生命周期状态（如启用/停用）或进行资源分配前的参数校验时，可通过此接口获取精确的规格详情。使用该接口的前提条件是用户具有资源查看权限且目标资源规格在系统中已注册并处于可查询状态。调用完成后，系统将返回包含规格名称、参数详情、版本信息及状态的完整数据，系统状态不会发生改变。若用户权限不足、目标规格不存在或系统处理异常，接口将返回对应的错误码及描述信息。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showResourceFlavorAsync($request)
+    {
+        return $this->showResourceFlavorAsyncWithHttpInfo($request);
+    }
+    
+    public function showResourceFlavorAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v1/{project_id}/resourceflavors/{resourceflavor_name}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['pool'] !== null) {
+            $queryParams['pool'] = $localVarParams['pool'];
+        }
+        if ($localVarParams['nodePool'] !== null) {
+            $queryParams['node_pool'] = $localVarParams['nodePool'];
+        }
+        if ($localVarParams['resourceflavorName'] !== null) {
+            $pathParams['resourceflavor_name'] = $localVarParams['resourceflavorName'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json', 'application/yaml']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json', 'application/yaml'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowResourceFlavorResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\ShowResourceFlavorRequest',
             $asyncRequest = true);
     }
 
@@ -16213,6 +16935,9 @@ class ModelArtsAsyncClient extends Client
             $getter = $request::getters()[$k];
             $value = $request->$getter();
             $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['hostip'] !== null) {
+            $queryParams['hostip'] = $localVarParams['hostip'];
         }
         if ($localVarParams['poolName'] !== null) {
             $pathParams['pool_name'] = $localVarParams['poolName'];
@@ -17955,6 +18680,74 @@ class ModelArtsAsyncClient extends Client
             $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\UpdateInferServiceResponse',
             $collectionFormats=$collection_formats,
             $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\UpdateInferServiceRequest',
+            $asyncRequest = true);
+    }
+
+    /**
+     * 修改资源池的资源标签
+     *
+     * 修改资源池标签接口用于更新指定资源池的标签信息。该接口适用于以下场景：当需要修正资源分类标识（如成本归属错误、环境属性变更）、更新元数据（如负责人信息调整）或同步资源属性时，管理员可通过此接口修改标签的键值对。使用该接口的前提条件是目标资源池必须已存在且处于可管理状态，调用者需具备资源池标签管理权限，且提交的标签数据需符合格式规范（如key非空、value长度限制），系统标签管理服务需正常运行。操作完成后，系统将覆盖更新指定标签的值或新增标签，且不会影响资源池的其他配置属性。若资源池不存在、用户权限不足、标签格式错误或系统服务异常，接口将返回对应的错误信息（如\&quot;404 Not Found\&quot;、\&quot;403 Forbidden\&quot;、\&quot;400 Bad Request\&quot;或\&quot;503 Service Unavailable\&quot;）。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updatePoolTagsAsync($request)
+    {
+        return $this->updatePoolTagsAsyncWithHttpInfo($request);
+    }
+    
+    public function updatePoolTagsAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v1/{project_id}/pools/{pool_name}/tags';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['poolName'] !== null) {
+            $pathParams['pool_name'] = $localVarParams['poolName'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\ModelArts\V1\Model\UpdatePoolTagsResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\ModelArts\V1\Model\UpdatePoolTagsRequest',
             $asyncRequest = true);
     }
 

@@ -20,12 +20,12 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * groupName  **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
-    * tags  **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
-    * enterpriseProjectIdAndTags  **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
-    * extendRelationIds  **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
-    * instances  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
-    * productNames  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    * groupName  **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
+    * tags  **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
+    * enterpriseProjectIdAndTags  **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
+    * extendRelationIds  **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
+    * instances  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
+    * productNames  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     * combRelation  combRelation
     *
     * @var string[]
@@ -42,12 +42,12 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * groupName  **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
-    * tags  **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
-    * enterpriseProjectIdAndTags  **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
-    * extendRelationIds  **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
-    * instances  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
-    * productNames  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    * groupName  **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
+    * tags  **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
+    * enterpriseProjectIdAndTags  **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
+    * extendRelationIds  **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
+    * instances  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
+    * productNames  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     * combRelation  combRelation
     *
     * @var string[]
@@ -85,12 +85,12 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * groupName  **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
-    * tags  **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
-    * enterpriseProjectIdAndTags  **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
-    * extendRelationIds  **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
-    * instances  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
-    * productNames  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    * groupName  **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
+    * tags  **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
+    * enterpriseProjectIdAndTags  **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
+    * extendRelationIds  **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
+    * instances  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
+    * productNames  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     * combRelation  combRelation
     *
     * @var string[]
@@ -107,12 +107,12 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * groupName  **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
-    * tags  **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
-    * enterpriseProjectIdAndTags  **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
-    * extendRelationIds  **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
-    * instances  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
-    * productNames  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    * groupName  **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
+    * tags  **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
+    * enterpriseProjectIdAndTags  **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
+    * extendRelationIds  **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
+    * instances  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
+    * productNames  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     * combRelation  combRelation
     *
     * @var string[]
@@ -129,12 +129,12 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * groupName  **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
-    * tags  **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
-    * enterpriseProjectIdAndTags  **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
-    * extendRelationIds  **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
-    * instances  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
-    * productNames  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    * groupName  **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
+    * tags  **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
+    * enterpriseProjectIdAndTags  **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
+    * extendRelationIds  **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
+    * instances  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
+    * productNames  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     * combRelation  combRelation
     *
     * @var string[]
@@ -233,8 +233,8 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
             if ((mb_strlen($this->container['groupName']) < 1)) {
                 $invalidProperties[] = "invalid value for 'groupName', the character length must be bigger than or equal to 1.";
             }
-            if (!preg_match("/^([一-鿿]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/", $this->container['groupName'])) {
-                $invalidProperties[] = "invalid value for 'groupName', must be conform to the pattern /^([一-鿿]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/.";
+            if (!preg_match("/^([\\u4E00-\\u9FFF]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/", $this->container['groupName'])) {
+                $invalidProperties[] = "invalid value for 'groupName', must be conform to the pattern /^([\\u4E00-\\u9FFF]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/.";
             }
             if (!is_null($this->container['productNames']) && (mb_strlen($this->container['productNames']) > 10240)) {
                 $invalidProperties[] = "invalid value for 'productNames', the character length must be smaller than or equal to 10240.";
@@ -258,7 +258,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupName
-    *  **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
+    *  **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
     *
     * @return string
     */
@@ -270,7 +270,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Sets groupName
     *
-    * @param string $groupName **参数解释** 资源分组名称。 **约束限制** 不涉及。 **取值范围** 包含字母、数字、_、-或汉字，长度为[1,128]个字符。 **默认取值** 不涉及。
+    * @param string $groupName **参数解释**： 资源分组名称。 **约束限制**： 不涉及。 **取值范围**： 包含字母、数字、_、-或汉字，长度为1到128个字符。 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -282,7 +282,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
+    *  **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelation[]|null
     */
@@ -294,7 +294,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelation[]|null $tags **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelation[]|null $tags **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。
     *
     * @return $this
     */
@@ -306,7 +306,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectIdAndTags
-    *  **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
+    *  **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]|null
     */
@@ -318,7 +318,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectIdAndTags
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]|null $enterpriseProjectIdAndTags **参数解释** 资源匹配规则为组合匹配时传入的参数，已废弃。 **约束限制** type为COMB时传入，不超过50个条件。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]|null $enterpriseProjectIdAndTags **参数解释**： 资源匹配规则为组合匹配时传入的参数，**已废弃**。 **约束限制**： type为COMB时传入，不超过50个条件。
     *
     * @return $this
     */
@@ -330,7 +330,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets extendRelationIds
-    *  **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
+    *  **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
     *
     * @return string[]|null
     */
@@ -342,7 +342,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Sets extendRelationIds
     *
-    * @param string[]|null $extendRelationIds **参数解释** 匹配企业项目时关联的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目。
+    * @param string[]|null $extendRelationIds **参数解释**： 匹配企业项目时关联的企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： type为EPS时必传，不超过50个企业项目。
     *
     * @return $this
     */
@@ -354,7 +354,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets instances
-    *  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
+    *  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\Instance[]|null
     */
@@ -366,7 +366,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Sets instances
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\Instance[]|null $instances **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\Instance[]|null $instances **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。
     *
     * @return $this
     */
@@ -378,7 +378,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets productNames
-    *  **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    *  **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     *
     * @return string|null
     */
@@ -390,7 +390,7 @@ class PutResourceGroupReq implements ModelInterface, ArrayAccess
     /**
     * Sets productNames
     *
-    * @param string|null $productNames **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制** 不涉及。 **取值范围** 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值** 不涉及。
+    * @param string|null $productNames **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级为云产品时的云产品名称 **约束限制**： 不涉及。 **取值范围**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。不超过10240个字符。 **默认取值**： 不涉及。
     *
     * @return $this
     */

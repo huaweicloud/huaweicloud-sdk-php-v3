@@ -22,7 +22,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * rateLimit  rateLimit
     * requestSizeLimit  **参数解释：** 请求大小限制。 **约束限制：** 不涉及。 **取值范围：** 1-50M。 **默认取值：** 不涉及。
-    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     * ipWhiteList  **参数解释：** IP白名单。 **约束限制：** 不涉及。
     * ipBlackList  **参数解释：** IP黑名单。 **约束限制：** 不涉及。
     *
@@ -40,7 +40,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * rateLimit  rateLimit
     * requestSizeLimit  **参数解释：** 请求大小限制。 **约束限制：** 不涉及。 **取值范围：** 1-50M。 **默认取值：** 不涉及。
-    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     * ipWhiteList  **参数解释：** IP白名单。 **约束限制：** 不涉及。
     * ipBlackList  **参数解释：** IP黑名单。 **约束限制：** 不涉及。
     *
@@ -79,7 +79,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
     * and the value is the original name
     * rateLimit  rateLimit
     * requestSizeLimit  **参数解释：** 请求大小限制。 **约束限制：** 不涉及。 **取值范围：** 1-50M。 **默认取值：** 不涉及。
-    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     * ipWhiteList  **参数解释：** IP白名单。 **约束限制：** 不涉及。
     * ipBlackList  **参数解释：** IP黑名单。 **约束限制：** 不涉及。
     *
@@ -97,7 +97,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * rateLimit  rateLimit
     * requestSizeLimit  **参数解释：** 请求大小限制。 **约束限制：** 不涉及。 **取值范围：** 1-50M。 **默认取值：** 不涉及。
-    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     * ipWhiteList  **参数解释：** IP白名单。 **约束限制：** 不涉及。
     * ipBlackList  **参数解释：** IP黑名单。 **约束限制：** 不涉及。
     *
@@ -115,7 +115,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * rateLimit  rateLimit
     * requestSizeLimit  **参数解释：** 请求大小限制。 **约束限制：** 不涉及。 **取值范围：** 1-50M。 **默认取值：** 不涉及。
-    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    * requestTimeout  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     * ipWhiteList  **参数解释：** IP白名单。 **约束限制：** 不涉及。
     * ipBlackList  **参数解释：** IP黑名单。 **约束限制：** 不涉及。
     *
@@ -275,7 +275,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
 
     /**
     * Gets requestTimeout
-    *  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    *  **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     *
     * @return int
     */
@@ -287,7 +287,7 @@ class ServiceLimit implements ModelInterface, ArrayAccess
     /**
     * Sets requestTimeout
     *
-    * @param int $requestTimeout **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+    * @param int $requestTimeout **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
     *
     * @return $this
     */

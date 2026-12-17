@@ -22,7 +22,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * id  **参数解释：** 部署ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。 **约束限制：** 单机推理时，个数只会为1；如果是分布式推理时，根据不同框架，实例单元配置可灵活配置。
@@ -32,7 +32,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** - 如服务处于\"运行中\"，priority字段为必要参数，且value必须与原服务的priority值相同； - 如服务处于\"停止\"，priority字段为非必要参数。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **约束限制：** 不涉及。 **取值范围：** - true：高可用开启。 - false：高可用关闭。 **默认取值：** true。
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不涉及。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * description  **参数解释：** 服务备注。 **约束限制：** 不涉及。 **取值范围：** 长度不可以超过512，不能包含大于号，小于号。 **默认取值：** 默认为空。
     * framework  **参数解释：** 服务框架。 **约束限制：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **取值范围：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **默认取值：** COMMON。
@@ -45,6 +45,8 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * model  model
     * advancedConfig  advancedConfig
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -68,19 +70,21 @@ class GroupConfig implements ModelInterface, ArrayAccess
             'runningCount' => 'int',
             'deployType' => 'string',
             'mirrorTrafficEnable' => 'bool',
-            'mirrorTrafficWeight' => 'string',
+            'mirrorTrafficWeight' => 'int',
             'versionCount' => 'int',
             'workloadType' => 'string',
             'updateAt' => 'int',
             'model' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ModelResource',
-            'advancedConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig'
+            'advancedConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig',
+            'asyncScheduling' => 'bool',
+            'agencyName' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * id  **参数解释：** 部署ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。 **约束限制：** 单机推理时，个数只会为1；如果是分布式推理时，根据不同框架，实例单元配置可灵活配置。
@@ -90,7 +94,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** - 如服务处于\"运行中\"，priority字段为必要参数，且value必须与原服务的priority值相同； - 如服务处于\"停止\"，priority字段为非必要参数。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **约束限制：** 不涉及。 **取值范围：** - true：高可用开启。 - false：高可用关闭。 **默认取值：** true。
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不涉及。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * description  **参数解释：** 服务备注。 **约束限制：** 不涉及。 **取值范围：** 长度不可以超过512，不能包含大于号，小于号。 **默认取值：** 默认为空。
     * framework  **参数解释：** 服务框架。 **约束限制：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **取值范围：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **默认取值：** COMMON。
@@ -103,6 +107,8 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * model  model
     * advancedConfig  advancedConfig
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -126,12 +132,14 @@ class GroupConfig implements ModelInterface, ArrayAccess
         'runningCount' => 'int32',
         'deployType' => null,
         'mirrorTrafficEnable' => null,
-        'mirrorTrafficWeight' => null,
+        'mirrorTrafficWeight' => 'int32',
         'versionCount' => 'int32',
         'workloadType' => null,
         'updateAt' => 'int64',
         'model' => null,
-        'advancedConfig' => null
+        'advancedConfig' => null,
+        'asyncScheduling' => null,
+        'agencyName' => null
     ];
 
     /**
@@ -159,7 +167,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * and the value is the original name
     * id  **参数解释：** 部署ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。 **约束限制：** 单机推理时，个数只会为1；如果是分布式推理时，根据不同框架，实例单元配置可灵活配置。
@@ -169,7 +177,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** - 如服务处于\"运行中\"，priority字段为必要参数，且value必须与原服务的priority值相同； - 如服务处于\"停止\"，priority字段为非必要参数。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **约束限制：** 不涉及。 **取值范围：** - true：高可用开启。 - false：高可用关闭。 **默认取值：** true。
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不涉及。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * description  **参数解释：** 服务备注。 **约束限制：** 不涉及。 **取值范围：** 长度不可以超过512，不能包含大于号，小于号。 **默认取值：** 默认为空。
     * framework  **参数解释：** 服务框架。 **约束限制：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **取值范围：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **默认取值：** COMMON。
@@ -182,6 +190,8 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * model  model
     * advancedConfig  advancedConfig
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -210,14 +220,16 @@ class GroupConfig implements ModelInterface, ArrayAccess
             'workloadType' => 'workload_type',
             'updateAt' => 'update_at',
             'model' => 'model',
-            'advancedConfig' => 'advanced_config'
+            'advancedConfig' => 'advanced_config',
+            'asyncScheduling' => 'async_scheduling',
+            'agencyName' => 'agency_name'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * id  **参数解释：** 部署ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。 **约束限制：** 单机推理时，个数只会为1；如果是分布式推理时，根据不同框架，实例单元配置可灵活配置。
@@ -227,7 +239,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** - 如服务处于\"运行中\"，priority字段为必要参数，且value必须与原服务的priority值相同； - 如服务处于\"停止\"，priority字段为非必要参数。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **约束限制：** 不涉及。 **取值范围：** - true：高可用开启。 - false：高可用关闭。 **默认取值：** true。
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不涉及。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * description  **参数解释：** 服务备注。 **约束限制：** 不涉及。 **取值范围：** 长度不可以超过512，不能包含大于号，小于号。 **默认取值：** 默认为空。
     * framework  **参数解释：** 服务框架。 **约束限制：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **取值范围：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **默认取值：** COMMON。
@@ -240,6 +252,8 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * model  model
     * advancedConfig  advancedConfig
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -268,14 +282,16 @@ class GroupConfig implements ModelInterface, ArrayAccess
             'workloadType' => 'setWorkloadType',
             'updateAt' => 'setUpdateAt',
             'model' => 'setModel',
-            'advancedConfig' => 'setAdvancedConfig'
+            'advancedConfig' => 'setAdvancedConfig',
+            'asyncScheduling' => 'setAsyncScheduling',
+            'agencyName' => 'setAgencyName'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * id  **参数解释：** 部署ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。 **约束限制：** 单机推理时，个数只会为1；如果是分布式推理时，根据不同框架，实例单元配置可灵活配置。
@@ -285,7 +301,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** - 如服务处于\"运行中\"，priority字段为必要参数，且value必须与原服务的priority值相同； - 如服务处于\"停止\"，priority字段为非必要参数。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **约束限制：** 不涉及。 **取值范围：** - true：高可用开启。 - false：高可用关闭。 **默认取值：** true。
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不涉及。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * description  **参数解释：** 服务备注。 **约束限制：** 不涉及。 **取值范围：** 长度不可以超过512，不能包含大于号，小于号。 **默认取值：** 默认为空。
     * framework  **参数解释：** 服务框架。 **约束限制：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **取值范围：** 仅支持以下枚举值：COMMON | VLLM | MINDIE。 **默认取值：** COMMON。
@@ -298,6 +314,8 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * model  model
     * advancedConfig  advancedConfig
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -326,7 +344,9 @@ class GroupConfig implements ModelInterface, ArrayAccess
             'workloadType' => 'getWorkloadType',
             'updateAt' => 'getUpdateAt',
             'model' => 'getModel',
-            'advancedConfig' => 'getAdvancedConfig'
+            'advancedConfig' => 'getAdvancedConfig',
+            'asyncScheduling' => 'getAsyncScheduling',
+            'agencyName' => 'getAgencyName'
     ];
 
     /**
@@ -429,6 +449,8 @@ class GroupConfig implements ModelInterface, ArrayAccess
         $this->container['updateAt'] = isset($data['updateAt']) ? $data['updateAt'] : null;
         $this->container['model'] = isset($data['model']) ? $data['model'] : null;
         $this->container['advancedConfig'] = isset($data['advancedConfig']) ? $data['advancedConfig'] : null;
+        $this->container['asyncScheduling'] = isset($data['asyncScheduling']) ? $data['asyncScheduling'] : null;
+        $this->container['agencyName'] = isset($data['agencyName']) ? $data['agencyName'] : null;
     }
 
     /**
@@ -517,7 +539,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets poolId
-    *  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -529,7 +551,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     /**
     * Sets poolId
     *
-    * @param string|null $poolId **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string|null $poolId **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -757,7 +779,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets version
-    *  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    *  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -769,7 +791,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     /**
     * Sets version
     *
-    * @param string|null $version **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * @param string|null $version **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -927,7 +949,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     * Gets mirrorTrafficWeight
     *  **参数解释：** 镜像流量权重。 **取值范围：** 50。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getMirrorTrafficWeight()
     {
@@ -937,7 +959,7 @@ class GroupConfig implements ModelInterface, ArrayAccess
     /**
     * Sets mirrorTrafficWeight
     *
-    * @param string|null $mirrorTrafficWeight **参数解释：** 镜像流量权重。 **取值范围：** 50。
+    * @param int|null $mirrorTrafficWeight **参数解释：** 镜像流量权重。 **取值范围：** 50。
     *
     * @return $this
     */
@@ -1064,6 +1086,54 @@ class GroupConfig implements ModelInterface, ArrayAccess
     public function setAdvancedConfig($advancedConfig)
     {
         $this->container['advancedConfig'] = $advancedConfig;
+        return $this;
+    }
+
+    /**
+    * Gets asyncScheduling
+    *  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    *
+    * @return bool|null
+    */
+    public function getAsyncScheduling()
+    {
+        return $this->container['asyncScheduling'];
+    }
+
+    /**
+    * Sets asyncScheduling
+    *
+    * @param bool|null $asyncScheduling **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAsyncScheduling($asyncScheduling)
+    {
+        $this->container['asyncScheduling'] = $asyncScheduling;
+        return $this;
+    }
+
+    /**
+    * Gets agencyName
+    *  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getAgencyName()
+    {
+        return $this->container['agencyName'];
+    }
+
+    /**
+    * Sets agencyName
+    *
+    * @param string|null $agencyName **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAgencyName($agencyName)
+    {
+        $this->container['agencyName'] = $agencyName;
         return $this;
     }
 

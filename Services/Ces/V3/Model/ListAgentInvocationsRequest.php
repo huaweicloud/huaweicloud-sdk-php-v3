@@ -20,9 +20,9 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceId  **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    * instanceId  **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **约束限制**: 不涉及 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 **默认取值**: 不涉及
-    * invocationId  **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    * invocationId  **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型, 仅包含：INSTALL安装, UPDATE升级, ROLLBACK回退，RETRY重试，SET_REMOTE_INSTALLER设置远程安装主机，REMOTE_INSTALL执行远程安装。 **约束限制**: 不涉及。 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回退 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 **默认取值**: 不涉及
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **约束限制**: 不涉及。 **取值范围**: - telescope: 主机监控插件telescope **默认取值**: telescope。
     * offset  **参数解释**: 分页偏移量 **约束限制**: 不涉及 **取值范围**: 数字范围为[0,9999999999999] **默认取值**: 0
@@ -42,9 +42,9 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceId  **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    * instanceId  **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **约束限制**: 不涉及 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 **默认取值**: 不涉及
-    * invocationId  **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    * invocationId  **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型, 仅包含：INSTALL安装, UPDATE升级, ROLLBACK回退，RETRY重试，SET_REMOTE_INSTALLER设置远程安装主机，REMOTE_INSTALL执行远程安装。 **约束限制**: 不涉及。 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回退 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 **默认取值**: 不涉及
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **约束限制**: 不涉及。 **取值范围**: - telescope: 主机监控插件telescope **默认取值**: telescope。
     * offset  **参数解释**: 分页偏移量 **约束限制**: 不涉及 **取值范围**: 数字范围为[0,9999999999999] **默认取值**: 0
@@ -85,9 +85,9 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceId  **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    * instanceId  **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **约束限制**: 不涉及 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 **默认取值**: 不涉及
-    * invocationId  **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    * invocationId  **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型, 仅包含：INSTALL安装, UPDATE升级, ROLLBACK回退，RETRY重试，SET_REMOTE_INSTALLER设置远程安装主机，REMOTE_INSTALL执行远程安装。 **约束限制**: 不涉及。 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回退 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 **默认取值**: 不涉及
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **约束限制**: 不涉及。 **取值范围**: - telescope: 主机监控插件telescope **默认取值**: telescope。
     * offset  **参数解释**: 分页偏移量 **约束限制**: 不涉及 **取值范围**: 数字范围为[0,9999999999999] **默认取值**: 0
@@ -107,9 +107,9 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceId  **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    * instanceId  **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **约束限制**: 不涉及 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 **默认取值**: 不涉及
-    * invocationId  **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    * invocationId  **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型, 仅包含：INSTALL安装, UPDATE升级, ROLLBACK回退，RETRY重试，SET_REMOTE_INSTALLER设置远程安装主机，REMOTE_INSTALL执行远程安装。 **约束限制**: 不涉及。 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回退 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 **默认取值**: 不涉及
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **约束限制**: 不涉及。 **取值范围**: - telescope: 主机监控插件telescope **默认取值**: telescope。
     * offset  **参数解释**: 分页偏移量 **约束限制**: 不涉及 **取值范围**: 数字范围为[0,9999999999999] **默认取值**: 0
@@ -129,9 +129,9 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceId  **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    * instanceId  **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **约束限制**: 不涉及 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 **默认取值**: 不涉及
-    * invocationId  **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    * invocationId  **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型, 仅包含：INSTALL安装, UPDATE升级, ROLLBACK回退，RETRY重试，SET_REMOTE_INSTALLER设置远程安装主机，REMOTE_INSTALL执行远程安装。 **约束限制**: 不涉及。 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回退 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 **默认取值**: 不涉及
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **约束限制**: 不涉及。 **取值范围**: - telescope: 主机监控插件telescope **默认取值**: telescope。
     * offset  **参数解释**: 分页偏移量 **约束限制**: 不涉及 **取值范围**: 数字范围为[0,9999999999999] **默认取值**: 0
@@ -333,7 +333,7 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceId
-    *  **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    *  **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     *
     * @return string|null
     */
@@ -345,7 +345,7 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets instanceId
     *
-    * @param string|null $instanceId **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
+    * @param string|null $instanceId **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及
     *
     * @return $this
     */
@@ -381,7 +381,7 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets invocationId
-    *  **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    *  **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     *
     * @return string|null
     */
@@ -393,7 +393,7 @@ class ListAgentInvocationsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets invocationId
     *
-    * @param string|null $invocationId **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及
+    * @param string|null $invocationId **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及
     *
     * @return $this
     */

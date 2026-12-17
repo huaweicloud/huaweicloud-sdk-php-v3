@@ -41,6 +41,8 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
     * status  **参数解释：** 部署状态。 **约束限制：** 不填保留原有值。 **取值范围：** - DEPLOYING：部署中 - FAILED：失败 - STOPPED：停止 - RUNNING：运行中 - DELETING：删除中 - STOPPING：停止中 - CONCERNING：存在潜在问题 - DELETED：删除 - RESTARTING：重启中 - UPGRADING：更新中 - ERROR：错误 - INTERRUPTING：中断中 **默认取值：** 不涉及
     * deploymentTaskLimit  deploymentTaskLimit
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不填保留原有值。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,7 +67,9 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
             'mirrorTrafficWeight' => 'int',
             'status' => 'string',
             'deploymentTaskLimit' => '\HuaweiCloud\SDK\ModelArts\V1\Model\DeploymentTaskLimit',
-            'scheduleStrategy' => 'string'
+            'scheduleStrategy' => 'string',
+            'asyncScheduling' => 'bool',
+            'agencyName' => 'string'
     ];
 
     /**
@@ -91,6 +95,8 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
     * status  **参数解释：** 部署状态。 **约束限制：** 不填保留原有值。 **取值范围：** - DEPLOYING：部署中 - FAILED：失败 - STOPPED：停止 - RUNNING：运行中 - DELETING：删除中 - STOPPING：停止中 - CONCERNING：存在潜在问题 - DELETED：删除 - RESTARTING：重启中 - UPGRADING：更新中 - ERROR：错误 - INTERRUPTING：中断中 **默认取值：** 不涉及
     * deploymentTaskLimit  deploymentTaskLimit
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不填保留原有值。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -115,7 +121,9 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
         'mirrorTrafficWeight' => null,
         'status' => null,
         'deploymentTaskLimit' => null,
-        'scheduleStrategy' => null
+        'scheduleStrategy' => null,
+        'asyncScheduling' => null,
+        'agencyName' => null
     ];
 
     /**
@@ -162,6 +170,8 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
     * status  **参数解释：** 部署状态。 **约束限制：** 不填保留原有值。 **取值范围：** - DEPLOYING：部署中 - FAILED：失败 - STOPPED：停止 - RUNNING：运行中 - DELETING：删除中 - STOPPING：停止中 - CONCERNING：存在潜在问题 - DELETED：删除 - RESTARTING：重启中 - UPGRADING：更新中 - ERROR：错误 - INTERRUPTING：中断中 **默认取值：** 不涉及
     * deploymentTaskLimit  deploymentTaskLimit
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不填保留原有值。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -186,7 +196,9 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
             'mirrorTrafficWeight' => 'mirror_traffic_weight',
             'status' => 'status',
             'deploymentTaskLimit' => 'deployment_task_limit',
-            'scheduleStrategy' => 'schedule_strategy'
+            'scheduleStrategy' => 'schedule_strategy',
+            'asyncScheduling' => 'async_scheduling',
+            'agencyName' => 'agency_name'
     ];
 
     /**
@@ -212,6 +224,8 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
     * status  **参数解释：** 部署状态。 **约束限制：** 不填保留原有值。 **取值范围：** - DEPLOYING：部署中 - FAILED：失败 - STOPPED：停止 - RUNNING：运行中 - DELETING：删除中 - STOPPING：停止中 - CONCERNING：存在潜在问题 - DELETED：删除 - RESTARTING：重启中 - UPGRADING：更新中 - ERROR：错误 - INTERRUPTING：中断中 **默认取值：** 不涉及
     * deploymentTaskLimit  deploymentTaskLimit
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不填保留原有值。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -236,7 +250,9 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
             'mirrorTrafficWeight' => 'setMirrorTrafficWeight',
             'status' => 'setStatus',
             'deploymentTaskLimit' => 'setDeploymentTaskLimit',
-            'scheduleStrategy' => 'setScheduleStrategy'
+            'scheduleStrategy' => 'setScheduleStrategy',
+            'asyncScheduling' => 'setAsyncScheduling',
+            'agencyName' => 'setAgencyName'
     ];
 
     /**
@@ -262,6 +278,8 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
     * status  **参数解释：** 部署状态。 **约束限制：** 不填保留原有值。 **取值范围：** - DEPLOYING：部署中 - FAILED：失败 - STOPPED：停止 - RUNNING：运行中 - DELETING：删除中 - STOPPING：停止中 - CONCERNING：存在潜在问题 - DELETED：删除 - RESTARTING：重启中 - UPGRADING：更新中 - ERROR：错误 - INTERRUPTING：中断中 **默认取值：** 不涉及
     * deploymentTaskLimit  deploymentTaskLimit
     * scheduleStrategy  **参数解释：** 调度策略。 **约束限制：** 不填保留原有值。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    * agencyName  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -286,7 +304,9 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
             'mirrorTrafficWeight' => 'getMirrorTrafficWeight',
             'status' => 'getStatus',
             'deploymentTaskLimit' => 'getDeploymentTaskLimit',
-            'scheduleStrategy' => 'getScheduleStrategy'
+            'scheduleStrategy' => 'getScheduleStrategy',
+            'asyncScheduling' => 'getAsyncScheduling',
+            'agencyName' => 'getAgencyName'
     ];
 
     /**
@@ -368,6 +388,8 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['deploymentTaskLimit'] = isset($data['deploymentTaskLimit']) ? $data['deploymentTaskLimit'] : null;
         $this->container['scheduleStrategy'] = isset($data['scheduleStrategy']) ? $data['scheduleStrategy'] : null;
+        $this->container['asyncScheduling'] = isset($data['asyncScheduling']) ? $data['asyncScheduling'] : null;
+        $this->container['agencyName'] = isset($data['agencyName']) ? $data['agencyName'] : null;
     }
 
     /**
@@ -902,6 +924,54 @@ class GroupConfigUpdateRequest implements ModelInterface, ArrayAccess
     public function setScheduleStrategy($scheduleStrategy)
     {
         $this->container['scheduleStrategy'] = $scheduleStrategy;
+        return $this;
+    }
+
+    /**
+    * Gets asyncScheduling
+    *  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    *
+    * @return bool|null
+    */
+    public function getAsyncScheduling()
+    {
+        return $this->container['asyncScheduling'];
+    }
+
+    /**
+    * Sets asyncScheduling
+    *
+    * @param bool|null $asyncScheduling **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAsyncScheduling($asyncScheduling)
+    {
+        $this->container['asyncScheduling'] = $asyncScheduling;
+        return $this;
+    }
+
+    /**
+    * Gets agencyName
+    *  **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getAgencyName()
+    {
+        return $this->container['agencyName'];
+    }
+
+    /**
+    * Sets agencyName
+    *
+    * @param string|null $agencyName **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAgencyName($agencyName)
+    {
+        $this->container['agencyName'] = $agencyName;
         return $this;
     }
 

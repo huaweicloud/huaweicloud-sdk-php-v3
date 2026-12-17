@@ -28,6 +28,7 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
     * tagPolicyOnExistingNodes  **参数解释**：存量节点资源标签更新策略，值为空时默认更新存量节点。 **取值范围**：可选值如下： - refresh：更新。 - ignore：不更新。
     * xParameterPlaneSubnet  **参数解释**：跨物理集群之间进行参数面数据传输使用的子网id。不可与节点子网和容器子网重复。 **取值范围**：不涉及。
     * nodePoolName  **参数解释**：用户指定的节点池名称。最小长度为2，最大长度为50的小写字母、中划线-、数字组成，由小写字母开头，不能以-，-default结尾。 **取值范围**：不涉及
+    * hyperinstanceGroup  **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -39,7 +40,8 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
             'taintPolicyOnExistingNodes' => 'string',
             'tagPolicyOnExistingNodes' => 'string',
             'xParameterPlaneSubnet' => 'string',
-            'nodePoolName' => 'string'
+            'nodePoolName' => 'string',
+            'hyperinstanceGroup' => 'string'
     ];
 
     /**
@@ -52,6 +54,7 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
     * tagPolicyOnExistingNodes  **参数解释**：存量节点资源标签更新策略，值为空时默认更新存量节点。 **取值范围**：可选值如下： - refresh：更新。 - ignore：不更新。
     * xParameterPlaneSubnet  **参数解释**：跨物理集群之间进行参数面数据传输使用的子网id。不可与节点子网和容器子网重复。 **取值范围**：不涉及。
     * nodePoolName  **参数解释**：用户指定的节点池名称。最小长度为2，最大长度为50的小写字母、中划线-、数字组成，由小写字母开头，不能以-，-default结尾。 **取值范围**：不涉及
+    * hyperinstanceGroup  **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -63,7 +66,8 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
         'taintPolicyOnExistingNodes' => null,
         'tagPolicyOnExistingNodes' => null,
         'xParameterPlaneSubnet' => null,
-        'nodePoolName' => null
+        'nodePoolName' => null,
+        'hyperinstanceGroup' => null
     ];
 
     /**
@@ -97,6 +101,7 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
     * tagPolicyOnExistingNodes  **参数解释**：存量节点资源标签更新策略，值为空时默认更新存量节点。 **取值范围**：可选值如下： - refresh：更新。 - ignore：不更新。
     * xParameterPlaneSubnet  **参数解释**：跨物理集群之间进行参数面数据传输使用的子网id。不可与节点子网和容器子网重复。 **取值范围**：不涉及。
     * nodePoolName  **参数解释**：用户指定的节点池名称。最小长度为2，最大长度为50的小写字母、中划线-、数字组成，由小写字母开头，不能以-，-default结尾。 **取值范围**：不涉及
+    * hyperinstanceGroup  **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -108,7 +113,8 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
             'taintPolicyOnExistingNodes' => 'taintPolicyOnExistingNodes',
             'tagPolicyOnExistingNodes' => 'tagPolicyOnExistingNodes',
             'xParameterPlaneSubnet' => 'XParameterPlaneSubnet',
-            'nodePoolName' => 'nodePoolName'
+            'nodePoolName' => 'nodePoolName',
+            'hyperinstanceGroup' => 'hyperinstanceGroup'
     ];
 
     /**
@@ -121,6 +127,7 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
     * tagPolicyOnExistingNodes  **参数解释**：存量节点资源标签更新策略，值为空时默认更新存量节点。 **取值范围**：可选值如下： - refresh：更新。 - ignore：不更新。
     * xParameterPlaneSubnet  **参数解释**：跨物理集群之间进行参数面数据传输使用的子网id。不可与节点子网和容器子网重复。 **取值范围**：不涉及。
     * nodePoolName  **参数解释**：用户指定的节点池名称。最小长度为2，最大长度为50的小写字母、中划线-、数字组成，由小写字母开头，不能以-，-default结尾。 **取值范围**：不涉及
+    * hyperinstanceGroup  **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -132,7 +139,8 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
             'taintPolicyOnExistingNodes' => 'setTaintPolicyOnExistingNodes',
             'tagPolicyOnExistingNodes' => 'setTagPolicyOnExistingNodes',
             'xParameterPlaneSubnet' => 'setXParameterPlaneSubnet',
-            'nodePoolName' => 'setNodePoolName'
+            'nodePoolName' => 'setNodePoolName',
+            'hyperinstanceGroup' => 'setHyperinstanceGroup'
     ];
 
     /**
@@ -145,6 +153,7 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
     * tagPolicyOnExistingNodes  **参数解释**：存量节点资源标签更新策略，值为空时默认更新存量节点。 **取值范围**：可选值如下： - refresh：更新。 - ignore：不更新。
     * xParameterPlaneSubnet  **参数解释**：跨物理集群之间进行参数面数据传输使用的子网id。不可与节点子网和容器子网重复。 **取值范围**：不涉及。
     * nodePoolName  **参数解释**：用户指定的节点池名称。最小长度为2，最大长度为50的小写字母、中划线-、数字组成，由小写字母开头，不能以-，-default结尾。 **取值范围**：不涉及
+    * hyperinstanceGroup  **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -156,7 +165,8 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
             'taintPolicyOnExistingNodes' => 'getTaintPolicyOnExistingNodes',
             'tagPolicyOnExistingNodes' => 'getTagPolicyOnExistingNodes',
             'xParameterPlaneSubnet' => 'getXParameterPlaneSubnet',
-            'nodePoolName' => 'getNodePoolName'
+            'nodePoolName' => 'getNodePoolName',
+            'hyperinstanceGroup' => 'getHyperinstanceGroup'
     ];
 
     /**
@@ -225,6 +235,7 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
         $this->container['tagPolicyOnExistingNodes'] = isset($data['tagPolicyOnExistingNodes']) ? $data['tagPolicyOnExistingNodes'] : null;
         $this->container['xParameterPlaneSubnet'] = isset($data['xParameterPlaneSubnet']) ? $data['xParameterPlaneSubnet'] : null;
         $this->container['nodePoolName'] = isset($data['nodePoolName']) ? $data['nodePoolName'] : null;
+        $this->container['hyperinstanceGroup'] = isset($data['hyperinstanceGroup']) ? $data['hyperinstanceGroup'] : null;
     }
 
     /**
@@ -438,6 +449,30 @@ class ResourceExtendParams implements ModelInterface, ArrayAccess
     public function setNodePoolName($nodePoolName)
     {
         $this->container['nodePoolName'] = $nodePoolName;
+        return $this;
+    }
+
+    /**
+    * Gets hyperinstanceGroup
+    *  **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getHyperinstanceGroup()
+    {
+        return $this->container['hyperinstanceGroup'];
+    }
+
+    /**
+    * Sets hyperinstanceGroup
+    *
+    * @param string|null $hyperinstanceGroup **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setHyperinstanceGroup($hyperinstanceGroup)
+    {
+        $this->container['hyperinstanceGroup'] = $hyperinstanceGroup;
         return $this;
     }
 

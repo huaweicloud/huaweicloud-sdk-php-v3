@@ -21,8 +21,8 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * resourceGroupId  **参数解释**： 资源分组ID，监控范围为资源分组时，存在该值。 **取值范围**： 以rg开头，后跟22个字母或数字。
-    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
-    * dimensions  **参数解释**： 维度信息。
+    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
+    * dimensions  **参数解释**： 维度信息列表。
     *
     * @var string[]
     */
@@ -35,8 +35,8 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * resourceGroupId  **参数解释**： 资源分组ID，监控范围为资源分组时，存在该值。 **取值范围**： 以rg开头，后跟22个字母或数字。
-    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
-    * dimensions  **参数解释**： 维度信息。
+    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
+    * dimensions  **参数解释**： 维度信息列表。
     *
     * @var string[]
     */
@@ -70,8 +70,8 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * resourceGroupId  **参数解释**： 资源分组ID，监控范围为资源分组时，存在该值。 **取值范围**： 以rg开头，后跟22个字母或数字。
-    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
-    * dimensions  **参数解释**： 维度信息。
+    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
+    * dimensions  **参数解释**： 维度信息列表。
     *
     * @var string[]
     */
@@ -84,8 +84,8 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * resourceGroupId  **参数解释**： 资源分组ID，监控范围为资源分组时，存在该值。 **取值范围**： 以rg开头，后跟22个字母或数字。
-    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
-    * dimensions  **参数解释**： 维度信息。
+    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
+    * dimensions  **参数解释**： 维度信息列表。
     *
     * @var string[]
     */
@@ -98,8 +98,8 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * resourceGroupId  **参数解释**： 资源分组ID，监控范围为资源分组时，存在该值。 **取值范围**： 以rg开头，后跟22个字母或数字。
-    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
-    * dimensions  **参数解释**： 维度信息。
+    * resourceGroupName  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
+    * dimensions  **参数解释**： 维度信息列表。
     *
     * @var string[]
     */
@@ -229,7 +229,7 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceGroupName
-    *  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
+    *  **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
     *
     * @return string|null
     */
@@ -241,7 +241,7 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     /**
     * Sets resourceGroupName
     *
-    * @param string|null $resourceGroupName **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。
+    * @param string|null $resourceGroupName **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。
     *
     * @return $this
     */
@@ -253,7 +253,7 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets dimensions
-    *  **参数解释**： 维度信息。
+    *  **参数解释**： 维度信息列表。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\MetricDimensionResp[]|null
     */
@@ -265,7 +265,7 @@ class ResourcesInListResp implements ModelInterface, ArrayAccess
     /**
     * Sets dimensions
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\MetricDimensionResp[]|null $dimensions **参数解释**： 维度信息。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\MetricDimensionResp[]|null $dimensions **参数解释**： 维度信息列表。
     *
     * @return $this
     */

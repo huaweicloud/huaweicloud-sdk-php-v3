@@ -21,21 +21,25 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * domainName  域名
+    * overseasType  防护区域，默认0。 - 0：大陆。 - 1：海外。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'domainName' => 'string'
+            'domainName' => 'string',
+            'overseasType' => 'int'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * domainName  域名
+    * overseasType  防护区域，默认0。 - 0：大陆。 - 1：海外。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'domainName' => null
+        'domainName' => null,
+        'overseasType' => 'int32'
     ];
 
     /**
@@ -62,31 +66,37 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * domainName  域名
+    * overseasType  防护区域，默认0。 - 0：大陆。 - 1：海外。
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'domainName' => 'domain_name'
+            'domainName' => 'domain_name',
+            'overseasType' => 'overseas_type'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * domainName  域名
+    * overseasType  防护区域，默认0。 - 0：大陆。 - 1：海外。
     *
     * @var string[]
     */
     protected static $setters = [
-            'domainName' => 'setDomainName'
+            'domainName' => 'setDomainName',
+            'overseasType' => 'setOverseasType'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * domainName  域名
+    * overseasType  防护区域，默认0。 - 0：大陆。 - 1：海外。
     *
     * @var string[]
     */
     protected static $getters = [
-            'domainName' => 'getDomainName'
+            'domainName' => 'getDomainName',
+            'overseasType' => 'getOverseasType'
     ];
 
     /**
@@ -129,7 +139,22 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const OVERSEAS_TYPE_1 = 1;
+    const OVERSEAS_TYPE_0 = 0;
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getOverseasTypeAllowableValues()
+    {
+        return [
+            self::OVERSEAS_TYPE_1,
+            self::OVERSEAS_TYPE_0,
+        ];
+    }
 
 
     /**
@@ -148,6 +173,7 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['domainName'] = isset($data['domainName']) ? $data['domainName'] : null;
+        $this->container['overseasType'] = isset($data['overseasType']) ? $data['overseasType'] : null;
     }
 
     /**
@@ -158,9 +184,20 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-        if ($this->container['domainName'] === null) {
-            $invalidProperties[] = "'domainName' can't be null";
-        }
+            $allowedValues = $this->getOverseasTypeAllowableValues();
+                if (!is_null($this->container['overseasType']) && !in_array($this->container['overseasType'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'overseasType', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
+            if (!is_null($this->container['overseasType']) && ($this->container['overseasType'] > 1)) {
+                $invalidProperties[] = "invalid value for 'overseasType', must be smaller than or equal to 1.";
+            }
+            if (!is_null($this->container['overseasType']) && ($this->container['overseasType'] < 1)) {
+                $invalidProperties[] = "invalid value for 'overseasType', must be bigger than or equal to 1.";
+            }
         return $invalidProperties;
     }
 
@@ -179,7 +216,7 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     * Gets domainName
     *  域名
     *
-    * @return string
+    * @return string|null
     */
     public function getDomainName()
     {
@@ -189,13 +226,37 @@ class ListFrequencyControlRuleRequest implements ModelInterface, ArrayAccess
     /**
     * Sets domainName
     *
-    * @param string $domainName 域名
+    * @param string|null $domainName 域名
     *
     * @return $this
     */
     public function setDomainName($domainName)
     {
         $this->container['domainName'] = $domainName;
+        return $this;
+    }
+
+    /**
+    * Gets overseasType
+    *  防护区域，默认0。 - 0：大陆。 - 1：海外。
+    *
+    * @return int|null
+    */
+    public function getOverseasType()
+    {
+        return $this->container['overseasType'];
+    }
+
+    /**
+    * Sets overseasType
+    *
+    * @param int|null $overseasType 防护区域，默认0。 - 0：大陆。 - 1：海外。
+    *
+    * @return $this
+    */
+    public function setOverseasType($overseasType)
+    {
+        $this->container['overseasType'] = $overseasType;
         return $this;
     }
 

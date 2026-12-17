@@ -20,9 +20,9 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * name  **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
-    * value  **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
-    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    * name  **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
+    * value  **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
+    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * name  **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
-    * value  **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
-    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    * name  **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
+    * value  **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
+    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * name  **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
-    * value  **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
-    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    * name  **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
+    * value  **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
+    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * name  **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
-    * value  **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
-    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    * name  **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
+    * value  **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
+    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * name  **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
-    * value  **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
-    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    * name  **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
+    * value  **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
+    * originValue  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @var string[]
     */
@@ -226,7 +226,7 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
+    *  **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
     *
     * @return string
     */
@@ -238,7 +238,7 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32
+    * @param string $name **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。
     *
     * @return $this
     */
@@ -250,7 +250,7 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Gets value
-    *  **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
+    *  **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
     *
     * @return string
     */
@@ -262,7 +262,7 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
     /**
     * Sets value
     *
-    * @param string $value **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256
+    * @param string $value **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。
     *
     * @return $this
     */
@@ -274,7 +274,7 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
 
     /**
     * Gets originValue
-    *  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    *  **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @return string|null
     */
@@ -286,7 +286,7 @@ class MetricDataPointDimensions implements ModelInterface, ArrayAccess
     /**
     * Sets originValue
     *
-    * @param string|null $originValue **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。
+    * @param string|null $originValue **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。
     *
     * @return $this
     */

@@ -21,7 +21,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * hostIp  **参数解释**：作业运行节点的IP地址。 **取值范围**：不涉及。
-    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
     *
     * @var string[]
@@ -35,7 +35,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * hostIp  **参数解释**：作业运行节点的IP地址。 **取值范围**：不涉及。
-    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
     *
     * @var string[]
@@ -70,7 +70,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * hostIp  **参数解释**：作业运行节点的IP地址。 **取值范围**：不涉及。
-    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
     *
     * @var string[]
@@ -84,7 +84,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * hostIp  **参数解释**：作业运行节点的IP地址。 **取值范围**：不涉及。
-    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
     *
     * @var string[]
@@ -98,7 +98,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * hostIp  **参数解释**：作业运行节点的IP地址。 **取值范围**：不涉及。
-    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    * npuTopologyPlacement  **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
     *
     * @var string[]
@@ -220,7 +220,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
 
     /**
     * Gets npuTopologyPlacement
-    *  **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    *  **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     *
     * @return string|null
     */
@@ -232,7 +232,7 @@ class WorkloadNodeVO implements ModelInterface, ArrayAccess
     /**
     * Sets npuTopologyPlacement
     *
-    * @param string|null $npuTopologyPlacement **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+    * @param string|null $npuTopologyPlacement **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
     *
     * @return $this
     */

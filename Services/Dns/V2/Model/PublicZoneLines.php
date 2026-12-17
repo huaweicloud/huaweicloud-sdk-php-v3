@@ -22,7 +22,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * line  **参数解释：** 线路ID。 **取值范围：** 不涉及。
     * lineName  **参数解释：** 线路名称。 **取值范围：** 不涉及。
-    * createTime  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -36,7 +36,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * line  **参数解释：** 线路ID。 **取值范围：** 不涉及。
     * lineName  **参数解释：** 线路名称。 **取值范围：** 不涉及。
-    * createTime  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
     * and the value is the original name
     * line  **参数解释：** 线路ID。 **取值范围：** 不涉及。
     * lineName  **参数解释：** 线路名称。 **取值范围：** 不涉及。
-    * createTime  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -85,7 +85,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * line  **参数解释：** 线路ID。 **取值范围：** 不涉及。
     * lineName  **参数解释：** 线路名称。 **取值范围：** 不涉及。
-    * createTime  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -99,7 +99,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * line  **参数解释：** 线路ID。 **取值范围：** 不涉及。
     * lineName  **参数解释：** 线路名称。 **取值范围：** 不涉及。
-    * createTime  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -244,7 +244,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -256,7 +256,7 @@ class PublicZoneLines implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string|null $createTime **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $createTime **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

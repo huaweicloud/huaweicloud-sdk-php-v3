@@ -28,6 +28,8 @@ class PoolStatus implements ModelInterface, ArrayAccess
     * parent  **参数解释**：资源池所属父资源池的ID。物理池为空。 **取值范围**：不涉及。
     * root  **参数解释**：资源池根资源池的ID。 **取值范围**：不涉及。
     * clusters  clusters
+    * nodeFragmentation  nodeFragmentation
+    * nodePoolFragmentation  按节点池统计节点碎片。
     *
     * @var string[]
     */
@@ -39,7 +41,9 @@ class PoolStatus implements ModelInterface, ArrayAccess
             'driver' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolStatusDriver',
             'parent' => 'string',
             'root' => 'string',
-            'clusters' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolStatusClusters'
+            'clusters' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolStatusClusters',
+            'nodeFragmentation' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation',
+            'nodePoolFragmentation' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation[]'
     ];
 
     /**
@@ -52,6 +56,8 @@ class PoolStatus implements ModelInterface, ArrayAccess
     * parent  **参数解释**：资源池所属父资源池的ID。物理池为空。 **取值范围**：不涉及。
     * root  **参数解释**：资源池根资源池的ID。 **取值范围**：不涉及。
     * clusters  clusters
+    * nodeFragmentation  nodeFragmentation
+    * nodePoolFragmentation  按节点池统计节点碎片。
     *
     * @var string[]
     */
@@ -63,7 +69,9 @@ class PoolStatus implements ModelInterface, ArrayAccess
         'driver' => null,
         'parent' => null,
         'root' => null,
-        'clusters' => null
+        'clusters' => null,
+        'nodeFragmentation' => null,
+        'nodePoolFragmentation' => null
     ];
 
     /**
@@ -97,6 +105,8 @@ class PoolStatus implements ModelInterface, ArrayAccess
     * parent  **参数解释**：资源池所属父资源池的ID。物理池为空。 **取值范围**：不涉及。
     * root  **参数解释**：资源池根资源池的ID。 **取值范围**：不涉及。
     * clusters  clusters
+    * nodeFragmentation  nodeFragmentation
+    * nodePoolFragmentation  按节点池统计节点碎片。
     *
     * @var string[]
     */
@@ -108,7 +118,9 @@ class PoolStatus implements ModelInterface, ArrayAccess
             'driver' => 'driver',
             'parent' => 'parent',
             'root' => 'root',
-            'clusters' => 'clusters'
+            'clusters' => 'clusters',
+            'nodeFragmentation' => 'nodeFragmentation',
+            'nodePoolFragmentation' => 'nodePoolFragmentation'
     ];
 
     /**
@@ -121,6 +133,8 @@ class PoolStatus implements ModelInterface, ArrayAccess
     * parent  **参数解释**：资源池所属父资源池的ID。物理池为空。 **取值范围**：不涉及。
     * root  **参数解释**：资源池根资源池的ID。 **取值范围**：不涉及。
     * clusters  clusters
+    * nodeFragmentation  nodeFragmentation
+    * nodePoolFragmentation  按节点池统计节点碎片。
     *
     * @var string[]
     */
@@ -132,7 +146,9 @@ class PoolStatus implements ModelInterface, ArrayAccess
             'driver' => 'setDriver',
             'parent' => 'setParent',
             'root' => 'setRoot',
-            'clusters' => 'setClusters'
+            'clusters' => 'setClusters',
+            'nodeFragmentation' => 'setNodeFragmentation',
+            'nodePoolFragmentation' => 'setNodePoolFragmentation'
     ];
 
     /**
@@ -145,6 +161,8 @@ class PoolStatus implements ModelInterface, ArrayAccess
     * parent  **参数解释**：资源池所属父资源池的ID。物理池为空。 **取值范围**：不涉及。
     * root  **参数解释**：资源池根资源池的ID。 **取值范围**：不涉及。
     * clusters  clusters
+    * nodeFragmentation  nodeFragmentation
+    * nodePoolFragmentation  按节点池统计节点碎片。
     *
     * @var string[]
     */
@@ -156,7 +174,9 @@ class PoolStatus implements ModelInterface, ArrayAccess
             'driver' => 'getDriver',
             'parent' => 'getParent',
             'root' => 'getRoot',
-            'clusters' => 'getClusters'
+            'clusters' => 'getClusters',
+            'nodeFragmentation' => 'getNodeFragmentation',
+            'nodePoolFragmentation' => 'getNodePoolFragmentation'
     ];
 
     /**
@@ -225,6 +245,8 @@ class PoolStatus implements ModelInterface, ArrayAccess
         $this->container['parent'] = isset($data['parent']) ? $data['parent'] : null;
         $this->container['root'] = isset($data['root']) ? $data['root'] : null;
         $this->container['clusters'] = isset($data['clusters']) ? $data['clusters'] : null;
+        $this->container['nodeFragmentation'] = isset($data['nodeFragmentation']) ? $data['nodeFragmentation'] : null;
+        $this->container['nodePoolFragmentation'] = isset($data['nodePoolFragmentation']) ? $data['nodePoolFragmentation'] : null;
     }
 
     /**
@@ -441,6 +463,54 @@ class PoolStatus implements ModelInterface, ArrayAccess
     public function setClusters($clusters)
     {
         $this->container['clusters'] = $clusters;
+        return $this;
+    }
+
+    /**
+    * Gets nodeFragmentation
+    *  nodeFragmentation
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation|null
+    */
+    public function getNodeFragmentation()
+    {
+        return $this->container['nodeFragmentation'];
+    }
+
+    /**
+    * Sets nodeFragmentation
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation|null $nodeFragmentation nodeFragmentation
+    *
+    * @return $this
+    */
+    public function setNodeFragmentation($nodeFragmentation)
+    {
+        $this->container['nodeFragmentation'] = $nodeFragmentation;
+        return $this;
+    }
+
+    /**
+    * Gets nodePoolFragmentation
+    *  按节点池统计节点碎片。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation[]|null
+    */
+    public function getNodePoolFragmentation()
+    {
+        return $this->container['nodePoolFragmentation'];
+    }
+
+    /**
+    * Sets nodePoolFragmentation
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation[]|null $nodePoolFragmentation 按节点池统计节点碎片。
+    *
+    * @return $this
+    */
+    public function setNodePoolFragmentation($nodePoolFragmentation)
+    {
+        $this->container['nodePoolFragmentation'] = $nodePoolFragmentation;
         return $this;
     }
 

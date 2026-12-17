@@ -20,7 +20,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * arch  **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    * arch  **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     * ascend  ascend
     * billing  billing
     * category  **参数解释：** 规格处理器类型。 **取值范围：** - CPU - GPU - [ASCEND](tag:hws,hws_hk,hk,fcs_super)
@@ -58,7 +58,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * arch  **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    * arch  **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     * ascend  ascend
     * billing  billing
     * category  **参数解释：** 规格处理器类型。 **取值范围：** - CPU - GPU - [ASCEND](tag:hws,hws_hk,hk,fcs_super)
@@ -117,7 +117,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * arch  **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    * arch  **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     * ascend  ascend
     * billing  billing
     * category  **参数解释：** 规格处理器类型。 **取值范围：** - CPU - GPU - [ASCEND](tag:hws,hws_hk,hk,fcs_super)
@@ -155,7 +155,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * arch  **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    * arch  **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     * ascend  ascend
     * billing  billing
     * category  **参数解释：** 规格处理器类型。 **取值范围：** - CPU - GPU - [ASCEND](tag:hws,hws_hk,hk,fcs_super)
@@ -193,7 +193,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * arch  **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    * arch  **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     * ascend  ascend
     * billing  billing
     * category  **参数解释：** 规格处理器类型。 **取值范围：** - CPU - GPU - [ASCEND](tag:hws,hws_hk,hk,fcs_super)
@@ -269,8 +269,8 @@ class InferFlavor implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
-    const ARCH_ARM64 = 'arm64';
-    const ARCH_X86_64 = 'X86_64';
+    const ARCH_X86_64 = 'x86_64';
+    const ARCH_AARCH64 = 'aarch64';
     const CATEGORY_ASCEND = 'ASCEND';
     const CATEGORY_CPU = 'CPU';
     const CATEGORY_GPU = 'GPU';
@@ -291,8 +291,8 @@ class InferFlavor implements ModelInterface, ArrayAccess
     public function getArchAllowableValues()
     {
         return [
-            self::ARCH_ARM64,
             self::ARCH_X86_64,
+            self::ARCH_AARCH64,
         ];
     }
 
@@ -420,7 +420,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Gets arch
-    *  **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    *  **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     *
     * @return string|null
     */
@@ -432,7 +432,7 @@ class InferFlavor implements ModelInterface, ArrayAccess
     /**
     * Sets arch
     *
-    * @param string|null $arch **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+    * @param string|null $arch **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
     *
     * @return $this
     */

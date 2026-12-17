@@ -21,13 +21,13 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * lineId  解析线路ID。
-    * name  解析线路名称。
-    * ipSegments  IP地址段。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * lineId  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
+    * ipSegments  **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  自定义线路的描述信息。
+    * description  **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -43,13 +43,13 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * lineId  解析线路ID。
-    * name  解析线路名称。
-    * ipSegments  IP地址段。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * lineId  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
+    * ipSegments  **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  自定义线路的描述信息。
+    * description  **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -86,13 +86,13 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * lineId  解析线路ID。
-    * name  解析线路名称。
-    * ipSegments  IP地址段。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * lineId  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
+    * ipSegments  **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  自定义线路的描述信息。
+    * description  **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -108,13 +108,13 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * lineId  解析线路ID。
-    * name  解析线路名称。
-    * ipSegments  IP地址段。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * lineId  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
+    * ipSegments  **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  自定义线路的描述信息。
+    * description  **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -130,13 +130,13 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * lineId  解析线路ID。
-    * name  解析线路名称。
-    * ipSegments  IP地址段。
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * lineId  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
+    * ipSegments  **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
+    * createdAt  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
-    * description  自定义线路的描述信息。
+    * description  **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -241,7 +241,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets lineId
-    *  解析线路ID。
+    *  **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -253,7 +253,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets lineId
     *
-    * @param string|null $lineId 解析线路ID。
+    * @param string|null $lineId **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -265,7 +265,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  解析线路名称。
+    *  **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -277,7 +277,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 解析线路名称。
+    * @param string|null $name **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -289,7 +289,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipSegments
-    *  IP地址段。
+    *  **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
     *
     * @return string[]|null
     */
@@ -301,7 +301,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets ipSegments
     *
-    * @param string[]|null $ipSegments IP地址段。
+    * @param string[]|null $ipSegments **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
     *
     * @return $this
     */
@@ -313,7 +313,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -325,7 +325,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $createdAt **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -337,7 +337,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -349,7 +349,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $updatedAt **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -385,7 +385,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  自定义线路的描述信息。
+    *  **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -397,7 +397,7 @@ class UpdateCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 自定义线路的描述信息。
+    * @param string|null $description **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
     *
     * @return $this
     */

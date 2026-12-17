@@ -20,12 +20,12 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     * ascend  ascend
     * billing  billing
     * category  **参数解释**：规格处理器类型。 **取值范围**：枚举类型，取值如下： - CPU - GPU - [ASCEND](tag:hc,hk,fcs_super)
     * description  **参数解释**：规格描述信息。 **取值范围**：不涉及。
-    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     * free  **参数解释**：是否为免费规格。 **取值范围**：布尔类型： - true：免费规格。 - false：不是免费规格。
     * gpu  gpu
     * id  **参数解释**：规格ID。 **取值范围**：不涉及。
@@ -62,12 +62,12 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     * ascend  ascend
     * billing  billing
     * category  **参数解释**：规格处理器类型。 **取值范围**：枚举类型，取值如下： - CPU - GPU - [ASCEND](tag:hc,hk,fcs_super)
     * description  **参数解释**：规格描述信息。 **取值范围**：不涉及。
-    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     * free  **参数解释**：是否为免费规格。 **取值范围**：布尔类型： - true：免费规格。 - false：不是免费规格。
     * gpu  gpu
     * id  **参数解释**：规格ID。 **取值范围**：不涉及。
@@ -125,12 +125,12 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     * ascend  ascend
     * billing  billing
     * category  **参数解释**：规格处理器类型。 **取值范围**：枚举类型，取值如下： - CPU - GPU - [ASCEND](tag:hc,hk,fcs_super)
     * description  **参数解释**：规格描述信息。 **取值范围**：不涉及。
-    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     * free  **参数解释**：是否为免费规格。 **取值范围**：布尔类型： - true：免费规格。 - false：不是免费规格。
     * gpu  gpu
     * id  **参数解释**：规格ID。 **取值范围**：不涉及。
@@ -167,12 +167,12 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     * ascend  ascend
     * billing  billing
     * category  **参数解释**：规格处理器类型。 **取值范围**：枚举类型，取值如下： - CPU - GPU - [ASCEND](tag:hc,hk,fcs_super)
     * description  **参数解释**：规格描述信息。 **取值范围**：不涉及。
-    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     * free  **参数解释**：是否为免费规格。 **取值范围**：布尔类型： - true：免费规格。 - false：不是免费规格。
     * gpu  gpu
     * id  **参数解释**：规格ID。 **取值范围**：不涉及。
@@ -209,12 +209,12 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    * arch  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     * ascend  ascend
     * billing  billing
     * category  **参数解释**：规格处理器类型。 **取值范围**：枚举类型，取值如下： - CPU - GPU - [ASCEND](tag:hc,hk,fcs_super)
     * description  **参数解释**：规格描述信息。 **取值范围**：不涉及。
-    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    * feature  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     * free  **参数解释**：是否为免费规格。 **取值范围**：布尔类型： - true：免费规格。 - false：不是免费规格。
     * gpu  gpu
     * id  **参数解释**：规格ID。 **取值范围**：不涉及。
@@ -289,8 +289,8 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
-    const ARCH_X86_64 = 'x86_64';
-    const ARCH_AARCH64 = 'aarch64';
+    const ARCH_AARCH64 = 'AARCH64';
+    const ARCH_X86_64 = 'X86_64';
     const CATEGORY_ASCEND = 'ASCEND';
     const CATEGORY_CPU = 'CPU';
     const CATEGORY_GPU = 'GPU';
@@ -311,8 +311,8 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
     public function getArchAllowableValues()
     {
         return [
-            self::ARCH_X86_64,
             self::ARCH_AARCH64,
+            self::ARCH_X86_64,
         ];
     }
 
@@ -442,7 +442,7 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Gets arch
-    *  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    *  **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     *
     * @return string|null
     */
@@ -454,7 +454,7 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
     /**
     * Sets arch
     *
-    * @param string|null $arch **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+    * @param string|null $arch **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
     *
     * @return $this
     */
@@ -562,7 +562,7 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
 
     /**
     * Gets feature
-    *  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    *  **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     *
     * @return string|null
     */
@@ -574,7 +574,7 @@ class NotebookFlavor implements ModelInterface, ArrayAccess
     /**
     * Sets feature
     *
-    * @param string|null $feature **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+    * @param string|null $feature **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
     *
     * @return $this
     */

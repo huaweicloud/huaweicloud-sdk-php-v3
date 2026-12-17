@@ -21,7 +21,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * notificationMaskIds  删除成功的屏蔽规则ID
+    * notificationMaskIds  **参数解释**： 删除成功的屏蔽规则ID
     *
     * @var string[]
     */
@@ -31,7 +31,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * notificationMaskIds  删除成功的屏蔽规则ID
+    * notificationMaskIds  **参数解释**： 删除成功的屏蔽规则ID
     *
     * @var string[]
     */
@@ -62,7 +62,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * notificationMaskIds  删除成功的屏蔽规则ID
+    * notificationMaskIds  **参数解释**： 删除成功的屏蔽规则ID
     *
     * @var string[]
     */
@@ -72,7 +72,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * notificationMaskIds  删除成功的屏蔽规则ID
+    * notificationMaskIds  **参数解释**： 删除成功的屏蔽规则ID
     *
     * @var string[]
     */
@@ -82,7 +82,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * notificationMaskIds  删除成功的屏蔽规则ID
+    * notificationMaskIds  **参数解释**： 删除成功的屏蔽规则ID
     *
     * @var string[]
     */
@@ -175,7 +175,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
 
     /**
     * Gets notificationMaskIds
-    *  删除成功的屏蔽规则ID
+    *  **参数解释**： 删除成功的屏蔽规则ID
     *
     * @return string[]|null
     */
@@ -187,7 +187,7 @@ class BatchDeleteNotificationMasksResponse implements ModelInterface, ArrayAcces
     /**
     * Sets notificationMaskIds
     *
-    * @param string[]|null $notificationMaskIds 删除成功的屏蔽规则ID
+    * @param string[]|null $notificationMaskIds **参数解释**： 删除成功的屏蔽规则ID
     *
     * @return $this
     */

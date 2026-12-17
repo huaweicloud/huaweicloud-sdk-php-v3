@@ -20,10 +20,10 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -31,15 +31,15 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
             'ptrdname' => 'string',
             'description' => 'string',
             'ttl' => 'int',
-            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\Tag[]'
+            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagReq[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -210,7 +210,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets ptrdname
-    *  反向解析记录对应的域名。
+    *  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -222,7 +222,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets ptrdname
     *
-    * @param string $ptrdname 反向解析记录对应的域名。
+    * @param string $ptrdname **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -234,7 +234,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  对反向解析记录的描述。
+    *  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -246,7 +246,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 对反向解析记录的描述。
+    * @param string|null $description **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -258,7 +258,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets ttl
-    *  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    *  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
     *
     * @return int|null
     */
@@ -270,7 +270,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets ttl
     *
-    * @param int|null $ttl 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * @param int|null $ttl **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -282,9 +282,9 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  资源标签。
+    *  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagReq[]|null
     */
     public function getTags()
     {
@@ -294,7 +294,7 @@ class UpdatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null $tags 资源标签。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagReq[]|null $tags **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @return $this
     */

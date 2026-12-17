@@ -24,6 +24,8 @@ class MetricTableItem implements ModelInterface, ArrayAccess
     * capacity  capacity
     * available  available
     * workload  workload
+    * remainingAvailable  remainingAvailable
+    * parentRemainingAvailable  parentRemainingAvailable
     *
     * @var string[]
     */
@@ -31,7 +33,9 @@ class MetricTableItem implements ModelInterface, ArrayAccess
             'allocated' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Allocated',
             'capacity' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Capacity',
             'available' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Available',
-            'workload' => '\HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadInfo'
+            'workload' => '\HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadInfo',
+            'remainingAvailable' => '\HuaweiCloud\SDK\ModelArts\V1\Model\RemainingAvailable',
+            'parentRemainingAvailable' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ParentRemainingAvailable'
     ];
 
     /**
@@ -40,6 +44,8 @@ class MetricTableItem implements ModelInterface, ArrayAccess
     * capacity  capacity
     * available  available
     * workload  workload
+    * remainingAvailable  remainingAvailable
+    * parentRemainingAvailable  parentRemainingAvailable
     *
     * @var string[]
     */
@@ -47,7 +53,9 @@ class MetricTableItem implements ModelInterface, ArrayAccess
         'allocated' => null,
         'capacity' => null,
         'available' => null,
-        'workload' => null
+        'workload' => null,
+        'remainingAvailable' => null,
+        'parentRemainingAvailable' => null
     ];
 
     /**
@@ -77,6 +85,8 @@ class MetricTableItem implements ModelInterface, ArrayAccess
     * capacity  capacity
     * available  available
     * workload  workload
+    * remainingAvailable  remainingAvailable
+    * parentRemainingAvailable  parentRemainingAvailable
     *
     * @var string[]
     */
@@ -84,7 +94,9 @@ class MetricTableItem implements ModelInterface, ArrayAccess
             'allocated' => 'allocated',
             'capacity' => 'capacity',
             'available' => 'available',
-            'workload' => 'workload'
+            'workload' => 'workload',
+            'remainingAvailable' => 'remainingAvailable',
+            'parentRemainingAvailable' => 'parentRemainingAvailable'
     ];
 
     /**
@@ -93,6 +105,8 @@ class MetricTableItem implements ModelInterface, ArrayAccess
     * capacity  capacity
     * available  available
     * workload  workload
+    * remainingAvailable  remainingAvailable
+    * parentRemainingAvailable  parentRemainingAvailable
     *
     * @var string[]
     */
@@ -100,7 +114,9 @@ class MetricTableItem implements ModelInterface, ArrayAccess
             'allocated' => 'setAllocated',
             'capacity' => 'setCapacity',
             'available' => 'setAvailable',
-            'workload' => 'setWorkload'
+            'workload' => 'setWorkload',
+            'remainingAvailable' => 'setRemainingAvailable',
+            'parentRemainingAvailable' => 'setParentRemainingAvailable'
     ];
 
     /**
@@ -109,6 +125,8 @@ class MetricTableItem implements ModelInterface, ArrayAccess
     * capacity  capacity
     * available  available
     * workload  workload
+    * remainingAvailable  remainingAvailable
+    * parentRemainingAvailable  parentRemainingAvailable
     *
     * @var string[]
     */
@@ -116,7 +134,9 @@ class MetricTableItem implements ModelInterface, ArrayAccess
             'allocated' => 'getAllocated',
             'capacity' => 'getCapacity',
             'available' => 'getAvailable',
-            'workload' => 'getWorkload'
+            'workload' => 'getWorkload',
+            'remainingAvailable' => 'getRemainingAvailable',
+            'parentRemainingAvailable' => 'getParentRemainingAvailable'
     ];
 
     /**
@@ -181,6 +201,8 @@ class MetricTableItem implements ModelInterface, ArrayAccess
         $this->container['capacity'] = isset($data['capacity']) ? $data['capacity'] : null;
         $this->container['available'] = isset($data['available']) ? $data['available'] : null;
         $this->container['workload'] = isset($data['workload']) ? $data['workload'] : null;
+        $this->container['remainingAvailable'] = isset($data['remainingAvailable']) ? $data['remainingAvailable'] : null;
+        $this->container['parentRemainingAvailable'] = isset($data['parentRemainingAvailable']) ? $data['parentRemainingAvailable'] : null;
     }
 
     /**
@@ -298,6 +320,54 @@ class MetricTableItem implements ModelInterface, ArrayAccess
     public function setWorkload($workload)
     {
         $this->container['workload'] = $workload;
+        return $this;
+    }
+
+    /**
+    * Gets remainingAvailable
+    *  remainingAvailable
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\RemainingAvailable|null
+    */
+    public function getRemainingAvailable()
+    {
+        return $this->container['remainingAvailable'];
+    }
+
+    /**
+    * Sets remainingAvailable
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\RemainingAvailable|null $remainingAvailable remainingAvailable
+    *
+    * @return $this
+    */
+    public function setRemainingAvailable($remainingAvailable)
+    {
+        $this->container['remainingAvailable'] = $remainingAvailable;
+        return $this;
+    }
+
+    /**
+    * Gets parentRemainingAvailable
+    *  parentRemainingAvailable
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\ParentRemainingAvailable|null
+    */
+    public function getParentRemainingAvailable()
+    {
+        return $this->container['parentRemainingAvailable'];
+    }
+
+    /**
+    * Sets parentRemainingAvailable
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\ParentRemainingAvailable|null $parentRemainingAvailable parentRemainingAvailable
+    *
+    * @return $this
+    */
+    public function setParentRemainingAvailable($parentRemainingAvailable)
+    {
+        $this->container['parentRemainingAvailable'] = $parentRemainingAvailable;
         return $this;
     }
 

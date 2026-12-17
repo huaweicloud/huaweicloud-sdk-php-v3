@@ -20,8 +20,8 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-    * deploymentName  **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * serviceId  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+    * deploymentId  **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
     * status  **参数解释：** pod状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有7种RUNNING（运行中）、PENDING（未就绪）、SUCCEEDED（成功）、FAILED（失败）、ABNORMAL（异常）、UNKNOWN（未知）、DELETED（已删除）。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
@@ -31,12 +31,13 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     * podNodeIp  **参数解释：** pod节点IP地址。 **取值范围：** 不涉及。
     * podNodeName  **参数解释：** pod节点名称。 **取值范围：** 不涉及。
     * podRoleName  **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
+    * podIp  **参数解释：** pod IP地址。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'id' => 'string',
-            'deploymentName' => 'string',
+            'serviceId' => 'string',
+            'deploymentId' => 'string',
             'name' => 'string',
             'status' => 'string[]',
             'limit' => 'int',
@@ -45,13 +46,14 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
             'podId' => 'string',
             'podNodeIp' => 'string',
             'podNodeName' => 'string',
-            'podRoleName' => 'string'
+            'podRoleName' => 'string',
+            'podIp' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-    * deploymentName  **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * serviceId  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+    * deploymentId  **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
     * status  **参数解释：** pod状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有7种RUNNING（运行中）、PENDING（未就绪）、SUCCEEDED（成功）、FAILED（失败）、ABNORMAL（异常）、UNKNOWN（未知）、DELETED（已删除）。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
@@ -61,12 +63,13 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     * podNodeIp  **参数解释：** pod节点IP地址。 **取值范围：** 不涉及。
     * podNodeName  **参数解释：** pod节点名称。 **取值范围：** 不涉及。
     * podRoleName  **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
+    * podIp  **参数解释：** pod IP地址。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'id' => null,
-        'deploymentName' => null,
+        'serviceId' => null,
+        'deploymentId' => null,
         'name' => null,
         'status' => null,
         'limit' => 'int32',
@@ -75,7 +78,8 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
         'podId' => null,
         'podNodeIp' => null,
         'podNodeName' => null,
-        'podRoleName' => null
+        'podRoleName' => null,
+        'podIp' => null
     ];
 
     /**
@@ -101,8 +105,8 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-    * deploymentName  **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * serviceId  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+    * deploymentId  **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
     * status  **参数解释：** pod状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有7种RUNNING（运行中）、PENDING（未就绪）、SUCCEEDED（成功）、FAILED（失败）、ABNORMAL（异常）、UNKNOWN（未知）、DELETED（已删除）。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
@@ -112,12 +116,13 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     * podNodeIp  **参数解释：** pod节点IP地址。 **取值范围：** 不涉及。
     * podNodeName  **参数解释：** pod节点名称。 **取值范围：** 不涉及。
     * podRoleName  **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
+    * podIp  **参数解释：** pod IP地址。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'id' => 'id',
-            'deploymentName' => 'deployment_name',
+            'serviceId' => 'service_id',
+            'deploymentId' => 'deployment_id',
             'name' => 'name',
             'status' => 'status',
             'limit' => 'limit',
@@ -126,13 +131,14 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
             'podId' => 'pod_id',
             'podNodeIp' => 'pod_node_ip',
             'podNodeName' => 'pod_node_name',
-            'podRoleName' => 'pod_role_name'
+            'podRoleName' => 'pod_role_name',
+            'podIp' => 'pod_ip'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-    * deploymentName  **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * serviceId  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+    * deploymentId  **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
     * status  **参数解释：** pod状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有7种RUNNING（运行中）、PENDING（未就绪）、SUCCEEDED（成功）、FAILED（失败）、ABNORMAL（异常）、UNKNOWN（未知）、DELETED（已删除）。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
@@ -142,12 +148,13 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     * podNodeIp  **参数解释：** pod节点IP地址。 **取值范围：** 不涉及。
     * podNodeName  **参数解释：** pod节点名称。 **取值范围：** 不涉及。
     * podRoleName  **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
+    * podIp  **参数解释：** pod IP地址。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
     protected static $setters = [
-            'id' => 'setId',
-            'deploymentName' => 'setDeploymentName',
+            'serviceId' => 'setServiceId',
+            'deploymentId' => 'setDeploymentId',
             'name' => 'setName',
             'status' => 'setStatus',
             'limit' => 'setLimit',
@@ -156,13 +163,14 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
             'podId' => 'setPodId',
             'podNodeIp' => 'setPodNodeIp',
             'podNodeName' => 'setPodNodeName',
-            'podRoleName' => 'setPodRoleName'
+            'podRoleName' => 'setPodRoleName',
+            'podIp' => 'setPodIp'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-    * deploymentName  **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * serviceId  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+    * deploymentId  **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * name  **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
     * status  **参数解释：** pod状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有7种RUNNING（运行中）、PENDING（未就绪）、SUCCEEDED（成功）、FAILED（失败）、ABNORMAL（异常）、UNKNOWN（未知）、DELETED（已删除）。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
@@ -172,12 +180,13 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     * podNodeIp  **参数解释：** pod节点IP地址。 **取值范围：** 不涉及。
     * podNodeName  **参数解释：** pod节点名称。 **取值范围：** 不涉及。
     * podRoleName  **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
+    * podIp  **参数解释：** pod IP地址。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
     protected static $getters = [
-            'id' => 'getId',
-            'deploymentName' => 'getDeploymentName',
+            'serviceId' => 'getServiceId',
+            'deploymentId' => 'getDeploymentId',
             'name' => 'getName',
             'status' => 'getStatus',
             'limit' => 'getLimit',
@@ -186,7 +195,8 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
             'podId' => 'getPodId',
             'podNodeIp' => 'getPodNodeIp',
             'podNodeName' => 'getPodNodeName',
-            'podRoleName' => 'getPodRoleName'
+            'podRoleName' => 'getPodRoleName',
+            'podIp' => 'getPodIp'
     ];
 
     /**
@@ -247,8 +257,8 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     */
     public function __construct(array $data = null)
     {
-        $this->container['id'] = isset($data['id']) ? $data['id'] : null;
-        $this->container['deploymentName'] = isset($data['deploymentName']) ? $data['deploymentName'] : null;
+        $this->container['serviceId'] = isset($data['serviceId']) ? $data['serviceId'] : null;
+        $this->container['deploymentId'] = isset($data['deploymentId']) ? $data['deploymentId'] : null;
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
@@ -258,6 +268,7 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
         $this->container['podNodeIp'] = isset($data['podNodeIp']) ? $data['podNodeIp'] : null;
         $this->container['podNodeName'] = isset($data['podNodeName']) ? $data['podNodeName'] : null;
         $this->container['podRoleName'] = isset($data['podRoleName']) ? $data['podRoleName'] : null;
+        $this->container['podIp'] = isset($data['podIp']) ? $data['podIp'] : null;
     }
 
     /**
@@ -268,11 +279,11 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-        if ($this->container['id'] === null) {
-            $invalidProperties[] = "'id' can't be null";
+        if ($this->container['serviceId'] === null) {
+            $invalidProperties[] = "'serviceId' can't be null";
         }
-        if ($this->container['deploymentName'] === null) {
-            $invalidProperties[] = "'deploymentName' can't be null";
+        if ($this->container['deploymentId'] === null) {
+            $invalidProperties[] = "'deploymentId' can't be null";
         }
         if ($this->container['name'] === null) {
             $invalidProperties[] = "'name' can't be null";
@@ -298,50 +309,50 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets id
+    * Gets serviceId
     *  **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
     *
     * @return string
     */
-    public function getId()
+    public function getServiceId()
     {
-        return $this->container['id'];
+        return $this->container['serviceId'];
     }
 
     /**
-    * Sets id
+    * Sets serviceId
     *
-    * @param string $id **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+    * @param string $serviceId **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
     *
     * @return $this
     */
-    public function setId($id)
+    public function setServiceId($serviceId)
     {
-        $this->container['id'] = $id;
+        $this->container['serviceId'] = $serviceId;
         return $this;
     }
 
     /**
-    * Gets deploymentName
-    *  **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * Gets deploymentId
+    *  **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
-    public function getDeploymentName()
+    public function getDeploymentId()
     {
-        return $this->container['deploymentName'];
+        return $this->container['deploymentId'];
     }
 
     /**
-    * Sets deploymentName
+    * Sets deploymentId
     *
-    * @param string $deploymentName **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string $deploymentId **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
-    public function setDeploymentName($deploymentName)
+    public function setDeploymentId($deploymentId)
     {
-        $this->container['deploymentName'] = $deploymentName;
+        $this->container['deploymentId'] = $deploymentId;
         return $this;
     }
 
@@ -558,6 +569,30 @@ class ListInferDeploymentPodsRequest implements ModelInterface, ArrayAccess
     public function setPodRoleName($podRoleName)
     {
         $this->container['podRoleName'] = $podRoleName;
+        return $this;
+    }
+
+    /**
+    * Gets podIp
+    *  **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getPodIp()
+    {
+        return $this->container['podIp'];
+    }
+
+    /**
+    * Sets podIp
+    *
+    * @param string|null $podIp **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setPodIp($podIp)
+    {
+        $this->container['podIp'] = $podIp;
         return $this;
     }
 

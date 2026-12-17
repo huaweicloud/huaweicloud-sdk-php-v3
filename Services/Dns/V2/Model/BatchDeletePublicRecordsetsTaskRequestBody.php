@@ -20,8 +20,8 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * recordsetNamePrefixes  **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
+    * recordsetNamePrefixes  **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * recordsetNamePrefixes  **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
+    * recordsetNamePrefixes  **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * recordsetNamePrefixes  **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
+    * recordsetNamePrefixes  **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * recordsetNamePrefixes  **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
+    * recordsetNamePrefixes  **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * recordsetNamePrefixes  **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
+    * recordsetNamePrefixes  **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -191,7 +191,7 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Gets zoneNames
-    *  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     *
     * @return string[]
     */
@@ -203,7 +203,7 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Sets zoneNames
     *
-    * @param string[] $zoneNames **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string[] $zoneNames **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     *
     * @return $this
     */
@@ -215,7 +215,7 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Gets recordsetNamePrefixes
-    *  **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @return string[]
     */
@@ -227,7 +227,7 @@ class BatchDeletePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Sets recordsetNamePrefixes
     *
-    * @param string[] $recordsetNamePrefixes **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string[] $recordsetNamePrefixes **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
     *
     * @return $this
     */

@@ -20,7 +20,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     * filter  filter
     * updateInfo  updateInfo
     *
@@ -34,7 +34,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     * filter  filter
     * updateInfo  updateInfo
     *
@@ -69,7 +69,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     * filter  filter
     * updateInfo  updateInfo
     *
@@ -83,7 +83,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     * filter  filter
     * updateInfo  updateInfo
     *
@@ -97,7 +97,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * zoneNames  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     * filter  filter
     * updateInfo  updateInfo
     *
@@ -205,7 +205,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
 
     /**
     * Gets zoneNames
-    *  **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     *
     * @return string[]
     */
@@ -217,7 +217,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody implements ModelInterface, Arra
     /**
     * Sets zoneNames
     *
-    * @param string[] $zoneNames **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string[] $zoneNames **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
     *
     * @return $this
     */

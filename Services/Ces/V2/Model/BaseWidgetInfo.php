@@ -20,16 +20,16 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * groupId  **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
-    * metrics  **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
-    * title  **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
-    * threshold  **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
-    * thresholdEnabled  **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
-    * view  **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
-    * metricDisplayMode  **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    * groupId  **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
+    * metrics  **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
+    * title  **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
+    * view  **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    * unit  **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -48,16 +48,16 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * groupId  **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
-    * metrics  **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
-    * title  **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
-    * threshold  **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
-    * thresholdEnabled  **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
-    * view  **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
-    * metricDisplayMode  **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    * groupId  **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
+    * metrics  **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
+    * title  **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
+    * view  **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    * unit  **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -97,16 +97,16 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * groupId  **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
-    * metrics  **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
-    * title  **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
-    * threshold  **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
-    * thresholdEnabled  **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
-    * view  **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
-    * metricDisplayMode  **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    * groupId  **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
+    * metrics  **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
+    * title  **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
+    * view  **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    * unit  **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -125,16 +125,16 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * groupId  **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
-    * metrics  **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
-    * title  **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
-    * threshold  **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
-    * thresholdEnabled  **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
-    * view  **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
-    * metricDisplayMode  **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    * groupId  **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
+    * metrics  **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
+    * title  **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
+    * view  **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    * unit  **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -153,16 +153,16 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * groupId  **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
-    * metrics  **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
-    * title  **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
-    * threshold  **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
-    * thresholdEnabled  **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
-    * view  **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
-    * metricDisplayMode  **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    * groupId  **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
+    * metrics  **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
+    * title  **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
+    * view  **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    * unit  **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -373,7 +373,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupId
-    *  **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
+    *  **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
     *
     * @return string|null
     */
@@ -385,7 +385,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets groupId
     *
-    * @param string|null $groupId **参数解释** 视图分组id **约束限制** 不涉及           **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符 **默认取值** 不涉及
+    * @param string|null $groupId **参数解释**： 视图分组id。 **约束限制**： 不涉及。    **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符。 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -397,7 +397,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets metrics
-    *  **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
+    *  **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\WidgetMetric[]
     */
@@ -409,7 +409,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets metrics
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\WidgetMetric[] $metrics **参数解释** 指标列表 **约束限制** 包含的指标数量最多为200个，最少为1个
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\WidgetMetric[] $metrics **参数解释**： 指标列表。 **约束限制**： 包含的指标数量最多为200个，最少为1个。
     *
     * @return $this
     */
@@ -421,7 +421,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets title
-    *  **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
+    *  **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
     *
     * @return string
     */
@@ -433,7 +433,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets title
     *
-    * @param string $title **参数解释** 监控视图标题 **约束限制** 不涉及           **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - **默认取值** 不涉及
+    * @param string $title **参数解释**： 监控视图标题。 **约束限制**： 不涉及。     **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号：” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -445,7 +445,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets threshold
-    *  **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
+    *  **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
     *
     * @return double|null
     */
@@ -457,7 +457,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets threshold
     *
-    * @param double|null $threshold **参数解释** 监控视图指标的阈值 **约束限制** 不涉及   **取值范围** 最小值为0，最大值为1.7976931348623157e+308 **默认取值** 不涉及
+    * @param double|null $threshold **参数解释**： 监控视图指标的阈值。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -469,7 +469,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets thresholdEnabled
-    *  **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
+    *  **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
     *
     * @return bool
     */
@@ -481,7 +481,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets thresholdEnabled
     *
-    * @param bool $thresholdEnabled **参数解释** 阈值是否展示 **约束限制** 不涉及   **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及
+    * @param bool $thresholdEnabled **参数解释**： 阈值是否展示。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -493,7 +493,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets view
-    *  **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
+    *  **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
     *
     * @return string
     */
@@ -505,7 +505,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets view
     *
-    * @param string $view **参数解释** 监控视图图表类型 **约束限制** 不涉及   **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 **默认取值** 不涉及
+    * @param string $view **参数解释**： 监控视图图表类型。 **约束限制**： 不涉及。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -517,7 +517,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets metricDisplayMode
-    *  **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    *  **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     *
     * @return string
     */
@@ -529,7 +529,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets metricDisplayMode
     *
-    * @param string $metricDisplayMode **参数解释** 指标展示类型 **约束限制** 不涉及   **取值范围** - single:单指标展示 - multiple:多指标展示 **默认取值** 不涉及
+    * @param string $metricDisplayMode **参数解释**： 指标展示类型。 **约束限制**： 不涉及。 **取值范围**： - single：单指标展示 - multiple：多指标展示 **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -589,7 +589,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets unit
-    *  **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    *  **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @return string|null
     */
@@ -601,7 +601,7 @@ class BaseWidgetInfo implements ModelInterface, ArrayAccess
     /**
     * Sets unit
     *
-    * @param string|null $unit **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及
+    * @param string|null $unit **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。
     *
     * @return $this
     */

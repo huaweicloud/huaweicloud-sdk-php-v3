@@ -20,8 +20,8 @@ class PageRespInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * contentType  页面类型
-    * content  页面内容
+    * contentType  阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
+    * content  阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class PageRespInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * contentType  页面类型
-    * content  页面内容
+    * contentType  阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
+    * content  阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class PageRespInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * contentType  页面类型
-    * content  页面内容
+    * contentType  阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
+    * content  阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class PageRespInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * contentType  页面类型
-    * content  页面内容
+    * contentType  阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
+    * content  阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class PageRespInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * contentType  页面类型
-    * content  页面内容
+    * contentType  阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
+    * content  阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @var string[]
     */
@@ -139,7 +139,24 @@ class PageRespInfo implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const CONTENT_TYPE_APPLICATION_JSON = 'application/json';
+    const CONTENT_TYPE_TEXT_HTML = 'text/html';
+    const CONTENT_TYPE_TEXT_XML = 'text/xml';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getContentTypeAllowableValues()
+    {
+        return [
+            self::CONTENT_TYPE_APPLICATION_JSON,
+            self::CONTENT_TYPE_TEXT_HTML,
+            self::CONTENT_TYPE_TEXT_XML,
+        ];
+    }
 
 
     /**
@@ -169,6 +186,20 @@ class PageRespInfo implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            $allowedValues = $this->getContentTypeAllowableValues();
+                if (!is_null($this->container['contentType']) && !in_array($this->container['contentType'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'contentType', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
+            if (!is_null($this->container['content']) && (mb_strlen($this->container['content']) > 8192)) {
+                $invalidProperties[] = "invalid value for 'content', the character length must be smaller than or equal to 8192.";
+            }
+            if (!is_null($this->container['content']) && (mb_strlen($this->container['content']) < 1)) {
+                $invalidProperties[] = "invalid value for 'content', the character length must be bigger than or equal to 1.";
+            }
         return $invalidProperties;
     }
 
@@ -185,7 +216,7 @@ class PageRespInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets contentType
-    *  页面类型
+    *  阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
     *
     * @return string|null
     */
@@ -197,7 +228,7 @@ class PageRespInfo implements ModelInterface, ArrayAccess
     /**
     * Sets contentType
     *
-    * @param string|null $contentType 页面类型
+    * @param string|null $contentType 阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
     *
     * @return $this
     */
@@ -209,7 +240,7 @@ class PageRespInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets content
-    *  页面内容
+    *  阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @return string|null
     */
@@ -221,7 +252,7 @@ class PageRespInfo implements ModelInterface, ArrayAccess
     /**
     * Sets content
     *
-    * @param string|null $content 页面内容
+    * @param string|null $content 阻断页面内容。自定义阻断页面时必填，最长8192字符。
     *
     * @return $this
     */

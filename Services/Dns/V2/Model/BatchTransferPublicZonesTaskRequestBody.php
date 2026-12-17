@@ -20,8 +20,8 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * zoneNames  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * targetUser  **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
+    * targetUser  **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * zoneNames  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * targetUser  **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
+    * targetUser  **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * zoneNames  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * targetUser  **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
+    * targetUser  **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * zoneNames  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * targetUser  **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
+    * targetUser  **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * zoneNames  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-    * targetUser  **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * zoneNames  **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
+    * targetUser  **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -197,7 +197,7 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Gets zoneNames
-    *  **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
     *
     * @return string[]
     */
@@ -209,7 +209,7 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
     /**
     * Sets zoneNames
     *
-    * @param string[] $zoneNames **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string[] $zoneNames **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
     *
     * @return $this
     */
@@ -221,7 +221,7 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Gets targetUser
-    *  **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -233,7 +233,7 @@ class BatchTransferPublicZonesTaskRequestBody implements ModelInterface, ArrayAc
     /**
     * Sets targetUser
     *
-    * @param string $targetUser **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string $targetUser **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

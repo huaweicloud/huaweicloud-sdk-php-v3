@@ -21,21 +21,25 @@ class NetworkConnection implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * peerConnectionList  **参数解释**：Peer方式打通网络列表。
+    * sfsTurboConnectionList  **参数解释**：挂载网卡方式打通sfsturbo列表。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'peerConnectionList' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PeerConnectionItem[]'
+            'peerConnectionList' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PeerConnectionItem[]',
+            'sfsTurboConnectionList' => '\HuaweiCloud\SDK\ModelArts\V1\Model\SfsTurboConnectionItem[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * peerConnectionList  **参数解释**：Peer方式打通网络列表。
+    * sfsTurboConnectionList  **参数解释**：挂载网卡方式打通sfsturbo列表。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'peerConnectionList' => null
+        'peerConnectionList' => null,
+        'sfsTurboConnectionList' => null
     ];
 
     /**
@@ -62,31 +66,37 @@ class NetworkConnection implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * peerConnectionList  **参数解释**：Peer方式打通网络列表。
+    * sfsTurboConnectionList  **参数解释**：挂载网卡方式打通sfsturbo列表。
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'peerConnectionList' => 'peerConnectionList'
+            'peerConnectionList' => 'peerConnectionList',
+            'sfsTurboConnectionList' => 'sfsTurboConnectionList'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * peerConnectionList  **参数解释**：Peer方式打通网络列表。
+    * sfsTurboConnectionList  **参数解释**：挂载网卡方式打通sfsturbo列表。
     *
     * @var string[]
     */
     protected static $setters = [
-            'peerConnectionList' => 'setPeerConnectionList'
+            'peerConnectionList' => 'setPeerConnectionList',
+            'sfsTurboConnectionList' => 'setSfsTurboConnectionList'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * peerConnectionList  **参数解释**：Peer方式打通网络列表。
+    * sfsTurboConnectionList  **参数解释**：挂载网卡方式打通sfsturbo列表。
     *
     * @var string[]
     */
     protected static $getters = [
-            'peerConnectionList' => 'getPeerConnectionList'
+            'peerConnectionList' => 'getPeerConnectionList',
+            'sfsTurboConnectionList' => 'getSfsTurboConnectionList'
     ];
 
     /**
@@ -148,6 +158,7 @@ class NetworkConnection implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['peerConnectionList'] = isset($data['peerConnectionList']) ? $data['peerConnectionList'] : null;
+        $this->container['sfsTurboConnectionList'] = isset($data['sfsTurboConnectionList']) ? $data['sfsTurboConnectionList'] : null;
     }
 
     /**
@@ -193,6 +204,30 @@ class NetworkConnection implements ModelInterface, ArrayAccess
     public function setPeerConnectionList($peerConnectionList)
     {
         $this->container['peerConnectionList'] = $peerConnectionList;
+        return $this;
+    }
+
+    /**
+    * Gets sfsTurboConnectionList
+    *  **参数解释**：挂载网卡方式打通sfsturbo列表。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\SfsTurboConnectionItem[]|null
+    */
+    public function getSfsTurboConnectionList()
+    {
+        return $this->container['sfsTurboConnectionList'];
+    }
+
+    /**
+    * Sets sfsTurboConnectionList
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\SfsTurboConnectionItem[]|null $sfsTurboConnectionList **参数解释**：挂载网卡方式打通sfsturbo列表。
+    *
+    * @return $this
+    */
+    public function setSfsTurboConnectionList($sfsTurboConnectionList)
+    {
+        $this->container['sfsTurboConnectionList'] = $sfsTurboConnectionList;
         return $this;
     }
 

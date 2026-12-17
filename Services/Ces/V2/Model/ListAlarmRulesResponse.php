@@ -22,7 +22,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * alarms  **参数解释**： 告警规则列表。 **取值范围**： 最多包含100个告警规则信息。
-    * count  **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    * count  **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @var string[]
     */
@@ -34,7 +34,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * alarms  **参数解释**： 告警规则列表。 **取值范围**： 最多包含100个告警规则信息。
-    * count  **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    * count  **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @var string[]
     */
@@ -67,7 +67,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * alarms  **参数解释**： 告警规则列表。 **取值范围**： 最多包含100个告警规则信息。
-    * count  **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    * count  **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @var string[]
     */
@@ -79,7 +79,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * alarms  **参数解释**： 告警规则列表。 **取值范围**： 最多包含100个告警规则信息。
-    * count  **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    * count  **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @var string[]
     */
@@ -91,7 +91,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * alarms  **参数解释**： 告警规则列表。 **取值范围**： 最多包含100个告警规则信息。
-    * count  **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    * count  **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @var string[]
     */
@@ -216,7 +216,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets count
-    *  **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    *  **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @return int|null
     */
@@ -228,7 +228,7 @@ class ListAlarmRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets count
     *
-    * @param int|null $count **参数解释**： 告警规则总数。 **取值范围**： [0,10000]
+    * @param int|null $count **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。
     *
     * @return $this
     */

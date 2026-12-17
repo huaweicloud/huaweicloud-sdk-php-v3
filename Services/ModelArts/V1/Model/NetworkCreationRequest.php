@@ -31,7 +31,7 @@ class NetworkCreationRequest implements ModelInterface, ArrayAccess
             'apiVersion' => 'string',
             'kind' => 'string',
             'metadata' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NetworkMetadataCreation',
-            'spec' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NetworkSpec'
+            'spec' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NetworkSpecCreation'
     ];
 
     /**
@@ -293,7 +293,7 @@ class NetworkCreationRequest implements ModelInterface, ArrayAccess
     * Gets spec
     *  spec
     *
-    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NetworkSpec
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NetworkSpecCreation
     */
     public function getSpec()
     {
@@ -303,7 +303,7 @@ class NetworkCreationRequest implements ModelInterface, ArrayAccess
     /**
     * Sets spec
     *
-    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NetworkSpec $spec spec
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NetworkSpecCreation $spec spec
     *
     * @return $this
     */

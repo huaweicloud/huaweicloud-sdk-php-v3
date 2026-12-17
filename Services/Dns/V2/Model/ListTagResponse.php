@@ -21,8 +21,8 @@ class ListTagResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * resources  标签资源信息列表。
-    * totalCount  资源总数。
+    * resources  **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
+    * totalCount  **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -33,8 +33,8 @@ class ListTagResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * resources  标签资源信息列表。
-    * totalCount  资源总数。
+    * resources  **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
+    * totalCount  **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -66,8 +66,8 @@ class ListTagResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * resources  标签资源信息列表。
-    * totalCount  资源总数。
+    * resources  **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
+    * totalCount  **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -78,8 +78,8 @@ class ListTagResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * resources  标签资源信息列表。
-    * totalCount  资源总数。
+    * resources  **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
+    * totalCount  **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -90,8 +90,8 @@ class ListTagResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * resources  标签资源信息列表。
-    * totalCount  资源总数。
+    * resources  **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
+    * totalCount  **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -186,7 +186,7 @@ class ListTagResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets resources
-    *  标签资源信息列表。
+    *  **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\ResourceItem[]|null
     */
@@ -198,7 +198,7 @@ class ListTagResponse implements ModelInterface, ArrayAccess
     /**
     * Sets resources
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\ResourceItem[]|null $resources 标签资源信息列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\ResourceItem[]|null $resources **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
     *
     * @return $this
     */
@@ -210,7 +210,7 @@ class ListTagResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets totalCount
-    *  资源总数。
+    *  **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -222,7 +222,7 @@ class ListTagResponse implements ModelInterface, ArrayAccess
     /**
     * Sets totalCount
     *
-    * @param int|null $totalCount 资源总数。
+    * @param int|null $totalCount **参数解释：** 资源总数。 **取值范围：** 不涉及。
     *
     * @return $this
     */

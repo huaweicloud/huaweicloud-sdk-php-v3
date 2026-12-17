@@ -23,13 +23,15 @@ class Taints implements ModelInterface, ArrayAccess
     * key  **参数解释**：键。 **取值范围**：不涉及。
     * value  **参数解释**：值。 **取值范围**：不涉及。
     * effect  **参数解释**：作用效果。 **取值范围**：不涉及。
+    * timeAdded  **参数解释**：添加污点的时间。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'key' => 'string',
             'value' => 'string',
-            'effect' => 'string'
+            'effect' => 'string',
+            'timeAdded' => '\DateTime'
     ];
 
     /**
@@ -37,13 +39,15 @@ class Taints implements ModelInterface, ArrayAccess
     * key  **参数解释**：键。 **取值范围**：不涉及。
     * value  **参数解释**：值。 **取值范围**：不涉及。
     * effect  **参数解释**：作用效果。 **取值范围**：不涉及。
+    * timeAdded  **参数解释**：添加污点的时间。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'key' => null,
         'value' => null,
-        'effect' => null
+        'effect' => null,
+        'timeAdded' => 'date-time'
     ];
 
     /**
@@ -72,13 +76,15 @@ class Taints implements ModelInterface, ArrayAccess
     * key  **参数解释**：键。 **取值范围**：不涉及。
     * value  **参数解释**：值。 **取值范围**：不涉及。
     * effect  **参数解释**：作用效果。 **取值范围**：不涉及。
+    * timeAdded  **参数解释**：添加污点的时间。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'key' => 'key',
             'value' => 'value',
-            'effect' => 'effect'
+            'effect' => 'effect',
+            'timeAdded' => 'timeAdded'
     ];
 
     /**
@@ -86,13 +92,15 @@ class Taints implements ModelInterface, ArrayAccess
     * key  **参数解释**：键。 **取值范围**：不涉及。
     * value  **参数解释**：值。 **取值范围**：不涉及。
     * effect  **参数解释**：作用效果。 **取值范围**：不涉及。
+    * timeAdded  **参数解释**：添加污点的时间。
     *
     * @var string[]
     */
     protected static $setters = [
             'key' => 'setKey',
             'value' => 'setValue',
-            'effect' => 'setEffect'
+            'effect' => 'setEffect',
+            'timeAdded' => 'setTimeAdded'
     ];
 
     /**
@@ -100,13 +108,15 @@ class Taints implements ModelInterface, ArrayAccess
     * key  **参数解释**：键。 **取值范围**：不涉及。
     * value  **参数解释**：值。 **取值范围**：不涉及。
     * effect  **参数解释**：作用效果。 **取值范围**：不涉及。
+    * timeAdded  **参数解释**：添加污点的时间。
     *
     * @var string[]
     */
     protected static $getters = [
             'key' => 'getKey',
             'value' => 'getValue',
-            'effect' => 'getEffect'
+            'effect' => 'getEffect',
+            'timeAdded' => 'getTimeAdded'
     ];
 
     /**
@@ -170,6 +180,7 @@ class Taints implements ModelInterface, ArrayAccess
         $this->container['key'] = isset($data['key']) ? $data['key'] : null;
         $this->container['value'] = isset($data['value']) ? $data['value'] : null;
         $this->container['effect'] = isset($data['effect']) ? $data['effect'] : null;
+        $this->container['timeAdded'] = isset($data['timeAdded']) ? $data['timeAdded'] : null;
     }
 
     /**
@@ -287,6 +298,30 @@ class Taints implements ModelInterface, ArrayAccess
     public function setEffect($effect)
     {
         $this->container['effect'] = $effect;
+        return $this;
+    }
+
+    /**
+    * Gets timeAdded
+    *  **参数解释**：添加污点的时间。
+    *
+    * @return \DateTime|null
+    */
+    public function getTimeAdded()
+    {
+        return $this->container['timeAdded'];
+    }
+
+    /**
+    * Sets timeAdded
+    *
+    * @param \DateTime|null $timeAdded **参数解释**：添加污点的时间。
+    *
+    * @return $this
+    */
+    public function setTimeAdded($timeAdded)
+    {
+        $this->container['timeAdded'] = $timeAdded;
         return $this;
     }
 

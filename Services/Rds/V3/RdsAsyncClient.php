@@ -845,6 +845,74 @@ class RdsAsyncClient extends Client
     }
 
     /**
+     * 批量小版本升级
+     *
+     * 批量升级实例的小版本。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchUpgradeInstancesAsync($request)
+    {
+        return $this->batchUpgradeInstancesAsyncWithHttpInfo($request);
+    }
+    
+    public function batchUpgradeInstancesAsyncWithHttpInfo($request){
+        $collection_formats = [];
+        $resourcePath = '/v3/{project_id}/instances/batch-upgrade';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['xLanguage'] !== null) {
+            $headerParams['x_language'] = $localVarParams['xLanguage'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Rds\V3\Model\BatchUpgradeInstancesResponse',
+            $collectionFormats=$collection_formats,
+            $requestType='\HuaweiCloud\SDK\Rds\V3\Model\BatchUpgradeInstancesRequest',
+            $asyncRequest = true);
+    }
+
+    /**
      * 切换实例备份方式（PostgreSQL）
      *
      * 备份管理通用配置接口，目前支持切换备份方式
@@ -13494,9 +13562,9 @@ class RdsAsyncClient extends Client
     }
 
     /**
-     * 根据实例id查询sqlserver TDE状态
+     * 根据实例id查询TDE状态
      *
-     * 根据实例id查询sqlserver TDE状态
+     * 根据实例id查询TDE状态
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -15739,9 +15807,9 @@ class RdsAsyncClient extends Client
     }
 
     /**
-     * sqlserverTDE开关
+     * TDE开关
      *
-     * sqlserverTDE开关。
+     * TDE开关。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *

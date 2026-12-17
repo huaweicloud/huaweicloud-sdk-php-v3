@@ -25,7 +25,7 @@ class BatchBindApiKeyRequest implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $openAPITypes = [
-            'keyIds' => '\HuaweiCloud\SDK\ModelArts\V1\Model\BatchBindApiKeyRequestKeyIds[]'
+            'keyIds' => 'string[]'
     ];
 
     /**
@@ -179,7 +179,7 @@ class BatchBindApiKeyRequest implements ModelInterface, ArrayAccess
     * Gets keyIds
     *  **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
     *
-    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\BatchBindApiKeyRequestKeyIds[]
+    * @return string[]
     */
     public function getKeyIds()
     {
@@ -189,7 +189,7 @@ class BatchBindApiKeyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets keyIds
     *
-    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\BatchBindApiKeyRequestKeyIds[] $keyIds **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
+    * @param string[] $keyIds **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
     *
     * @return $this
     */

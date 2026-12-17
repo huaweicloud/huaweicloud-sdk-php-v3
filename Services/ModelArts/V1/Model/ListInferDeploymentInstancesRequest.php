@@ -20,8 +20,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释：** 服务唯一id
-    * name  **参数解释：** 服务部署名字，可以为all
+    * serviceId  **参数解释：** 服务唯一id
+    * deploymentId  **参数解释：** 服务部署id，可以为all
     * status  **参数解释：** 服务实例状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有4种RUNNING（运行中）、ERROR（错误）、INIT（初始化）、DELETED（已删除)。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
     * offset  **参数解释：** 分页列表的起始页。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 0。
@@ -30,8 +30,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $openAPITypes = [
-            'id' => 'string',
-            'name' => 'string',
+            'serviceId' => 'string',
+            'deploymentId' => 'string',
             'status' => 'string[]',
             'limit' => 'int',
             'offset' => 'string',
@@ -40,8 +40,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释：** 服务唯一id
-    * name  **参数解释：** 服务部署名字，可以为all
+    * serviceId  **参数解释：** 服务唯一id
+    * deploymentId  **参数解释：** 服务部署id，可以为all
     * status  **参数解释：** 服务实例状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有4种RUNNING（运行中）、ERROR（错误）、INIT（初始化）、DELETED（已删除)。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
     * offset  **参数解释：** 分页列表的起始页。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 0。
@@ -50,8 +50,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'id' => null,
-        'name' => null,
+        'serviceId' => null,
+        'deploymentId' => null,
         'status' => null,
         'limit' => 'int32',
         'offset' => null,
@@ -81,8 +81,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释：** 服务唯一id
-    * name  **参数解释：** 服务部署名字，可以为all
+    * serviceId  **参数解释：** 服务唯一id
+    * deploymentId  **参数解释：** 服务部署id，可以为all
     * status  **参数解释：** 服务实例状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有4种RUNNING（运行中）、ERROR（错误）、INIT（初始化）、DELETED（已删除)。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
     * offset  **参数解释：** 分页列表的起始页。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 0。
@@ -91,8 +91,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $attributeMap = [
-            'id' => 'id',
-            'name' => 'name',
+            'serviceId' => 'service_id',
+            'deploymentId' => 'deployment_id',
             'status' => 'status',
             'limit' => 'limit',
             'offset' => 'offset',
@@ -101,8 +101,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释：** 服务唯一id
-    * name  **参数解释：** 服务部署名字，可以为all
+    * serviceId  **参数解释：** 服务唯一id
+    * deploymentId  **参数解释：** 服务部署id，可以为all
     * status  **参数解释：** 服务实例状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有4种RUNNING（运行中）、ERROR（错误）、INIT（初始化）、DELETED（已删除)。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
     * offset  **参数解释：** 分页列表的起始页。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 0。
@@ -111,8 +111,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $setters = [
-            'id' => 'setId',
-            'name' => 'setName',
+            'serviceId' => 'setServiceId',
+            'deploymentId' => 'setDeploymentId',
             'status' => 'setStatus',
             'limit' => 'setLimit',
             'offset' => 'setOffset',
@@ -121,8 +121,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释：** 服务唯一id
-    * name  **参数解释：** 服务部署名字，可以为all
+    * serviceId  **参数解释：** 服务唯一id
+    * deploymentId  **参数解释：** 服务部署id，可以为all
     * status  **参数解释：** 服务实例状态，一次支持多种状态筛选，多种状态以\",\"连接，不能存在空格。默认不过滤。取值范围有4种RUNNING（运行中）、ERROR（错误）、INIT（初始化）、DELETED（已删除)。 **约束限制：** 不涉及。
     * limit  **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
     * offset  **参数解释：** 分页列表的起始页。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 0。
@@ -131,8 +131,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $getters = [
-            'id' => 'getId',
-            'name' => 'getName',
+            'serviceId' => 'getServiceId',
+            'deploymentId' => 'getDeploymentId',
             'status' => 'getStatus',
             'limit' => 'getLimit',
             'offset' => 'getOffset',
@@ -197,8 +197,8 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     */
     public function __construct(array $data = null)
     {
-        $this->container['id'] = isset($data['id']) ? $data['id'] : null;
-        $this->container['name'] = isset($data['name']) ? $data['name'] : null;
+        $this->container['serviceId'] = isset($data['serviceId']) ? $data['serviceId'] : null;
+        $this->container['deploymentId'] = isset($data['deploymentId']) ? $data['deploymentId'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
         $this->container['offset'] = isset($data['offset']) ? $data['offset'] : null;
@@ -213,11 +213,11 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-        if ($this->container['id'] === null) {
-            $invalidProperties[] = "'id' can't be null";
+        if ($this->container['serviceId'] === null) {
+            $invalidProperties[] = "'serviceId' can't be null";
         }
-        if ($this->container['name'] === null) {
-            $invalidProperties[] = "'name' can't be null";
+        if ($this->container['deploymentId'] === null) {
+            $invalidProperties[] = "'deploymentId' can't be null";
         }
             if (!is_null($this->container['limit']) && ($this->container['limit'] > 500)) {
                 $invalidProperties[] = "invalid value for 'limit', must be smaller than or equal to 500.";
@@ -240,50 +240,50 @@ class ListInferDeploymentInstancesRequest implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets id
+    * Gets serviceId
     *  **参数解释：** 服务唯一id
     *
     * @return string
     */
-    public function getId()
+    public function getServiceId()
     {
-        return $this->container['id'];
+        return $this->container['serviceId'];
     }
 
     /**
-    * Sets id
+    * Sets serviceId
     *
-    * @param string $id **参数解释：** 服务唯一id
+    * @param string $serviceId **参数解释：** 服务唯一id
     *
     * @return $this
     */
-    public function setId($id)
+    public function setServiceId($serviceId)
     {
-        $this->container['id'] = $id;
+        $this->container['serviceId'] = $serviceId;
         return $this;
     }
 
     /**
-    * Gets name
-    *  **参数解释：** 服务部署名字，可以为all
+    * Gets deploymentId
+    *  **参数解释：** 服务部署id，可以为all
     *
     * @return string
     */
-    public function getName()
+    public function getDeploymentId()
     {
-        return $this->container['name'];
+        return $this->container['deploymentId'];
     }
 
     /**
-    * Sets name
+    * Sets deploymentId
     *
-    * @param string $name **参数解释：** 服务部署名字，可以为all
+    * @param string $deploymentId **参数解释：** 服务部署id，可以为all
     *
     * @return $this
     */
-    public function setName($name)
+    public function setDeploymentId($deploymentId)
     {
-        $this->container['name'] = $name;
+        $this->container['deploymentId'] = $deploymentId;
         return $this;
     }
 

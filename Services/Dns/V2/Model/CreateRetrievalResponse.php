@@ -21,12 +21,12 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  找回请求ID。
-    * zoneName  域名。
+    * id  **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * status  **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
+    * createdAt  **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -41,12 +41,12 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  找回请求ID。
-    * zoneName  域名。
+    * id  **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * status  **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
+    * createdAt  **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -82,12 +82,12 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  找回请求ID。
-    * zoneName  域名。
+    * id  **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * status  **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
+    * createdAt  **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -102,12 +102,12 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  找回请求ID。
-    * zoneName  域名。
+    * id  **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * status  **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
+    * createdAt  **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -122,12 +122,12 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  找回请求ID。
-    * zoneName  域名。
+    * id  **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
+    * zoneName  **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     * record  record
-    * status  找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
-    * createdAt  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updatedAt  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * status  **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
+    * createdAt  **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -230,7 +230,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  找回请求ID。
+    *  **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -242,7 +242,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 找回请求ID。
+    * @param string|null $id **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -254,7 +254,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets zoneName
-    *  域名。
+    *  **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -266,7 +266,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
     /**
     * Sets zoneName
     *
-    * @param string|null $zoneName 域名。
+    * @param string|null $zoneName **参数解释：** 待找回的公网域名。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -302,7 +302,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
+    *  **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
     *
     * @return string|null
     */
@@ -314,7 +314,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param string|null $status 找回状态。  取值范围：  PENDING：处理中 VERIFIED：已验证 CREATED：已找回 EXPIRED：已失效
+    * @param string|null $status **参数解释：** 域名找回状态。 **取值范围：** - PENDING：处理中 - VERIFIED：已验证 - CREATED：已找回 - EXPIRED：已失效
     *
     * @return $this
     */
@@ -326,7 +326,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -338,7 +338,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $createdAt **参数解释：** 域名找回请求的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -350,7 +350,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -362,7 +362,7 @@ class CreateRetrievalResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $updatedAt **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

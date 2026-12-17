@@ -20,13 +20,13 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * marker  分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
-    * limit  分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    * marker  **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 资源状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败  **默认取值：** 不涉及。
-    * resourceType  弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    * resourceType  **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -42,13 +42,13 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * marker  分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
-    * limit  分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    * marker  **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 资源状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败  **默认取值：** 不涉及。
-    * resourceType  弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    * resourceType  **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -85,13 +85,13 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * marker  分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
-    * limit  分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    * marker  **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 资源状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败  **默认取值：** 不涉及。
-    * resourceType  弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    * resourceType  **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -107,13 +107,13 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * marker  分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
-    * limit  分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    * marker  **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 资源状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败  **默认取值：** 不涉及。
-    * resourceType  弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    * resourceType  **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -129,13 +129,13 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * marker  分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
-    * limit  分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
-    * offset  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
-    * tags  资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    * marker  **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * limit  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
+    * offset  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
+    * tags  **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 资源状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败  **默认取值：** 不涉及。
-    * resourceType  弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    * resourceType  **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -240,7 +240,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets marker
-    *  分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
+    *  **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -252,7 +252,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets marker
     *
-    * @param string|null $marker 分页查询起始的资源ID，为空时为查询第一页。 默认值为空。
+    * @param string|null $marker **参数解释：** 分页查询起始的资源ID，为空时为查询第一页。 获取方式：从上一页查询结果中最后一个资源的ID获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -264,7 +264,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets limit
-    *  分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
+    *  **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
     *
     * @return int|null
     */
@@ -276,7 +276,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets limit
     *
-    * @param int|null $limit 分页查询时配置每页返回的资源个数。 取值范围：0~500 取值一般为10，20，50。默认值为500。
+    * @param int|null $limit **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
     *
     * @return $this
     */
@@ -288,7 +288,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets offset
-    *  分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
+    *  **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
     *
     * @return int|null
     */
@@ -300,7 +300,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets offset
     *
-    * @param int|null $offset 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 取值范围：0~2147483647 默认值为0。 当设置marker不为空时，以marker为分页起始标识，offset不生效。
+    * @param int|null $offset **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
     *
     * @return $this
     */
@@ -312,7 +312,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  反向解析关联的企业项目ID，长度不超过36个字符。
+    *  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -324,7 +324,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId 反向解析关联的企业项目ID，长度不超过36个字符。
+    * @param string|null $enterpriseProjectId **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 长度不超过36个字符。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -336,7 +336,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    *  **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -348,7 +348,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param string|null $tags 资源标签。 取值格式：key1,value1|key2,value2 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。
+    * @param string|null $tags **参数解释：** 资源标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -384,7 +384,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceType
-    *  弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    *  **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -396,7 +396,7 @@ class ListPtrsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets resourceType
     *
-    * @param string|null $resourceType 弹性公网IP类型。  取值范围： publicip：弹性公网IP（EIP）
+    * @param string|null $resourceType **参数解释：** 弹性公网IP类型。 **约束限制：** 不涉及。 **取值范围：** - publicip：弹性公网IP（EIP）  **默认取值：** 不涉及。
     *
     * @return $this
     */

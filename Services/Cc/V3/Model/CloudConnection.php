@@ -28,9 +28,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
     * createdAt  实例创建时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * updatedAt  实例更新时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * tags  实例标签。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     * status  云连接实例的状态。ACTIVE：表示状态可用。
     * adminStateUp  云连接实例的管理状态。
-    * usedScene  云连接使用场景。 - VPC：虚拟私有云。
     * networkInstanceNumber  云连接实例关联网络实例的个数。
     * bandwidthPackageNumber  云连接实例关联带宽包的个数。
     * interRegionBandwidthNumber  云连接实例关联域间带宽的个数。
@@ -46,9 +47,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
             'createdAt' => '\DateTime',
             'updatedAt' => '\DateTime',
             'tags' => '\HuaweiCloud\SDK\Cc\V3\Model\Tag[]',
+            'usedScene' => 'string',
+            'syncTag' => 'string[]',
             'status' => 'string',
             'adminStateUp' => 'bool',
-            'usedScene' => 'string',
             'networkInstanceNumber' => 'int',
             'bandwidthPackageNumber' => 'int',
             'interRegionBandwidthNumber' => 'int'
@@ -64,9 +66,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
     * createdAt  实例创建时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * updatedAt  实例更新时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * tags  实例标签。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     * status  云连接实例的状态。ACTIVE：表示状态可用。
     * adminStateUp  云连接实例的管理状态。
-    * usedScene  云连接使用场景。 - VPC：虚拟私有云。
     * networkInstanceNumber  云连接实例关联网络实例的个数。
     * bandwidthPackageNumber  云连接实例关联带宽包的个数。
     * interRegionBandwidthNumber  云连接实例关联域间带宽的个数。
@@ -82,9 +85,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
         'createdAt' => 'date-time',
         'updatedAt' => 'date-time',
         'tags' => null,
+        'usedScene' => null,
+        'syncTag' => null,
         'status' => null,
         'adminStateUp' => null,
-        'usedScene' => null,
         'networkInstanceNumber' => 'int32',
         'bandwidthPackageNumber' => 'int32',
         'interRegionBandwidthNumber' => 'int32'
@@ -121,9 +125,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
     * createdAt  实例创建时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * updatedAt  实例更新时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * tags  实例标签。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     * status  云连接实例的状态。ACTIVE：表示状态可用。
     * adminStateUp  云连接实例的管理状态。
-    * usedScene  云连接使用场景。 - VPC：虚拟私有云。
     * networkInstanceNumber  云连接实例关联网络实例的个数。
     * bandwidthPackageNumber  云连接实例关联带宽包的个数。
     * interRegionBandwidthNumber  云连接实例关联域间带宽的个数。
@@ -139,9 +144,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
             'createdAt' => 'created_at',
             'updatedAt' => 'updated_at',
             'tags' => 'tags',
+            'usedScene' => 'used_scene',
+            'syncTag' => 'sync_tag',
             'status' => 'status',
             'adminStateUp' => 'admin_state_up',
-            'usedScene' => 'used_scene',
             'networkInstanceNumber' => 'network_instance_number',
             'bandwidthPackageNumber' => 'bandwidth_package_number',
             'interRegionBandwidthNumber' => 'inter_region_bandwidth_number'
@@ -157,9 +163,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
     * createdAt  实例创建时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * updatedAt  实例更新时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * tags  实例标签。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     * status  云连接实例的状态。ACTIVE：表示状态可用。
     * adminStateUp  云连接实例的管理状态。
-    * usedScene  云连接使用场景。 - VPC：虚拟私有云。
     * networkInstanceNumber  云连接实例关联网络实例的个数。
     * bandwidthPackageNumber  云连接实例关联带宽包的个数。
     * interRegionBandwidthNumber  云连接实例关联域间带宽的个数。
@@ -175,9 +182,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
             'createdAt' => 'setCreatedAt',
             'updatedAt' => 'setUpdatedAt',
             'tags' => 'setTags',
+            'usedScene' => 'setUsedScene',
+            'syncTag' => 'setSyncTag',
             'status' => 'setStatus',
             'adminStateUp' => 'setAdminStateUp',
-            'usedScene' => 'setUsedScene',
             'networkInstanceNumber' => 'setNetworkInstanceNumber',
             'bandwidthPackageNumber' => 'setBandwidthPackageNumber',
             'interRegionBandwidthNumber' => 'setInterRegionBandwidthNumber'
@@ -193,9 +201,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
     * createdAt  实例创建时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * updatedAt  实例更新时间。UTC时间格式，yyyy-MM-ddTHH:mm:ss。
     * tags  实例标签。
+    * usedScene  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     * status  云连接实例的状态。ACTIVE：表示状态可用。
     * adminStateUp  云连接实例的管理状态。
-    * usedScene  云连接使用场景。 - VPC：虚拟私有云。
     * networkInstanceNumber  云连接实例关联网络实例的个数。
     * bandwidthPackageNumber  云连接实例关联带宽包的个数。
     * interRegionBandwidthNumber  云连接实例关联域间带宽的个数。
@@ -211,9 +220,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
             'createdAt' => 'getCreatedAt',
             'updatedAt' => 'getUpdatedAt',
             'tags' => 'getTags',
+            'usedScene' => 'getUsedScene',
+            'syncTag' => 'getSyncTag',
             'status' => 'getStatus',
             'adminStateUp' => 'getAdminStateUp',
-            'usedScene' => 'getUsedScene',
             'networkInstanceNumber' => 'getNetworkInstanceNumber',
             'bandwidthPackageNumber' => 'getBandwidthPackageNumber',
             'interRegionBandwidthNumber' => 'getInterRegionBandwidthNumber'
@@ -259,21 +269,11 @@ class CloudConnection implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
-    const STATUS_ACTIVE = 'ACTIVE';
     const USED_SCENE_VPC = 'vpc';
+    const USED_SCENE_ER = 'er';
+    const SYNC_TAG_GCB = 'gcb';
+    const STATUS_ACTIVE = 'ACTIVE';
     
-
-    /**
-    * Gets allowable values of the enum
-    *
-    * @return string[]
-    */
-    public function getStatusAllowableValues()
-    {
-        return [
-            self::STATUS_ACTIVE,
-        ];
-    }
 
     /**
     * Gets allowable values of the enum
@@ -284,6 +284,31 @@ class CloudConnection implements ModelInterface, ArrayAccess
     {
         return [
             self::USED_SCENE_VPC,
+            self::USED_SCENE_ER,
+        ];
+    }
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getSyncTagAllowableValues()
+    {
+        return [
+            self::SYNC_TAG_GCB,
+        ];
+    }
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getStatusAllowableValues()
+    {
+        return [
+            self::STATUS_ACTIVE,
         ];
     }
 
@@ -311,9 +336,10 @@ class CloudConnection implements ModelInterface, ArrayAccess
         $this->container['createdAt'] = isset($data['createdAt']) ? $data['createdAt'] : null;
         $this->container['updatedAt'] = isset($data['updatedAt']) ? $data['updatedAt'] : null;
         $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
+        $this->container['usedScene'] = isset($data['usedScene']) ? $data['usedScene'] : null;
+        $this->container['syncTag'] = isset($data['syncTag']) ? $data['syncTag'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['adminStateUp'] = isset($data['adminStateUp']) ? $data['adminStateUp'] : null;
-        $this->container['usedScene'] = isset($data['usedScene']) ? $data['usedScene'] : null;
         $this->container['networkInstanceNumber'] = isset($data['networkInstanceNumber']) ? $data['networkInstanceNumber'] : null;
         $this->container['bandwidthPackageNumber'] = isset($data['bandwidthPackageNumber']) ? $data['bandwidthPackageNumber'] : null;
         $this->container['interRegionBandwidthNumber'] = isset($data['interRegionBandwidthNumber']) ? $data['interRegionBandwidthNumber'] : null;
@@ -387,6 +413,14 @@ class CloudConnection implements ModelInterface, ArrayAccess
         if ($this->container['updatedAt'] === null) {
             $invalidProperties[] = "'updatedAt' can't be null";
         }
+            $allowedValues = $this->getUsedSceneAllowableValues();
+                if (!is_null($this->container['usedScene']) && !in_array($this->container['usedScene'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'usedScene', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
             $allowedValues = $this->getStatusAllowableValues();
                 if (!is_null($this->container['status']) && !in_array($this->container['status'], $allowedValues, true)) {
                 $invalidProperties[] = sprintf(
@@ -400,20 +434,6 @@ class CloudConnection implements ModelInterface, ArrayAccess
             }
             if (!is_null($this->container['status']) && (mb_strlen($this->container['status']) < 0)) {
                 $invalidProperties[] = "invalid value for 'status', the character length must be bigger than or equal to 0.";
-            }
-            $allowedValues = $this->getUsedSceneAllowableValues();
-                if (!is_null($this->container['usedScene']) && !in_array($this->container['usedScene'], $allowedValues, true)) {
-                $invalidProperties[] = sprintf(
-                "invalid value for 'usedScene', must be one of '%s'",
-                implode("', '", $allowedValues)
-                );
-            }
-
-            if (!is_null($this->container['usedScene']) && (mb_strlen($this->container['usedScene']) > 36)) {
-                $invalidProperties[] = "invalid value for 'usedScene', the character length must be smaller than or equal to 36.";
-            }
-            if (!is_null($this->container['usedScene']) && (mb_strlen($this->container['usedScene']) < 0)) {
-                $invalidProperties[] = "invalid value for 'usedScene', the character length must be bigger than or equal to 0.";
             }
             if (!is_null($this->container['networkInstanceNumber']) && ($this->container['networkInstanceNumber'] >= 10000)) {
                 $invalidProperties[] = "invalid value for 'networkInstanceNumber', must be smaller than 10000.";
@@ -640,6 +660,54 @@ class CloudConnection implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets usedScene
+    *  - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    *
+    * @return string|null
+    */
+    public function getUsedScene()
+    {
+        return $this->container['usedScene'];
+    }
+
+    /**
+    * Sets usedScene
+    *
+    * @param string|null $usedScene - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+    *
+    * @return $this
+    */
+    public function setUsedScene($usedScene)
+    {
+        $this->container['usedScene'] = $usedScene;
+        return $this;
+    }
+
+    /**
+    * Gets syncTag
+    *  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+    *
+    * @return string[]|null
+    */
+    public function getSyncTag()
+    {
+        return $this->container['syncTag'];
+    }
+
+    /**
+    * Sets syncTag
+    *
+    * @param string[]|null $syncTag - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+    *
+    * @return $this
+    */
+    public function setSyncTag($syncTag)
+    {
+        $this->container['syncTag'] = $syncTag;
+        return $this;
+    }
+
+    /**
     * Gets status
     *  云连接实例的状态。ACTIVE：表示状态可用。
     *
@@ -684,30 +752,6 @@ class CloudConnection implements ModelInterface, ArrayAccess
     public function setAdminStateUp($adminStateUp)
     {
         $this->container['adminStateUp'] = $adminStateUp;
-        return $this;
-    }
-
-    /**
-    * Gets usedScene
-    *  云连接使用场景。 - VPC：虚拟私有云。
-    *
-    * @return string|null
-    */
-    public function getUsedScene()
-    {
-        return $this->container['usedScene'];
-    }
-
-    /**
-    * Sets usedScene
-    *
-    * @param string|null $usedScene 云连接使用场景。 - VPC：虚拟私有云。
-    *
-    * @return $this
-    */
-    public function setUsedScene($usedScene)
-    {
-        $this->container['usedScene'] = $usedScene;
         return $this;
     }
 

@@ -20,7 +20,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * notificationMaskIds  屏蔽规则编号
+    * notificationMaskIds  **参数解释**： 屏蔽规则编号。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * notificationMaskIds  屏蔽规则编号
+    * notificationMaskIds  **参数解释**： 屏蔽规则编号。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * notificationMaskIds  屏蔽规则编号
+    * notificationMaskIds  **参数解释**： 屏蔽规则编号。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * notificationMaskIds  屏蔽规则编号
+    * notificationMaskIds  **参数解释**： 屏蔽规则编号。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * notificationMaskIds  屏蔽规则编号
+    * notificationMaskIds  **参数解释**： 屏蔽规则编号。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
 
     /**
     * Gets notificationMaskIds
-    *  屏蔽规则编号
+    *  **参数解释**： 屏蔽规则编号。
     *
     * @return string[]
     */
@@ -189,7 +189,7 @@ class BatchDeleteNotificationMasksRequestBody implements ModelInterface, ArrayAc
     /**
     * Sets notificationMaskIds
     *
-    * @param string[] $notificationMaskIds 屏蔽规则编号
+    * @param string[] $notificationMaskIds **参数解释**： 屏蔽规则编号。
     *
     * @return $this
     */

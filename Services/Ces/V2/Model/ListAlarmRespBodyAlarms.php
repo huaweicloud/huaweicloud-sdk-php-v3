@@ -20,25 +20,30 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * alarmId  **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
-    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
-    * description  **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
-    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    * alarmId  **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
+    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
+    * description  **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     * policies  **参数解释**： 告警策略 **取值范围**： 最多包含100个策略。
     * resources  **参数解释**： 资源列表，关联资源需要使用[[查询告警规则资源列表](https://support.huaweicloud.com/api-ces/ListAlarmRuleResources.html)](tag:hc)[[查询告警规则资源列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRuleResources.html)](tag:hk)[[查询告警规则资源列表](https://support.huaweicloud.com/eu/en-us/api-ces/ListAlarmRuleResources.html)](tag:hws_eu)[[查询告警规则资源列表](ListAlarmRuleResources.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)获取。 **取值范围**： 最多支持3000个资源。
     * type  type
+    * ruleType  ruleType
     * enabled  **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。
+    * ignoreInsufficientData  **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    * noDataProcessingMode  noDataProcessingMode
     * notificationEnabled  **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。
-    * alarmNotifications  **参数解释**： 触发告警时，通知组/主题订阅的信息。
-    * okNotifications  **参数解释**： 告警恢复时，通知组/主题订阅的信息。
-    * notificationBeginTime  **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
-    * enterpriseProjectId  **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
-    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
-    * productName  **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
-    * resourceLevel  **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
-    * tags  **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    * alarmNotifications  **参数解释**： 触发告警时，联系组/主题订阅的信息。
+    * okNotifications  **参数解释**： 告警恢复时，联系组/主题订阅的信息。
+    * notificationBeginTime  **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
+    * enterpriseProjectId  **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
+    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
+    * productName  **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
+    * resourceLevel  **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
+    * tags  **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
+    * compositeOperator  compositeOperator
+    * maskedResources  **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
     *
     * @var string[]
     */
@@ -50,7 +55,10 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'policies' => '\HuaweiCloud\SDK\Ces\V2\Model\PolicyResp[]',
             'resources' => '\HuaweiCloud\SDK\Ces\V2\Model\ResourcesInListResp[]',
             'type' => '\HuaweiCloud\SDK\Ces\V2\Model\AlarmTypeResp',
+            'ruleType' => '\HuaweiCloud\SDK\Ces\V2\Model\RuleTypeResp',
             'enabled' => 'bool',
+            'ignoreInsufficientData' => 'bool',
+            'noDataProcessingMode' => '\HuaweiCloud\SDK\Ces\V2\Model\NoDataProcessingMode',
             'notificationEnabled' => 'bool',
             'alarmNotifications' => '\HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]',
             'okNotifications' => '\HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]',
@@ -61,30 +69,37 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'alarmTemplateId' => 'string',
             'productName' => 'string',
             'resourceLevel' => 'string',
-            'tags' => '\HuaweiCloud\SDK\Ces\V2\Model\ResourceTagResp[]'
+            'tags' => '\HuaweiCloud\SDK\Ces\V2\Model\ResourceTagResp[]',
+            'compositeOperator' => '\HuaweiCloud\SDK\Ces\V2\Model\CompositeOperator',
+            'maskedResources' => '\HuaweiCloud\SDK\Ces\V2\Model\OpenMaskedResourceResp[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * alarmId  **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
-    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
-    * description  **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
-    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    * alarmId  **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
+    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
+    * description  **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     * policies  **参数解释**： 告警策略 **取值范围**： 最多包含100个策略。
     * resources  **参数解释**： 资源列表，关联资源需要使用[[查询告警规则资源列表](https://support.huaweicloud.com/api-ces/ListAlarmRuleResources.html)](tag:hc)[[查询告警规则资源列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRuleResources.html)](tag:hk)[[查询告警规则资源列表](https://support.huaweicloud.com/eu/en-us/api-ces/ListAlarmRuleResources.html)](tag:hws_eu)[[查询告警规则资源列表](ListAlarmRuleResources.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)获取。 **取值范围**： 最多支持3000个资源。
     * type  type
+    * ruleType  ruleType
     * enabled  **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。
+    * ignoreInsufficientData  **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    * noDataProcessingMode  noDataProcessingMode
     * notificationEnabled  **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。
-    * alarmNotifications  **参数解释**： 触发告警时，通知组/主题订阅的信息。
-    * okNotifications  **参数解释**： 告警恢复时，通知组/主题订阅的信息。
-    * notificationBeginTime  **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
-    * enterpriseProjectId  **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
-    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
-    * productName  **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
-    * resourceLevel  **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
-    * tags  **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    * alarmNotifications  **参数解释**： 触发告警时，联系组/主题订阅的信息。
+    * okNotifications  **参数解释**： 告警恢复时，联系组/主题订阅的信息。
+    * notificationBeginTime  **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
+    * enterpriseProjectId  **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
+    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
+    * productName  **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
+    * resourceLevel  **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
+    * tags  **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
+    * compositeOperator  compositeOperator
+    * maskedResources  **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
     *
     * @var string[]
     */
@@ -96,7 +111,10 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
         'policies' => null,
         'resources' => null,
         'type' => null,
+        'ruleType' => null,
         'enabled' => null,
+        'ignoreInsufficientData' => null,
+        'noDataProcessingMode' => null,
         'notificationEnabled' => null,
         'alarmNotifications' => null,
         'okNotifications' => null,
@@ -107,7 +125,9 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
         'alarmTemplateId' => null,
         'productName' => null,
         'resourceLevel' => null,
-        'tags' => null
+        'tags' => null,
+        'compositeOperator' => null,
+        'maskedResources' => null
     ];
 
     /**
@@ -133,25 +153,30 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * alarmId  **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
-    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
-    * description  **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
-    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    * alarmId  **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
+    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
+    * description  **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     * policies  **参数解释**： 告警策略 **取值范围**： 最多包含100个策略。
     * resources  **参数解释**： 资源列表，关联资源需要使用[[查询告警规则资源列表](https://support.huaweicloud.com/api-ces/ListAlarmRuleResources.html)](tag:hc)[[查询告警规则资源列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRuleResources.html)](tag:hk)[[查询告警规则资源列表](https://support.huaweicloud.com/eu/en-us/api-ces/ListAlarmRuleResources.html)](tag:hws_eu)[[查询告警规则资源列表](ListAlarmRuleResources.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)获取。 **取值范围**： 最多支持3000个资源。
     * type  type
+    * ruleType  ruleType
     * enabled  **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。
+    * ignoreInsufficientData  **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    * noDataProcessingMode  noDataProcessingMode
     * notificationEnabled  **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。
-    * alarmNotifications  **参数解释**： 触发告警时，通知组/主题订阅的信息。
-    * okNotifications  **参数解释**： 告警恢复时，通知组/主题订阅的信息。
-    * notificationBeginTime  **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
-    * enterpriseProjectId  **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
-    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
-    * productName  **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
-    * resourceLevel  **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
-    * tags  **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    * alarmNotifications  **参数解释**： 触发告警时，联系组/主题订阅的信息。
+    * okNotifications  **参数解释**： 告警恢复时，联系组/主题订阅的信息。
+    * notificationBeginTime  **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
+    * enterpriseProjectId  **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
+    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
+    * productName  **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
+    * resourceLevel  **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
+    * tags  **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
+    * compositeOperator  compositeOperator
+    * maskedResources  **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
     *
     * @var string[]
     */
@@ -163,7 +188,10 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'policies' => 'policies',
             'resources' => 'resources',
             'type' => 'type',
+            'ruleType' => 'rule_type',
             'enabled' => 'enabled',
+            'ignoreInsufficientData' => 'ignore_insufficient_data',
+            'noDataProcessingMode' => 'no_data_processing_mode',
             'notificationEnabled' => 'notification_enabled',
             'alarmNotifications' => 'alarm_notifications',
             'okNotifications' => 'ok_notifications',
@@ -174,30 +202,37 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'alarmTemplateId' => 'alarm_template_id',
             'productName' => 'product_name',
             'resourceLevel' => 'resource_level',
-            'tags' => 'tags'
+            'tags' => 'tags',
+            'compositeOperator' => 'composite_operator',
+            'maskedResources' => 'masked_resources'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * alarmId  **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
-    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
-    * description  **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
-    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    * alarmId  **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
+    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
+    * description  **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     * policies  **参数解释**： 告警策略 **取值范围**： 最多包含100个策略。
     * resources  **参数解释**： 资源列表，关联资源需要使用[[查询告警规则资源列表](https://support.huaweicloud.com/api-ces/ListAlarmRuleResources.html)](tag:hc)[[查询告警规则资源列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRuleResources.html)](tag:hk)[[查询告警规则资源列表](https://support.huaweicloud.com/eu/en-us/api-ces/ListAlarmRuleResources.html)](tag:hws_eu)[[查询告警规则资源列表](ListAlarmRuleResources.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)获取。 **取值范围**： 最多支持3000个资源。
     * type  type
+    * ruleType  ruleType
     * enabled  **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。
+    * ignoreInsufficientData  **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    * noDataProcessingMode  noDataProcessingMode
     * notificationEnabled  **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。
-    * alarmNotifications  **参数解释**： 触发告警时，通知组/主题订阅的信息。
-    * okNotifications  **参数解释**： 告警恢复时，通知组/主题订阅的信息。
-    * notificationBeginTime  **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
-    * enterpriseProjectId  **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
-    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
-    * productName  **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
-    * resourceLevel  **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
-    * tags  **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    * alarmNotifications  **参数解释**： 触发告警时，联系组/主题订阅的信息。
+    * okNotifications  **参数解释**： 告警恢复时，联系组/主题订阅的信息。
+    * notificationBeginTime  **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
+    * enterpriseProjectId  **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
+    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
+    * productName  **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
+    * resourceLevel  **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
+    * tags  **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
+    * compositeOperator  compositeOperator
+    * maskedResources  **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
     *
     * @var string[]
     */
@@ -209,7 +244,10 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'policies' => 'setPolicies',
             'resources' => 'setResources',
             'type' => 'setType',
+            'ruleType' => 'setRuleType',
             'enabled' => 'setEnabled',
+            'ignoreInsufficientData' => 'setIgnoreInsufficientData',
+            'noDataProcessingMode' => 'setNoDataProcessingMode',
             'notificationEnabled' => 'setNotificationEnabled',
             'alarmNotifications' => 'setAlarmNotifications',
             'okNotifications' => 'setOkNotifications',
@@ -220,30 +258,37 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'alarmTemplateId' => 'setAlarmTemplateId',
             'productName' => 'setProductName',
             'resourceLevel' => 'setResourceLevel',
-            'tags' => 'setTags'
+            'tags' => 'setTags',
+            'compositeOperator' => 'setCompositeOperator',
+            'maskedResources' => 'setMaskedResources'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * alarmId  **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
-    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
-    * description  **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
-    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    * alarmId  **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
+    * name  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
+    * description  **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     * policies  **参数解释**： 告警策略 **取值范围**： 最多包含100个策略。
     * resources  **参数解释**： 资源列表，关联资源需要使用[[查询告警规则资源列表](https://support.huaweicloud.com/api-ces/ListAlarmRuleResources.html)](tag:hc)[[查询告警规则资源列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRuleResources.html)](tag:hk)[[查询告警规则资源列表](https://support.huaweicloud.com/eu/en-us/api-ces/ListAlarmRuleResources.html)](tag:hws_eu)[[查询告警规则资源列表](ListAlarmRuleResources.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)获取。 **取值范围**： 最多支持3000个资源。
     * type  type
+    * ruleType  ruleType
     * enabled  **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。
+    * ignoreInsufficientData  **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    * noDataProcessingMode  noDataProcessingMode
     * notificationEnabled  **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。
-    * alarmNotifications  **参数解释**： 触发告警时，通知组/主题订阅的信息。
-    * okNotifications  **参数解释**： 告警恢复时，通知组/主题订阅的信息。
-    * notificationBeginTime  **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
-    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
-    * enterpriseProjectId  **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
-    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
-    * productName  **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
-    * resourceLevel  **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
-    * tags  **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    * alarmNotifications  **参数解释**： 触发告警时，联系组/主题订阅的信息。
+    * okNotifications  **参数解释**： 告警恢复时，联系组/主题订阅的信息。
+    * notificationBeginTime  **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * notificationEndTime  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
+    * effectiveTimezone  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
+    * enterpriseProjectId  **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
+    * alarmTemplateId  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
+    * productName  **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
+    * resourceLevel  **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
+    * tags  **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
+    * compositeOperator  compositeOperator
+    * maskedResources  **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
     *
     * @var string[]
     */
@@ -255,7 +300,10 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'policies' => 'getPolicies',
             'resources' => 'getResources',
             'type' => 'getType',
+            'ruleType' => 'getRuleType',
             'enabled' => 'getEnabled',
+            'ignoreInsufficientData' => 'getIgnoreInsufficientData',
+            'noDataProcessingMode' => 'getNoDataProcessingMode',
             'notificationEnabled' => 'getNotificationEnabled',
             'alarmNotifications' => 'getAlarmNotifications',
             'okNotifications' => 'getOkNotifications',
@@ -266,7 +314,9 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
             'alarmTemplateId' => 'getAlarmTemplateId',
             'productName' => 'getProductName',
             'resourceLevel' => 'getResourceLevel',
-            'tags' => 'getTags'
+            'tags' => 'getTags',
+            'compositeOperator' => 'getCompositeOperator',
+            'maskedResources' => 'getMaskedResources'
     ];
 
     /**
@@ -349,7 +399,10 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
         $this->container['policies'] = isset($data['policies']) ? $data['policies'] : null;
         $this->container['resources'] = isset($data['resources']) ? $data['resources'] : null;
         $this->container['type'] = isset($data['type']) ? $data['type'] : null;
+        $this->container['ruleType'] = isset($data['ruleType']) ? $data['ruleType'] : null;
         $this->container['enabled'] = isset($data['enabled']) ? $data['enabled'] : null;
+        $this->container['ignoreInsufficientData'] = isset($data['ignoreInsufficientData']) ? $data['ignoreInsufficientData'] : null;
+        $this->container['noDataProcessingMode'] = isset($data['noDataProcessingMode']) ? $data['noDataProcessingMode'] : null;
         $this->container['notificationEnabled'] = isset($data['notificationEnabled']) ? $data['notificationEnabled'] : null;
         $this->container['alarmNotifications'] = isset($data['alarmNotifications']) ? $data['alarmNotifications'] : null;
         $this->container['okNotifications'] = isset($data['okNotifications']) ? $data['okNotifications'] : null;
@@ -361,6 +414,8 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
         $this->container['productName'] = isset($data['productName']) ? $data['productName'] : null;
         $this->container['resourceLevel'] = isset($data['resourceLevel']) ? $data['resourceLevel'] : null;
         $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
+        $this->container['compositeOperator'] = isset($data['compositeOperator']) ? $data['compositeOperator'] : null;
+        $this->container['maskedResources'] = isset($data['maskedResources']) ? $data['maskedResources'] : null;
     }
 
     /**
@@ -464,7 +519,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets alarmId
-    *  **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
+    *  **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
     *
     * @return string|null
     */
@@ -476,7 +531,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets alarmId
     *
-    * @param string|null $alarmId **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。
+    * @param string|null $alarmId **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。
     *
     * @return $this
     */
@@ -488,7 +543,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
+    *  **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
     *
     * @return string|null
     */
@@ -500,7 +555,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。
+    * @param string|null $name **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。
     *
     * @return $this
     */
@@ -512,7 +567,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
+    *  **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
     *
     * @return string|null
     */
@@ -524,7 +579,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。
+    * @param string|null $description **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。
     *
     * @return $this
     */
@@ -536,7 +591,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets namespace
-    *  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    *  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     *
     * @return string|null
     */
@@ -548,7 +603,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets namespace
     *
-    * @param string|null $namespace **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。
+    * @param string|null $namespace **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。
     *
     * @return $this
     */
@@ -631,6 +686,30 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets ruleType
+    *  ruleType
+    *
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\RuleTypeResp|null
+    */
+    public function getRuleType()
+    {
+        return $this->container['ruleType'];
+    }
+
+    /**
+    * Sets ruleType
+    *
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\RuleTypeResp|null $ruleType ruleType
+    *
+    * @return $this
+    */
+    public function setRuleType($ruleType)
+    {
+        $this->container['ruleType'] = $ruleType;
+        return $this;
+    }
+
+    /**
     * Gets enabled
     *  **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。
     *
@@ -651,6 +730,54 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     public function setEnabled($enabled)
     {
         $this->container['enabled'] = $enabled;
+        return $this;
+    }
+
+    /**
+    * Gets ignoreInsufficientData
+    *  **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    *
+    * @return bool|null
+    */
+    public function getIgnoreInsufficientData()
+    {
+        return $this->container['ignoreInsufficientData'];
+    }
+
+    /**
+    * Sets ignoreInsufficientData
+    *
+    * @param bool|null $ignoreInsufficientData **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。
+    *
+    * @return $this
+    */
+    public function setIgnoreInsufficientData($ignoreInsufficientData)
+    {
+        $this->container['ignoreInsufficientData'] = $ignoreInsufficientData;
+        return $this;
+    }
+
+    /**
+    * Gets noDataProcessingMode
+    *  noDataProcessingMode
+    *
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\NoDataProcessingMode|null
+    */
+    public function getNoDataProcessingMode()
+    {
+        return $this->container['noDataProcessingMode'];
+    }
+
+    /**
+    * Sets noDataProcessingMode
+    *
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\NoDataProcessingMode|null $noDataProcessingMode noDataProcessingMode
+    *
+    * @return $this
+    */
+    public function setNoDataProcessingMode($noDataProcessingMode)
+    {
+        $this->container['noDataProcessingMode'] = $noDataProcessingMode;
         return $this;
     }
 
@@ -680,7 +807,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets alarmNotifications
-    *  **参数解释**： 触发告警时，通知组/主题订阅的信息。
+    *  **参数解释**： 触发告警时，联系组/主题订阅的信息。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]|null
     */
@@ -692,7 +819,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets alarmNotifications
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]|null $alarmNotifications **参数解释**： 触发告警时，通知组/主题订阅的信息。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]|null $alarmNotifications **参数解释**： 触发告警时，联系组/主题订阅的信息。
     *
     * @return $this
     */
@@ -704,7 +831,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets okNotifications
-    *  **参数解释**： 告警恢复时，通知组/主题订阅的信息。
+    *  **参数解释**： 告警恢复时，联系组/主题订阅的信息。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]|null
     */
@@ -716,7 +843,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets okNotifications
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]|null $okNotifications **参数解释**： 告警恢复时，通知组/主题订阅的信息。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\NotificationResp[]|null $okNotifications **参数解释**： 告警恢复时，联系组/主题订阅的信息。
     *
     * @return $this
     */
@@ -728,7 +855,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets notificationBeginTime
-    *  **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
+    *  **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
     *
     * @return string|null
     */
@@ -740,7 +867,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets notificationBeginTime
     *
-    * @param string|null $notificationBeginTime **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
+    * @param string|null $notificationBeginTime **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
     *
     * @return $this
     */
@@ -752,7 +879,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets notificationEndTime
-    *  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
+    *  **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
     *
     * @return string|null
     */
@@ -764,7 +891,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets notificationEndTime
     *
-    * @param string|null $notificationEndTime **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。
+    * @param string|null $notificationEndTime **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。
     *
     * @return $this
     */
@@ -776,7 +903,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets effectiveTimezone
-    *  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
+    *  **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
     *
     * @return string|null
     */
@@ -788,7 +915,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets effectiveTimezone
     *
-    * @param string|null $effectiveTimezone **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。
+    * @param string|null $effectiveTimezone **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。
     *
     * @return $this
     */
@@ -800,7 +927,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
+    *  **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
     *
     * @return string|null
     */
@@ -812,7 +939,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID
+    * @param string|null $enterpriseProjectId **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。
     *
     * @return $this
     */
@@ -824,7 +951,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets alarmTemplateId
-    *  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
+    *  **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
     *
     * @return string|null
     */
@@ -836,7 +963,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets alarmTemplateId
     *
-    * @param string|null $alarmTemplateId **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。
+    * @param string|null $alarmTemplateId **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。
     *
     * @return $this
     */
@@ -848,7 +975,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets productName
-    *  **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
+    *  **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
     *
     * @return string|null
     */
@@ -860,7 +987,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets productName
     *
-    * @param string|null $productName **参数解释**： 当资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**: 长度为[0,128]个字符。
+    * @param string|null $productName **参数解释**： 一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。 **取值范围**： 长度为0到128个字符。
     *
     * @return $this
     */
@@ -872,7 +999,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceLevel
-    *  **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
+    *  **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
     *
     * @return string|null
     */
@@ -884,7 +1011,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets resourceLevel
     *
-    * @param string|null $resourceLevel **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。
+    * @param string|null $resourceLevel **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。
     *
     * @return $this
     */
@@ -896,7 +1023,7 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    *  **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\ResourceTagResp[]|null
     */
@@ -908,13 +1035,61 @@ class ListAlarmRespBodyAlarms implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\ResourceTagResp[]|null $tags **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\ResourceTagResp[]|null $tags **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。
     *
     * @return $this
     */
     public function setTags($tags)
     {
         $this->container['tags'] = $tags;
+        return $this;
+    }
+
+    /**
+    * Gets compositeOperator
+    *  compositeOperator
+    *
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\CompositeOperator|null
+    */
+    public function getCompositeOperator()
+    {
+        return $this->container['compositeOperator'];
+    }
+
+    /**
+    * Sets compositeOperator
+    *
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\CompositeOperator|null $compositeOperator compositeOperator
+    *
+    * @return $this
+    */
+    public function setCompositeOperator($compositeOperator)
+    {
+        $this->container['compositeOperator'] = $compositeOperator;
+        return $this;
+    }
+
+    /**
+    * Gets maskedResources
+    *  **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
+    *
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\OpenMaskedResourceResp[]|null
+    */
+    public function getMaskedResources()
+    {
+        return $this->container['maskedResources'];
+    }
+
+    /**
+    * Sets maskedResources
+    *
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\OpenMaskedResourceResp[]|null $maskedResources **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。
+    *
+    * @return $this
+    */
+    public function setMaskedResources($maskedResources)
+    {
+        $this->container['maskedResources'] = $maskedResources;
         return $this;
     }
 

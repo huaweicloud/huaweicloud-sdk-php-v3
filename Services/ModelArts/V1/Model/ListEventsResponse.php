@@ -25,6 +25,7 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
     * kind  **参数描述**：资源类型。 **取值范围**：可选值如下： - EventList：事件列表
     * metadata  metadata
     * items  **参数描述**：事件列表。
+    * total  **参数解释**：总事件条数。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -32,7 +33,8 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
             'apiVersion' => 'string',
             'kind' => 'string',
             'metadata' => '\HuaweiCloud\SDK\ModelArts\V1\Model\EventListMeta',
-            'items' => '\HuaweiCloud\SDK\ModelArts\V1\Model\EventModel[]'
+            'items' => '\HuaweiCloud\SDK\ModelArts\V1\Model\EventModel[]',
+            'total' => 'int'
     ];
 
     /**
@@ -41,6 +43,7 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
     * kind  **参数描述**：资源类型。 **取值范围**：可选值如下： - EventList：事件列表
     * metadata  metadata
     * items  **参数描述**：事件列表。
+    * total  **参数解释**：总事件条数。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -48,7 +51,8 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
         'apiVersion' => null,
         'kind' => null,
         'metadata' => null,
-        'items' => null
+        'items' => null,
+        'total' => null
     ];
 
     /**
@@ -78,6 +82,7 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
     * kind  **参数描述**：资源类型。 **取值范围**：可选值如下： - EventList：事件列表
     * metadata  metadata
     * items  **参数描述**：事件列表。
+    * total  **参数解释**：总事件条数。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -85,7 +90,8 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
             'apiVersion' => 'apiVersion',
             'kind' => 'kind',
             'metadata' => 'metadata',
-            'items' => 'items'
+            'items' => 'items',
+            'total' => 'total'
     ];
 
     /**
@@ -94,6 +100,7 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
     * kind  **参数描述**：资源类型。 **取值范围**：可选值如下： - EventList：事件列表
     * metadata  metadata
     * items  **参数描述**：事件列表。
+    * total  **参数解释**：总事件条数。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -101,7 +108,8 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
             'apiVersion' => 'setApiVersion',
             'kind' => 'setKind',
             'metadata' => 'setMetadata',
-            'items' => 'setItems'
+            'items' => 'setItems',
+            'total' => 'setTotal'
     ];
 
     /**
@@ -110,6 +118,7 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
     * kind  **参数描述**：资源类型。 **取值范围**：可选值如下： - EventList：事件列表
     * metadata  metadata
     * items  **参数描述**：事件列表。
+    * total  **参数解释**：总事件条数。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -117,7 +126,8 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
             'apiVersion' => 'getApiVersion',
             'kind' => 'getKind',
             'metadata' => 'getMetadata',
-            'items' => 'getItems'
+            'items' => 'getItems',
+            'total' => 'getTotal'
     ];
 
     /**
@@ -182,6 +192,7 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
         $this->container['kind'] = isset($data['kind']) ? $data['kind'] : null;
         $this->container['metadata'] = isset($data['metadata']) ? $data['metadata'] : null;
         $this->container['items'] = isset($data['items']) ? $data['items'] : null;
+        $this->container['total'] = isset($data['total']) ? $data['total'] : null;
     }
 
     /**
@@ -299,6 +310,30 @@ class ListEventsResponse implements ModelInterface, ArrayAccess
     public function setItems($items)
     {
         $this->container['items'] = $items;
+        return $this;
+    }
+
+    /**
+    * Gets total
+    *  **参数解释**：总事件条数。 **取值范围**：不涉及。
+    *
+    * @return int|null
+    */
+    public function getTotal()
+    {
+        return $this->container['total'];
+    }
+
+    /**
+    * Sets total
+    *
+    * @param int|null $total **参数解释**：总事件条数。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setTotal($total)
+    {
+        $this->container['total'] = $total;
         return $this;
     }
 

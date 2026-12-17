@@ -20,8 +20,8 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
-    * values  **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
+    * values  **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
-    * values  **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
+    * values  **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
-    * values  **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
+    * values  **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
-    * values  **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
+    * values  **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
-    * values  **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * key  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
+    * values  **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -194,7 +194,7 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
 
     /**
     * Gets key
-    *  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
+    *  **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -206,7 +206,7 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
     /**
     * Sets key
     *
-    * @param string $key **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value: 记录值。  **默认取值：** 不涉及。
+    * @param string $key **参数解释：** 待修改信息的键。 **约束限制：** 不涉及。 **取值范围：** - host_name：主机记录。 - rr_value：记录值。  **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -218,7 +218,7 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
 
     /**
     * Gets values
-    *  **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    *  **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @return string[]
     */
@@ -230,7 +230,7 @@ class BatchUpdatePublicRecordsetsUpdateValue implements ModelInterface, ArrayAcc
     /**
     * Sets values
     *
-    * @param string[] $values **参数解释：** 待修改信息的值。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * @param string[] $values **参数解释：** 待修改信息的值。 该字段为字符串数组，每个元素为一条待修改的值，与key字段配合使用，对应host_name（主机记录）或rr_value（记录值）的修改值。 **约束限制：** 不涉及。
     *
     * @return $this
     */

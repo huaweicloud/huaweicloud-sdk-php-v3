@@ -20,11 +20,11 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -33,16 +33,16 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
             'description' => 'string',
             'ttl' => 'int',
             'enterpriseProjectId' => 'string',
-            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\Tag[]'
+            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagReq[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -77,11 +77,11 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -95,11 +95,11 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -113,11 +113,11 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
-    * tags  资源标签。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
+    * tags  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
@@ -221,7 +221,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets ptrdname
-    *  反向解析记录对应的域名。
+    *  **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -233,7 +233,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets ptrdname
     *
-    * @param string $ptrdname 反向解析记录对应的域名。
+    * @param string $ptrdname **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -245,7 +245,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  对反向解析记录的描述。
+    *  **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -257,7 +257,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 对反向解析记录的描述。
+    * @param string|null $description **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -269,7 +269,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets ttl
-    *  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+    *  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
     *
     * @return int|null
     */
@@ -281,7 +281,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets ttl
     *
-    * @param int|null $ttl 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+    * @param int|null $ttl **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -293,7 +293,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+    *  **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
     *
     * @return string|null
     */
@@ -305,7 +305,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId 反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+    * @param string|null $enterpriseProjectId **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
     *
     * @return $this
     */
@@ -317,9 +317,9 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  资源标签。
+    *  **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagReq[]|null
     */
     public function getTags()
     {
@@ -329,7 +329,7 @@ class CreatePtrReq implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null $tags 资源标签。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagReq[]|null $tags **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
     *
     * @return $this
     */

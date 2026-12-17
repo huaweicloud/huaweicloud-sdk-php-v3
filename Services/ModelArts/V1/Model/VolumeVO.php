@@ -23,13 +23,15 @@ class VolumeVO implements ModelInterface, ArrayAccess
     * volumeType  **参数解释**：磁盘类型[，具体内容可参考磁盘类型及性能介绍](tag:hc)。 **取值范围**：   - SSD：超高IO硬盘   - GPSSD：通用型SSD
     * size  **参数解释**：磁盘大小，单位为Gi。 **取值范围**：不涉及。
     * count  **参数解释**：磁盘个数。不指定默认值为1。 **取值范围**：不涉及。
+    * volumeId  **参数解释**：已挂载磁盘实例id。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'volumeType' => 'string',
             'size' => 'string',
-            'count' => 'int'
+            'count' => 'int',
+            'volumeId' => 'string'
     ];
 
     /**
@@ -37,13 +39,15 @@ class VolumeVO implements ModelInterface, ArrayAccess
     * volumeType  **参数解释**：磁盘类型[，具体内容可参考磁盘类型及性能介绍](tag:hc)。 **取值范围**：   - SSD：超高IO硬盘   - GPSSD：通用型SSD
     * size  **参数解释**：磁盘大小，单位为Gi。 **取值范围**：不涉及。
     * count  **参数解释**：磁盘个数。不指定默认值为1。 **取值范围**：不涉及。
+    * volumeId  **参数解释**：已挂载磁盘实例id。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'volumeType' => null,
         'size' => null,
-        'count' => 'int32'
+        'count' => 'int32',
+        'volumeId' => null
     ];
 
     /**
@@ -72,13 +76,15 @@ class VolumeVO implements ModelInterface, ArrayAccess
     * volumeType  **参数解释**：磁盘类型[，具体内容可参考磁盘类型及性能介绍](tag:hc)。 **取值范围**：   - SSD：超高IO硬盘   - GPSSD：通用型SSD
     * size  **参数解释**：磁盘大小，单位为Gi。 **取值范围**：不涉及。
     * count  **参数解释**：磁盘个数。不指定默认值为1。 **取值范围**：不涉及。
+    * volumeId  **参数解释**：已挂载磁盘实例id。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'volumeType' => 'volumeType',
             'size' => 'size',
-            'count' => 'count'
+            'count' => 'count',
+            'volumeId' => 'volumeId'
     ];
 
     /**
@@ -86,13 +92,15 @@ class VolumeVO implements ModelInterface, ArrayAccess
     * volumeType  **参数解释**：磁盘类型[，具体内容可参考磁盘类型及性能介绍](tag:hc)。 **取值范围**：   - SSD：超高IO硬盘   - GPSSD：通用型SSD
     * size  **参数解释**：磁盘大小，单位为Gi。 **取值范围**：不涉及。
     * count  **参数解释**：磁盘个数。不指定默认值为1。 **取值范围**：不涉及。
+    * volumeId  **参数解释**：已挂载磁盘实例id。
     *
     * @var string[]
     */
     protected static $setters = [
             'volumeType' => 'setVolumeType',
             'size' => 'setSize',
-            'count' => 'setCount'
+            'count' => 'setCount',
+            'volumeId' => 'setVolumeId'
     ];
 
     /**
@@ -100,13 +108,15 @@ class VolumeVO implements ModelInterface, ArrayAccess
     * volumeType  **参数解释**：磁盘类型[，具体内容可参考磁盘类型及性能介绍](tag:hc)。 **取值范围**：   - SSD：超高IO硬盘   - GPSSD：通用型SSD
     * size  **参数解释**：磁盘大小，单位为Gi。 **取值范围**：不涉及。
     * count  **参数解释**：磁盘个数。不指定默认值为1。 **取值范围**：不涉及。
+    * volumeId  **参数解释**：已挂载磁盘实例id。
     *
     * @var string[]
     */
     protected static $getters = [
             'volumeType' => 'getVolumeType',
             'size' => 'getSize',
-            'count' => 'getCount'
+            'count' => 'getCount',
+            'volumeId' => 'getVolumeId'
     ];
 
     /**
@@ -170,6 +180,7 @@ class VolumeVO implements ModelInterface, ArrayAccess
         $this->container['volumeType'] = isset($data['volumeType']) ? $data['volumeType'] : null;
         $this->container['size'] = isset($data['size']) ? $data['size'] : null;
         $this->container['count'] = isset($data['count']) ? $data['count'] : null;
+        $this->container['volumeId'] = isset($data['volumeId']) ? $data['volumeId'] : null;
     }
 
     /**
@@ -269,6 +280,30 @@ class VolumeVO implements ModelInterface, ArrayAccess
     public function setCount($count)
     {
         $this->container['count'] = $count;
+        return $this;
+    }
+
+    /**
+    * Gets volumeId
+    *  **参数解释**：已挂载磁盘实例id。
+    *
+    * @return string|null
+    */
+    public function getVolumeId()
+    {
+        return $this->container['volumeId'];
+    }
+
+    /**
+    * Sets volumeId
+    *
+    * @param string|null $volumeId **参数解释**：已挂载磁盘实例id。
+    *
+    * @return $this
+    */
+    public function setVolumeId($volumeId)
+    {
+        $this->container['volumeId'] = $volumeId;
         return $this;
     }
 

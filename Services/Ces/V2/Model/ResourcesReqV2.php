@@ -25,7 +25,7 @@ class ResourcesReqV2 implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $openAPITypes = [
-            'resources' => '\HuaweiCloud\SDK\Ces\V2\Model\Dimension[][]'
+            'resources' => '\HuaweiCloud\SDK\Ces\V2\Model\DeleteAlarmResourceDimension[][]'
     ];
 
     /**
@@ -179,7 +179,7 @@ class ResourcesReqV2 implements ModelInterface, ArrayAccess
     * Gets resources
     *  **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。
     *
-    * @return \HuaweiCloud\SDK\Ces\V2\Model\Dimension[][]
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\DeleteAlarmResourceDimension[][]
     */
     public function getResources()
     {
@@ -189,7 +189,7 @@ class ResourcesReqV2 implements ModelInterface, ArrayAccess
     /**
     * Sets resources
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\Dimension[][] $resources **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\DeleteAlarmResourceDimension[][] $resources **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。
     *
     * @return $this
     */

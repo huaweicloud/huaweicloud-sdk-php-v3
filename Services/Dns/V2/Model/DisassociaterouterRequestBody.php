@@ -25,7 +25,7 @@ class DisassociaterouterRequestBody implements ModelInterface, ArrayAccess
     * @var string[]
     */
     protected static $openAPITypes = [
-            'router' => '\HuaweiCloud\SDK\Dns\V2\Model\Router'
+            'router' => '\HuaweiCloud\SDK\Dns\V2\Model\RouterReq'
     ];
 
     /**
@@ -179,7 +179,7 @@ class DisassociaterouterRequestBody implements ModelInterface, ArrayAccess
     * Gets router
     *  router
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\Router
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\RouterReq
     */
     public function getRouter()
     {
@@ -189,7 +189,7 @@ class DisassociaterouterRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets router
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Router $router router
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\RouterReq $router router
     *
     * @return $this
     */

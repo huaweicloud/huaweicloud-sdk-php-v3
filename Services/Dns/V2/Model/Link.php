@@ -20,7 +20,7 @@ class Link implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * self  当前资源的链接。
+    * self  **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class Link implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * self  当前资源的链接。
+    * self  **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class Link implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * self  当前资源的链接。
+    * self  **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class Link implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * self  当前资源的链接。
+    * self  **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class Link implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * self  当前资源的链接。
+    * self  **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -174,7 +174,7 @@ class Link implements ModelInterface, ArrayAccess
 
     /**
     * Gets self
-    *  当前资源的链接。
+    *  **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -186,7 +186,7 @@ class Link implements ModelInterface, ArrayAccess
     /**
     * Sets self
     *
-    * @param string|null $self 当前资源的链接。
+    * @param string|null $self **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
     *
     * @return $this
     */

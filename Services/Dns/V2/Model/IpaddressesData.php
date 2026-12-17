@@ -21,12 +21,12 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * ip  IP地址信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * subnetId  子网ID。
-    * errorInfo  错误信息。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * subnetId  **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
+    * errorInfo  **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -43,12 +43,12 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * ip  IP地址信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * subnetId  子网ID。
-    * errorInfo  错误信息。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * subnetId  **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
+    * errorInfo  **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -86,12 +86,12 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * ip  IP地址信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * subnetId  子网ID。
-    * errorInfo  错误信息。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * subnetId  **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
+    * errorInfo  **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -108,12 +108,12 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * ip  IP地址信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * subnetId  子网ID。
-    * errorInfo  错误信息。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * subnetId  **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
+    * errorInfo  **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -130,12 +130,12 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * ip  IP地址信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * subnetId  子网ID。
-    * errorInfo  错误信息。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * subnetId  **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
+    * errorInfo  **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -264,7 +264,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  终端节点的ID，UUID形式的一个资源标识。
+    *  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -276,7 +276,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 终端节点的ID，UUID形式的一个资源标识。
+    * @param string|null $id **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -288,7 +288,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
 
     /**
     * Gets ip
-    *  IP地址信息。
+    *  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -300,7 +300,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Sets ip
     *
-    * @param string|null $ip IP地址信息。
+    * @param string|null $ip **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -312,7 +312,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -324,7 +324,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string|null $createTime 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $createTime **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -336,7 +336,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateTime
-    *  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -348,7 +348,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Sets updateTime
     *
-    * @param string|null $updateTime 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $updateTime **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -360,7 +360,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
 
     /**
     * Gets subnetId
-    *  子网ID。
+    *  **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -372,7 +372,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Sets subnetId
     *
-    * @param string|null $subnetId 子网ID。
+    * @param string|null $subnetId **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -384,7 +384,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
 
     /**
     * Gets errorInfo
-    *  错误信息。
+    *  **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -396,7 +396,7 @@ class IpaddressesData implements ModelInterface, ArrayAccess
     /**
     * Sets errorInfo
     *
-    * @param string|null $errorInfo 错误信息。
+    * @param string|null $errorInfo **参数解释：** 错误信息。 **取值范围：** 不涉及。
     *
     * @return $this
     */

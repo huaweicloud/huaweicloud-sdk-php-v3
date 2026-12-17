@@ -20,8 +20,8 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * oneClickAlarmId  **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
-    * alarmId  **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    * oneClickAlarmId  **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
+    * alarmId  **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     * body  body
     *
     * @var string[]
@@ -34,8 +34,8 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * oneClickAlarmId  **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
-    * alarmId  **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    * oneClickAlarmId  **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
+    * alarmId  **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     * body  body
     *
     * @var string[]
@@ -69,8 +69,8 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * oneClickAlarmId  **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
-    * alarmId  **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    * oneClickAlarmId  **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
+    * alarmId  **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     * body  body
     *
     * @var string[]
@@ -83,8 +83,8 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * oneClickAlarmId  **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
-    * alarmId  **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    * oneClickAlarmId  **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
+    * alarmId  **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     * body  body
     *
     * @var string[]
@@ -97,8 +97,8 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * oneClickAlarmId  **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
-    * alarmId  **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    * oneClickAlarmId  **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
+    * alarmId  **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     * body  body
     *
     * @var string[]
@@ -220,7 +220,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
 
     /**
     * Gets oneClickAlarmId
-    *  **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
+    *  **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
     *
     * @return string
     */
@@ -232,7 +232,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
     /**
     * Sets oneClickAlarmId
     *
-    * @param string $oneClickAlarmId **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及
+    * @param string $oneClickAlarmId **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -244,7 +244,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
 
     /**
     * Gets alarmId
-    *  **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    *  **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     *
     * @return string
     */
@@ -256,7 +256,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest implements ModelInterf
     /**
     * Sets alarmId
     *
-    * @param string $alarmId **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及
+    * @param string $alarmId **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及
     *
     * @return $this
     */

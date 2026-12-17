@@ -20,10 +20,10 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
-    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
-    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
-    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
+    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
+    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
+    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
-    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
-    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
-    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
+    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
+    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
+    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
-    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
-    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
-    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
+    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
+    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
+    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
-    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
-    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
-    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
+    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
+    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
+    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
-    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
-    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
-    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    * originMetricName  **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
+    * metricPrefix  **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
+    * customProcName  **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
+    * metricType  **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -240,7 +240,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets originMetricName
-    *  **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
+    *  **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
     *
     * @return string|null
     */
@@ -252,7 +252,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets originMetricName
     *
-    * @param string|null $originMetricName **参数解释**： 原始指标名称。 **取值范围**： 长度为[0,4096]个字符。
+    * @param string|null $originMetricName **参数解释**： 原始指标名称。 **取值范围**： 长度为0到4096个字符。
     *
     * @return $this
     */
@@ -264,7 +264,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets metricPrefix
-    *  **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
+    *  **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
     *
     * @return string|null
     */
@@ -276,7 +276,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets metricPrefix
     *
-    * @param string|null $metricPrefix **参数解释**： 指标名称前缀。 **取值范围**： 长度为[0,4096]个字符。
+    * @param string|null $metricPrefix **参数解释**： 指标名称前缀。 **取值范围**： 长度为0到4096个字符。
     *
     * @return $this
     */
@@ -288,7 +288,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets customProcName
-    *  **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
+    *  **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
     *
     * @return string|null
     */
@@ -300,7 +300,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets customProcName
     *
-    * @param string|null $customProcName **参数解释**： 用户进程名称。 **取值范围**： 长度为[0,250]个字符。
+    * @param string|null $customProcName **参数解释**： 用户进程名称。 **取值范围**： 长度为0到250个字符。
     *
     * @return $this
     */
@@ -312,7 +312,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets metricType
-    *  **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    *  **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @return string|null
     */
@@ -324,7 +324,7 @@ class MetricExtraInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets metricType
     *
-    * @param string|null $metricType **参数解释**： 指标类型。 **取值范围**： 长度为[0,32]个字符。
+    * @param string|null $metricType **参数解释**： 指标类型。 **取值范围**： 长度为0到32个字符。
     *
     * @return $this
     */

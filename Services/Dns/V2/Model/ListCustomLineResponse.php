@@ -21,7 +21,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * lines  线路列表。
+    * lines  **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * lines  线路列表。
+    * lines  **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * lines  线路列表。
+    * lines  **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * lines  线路列表。
+    * lines  **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * lines  线路列表。
+    * lines  **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -186,7 +186,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets lines
-    *  线路列表。
+    *  **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\Line[]|null
     */
@@ -198,7 +198,7 @@ class ListCustomLineResponse implements ModelInterface, ArrayAccess
     /**
     * Sets lines
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Line[]|null $lines 线路列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\Line[]|null $lines **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
     *
     * @return $this
     */

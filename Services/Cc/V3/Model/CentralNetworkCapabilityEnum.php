@@ -14,6 +14,7 @@ use HuaweiCloud\SDK\Core\SdkResponse;
     const CENTRAL_NETWORK_IS_SUPPORT_ENTERPRISE_PROJECT = 'central-network.is-support-enterprise-project';
     const CENTRAL_NETWORK_IS_SUPPORT_TAG = 'central-network.is-support-tag';
     const CENTRAL_NETWORK_IS_SUPPORT_CUSTOM_ER_TABLE = 'central-network.is-support-custom-er-table';
+    const CENTRAL_NETWORK_IS_SUPPORT_HIDE_POLICY = 'central-network.is-support-hide-policy';
     const CONNECTION_BANDWIDTH_SIZE_RANGE = 'connection-bandwidth.size-range';
     const CONNECTION_BANDWIDTH_CHARGE_MODE = 'connection-bandwidth.charge-mode';
     const CONNECTION_BANDWIDTH_FREE_LINE = 'connection-bandwidth.free-line';
@@ -45,6 +46,7 @@ use HuaweiCloud\SDK\Core\SdkResponse;
             self::CENTRAL_NETWORK_IS_SUPPORT_ENTERPRISE_PROJECT,
             self::CENTRAL_NETWORK_IS_SUPPORT_TAG,
             self::CENTRAL_NETWORK_IS_SUPPORT_CUSTOM_ER_TABLE,
+            self::CENTRAL_NETWORK_IS_SUPPORT_HIDE_POLICY,
             self::CONNECTION_BANDWIDTH_SIZE_RANGE,
             self::CONNECTION_BANDWIDTH_CHARGE_MODE,
             self::CONNECTION_BANDWIDTH_FREE_LINE,

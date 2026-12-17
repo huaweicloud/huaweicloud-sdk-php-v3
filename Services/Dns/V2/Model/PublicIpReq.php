@@ -20,8 +20,8 @@ class PublicIpReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * region  弹性公网IP（EIP）所属的区域。
-    * id  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * id  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class PublicIpReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * region  弹性公网IP（EIP）所属的区域。
-    * id  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * id  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class PublicIpReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * region  弹性公网IP（EIP）所属的区域。
-    * id  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * id  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class PublicIpReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * region  弹性公网IP（EIP）所属的区域。
-    * id  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * id  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class PublicIpReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * region  弹性公网IP（EIP）所属的区域。
-    * id  弹性公网IP（EIP）的ID。
+    * region  **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * id  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -185,7 +185,7 @@ class PublicIpReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets region
-    *  弹性公网IP（EIP）所属的区域。
+    *  **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -197,7 +197,7 @@ class PublicIpReq implements ModelInterface, ArrayAccess
     /**
     * Sets region
     *
-    * @param string|null $region 弹性公网IP（EIP）所属的区域。
+    * @param string|null $region **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -209,7 +209,7 @@ class PublicIpReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  弹性公网IP（EIP）的ID。
+    *  **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -221,7 +221,7 @@ class PublicIpReq implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 弹性公网IP（EIP）的ID。
+    * @param string|null $id **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

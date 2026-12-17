@@ -20,7 +20,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  找回请求ID。
+    * id  **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  找回请求ID。
+    * id  **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  找回请求ID。
+    * id  **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  找回请求ID。
+    * id  **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  找回请求ID。
+    * id  **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  找回请求ID。
+    *  **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -189,7 +189,7 @@ class ShowRetrievalVerificationRequest implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id 找回请求ID。
+    * @param string $id **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

@@ -20,8 +20,8 @@ class DimensionNames implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * metric  启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
-    * event  启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    * metric  **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
+    * event  **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class DimensionNames implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * metric  启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
-    * event  启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    * metric  **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
+    * event  **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class DimensionNames implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * metric  启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
-    * event  启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    * metric  **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
+    * event  **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class DimensionNames implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * metric  启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
-    * event  启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    * metric  **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
+    * event  **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class DimensionNames implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * metric  启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
-    * event  启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    * metric  **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
+    * event  **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @var string[]
     */
@@ -191,7 +191,7 @@ class DimensionNames implements ModelInterface, ArrayAccess
 
     /**
     * Gets metric
-    *  启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
+    *  **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
     *
     * @return string[]
     */
@@ -203,7 +203,7 @@ class DimensionNames implements ModelInterface, ArrayAccess
     /**
     * Sets metric
     *
-    * @param string[] $metric 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
+    * @param string[] $metric **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。
     *
     * @return $this
     */
@@ -215,7 +215,7 @@ class DimensionNames implements ModelInterface, ArrayAccess
 
     /**
     * Gets event
-    *  启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    *  **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @return string[]
     */
@@ -227,7 +227,7 @@ class DimensionNames implements ModelInterface, ArrayAccess
     /**
     * Sets event
     *
-    * @param string[] $event 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+    * @param string[] $event **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。
     *
     * @return $this
     */

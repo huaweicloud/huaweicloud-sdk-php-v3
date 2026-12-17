@@ -60,7 +60,7 @@ class ShowAssetByCodeAndVersionResponse implements ModelInterface, ArrayAccess
             'assetCode' => 'string',
             'assetVersion' => 'string',
             'tags' => 'map[string,string[]]',
-            'supportActions' => 'object',
+            'supportActions' => 'string[]',
             'assetLocation' => 'string',
             'actions' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AssetActionRsp[]',
             'status' => 'string',
@@ -757,7 +757,7 @@ class ShowAssetByCodeAndVersionResponse implements ModelInterface, ArrayAccess
     * Gets supportActions
     *  **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
     *
-    * @return object|null
+    * @return string[]|null
     */
     public function getSupportActions()
     {
@@ -767,7 +767,7 @@ class ShowAssetByCodeAndVersionResponse implements ModelInterface, ArrayAccess
     /**
     * Sets supportActions
     *
-    * @param object|null $supportActions **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
+    * @param string[]|null $supportActions **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
     *
     * @return $this
     */

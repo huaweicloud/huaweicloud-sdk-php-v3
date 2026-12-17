@@ -21,7 +21,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * tasks  批量操作任务列表。
+    * tasks  **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * tasks  批量操作任务列表。
+    * tasks  **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * tasks  批量操作任务列表。
+    * tasks  **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * tasks  批量操作任务列表。
+    * tasks  **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * tasks  批量操作任务列表。
+    * tasks  **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     * metadata  metadata
     *
     * @var string[]
@@ -186,7 +186,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets tasks
-    *  批量操作任务列表。
+    *  **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\ListBatchOperationTasksItem[]|null
     */
@@ -198,7 +198,7 @@ class ListBatchOperationTasksResponse implements ModelInterface, ArrayAccess
     /**
     * Sets tasks
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\ListBatchOperationTasksItem[]|null $tasks 批量操作任务列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\ListBatchOperationTasksItem[]|null $tasks **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
     *
     * @return $this
     */

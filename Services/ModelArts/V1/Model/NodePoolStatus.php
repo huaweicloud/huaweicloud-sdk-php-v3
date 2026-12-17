@@ -21,21 +21,25 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * resources  resources
+    * nodeFragmentation  nodeFragmentation
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'resources' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodePoolStatusResources'
+            'resources' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodePoolStatusResources',
+            'nodeFragmentation' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * resources  resources
+    * nodeFragmentation  nodeFragmentation
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'resources' => null
+        'resources' => null,
+        'nodeFragmentation' => null
     ];
 
     /**
@@ -62,31 +66,37 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * resources  resources
+    * nodeFragmentation  nodeFragmentation
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'resources' => 'resources'
+            'resources' => 'resources',
+            'nodeFragmentation' => 'nodeFragmentation'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * resources  resources
+    * nodeFragmentation  nodeFragmentation
     *
     * @var string[]
     */
     protected static $setters = [
-            'resources' => 'setResources'
+            'resources' => 'setResources',
+            'nodeFragmentation' => 'setNodeFragmentation'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * resources  resources
+    * nodeFragmentation  nodeFragmentation
     *
     * @var string[]
     */
     protected static $getters = [
-            'resources' => 'getResources'
+            'resources' => 'getResources',
+            'nodeFragmentation' => 'getNodeFragmentation'
     ];
 
     /**
@@ -148,6 +158,7 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['resources'] = isset($data['resources']) ? $data['resources'] : null;
+        $this->container['nodeFragmentation'] = isset($data['nodeFragmentation']) ? $data['nodeFragmentation'] : null;
     }
 
     /**
@@ -193,6 +204,30 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     public function setResources($resources)
     {
         $this->container['resources'] = $resources;
+        return $this;
+    }
+
+    /**
+    * Gets nodeFragmentation
+    *  nodeFragmentation
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation|null
+    */
+    public function getNodeFragmentation()
+    {
+        return $this->container['nodeFragmentation'];
+    }
+
+    /**
+    * Sets nodeFragmentation
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NodeFragmentation|null $nodeFragmentation nodeFragmentation
+    *
+    * @return $this
+    */
+    public function setNodeFragmentation($nodeFragmentation)
+    {
+        $this->container['nodeFragmentation'] = $nodeFragmentation;
         return $this;
     }
 

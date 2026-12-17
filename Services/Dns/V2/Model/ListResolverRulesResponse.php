@@ -21,7 +21,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * resolverRules  解析器转发规则列表。
+    * resolverRules  **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     * links  links
     * metadata  metadata
     * pageInfo  pageInfo
@@ -37,7 +37,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * resolverRules  解析器转发规则列表。
+    * resolverRules  **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     * links  links
     * metadata  metadata
     * pageInfo  pageInfo
@@ -74,7 +74,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * resolverRules  解析器转发规则列表。
+    * resolverRules  **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     * links  links
     * metadata  metadata
     * pageInfo  pageInfo
@@ -90,7 +90,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * resolverRules  解析器转发规则列表。
+    * resolverRules  **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     * links  links
     * metadata  metadata
     * pageInfo  pageInfo
@@ -106,7 +106,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * resolverRules  解析器转发规则列表。
+    * resolverRules  **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     * links  links
     * metadata  metadata
     * pageInfo  pageInfo
@@ -208,7 +208,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets resolverRules
-    *  解析器转发规则列表。
+    *  **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\ListResolverRuleParam[]|null
     */
@@ -220,7 +220,7 @@ class ListResolverRulesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets resolverRules
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\ListResolverRuleParam[]|null $resolverRules 解析器转发规则列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\ListResolverRuleParam[]|null $resolverRules **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
     *
     * @return $this
     */

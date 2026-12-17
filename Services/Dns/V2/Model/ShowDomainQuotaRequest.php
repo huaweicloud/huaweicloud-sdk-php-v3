@@ -20,7 +20,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * domainId  租户ID。
+    * domainId  **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * domainId  租户ID。
+    * domainId  **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * domainId  租户ID。
+    * domainId  **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * domainId  租户ID。
+    * domainId  **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * domainId  租户ID。
+    * domainId  **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -180,7 +180,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets domainId
-    *  租户ID。
+    *  **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -192,7 +192,7 @@ class ShowDomainQuotaRequest implements ModelInterface, ArrayAccess
     /**
     * Sets domainId
     *
-    * @param string $domainId 租户ID。
+    * @param string $domainId **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

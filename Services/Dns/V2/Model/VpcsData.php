@@ -20,9 +20,9 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  VPC的ID，UUID形式的一个资源标识。
-    * inboundEndpointCount  VPC下入站终端节点的数量。
-    * outboundEndpointCount  VPC下出站终端节点的数量。
+    * id  **参数解释：** VPC的ID。 **取值范围：** 不涉及。
+    * inboundEndpointCount  **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
+    * outboundEndpointCount  **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  VPC的ID，UUID形式的一个资源标识。
-    * inboundEndpointCount  VPC下入站终端节点的数量。
-    * outboundEndpointCount  VPC下出站终端节点的数量。
+    * id  **参数解释：** VPC的ID。 **取值范围：** 不涉及。
+    * inboundEndpointCount  **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
+    * outboundEndpointCount  **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class VpcsData implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  VPC的ID，UUID形式的一个资源标识。
-    * inboundEndpointCount  VPC下入站终端节点的数量。
-    * outboundEndpointCount  VPC下出站终端节点的数量。
+    * id  **参数解释：** VPC的ID。 **取值范围：** 不涉及。
+    * inboundEndpointCount  **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
+    * outboundEndpointCount  **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  VPC的ID，UUID形式的一个资源标识。
-    * inboundEndpointCount  VPC下入站终端节点的数量。
-    * outboundEndpointCount  VPC下出站终端节点的数量。
+    * id  **参数解释：** VPC的ID。 **取值范围：** 不涉及。
+    * inboundEndpointCount  **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
+    * outboundEndpointCount  **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  VPC的ID，UUID形式的一个资源标识。
-    * inboundEndpointCount  VPC下入站终端节点的数量。
-    * outboundEndpointCount  VPC下出站终端节点的数量。
+    * id  **参数解释：** VPC的ID。 **取值范围：** 不涉及。
+    * inboundEndpointCount  **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
+    * outboundEndpointCount  **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -196,7 +196,7 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  VPC的ID，UUID形式的一个资源标识。
+    *  **参数解释：** VPC的ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -208,7 +208,7 @@ class VpcsData implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id VPC的ID，UUID形式的一个资源标识。
+    * @param string|null $id **参数解释：** VPC的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -220,7 +220,7 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Gets inboundEndpointCount
-    *  VPC下入站终端节点的数量。
+    *  **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -232,7 +232,7 @@ class VpcsData implements ModelInterface, ArrayAccess
     /**
     * Sets inboundEndpointCount
     *
-    * @param int|null $inboundEndpointCount VPC下入站终端节点的数量。
+    * @param int|null $inboundEndpointCount **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -244,7 +244,7 @@ class VpcsData implements ModelInterface, ArrayAccess
 
     /**
     * Gets outboundEndpointCount
-    *  VPC下出站终端节点的数量。
+    *  **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -256,7 +256,7 @@ class VpcsData implements ModelInterface, ArrayAccess
     /**
     * Sets outboundEndpointCount
     *
-    * @param int|null $outboundEndpointCount VPC下出站终端节点的数量。
+    * @param int|null $outboundEndpointCount **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
     *
     * @return $this
     */

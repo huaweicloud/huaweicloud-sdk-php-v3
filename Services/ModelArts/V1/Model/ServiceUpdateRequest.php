@@ -30,7 +30,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
     * upgradeConfig  upgradeConfig
     * ltsStrategy  **参数解释：** 日志策略。 **约束限制：** 不填保留原有值。 **取值范围：** - POOL：使用资源池日志插件配置的日志流。 - AUTO_CREATE：自动创建日志流。 - DEFAULT: 由系统决定日志策略 **默认取值：** 不涉及。
     * logConfigs  **参数解释：** 服务日志配置。 **约束限制：** 1.不填保留原有值 2.数量上限为[3](tag:hws,hws_hk,fcs,fcs_super)[2](tag:hcs,hcs_sm)个，且每种类型只可配置一个。
-    * tags  **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * workspaceId  **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * schedule  **参数解释：** 定时停止配置。 **约束限制：** 1.不填保留原有值。 2.仅当body中另一个参数description为空时，此参数才生效。
     * customMetricsPath  **参数解释：** 该参数值由英文逗号隔开的协议、端口号、地址组成，其中地址长度不超过255 ，且需要与镜像给定的协议、地址、端口一致，否则指标无法上报。 **约束限制：** 不填保留原有值。
@@ -49,7 +48,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
             'upgradeConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\UpgradeConfig',
             'ltsStrategy' => 'string',
             'logConfigs' => '\HuaweiCloud\SDK\ModelArts\V1\Model\LtsConfigurationV2[]',
-            'tags' => 'string',
             'workspaceId' => 'string',
             'schedule' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ScheduleConfig[]',
             'customMetricsPath' => 'string',
@@ -68,7 +66,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
     * upgradeConfig  upgradeConfig
     * ltsStrategy  **参数解释：** 日志策略。 **约束限制：** 不填保留原有值。 **取值范围：** - POOL：使用资源池日志插件配置的日志流。 - AUTO_CREATE：自动创建日志流。 - DEFAULT: 由系统决定日志策略 **默认取值：** 不涉及。
     * logConfigs  **参数解释：** 服务日志配置。 **约束限制：** 1.不填保留原有值 2.数量上限为[3](tag:hws,hws_hk,fcs,fcs_super)[2](tag:hcs,hcs_sm)个，且每种类型只可配置一个。
-    * tags  **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * workspaceId  **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * schedule  **参数解释：** 定时停止配置。 **约束限制：** 1.不填保留原有值。 2.仅当body中另一个参数description为空时，此参数才生效。
     * customMetricsPath  **参数解释：** 该参数值由英文逗号隔开的协议、端口号、地址组成，其中地址长度不超过255 ，且需要与镜像给定的协议、地址、端口一致，否则指标无法上报。 **约束限制：** 不填保留原有值。
@@ -87,7 +84,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
         'upgradeConfig' => null,
         'ltsStrategy' => null,
         'logConfigs' => null,
-        'tags' => null,
         'workspaceId' => null,
         'schedule' => null,
         'customMetricsPath' => null,
@@ -127,7 +123,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
     * upgradeConfig  upgradeConfig
     * ltsStrategy  **参数解释：** 日志策略。 **约束限制：** 不填保留原有值。 **取值范围：** - POOL：使用资源池日志插件配置的日志流。 - AUTO_CREATE：自动创建日志流。 - DEFAULT: 由系统决定日志策略 **默认取值：** 不涉及。
     * logConfigs  **参数解释：** 服务日志配置。 **约束限制：** 1.不填保留原有值 2.数量上限为[3](tag:hws,hws_hk,fcs,fcs_super)[2](tag:hcs,hcs_sm)个，且每种类型只可配置一个。
-    * tags  **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * workspaceId  **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * schedule  **参数解释：** 定时停止配置。 **约束限制：** 1.不填保留原有值。 2.仅当body中另一个参数description为空时，此参数才生效。
     * customMetricsPath  **参数解释：** 该参数值由英文逗号隔开的协议、端口号、地址组成，其中地址长度不超过255 ，且需要与镜像给定的协议、地址、端口一致，否则指标无法上报。 **约束限制：** 不填保留原有值。
@@ -146,7 +141,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
             'upgradeConfig' => 'upgrade_config',
             'ltsStrategy' => 'lts_strategy',
             'logConfigs' => 'log_configs',
-            'tags' => 'tags',
             'workspaceId' => 'workspace_id',
             'schedule' => 'schedule',
             'customMetricsPath' => 'custom_metrics_path',
@@ -165,7 +159,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
     * upgradeConfig  upgradeConfig
     * ltsStrategy  **参数解释：** 日志策略。 **约束限制：** 不填保留原有值。 **取值范围：** - POOL：使用资源池日志插件配置的日志流。 - AUTO_CREATE：自动创建日志流。 - DEFAULT: 由系统决定日志策略 **默认取值：** 不涉及。
     * logConfigs  **参数解释：** 服务日志配置。 **约束限制：** 1.不填保留原有值 2.数量上限为[3](tag:hws,hws_hk,fcs,fcs_super)[2](tag:hcs,hcs_sm)个，且每种类型只可配置一个。
-    * tags  **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * workspaceId  **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * schedule  **参数解释：** 定时停止配置。 **约束限制：** 1.不填保留原有值。 2.仅当body中另一个参数description为空时，此参数才生效。
     * customMetricsPath  **参数解释：** 该参数值由英文逗号隔开的协议、端口号、地址组成，其中地址长度不超过255 ，且需要与镜像给定的协议、地址、端口一致，否则指标无法上报。 **约束限制：** 不填保留原有值。
@@ -184,7 +177,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
             'upgradeConfig' => 'setUpgradeConfig',
             'ltsStrategy' => 'setLtsStrategy',
             'logConfigs' => 'setLogConfigs',
-            'tags' => 'setTags',
             'workspaceId' => 'setWorkspaceId',
             'schedule' => 'setSchedule',
             'customMetricsPath' => 'setCustomMetricsPath',
@@ -203,7 +195,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
     * upgradeConfig  upgradeConfig
     * ltsStrategy  **参数解释：** 日志策略。 **约束限制：** 不填保留原有值。 **取值范围：** - POOL：使用资源池日志插件配置的日志流。 - AUTO_CREATE：自动创建日志流。 - DEFAULT: 由系统决定日志策略 **默认取值：** 不涉及。
     * logConfigs  **参数解释：** 服务日志配置。 **约束限制：** 1.不填保留原有值 2.数量上限为[3](tag:hws,hws_hk,fcs,fcs_super)[2](tag:hcs,hcs_sm)个，且每种类型只可配置一个。
-    * tags  **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * workspaceId  **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
     * schedule  **参数解释：** 定时停止配置。 **约束限制：** 1.不填保留原有值。 2.仅当body中另一个参数description为空时，此参数才生效。
     * customMetricsPath  **参数解释：** 该参数值由英文逗号隔开的协议、端口号、地址组成，其中地址长度不超过255 ，且需要与镜像给定的协议、地址、端口一致，否则指标无法上报。 **约束限制：** 不填保留原有值。
@@ -222,7 +213,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
             'upgradeConfig' => 'getUpgradeConfig',
             'ltsStrategy' => 'getLtsStrategy',
             'logConfigs' => 'getLogConfigs',
-            'tags' => 'getTags',
             'workspaceId' => 'getWorkspaceId',
             'schedule' => 'getSchedule',
             'customMetricsPath' => 'getCustomMetricsPath',
@@ -297,7 +287,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
         $this->container['upgradeConfig'] = isset($data['upgradeConfig']) ? $data['upgradeConfig'] : null;
         $this->container['ltsStrategy'] = isset($data['ltsStrategy']) ? $data['ltsStrategy'] : null;
         $this->container['logConfigs'] = isset($data['logConfigs']) ? $data['logConfigs'] : null;
-        $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
         $this->container['workspaceId'] = isset($data['workspaceId']) ? $data['workspaceId'] : null;
         $this->container['schedule'] = isset($data['schedule']) ? $data['schedule'] : null;
         $this->container['customMetricsPath'] = isset($data['customMetricsPath']) ? $data['customMetricsPath'] : null;
@@ -563,30 +552,6 @@ class ServiceUpdateRequest implements ModelInterface, ArrayAccess
     public function setLogConfigs($logConfigs)
     {
         $this->container['logConfigs'] = $logConfigs;
-        return $this;
-    }
-
-    /**
-    * Gets tags
-    *  **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
-    *
-    * @return string|null
-    */
-    public function getTags()
-    {
-        return $this->container['tags'];
-    }
-
-    /**
-    * Sets tags
-    *
-    * @param string|null $tags **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
-    *
-    * @return $this
-    */
-    public function setTags($tags)
-    {
-        $this->container['tags'] = $tags;
         return $this;
     }
 

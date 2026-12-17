@@ -20,8 +20,8 @@ class TagCondition implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * category  防护动作
-    * contents  字段内容
+    * category  用户标识字段，其值固定为referer。
+    * contents  用户标识字段内容。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class TagCondition implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * category  防护动作
-    * contents  字段内容
+    * category  用户标识字段，其值固定为referer。
+    * contents  用户标识字段内容。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class TagCondition implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * category  防护动作
-    * contents  字段内容
+    * category  用户标识字段，其值固定为referer。
+    * contents  用户标识字段内容。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class TagCondition implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * category  防护动作
-    * contents  字段内容
+    * category  用户标识字段，其值固定为referer。
+    * contents  用户标识字段内容。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class TagCondition implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * category  防护动作
-    * contents  字段内容
+    * category  用户标识字段，其值固定为referer。
+    * contents  用户标识字段内容。
     *
     * @var string[]
     */
@@ -185,7 +185,7 @@ class TagCondition implements ModelInterface, ArrayAccess
 
     /**
     * Gets category
-    *  防护动作
+    *  用户标识字段，其值固定为referer。
     *
     * @return string|null
     */
@@ -197,7 +197,7 @@ class TagCondition implements ModelInterface, ArrayAccess
     /**
     * Sets category
     *
-    * @param string|null $category 防护动作
+    * @param string|null $category 用户标识字段，其值固定为referer。
     *
     * @return $this
     */
@@ -209,7 +209,7 @@ class TagCondition implements ModelInterface, ArrayAccess
 
     /**
     * Gets contents
-    *  字段内容
+    *  用户标识字段内容。
     *
     * @return string[]|null
     */
@@ -221,7 +221,7 @@ class TagCondition implements ModelInterface, ArrayAccess
     /**
     * Sets contents
     *
-    * @param string[]|null $contents 字段内容
+    * @param string[]|null $contents 用户标识字段内容。
     *
     * @return $this
     */

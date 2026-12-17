@@ -21,7 +21,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * resolverQueryLogConfigs  解析器访问日志列表。
+    * resolverQueryLogConfigs  **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     * pageInfo  pageInfo
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * resolverQueryLogConfigs  解析器访问日志列表。
+    * resolverQueryLogConfigs  **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     * pageInfo  pageInfo
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * resolverQueryLogConfigs  解析器访问日志列表。
+    * resolverQueryLogConfigs  **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     * pageInfo  pageInfo
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * resolverQueryLogConfigs  解析器访问日志列表。
+    * resolverQueryLogConfigs  **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     * pageInfo  pageInfo
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * resolverQueryLogConfigs  解析器访问日志列表。
+    * resolverQueryLogConfigs  **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     * pageInfo  pageInfo
     *
     * @var string[]
@@ -186,7 +186,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets resolverQueryLogConfigs
-    *  解析器访问日志列表。
+    *  **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\ResolverQueryLogConfig[]|null
     */
@@ -198,7 +198,7 @@ class ListResolverQueryLogConfigsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets resolverQueryLogConfigs
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\ResolverQueryLogConfig[]|null $resolverQueryLogConfigs 解析器访问日志列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\ResolverQueryLogConfig[]|null $resolverQueryLogConfigs **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
     *
     * @return $this
     */

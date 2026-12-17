@@ -26,7 +26,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * workspaceId  **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。
     * type  **参数解释：** 推理服务类型。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。
     * deployType  **参数解释：** 部署方式。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
-    * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    * status  **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     * failureReason  **参数解释：** 在线服务失败原因。 **取值范围：** 不涉及。
     * version  version
     * predictUrl  **参数解释：** 在线服务访问地址，创建服务接口无返回，详情接口中返回。
@@ -56,8 +56,8 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
             'tags' => '\HuaweiCloud\SDK\ModelArts\V1\Model\TagsResponse[]',
             'deployTimeoutMinutes' => 'int',
             'schedule' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ScheduleConfigResponse[]',
-            'createAt' => 'string',
-            'updateAt' => 'string',
+            'createAt' => 'int',
+            'updateAt' => 'int',
             'taskType' => 'string',
             'provider' => 'string',
             'frozenInfos' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FrozenInfo[]'
@@ -70,7 +70,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * workspaceId  **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。
     * type  **参数解释：** 推理服务类型。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。
     * deployType  **参数解释：** 部署方式。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
-    * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    * status  **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     * failureReason  **参数解释：** 在线服务失败原因。 **取值范围：** 不涉及。
     * version  version
     * predictUrl  **参数解释：** 在线服务访问地址，创建服务接口无返回，详情接口中返回。
@@ -100,8 +100,8 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
         'tags' => null,
         'deployTimeoutMinutes' => 'int32',
         'schedule' => null,
-        'createAt' => null,
-        'updateAt' => null,
+        'createAt' => 'int64',
+        'updateAt' => 'int64',
         'taskType' => null,
         'provider' => null,
         'frozenInfos' => null
@@ -135,7 +135,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * workspaceId  **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。
     * type  **参数解释：** 推理服务类型。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。
     * deployType  **参数解释：** 部署方式。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
-    * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    * status  **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     * failureReason  **参数解释：** 在线服务失败原因。 **取值范围：** 不涉及。
     * version  version
     * predictUrl  **参数解释：** 在线服务访问地址，创建服务接口无返回，详情接口中返回。
@@ -179,7 +179,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * workspaceId  **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。
     * type  **参数解释：** 推理服务类型。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。
     * deployType  **参数解释：** 部署方式。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
-    * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    * status  **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     * failureReason  **参数解释：** 在线服务失败原因。 **取值范围：** 不涉及。
     * version  version
     * predictUrl  **参数解释：** 在线服务访问地址，创建服务接口无返回，详情接口中返回。
@@ -223,7 +223,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * workspaceId  **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。
     * type  **参数解释：** 推理服务类型。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。
     * deployType  **参数解释：** 部署方式。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
-    * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    * status  **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     * failureReason  **参数解释：** 在线服务失败原因。 **取值范围：** 不涉及。
     * version  version
     * predictUrl  **参数解释：** 在线服务访问地址，创建服务接口无返回，详情接口中返回。
@@ -482,7 +482,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    *  **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     *
     * @return string|null
     */
@@ -494,7 +494,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param string|null $status **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+    * @param string|null $status **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
     *
     * @return $this
     */
@@ -676,7 +676,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * Gets createAt
     *  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getCreateAt()
     {
@@ -686,7 +686,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createAt
     *
-    * @param string|null $createAt **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
+    * @param int|null $createAt **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
     * @return $this
     */
@@ -700,7 +700,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     * Gets updateAt
     *  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getUpdateAt()
     {
@@ -710,7 +710,7 @@ class UpdateInferServiceResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updateAt
     *
-    * @param string|null $updateAt **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
+    * @param int|null $updateAt **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
     * @return $this
     */

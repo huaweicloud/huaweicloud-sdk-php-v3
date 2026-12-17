@@ -20,7 +20,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  授权请求ID。
+    * id  **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  授权请求ID。
+    * id  **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  授权请求ID。
+    * id  **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  授权请求ID。
+    * id  **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  授权请求ID。
+    * id  **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
 
     /**
     * Gets id
-    *  授权请求ID。
+    *  **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -189,7 +189,7 @@ class CreateAuthorizeTxtRecordVerificationRequest implements ModelInterface, Arr
     /**
     * Sets id
     *
-    * @param string $id 授权请求ID。
+    * @param string $id **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

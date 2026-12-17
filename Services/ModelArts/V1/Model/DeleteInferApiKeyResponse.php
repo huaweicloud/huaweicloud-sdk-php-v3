@@ -37,7 +37,7 @@ class DeleteInferApiKeyResponse implements ModelInterface, ArrayAccess
             'keyId' => 'string',
             'name' => 'string',
             'description' => 'string',
-            'createTime' => 'string',
+            'createTime' => 'int',
             'scope' => 'string',
             'domainId' => 'string',
             'projectId' => 'string',
@@ -265,12 +265,6 @@ class DeleteInferApiKeyResponse implements ModelInterface, ArrayAccess
             if (!is_null($this->container['description']) && (mb_strlen($this->container['description']) < 1)) {
                 $invalidProperties[] = "invalid value for 'description', the character length must be bigger than or equal to 1.";
             }
-            if (!is_null($this->container['createTime']) && (mb_strlen($this->container['createTime']) > 13)) {
-                $invalidProperties[] = "invalid value for 'createTime', the character length must be smaller than or equal to 13.";
-            }
-            if (!is_null($this->container['createTime']) && (mb_strlen($this->container['createTime']) < 13)) {
-                $invalidProperties[] = "invalid value for 'createTime', the character length must be bigger than or equal to 13.";
-            }
             if (!is_null($this->container['scope']) && (mb_strlen($this->container['scope']) > 64)) {
                 $invalidProperties[] = "invalid value for 'scope', the character length must be smaller than or equal to 64.";
             }
@@ -385,7 +379,7 @@ class DeleteInferApiKeyResponse implements ModelInterface, ArrayAccess
     * Gets createTime
     *  **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getCreateTime()
     {
@@ -395,7 +389,7 @@ class DeleteInferApiKeyResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string|null $createTime **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
+    * @param int|null $createTime **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
     * @return $this
     */

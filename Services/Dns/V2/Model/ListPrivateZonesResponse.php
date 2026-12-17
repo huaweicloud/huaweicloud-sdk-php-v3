@@ -23,28 +23,32 @@ class ListPrivateZonesResponse implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * links  links
     * metadata  metadata
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
+    * pageInfo  pageInfo
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'links' => '\HuaweiCloud\SDK\Dns\V2\Model\PageLink',
             'metadata' => '\HuaweiCloud\SDK\Dns\V2\Model\Metadata',
-            'zones' => '\HuaweiCloud\SDK\Dns\V2\Model\PrivateZoneResp[]'
+            'zones' => '\HuaweiCloud\SDK\Dns\V2\Model\PrivateZoneResp[]',
+            'pageInfo' => '\HuaweiCloud\SDK\Dns\V2\Model\PageInfo'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * links  links
     * metadata  metadata
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
+    * pageInfo  pageInfo
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'links' => null,
         'metadata' => null,
-        'zones' => null
+        'zones' => null,
+        'pageInfo' => null
     ];
 
     /**
@@ -72,42 +76,48 @@ class ListPrivateZonesResponse implements ModelInterface, ArrayAccess
     * and the value is the original name
     * links  links
     * metadata  metadata
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
+    * pageInfo  pageInfo
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'links' => 'links',
             'metadata' => 'metadata',
-            'zones' => 'zones'
+            'zones' => 'zones',
+            'pageInfo' => 'page_info'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * links  links
     * metadata  metadata
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
+    * pageInfo  pageInfo
     *
     * @var string[]
     */
     protected static $setters = [
             'links' => 'setLinks',
             'metadata' => 'setMetadata',
-            'zones' => 'setZones'
+            'zones' => 'setZones',
+            'pageInfo' => 'setPageInfo'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * links  links
     * metadata  metadata
-    * zones  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * zones  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
+    * pageInfo  pageInfo
     *
     * @var string[]
     */
     protected static $getters = [
             'links' => 'getLinks',
             'metadata' => 'getMetadata',
-            'zones' => 'getZones'
+            'zones' => 'getZones',
+            'pageInfo' => 'getPageInfo'
     ];
 
     /**
@@ -171,6 +181,7 @@ class ListPrivateZonesResponse implements ModelInterface, ArrayAccess
         $this->container['links'] = isset($data['links']) ? $data['links'] : null;
         $this->container['metadata'] = isset($data['metadata']) ? $data['metadata'] : null;
         $this->container['zones'] = isset($data['zones']) ? $data['zones'] : null;
+        $this->container['pageInfo'] = isset($data['pageInfo']) ? $data['pageInfo'] : null;
     }
 
     /**
@@ -245,7 +256,7 @@ class ListPrivateZonesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets zones
-    *  **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    *  **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\PrivateZoneResp[]|null
     */
@@ -257,13 +268,37 @@ class ListPrivateZonesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets zones
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\PrivateZoneResp[]|null $zones **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\PrivateZoneResp[]|null $zones **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
     *
     * @return $this
     */
     public function setZones($zones)
     {
         $this->container['zones'] = $zones;
+        return $this;
+    }
+
+    /**
+    * Gets pageInfo
+    *  pageInfo
+    *
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\PageInfo|null
+    */
+    public function getPageInfo()
+    {
+        return $this->container['pageInfo'];
+    }
+
+    /**
+    * Sets pageInfo
+    *
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\PageInfo|null $pageInfo pageInfo
+    *
+    * @return $this
+    */
+    public function setPageInfo($pageInfo)
+    {
+        $this->container['pageInfo'] = $pageInfo;
         return $this;
     }
 

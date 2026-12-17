@@ -21,8 +21,8 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
-    * templateIds  关联的告警模板的ID列表
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
+    * templateIds  **参数解释**： 关联的告警模板ID列表
     *
     * @var string[]
     */
@@ -33,8 +33,8 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
-    * templateIds  关联的告警模板的ID列表
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
+    * templateIds  **参数解释**： 关联的告警模板ID列表
     *
     * @var string[]
     */
@@ -66,8 +66,8 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
-    * templateIds  关联的告警模板的ID列表
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
+    * templateIds  **参数解释**： 关联的告警模板ID列表
     *
     * @var string[]
     */
@@ -78,8 +78,8 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
-    * templateIds  关联的告警模板的ID列表
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
+    * templateIds  **参数解释**： 关联的告警模板ID列表
     *
     * @var string[]
     */
@@ -90,8 +90,8 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
-    * templateIds  关联的告警模板的ID列表
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
+    * templateIds  **参数解释**： 关联的告警模板ID列表
     *
     * @var string[]
     */
@@ -189,7 +189,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
 
     /**
     * Gets groupId
-    *  **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
+    *  **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
     *
     * @return string|null
     */
@@ -201,7 +201,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
     /**
     * Sets groupId
     *
-    * @param string|null $groupId **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字
+    * @param string|null $groupId **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字
     *
     * @return $this
     */
@@ -213,7 +213,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
 
     /**
     * Gets templateIds
-    *  关联的告警模板的ID列表
+    *  **参数解释**： 关联的告警模板ID列表
     *
     * @return string[]|null
     */
@@ -225,7 +225,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse implements ModelInterf
     /**
     * Sets templateIds
     *
-    * @param string[]|null $templateIds 关联的告警模板的ID列表
+    * @param string[]|null $templateIds **参数解释**： 关联的告警模板ID列表
     *
     * @return $this
     */

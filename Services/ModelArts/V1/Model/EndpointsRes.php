@@ -21,37 +21,45 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * devService  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
     * keyPairNames  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
-    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
+    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
+    * version  **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
+    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
+    * allowedAccessIps  **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'devService' => 'string',
+            'keyPairNames' => 'string[]',
             'service' => 'string',
             'uri' => 'string',
-            'keyPairNames' => 'string[]',
-            'extensions' => 'map[string,string]'
+            'version' => 'string',
+            'extensions' => 'map[string,string]',
+            'allowedAccessIps' => 'string[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * devService  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
     * keyPairNames  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
-    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
+    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
+    * version  **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
+    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
+    * allowedAccessIps  **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'devService' => null,
+        'keyPairNames' => null,
         'service' => null,
         'uri' => null,
-        'keyPairNames' => null,
-        'extensions' => null
+        'version' => null,
+        'extensions' => null,
+        'allowedAccessIps' => null
     ];
 
     /**
@@ -78,55 +86,67 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * devService  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
     * keyPairNames  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
-    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
+    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
+    * version  **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
+    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
+    * allowedAccessIps  **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'devService' => 'dev_service',
+            'keyPairNames' => 'key_pair_names',
             'service' => 'service',
             'uri' => 'uri',
-            'keyPairNames' => 'key_pair_names',
-            'extensions' => 'extensions'
+            'version' => 'version',
+            'extensions' => 'extensions',
+            'allowedAccessIps' => 'allowed_access_ips'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * devService  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
     * keyPairNames  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
-    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
+    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
+    * version  **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
+    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
+    * allowedAccessIps  **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
     *
     * @var string[]
     */
     protected static $setters = [
             'devService' => 'setDevService',
+            'keyPairNames' => 'setKeyPairNames',
             'service' => 'setService',
             'uri' => 'setUri',
-            'keyPairNames' => 'setKeyPairNames',
-            'extensions' => 'setExtensions'
+            'version' => 'setVersion',
+            'extensions' => 'setExtensions',
+            'allowedAccessIps' => 'setAllowedAccessIps'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * devService  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
-    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
     * keyPairNames  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
-    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    * service  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
+    * uri  **参数解释**：实例私有IP地址。 **取值范围**：不涉及。
+    * version  **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
+    * extensions  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
+    * allowedAccessIps  **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
     *
     * @var string[]
     */
     protected static $getters = [
             'devService' => 'getDevService',
+            'keyPairNames' => 'getKeyPairNames',
             'service' => 'getService',
             'uri' => 'getUri',
-            'keyPairNames' => 'getKeyPairNames',
-            'extensions' => 'getExtensions'
+            'version' => 'getVersion',
+            'extensions' => 'getExtensions',
+            'allowedAccessIps' => 'getAllowedAccessIps'
     ];
 
     /**
@@ -171,6 +191,7 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     }
     const SERVICE_NOTEBOOK = 'NOTEBOOK';
     const SERVICE_SSH = 'SSH';
+    const SERVICE_CODE_SERVER = 'CODE_SERVER';
     
 
     /**
@@ -183,6 +204,7 @@ class EndpointsRes implements ModelInterface, ArrayAccess
         return [
             self::SERVICE_NOTEBOOK,
             self::SERVICE_SSH,
+            self::SERVICE_CODE_SERVER,
         ];
     }
 
@@ -203,10 +225,12 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['devService'] = isset($data['devService']) ? $data['devService'] : null;
+        $this->container['keyPairNames'] = isset($data['keyPairNames']) ? $data['keyPairNames'] : null;
         $this->container['service'] = isset($data['service']) ? $data['service'] : null;
         $this->container['uri'] = isset($data['uri']) ? $data['uri'] : null;
-        $this->container['keyPairNames'] = isset($data['keyPairNames']) ? $data['keyPairNames'] : null;
+        $this->container['version'] = isset($data['version']) ? $data['version'] : null;
         $this->container['extensions'] = isset($data['extensions']) ? $data['extensions'] : null;
+        $this->container['allowedAccessIps'] = isset($data['allowedAccessIps']) ? $data['allowedAccessIps'] : null;
     }
 
     /**
@@ -270,8 +294,32 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets keyPairNames
+    *  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
+    *
+    * @return string[]|null
+    */
+    public function getKeyPairNames()
+    {
+        return $this->container['keyPairNames'];
+    }
+
+    /**
+    * Sets keyPairNames
+    *
+    * @param string[]|null $keyPairNames **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setKeyPairNames($keyPairNames)
+    {
+        $this->container['keyPairNames'] = $keyPairNames;
+        return $this;
+    }
+
+    /**
     * Gets service
-    *  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
+    *  **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
     *
     * @return string|null
     */
@@ -283,7 +331,7 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     /**
     * Sets service
     *
-    * @param string|null $service **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：可以通过https协议访问Notebook。 - SSH：可以通过SSH协议远程连接Notebook。
+    * @param string|null $service **参数解释**：访问Notebook的途径。 **取值范围**：枚举类型，取值如下： - SSH：可以通过SSH协议远程连接Notebook。 - NOTEBOOK：可以通过Jupyter方式接入Notebook。（创建接口不返回） - CODE_SERVER：可以通过Code-Server方式接入Notebook。（创建接口不返回）
     *
     * @return $this
     */
@@ -318,32 +366,32 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets keyPairNames
-    *  **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
+    * Gets version
+    *  **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
     *
-    * @return string[]|null
+    * @return string|null
     */
-    public function getKeyPairNames()
+    public function getVersion()
     {
-        return $this->container['keyPairNames'];
+        return $this->container['version'];
     }
 
     /**
-    * Sets keyPairNames
+    * Sets version
     *
-    * @param string[]|null $keyPairNames **参数解释**：SSH密钥对名称列表，允许设置多个密钥对实现同时对SSH实例的访问。 **取值范围**：不涉及。
+    * @param string|null $version **参数解释**：返回Jupyter或Code-Server使用的版本号 **取值范围**：不涉及。
     *
     * @return $this
     */
-    public function setKeyPairNames($keyPairNames)
+    public function setVersion($version)
     {
-        $this->container['keyPairNames'] = $keyPairNames;
+        $this->container['version'] = $version;
         return $this;
     }
 
     /**
     * Gets extensions
-    *  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    *  **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
     *
     * @return map[string,string]|null
     */
@@ -355,13 +403,37 @@ class EndpointsRes implements ModelInterface, ArrayAccess
     /**
     * Sets extensions
     *
-    * @param map[string,string]|null $extensions **参数解释**：通过应用专属URL直接打开应用进入远程开发模式。包含应用的各种扩展配置。key表示扩展配置名称，value表示扩展配置值。
+    * @param map[string,string]|null $extensions **参数解释**：通过应用专属URL直接打开应用进入远程开发模式 **取值范围**：不涉及。
     *
     * @return $this
     */
     public function setExtensions($extensions)
     {
         $this->container['extensions'] = $extensions;
+        return $this;
+    }
+
+    /**
+    * Gets allowedAccessIps
+    *  **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
+    *
+    * @return string[]|null
+    */
+    public function getAllowedAccessIps()
+    {
+        return $this->container['allowedAccessIps'];
+    }
+
+    /**
+    * Sets allowedAccessIps
+    *
+    * @param string[]|null $allowedAccessIps **参数解释**：允许通过SSH协议访问Notebook的公网IP地址白名单列表，默认都可以访问。当配置指定IP后，则仅允许IP所在的客户端实现对Notebook的访问。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setAllowedAccessIps($allowedAccessIps)
+    {
+        $this->container['allowedAccessIps'] = $allowedAccessIps;
         return $this;
     }
 

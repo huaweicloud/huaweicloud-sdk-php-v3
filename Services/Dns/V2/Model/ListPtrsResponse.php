@@ -21,7 +21,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * floatingips  反向解析列表。
+    * floatingips  **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     * links  links
     * metadata  metadata
     *
@@ -35,7 +35,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * floatingips  反向解析列表。
+    * floatingips  **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     * links  links
     * metadata  metadata
     *
@@ -70,7 +70,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * floatingips  反向解析列表。
+    * floatingips  **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     * links  links
     * metadata  metadata
     *
@@ -84,7 +84,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * floatingips  反向解析列表。
+    * floatingips  **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     * links  links
     * metadata  metadata
     *
@@ -98,7 +98,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * floatingips  反向解析列表。
+    * floatingips  **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     * links  links
     * metadata  metadata
     *
@@ -197,7 +197,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets floatingips
-    *  反向解析列表。
+    *  **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\FloatingIpsPtr[]|null
     */
@@ -209,7 +209,7 @@ class ListPtrsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets floatingips
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\FloatingIpsPtr[]|null $floatingips 反向解析列表。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\FloatingIpsPtr[]|null $floatingips **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
     *
     * @return $this
     */

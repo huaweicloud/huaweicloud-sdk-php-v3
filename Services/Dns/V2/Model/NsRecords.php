@@ -20,9 +20,9 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * hostname  主机名。  当为内网名称服务器时，此值为空。
-    * address  名称服务器地址。  当为公网名称服务器时，此值为空。
-    * priority  优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    * hostname  **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * address  **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * priority  **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * hostname  主机名。  当为内网名称服务器时，此值为空。
-    * address  名称服务器地址。  当为公网名称服务器时，此值为空。
-    * priority  优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    * hostname  **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * address  **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * priority  **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class NsRecords implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * hostname  主机名。  当为内网名称服务器时，此值为空。
-    * address  名称服务器地址。  当为公网名称服务器时，此值为空。
-    * priority  优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    * hostname  **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * address  **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * priority  **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * hostname  主机名。  当为内网名称服务器时，此值为空。
-    * address  名称服务器地址。  当为公网名称服务器时，此值为空。
-    * priority  优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    * hostname  **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * address  **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * priority  **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * hostname  主机名。  当为内网名称服务器时，此值为空。
-    * address  名称服务器地址。  当为公网名称服务器时，此值为空。
-    * priority  优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    * hostname  **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * address  **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
+    * priority  **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -196,7 +196,7 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Gets hostname
-    *  主机名。  当为内网名称服务器时，此值为空。
+    *  **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -208,7 +208,7 @@ class NsRecords implements ModelInterface, ArrayAccess
     /**
     * Sets hostname
     *
-    * @param string|null $hostname 主机名。  当为内网名称服务器时，此值为空。
+    * @param string|null $hostname **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -220,7 +220,7 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Gets address
-    *  名称服务器地址。  当为公网名称服务器时，此值为空。
+    *  **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -232,7 +232,7 @@ class NsRecords implements ModelInterface, ArrayAccess
     /**
     * Sets address
     *
-    * @param string|null $address 名称服务器地址。  当为公网名称服务器时，此值为空。
+    * @param string|null $address **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -244,7 +244,7 @@ class NsRecords implements ModelInterface, ArrayAccess
 
     /**
     * Gets priority
-    *  优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    *  **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -256,7 +256,7 @@ class NsRecords implements ModelInterface, ArrayAccess
     /**
     * Sets priority
     *
-    * @param int|null $priority 优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+    * @param int|null $priority **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
     *
     * @return $this
     */

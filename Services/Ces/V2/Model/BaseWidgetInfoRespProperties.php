@@ -20,16 +20,16 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * filter  **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
-    * topN  **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
-    * order  **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
-    * description  **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
-    * lastWeekCompareEnable  **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * yesterdayCompareEnable  **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * legendLocation  **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
-    * legendValues  **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
-    * thresholds  **参数解释** 监控视图的阈值辅助线配置
-    * isAllCompareEnable  **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    * filter  **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
+    * topN  **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
+    * order  **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
+    * description  **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
+    * lastWeekCompareEnable  **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * yesterdayCompareEnable  **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * legendLocation  **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
+    * legendValues  **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
+    * thresholds  **参数解释**： 监控视图的阈值辅助线配置。
+    * isAllCompareEnable  **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @var string[]
     */
@@ -48,16 +48,16 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * filter  **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
-    * topN  **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
-    * order  **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
-    * description  **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
-    * lastWeekCompareEnable  **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * yesterdayCompareEnable  **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * legendLocation  **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
-    * legendValues  **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
-    * thresholds  **参数解释** 监控视图的阈值辅助线配置
-    * isAllCompareEnable  **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    * filter  **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
+    * topN  **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
+    * order  **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
+    * description  **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
+    * lastWeekCompareEnable  **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * yesterdayCompareEnable  **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * legendLocation  **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
+    * legendValues  **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
+    * thresholds  **参数解释**： 监控视图的阈值辅助线配置。
+    * isAllCompareEnable  **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @var string[]
     */
@@ -97,16 +97,16 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * filter  **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
-    * topN  **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
-    * order  **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
-    * description  **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
-    * lastWeekCompareEnable  **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * yesterdayCompareEnable  **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * legendLocation  **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
-    * legendValues  **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
-    * thresholds  **参数解释** 监控视图的阈值辅助线配置
-    * isAllCompareEnable  **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    * filter  **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
+    * topN  **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
+    * order  **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
+    * description  **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
+    * lastWeekCompareEnable  **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * yesterdayCompareEnable  **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * legendLocation  **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
+    * legendValues  **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
+    * thresholds  **参数解释**： 监控视图的阈值辅助线配置。
+    * isAllCompareEnable  **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @var string[]
     */
@@ -125,16 +125,16 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * filter  **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
-    * topN  **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
-    * order  **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
-    * description  **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
-    * lastWeekCompareEnable  **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * yesterdayCompareEnable  **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * legendLocation  **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
-    * legendValues  **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
-    * thresholds  **参数解释** 监控视图的阈值辅助线配置
-    * isAllCompareEnable  **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    * filter  **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
+    * topN  **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
+    * order  **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
+    * description  **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
+    * lastWeekCompareEnable  **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * yesterdayCompareEnable  **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * legendLocation  **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
+    * legendValues  **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
+    * thresholds  **参数解释**： 监控视图的阈值辅助线配置。
+    * isAllCompareEnable  **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @var string[]
     */
@@ -153,16 +153,16 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * filter  **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
-    * topN  **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
-    * order  **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
-    * description  **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
-    * lastWeekCompareEnable  **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * yesterdayCompareEnable  **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
-    * legendLocation  **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
-    * legendValues  **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
-    * thresholds  **参数解释** 监控视图的阈值辅助线配置
-    * isAllCompareEnable  **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    * filter  **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
+    * topN  **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
+    * order  **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
+    * description  **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
+    * lastWeekCompareEnable  **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * yesterdayCompareEnable  **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
+    * legendLocation  **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
+    * legendValues  **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
+    * thresholds  **参数解释**： 监控视图的阈值辅助线配置。
+    * isAllCompareEnable  **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @var string[]
     */
@@ -375,7 +375,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets filter
-    *  **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
+    *  **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
     *
     * @return string|null
     */
@@ -387,7 +387,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets filter
     *
-    * @param string|null $filter **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数
+    * @param string|null $filter **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。
     *
     * @return $this
     */
@@ -399,7 +399,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets topN
-    *  **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
+    *  **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
     *
     * @return int|null
     */
@@ -411,7 +411,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets topN
     *
-    * @param int|null $topN **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647
+    * @param int|null $topN **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。
     *
     * @return $this
     */
@@ -423,7 +423,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets order
-    *  **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
+    *  **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
     *
     * @return string|null
     */
@@ -435,7 +435,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets order
     *
-    * @param string|null $order **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序
+    * @param string|null $order **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序
     *
     * @return $this
     */
@@ -447,7 +447,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
+    *  **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
     *
     * @return string|null
     */
@@ -459,7 +459,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符
+    * @param string|null $description **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。
     *
     * @return $this
     */
@@ -471,7 +471,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets lastWeekCompareEnable
-    *  **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
+    *  **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
     *
     * @return bool|null
     */
@@ -483,7 +483,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets lastWeekCompareEnable
     *
-    * @param bool|null $lastWeekCompareEnable **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示
+    * @param bool|null $lastWeekCompareEnable **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示
     *
     * @return $this
     */
@@ -495,7 +495,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets yesterdayCompareEnable
-    *  **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
+    *  **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
     *
     * @return bool|null
     */
@@ -507,7 +507,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets yesterdayCompareEnable
     *
-    * @param bool|null $yesterdayCompareEnable **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示
+    * @param bool|null $yesterdayCompareEnable **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示
     *
     * @return $this
     */
@@ -519,7 +519,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets legendLocation
-    *  **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
+    *  **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
     *
     * @return string|null
     */
@@ -531,7 +531,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets legendLocation
     *
-    * @param string|null $legendLocation **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部
+    * @param string|null $legendLocation **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部
     *
     * @return $this
     */
@@ -543,7 +543,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets legendValues
-    *  **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
+    *  **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
     *
     * @return string[]|null
     */
@@ -555,7 +555,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets legendValues
     *
-    * @param string[]|null $legendValues **参数解释** 当前时序数据需要在图例中展示的统计值名称列表
+    * @param string[]|null $legendValues **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。
     *
     * @return $this
     */
@@ -567,7 +567,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets thresholds
-    *  **参数解释** 监控视图的阈值辅助线配置
+    *  **参数解释**： 监控视图的阈值辅助线配置。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\ThresholdInfoResp[]|null
     */
@@ -579,7 +579,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets thresholds
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\ThresholdInfoResp[]|null $thresholds **参数解释** 监控视图的阈值辅助线配置
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\ThresholdInfoResp[]|null $thresholds **参数解释**： 监控视图的阈值辅助线配置。
     *
     * @return $this
     */
@@ -591,7 +591,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
 
     /**
     * Gets isAllCompareEnable
-    *  **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    *  **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @return bool|null
     */
@@ -603,7 +603,7 @@ class BaseWidgetInfoRespProperties implements ModelInterface, ArrayAccess
     /**
     * Sets isAllCompareEnable
     *
-    * @param bool|null $isAllCompareEnable **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效
+    * @param bool|null $isAllCompareEnable **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效
     *
     * @return $this
     */

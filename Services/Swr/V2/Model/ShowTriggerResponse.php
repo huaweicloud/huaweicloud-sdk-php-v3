@@ -34,7 +34,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
     * enable  是否生效
     * name  触发器名
     * triggerHistory  触发器历史
-    * triggerMode  触发器类型，cce、cci
+    * triggerMode  触发器类型，cce、cci、cce-autopilot
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -72,7 +72,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
     * enable  是否生效
     * name  触发器名
     * triggerHistory  触发器历史
-    * triggerMode  触发器类型，cce、cci
+    * triggerMode  触发器类型，cce、cci、cce-autopilot
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -131,7 +131,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
     * enable  是否生效
     * name  触发器名
     * triggerHistory  触发器历史
-    * triggerMode  触发器类型，cce、cci
+    * triggerMode  触发器类型，cce、cci、cce-autopilot
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -169,7 +169,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
     * enable  是否生效
     * name  触发器名
     * triggerHistory  触发器历史
-    * triggerMode  触发器类型，cce、cci
+    * triggerMode  触发器类型，cce、cci、cce-autopilot
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -207,7 +207,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
     * enable  是否生效
     * name  触发器名
     * triggerHistory  触发器历史
-    * triggerMode  触发器类型，cce、cci
+    * triggerMode  触发器类型，cce、cci、cce-autopilot
     * triggerType  触发条件，all、tag、regular
     *
     * @var string[]
@@ -641,7 +641,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets triggerMode
-    *  触发器类型，cce、cci
+    *  触发器类型，cce、cci、cce-autopilot
     *
     * @return string|null
     */
@@ -653,7 +653,7 @@ class ShowTriggerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets triggerMode
     *
-    * @param string|null $triggerMode 触发器类型，cce、cci
+    * @param string|null $triggerMode 触发器类型，cce、cci、cce-autopilot
     *
     * @return $this
     */

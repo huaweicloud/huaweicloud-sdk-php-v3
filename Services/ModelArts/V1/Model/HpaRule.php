@@ -28,6 +28,8 @@ class HpaRule implements ModelInterface, ArrayAccess
     * targetReplicas  **参数解释：** 自动扩缩容目标实例数。 **取值范围：** 1-128
     * disable  **参数解释：** 自动扩缩容规则是否启用。 **取值范围：** - false - true
     * status  **参数解释：** 自动扩缩容规则状态。 **取值范围：** - CREATING：创建中 - CONFIG_SUCCESS：配置成功 - EXECUTE_SUCCESS：执行成功 - DELETED：已删除 - FAILED: 执行失败
+    * metricType  **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    * metricValue  **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
     *
     * @var string[]
     */
@@ -39,7 +41,9 @@ class HpaRule implements ModelInterface, ArrayAccess
             'schedule' => 'string',
             'targetReplicas' => 'int',
             'disable' => 'string',
-            'status' => 'string'
+            'status' => 'string',
+            'metricType' => 'string',
+            'metricValue' => 'int'
     ];
 
     /**
@@ -52,6 +56,8 @@ class HpaRule implements ModelInterface, ArrayAccess
     * targetReplicas  **参数解释：** 自动扩缩容目标实例数。 **取值范围：** 1-128
     * disable  **参数解释：** 自动扩缩容规则是否启用。 **取值范围：** - false - true
     * status  **参数解释：** 自动扩缩容规则状态。 **取值范围：** - CREATING：创建中 - CONFIG_SUCCESS：配置成功 - EXECUTE_SUCCESS：执行成功 - DELETED：已删除 - FAILED: 执行失败
+    * metricType  **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    * metricValue  **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
     *
     * @var string[]
     */
@@ -63,7 +69,9 @@ class HpaRule implements ModelInterface, ArrayAccess
         'schedule' => null,
         'targetReplicas' => 'int32',
         'disable' => null,
-        'status' => null
+        'status' => null,
+        'metricType' => null,
+        'metricValue' => 'int32'
     ];
 
     /**
@@ -97,6 +105,8 @@ class HpaRule implements ModelInterface, ArrayAccess
     * targetReplicas  **参数解释：** 自动扩缩容目标实例数。 **取值范围：** 1-128
     * disable  **参数解释：** 自动扩缩容规则是否启用。 **取值范围：** - false - true
     * status  **参数解释：** 自动扩缩容规则状态。 **取值范围：** - CREATING：创建中 - CONFIG_SUCCESS：配置成功 - EXECUTE_SUCCESS：执行成功 - DELETED：已删除 - FAILED: 执行失败
+    * metricType  **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    * metricValue  **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
     *
     * @var string[]
     */
@@ -108,7 +118,9 @@ class HpaRule implements ModelInterface, ArrayAccess
             'schedule' => 'schedule',
             'targetReplicas' => 'target_replicas',
             'disable' => 'disable',
-            'status' => 'status'
+            'status' => 'status',
+            'metricType' => 'metric_type',
+            'metricValue' => 'metric_value'
     ];
 
     /**
@@ -121,6 +133,8 @@ class HpaRule implements ModelInterface, ArrayAccess
     * targetReplicas  **参数解释：** 自动扩缩容目标实例数。 **取值范围：** 1-128
     * disable  **参数解释：** 自动扩缩容规则是否启用。 **取值范围：** - false - true
     * status  **参数解释：** 自动扩缩容规则状态。 **取值范围：** - CREATING：创建中 - CONFIG_SUCCESS：配置成功 - EXECUTE_SUCCESS：执行成功 - DELETED：已删除 - FAILED: 执行失败
+    * metricType  **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    * metricValue  **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
     *
     * @var string[]
     */
@@ -132,7 +146,9 @@ class HpaRule implements ModelInterface, ArrayAccess
             'schedule' => 'setSchedule',
             'targetReplicas' => 'setTargetReplicas',
             'disable' => 'setDisable',
-            'status' => 'setStatus'
+            'status' => 'setStatus',
+            'metricType' => 'setMetricType',
+            'metricValue' => 'setMetricValue'
     ];
 
     /**
@@ -145,6 +161,8 @@ class HpaRule implements ModelInterface, ArrayAccess
     * targetReplicas  **参数解释：** 自动扩缩容目标实例数。 **取值范围：** 1-128
     * disable  **参数解释：** 自动扩缩容规则是否启用。 **取值范围：** - false - true
     * status  **参数解释：** 自动扩缩容规则状态。 **取值范围：** - CREATING：创建中 - CONFIG_SUCCESS：配置成功 - EXECUTE_SUCCESS：执行成功 - DELETED：已删除 - FAILED: 执行失败
+    * metricType  **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    * metricValue  **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
     *
     * @var string[]
     */
@@ -156,7 +174,9 @@ class HpaRule implements ModelInterface, ArrayAccess
             'schedule' => 'getSchedule',
             'targetReplicas' => 'getTargetReplicas',
             'disable' => 'getDisable',
-            'status' => 'getStatus'
+            'status' => 'getStatus',
+            'metricType' => 'getMetricType',
+            'metricValue' => 'getMetricValue'
     ];
 
     /**
@@ -225,6 +245,8 @@ class HpaRule implements ModelInterface, ArrayAccess
         $this->container['targetReplicas'] = isset($data['targetReplicas']) ? $data['targetReplicas'] : null;
         $this->container['disable'] = isset($data['disable']) ? $data['disable'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
+        $this->container['metricType'] = isset($data['metricType']) ? $data['metricType'] : null;
+        $this->container['metricValue'] = isset($data['metricValue']) ? $data['metricValue'] : null;
     }
 
     /**
@@ -489,6 +511,54 @@ class HpaRule implements ModelInterface, ArrayAccess
     public function setStatus($status)
     {
         $this->container['status'] = $status;
+        return $this;
+    }
+
+    /**
+    * Gets metricType
+    *  **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    *
+    * @return string|null
+    */
+    public function getMetricType()
+    {
+        return $this->container['metricType'];
+    }
+
+    /**
+    * Sets metricType
+    *
+    * @param string|null $metricType **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+    *
+    * @return $this
+    */
+    public function setMetricType($metricType)
+    {
+        $this->container['metricType'] = $metricType;
+        return $this;
+    }
+
+    /**
+    * Gets metricValue
+    *  **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
+    *
+    * @return int|null
+    */
+    public function getMetricValue()
+    {
+        return $this->container['metricValue'];
+    }
+
+    /**
+    * Sets metricValue
+    *
+    * @param int|null $metricValue **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
+    *
+    * @return $this
+    */
+    public function setMetricValue($metricValue)
+    {
+        $this->container['metricValue'] = $metricValue;
         return $this;
     }
 

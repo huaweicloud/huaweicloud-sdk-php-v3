@@ -29,7 +29,7 @@ class CesClient extends Client
     /**
      * 批量增加告警规则资源
      *
-     * 批量增加告警规则资源(资源分组类型的告警规则不支持)，资源分组类型的修改请使用资源分组管理相关接口
+     * 批量增加告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -94,7 +94,7 @@ class CesClient extends Client
     /**
      * 自定义资源分组批量增加关联资源
      *
-     * 给自定义资源分组,即类型为手动添加的资源分组,批量增加关联资源
+     * 给自定义资源分组，即类型为手动添加的资源分组，批量增加关联资源。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -469,7 +469,7 @@ class CesClient extends Client
     /**
      * 自定义资源分组批量删除关联资源
      *
-     * 给自定义资源分组,即类型为手动添加的资源分组,批量删除关联资源
+     * 给自定义资源分组，即类型为手动添加的资源分组，批量删除关联资源。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -658,7 +658,7 @@ class CesClient extends Client
     /**
      * 批量修改告警通知屏蔽规则的屏蔽时间
      *
-     * 批量修改告警通知屏蔽规则的屏蔽时间
+     * 批量修改告警通知屏蔽规则的屏蔽时间。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -916,6 +916,7 @@ class CesClient extends Client
      * 批量更新监控视图
      *
      * 批量更新监控视图
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1040,6 +1041,7 @@ class CesClient extends Client
      * 创建/复制/批量创建监控视图到指定的监控看板
      *
      * 创建/复制/批量创建监控视图到指定的监控看板
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1167,6 +1169,7 @@ class CesClient extends Client
      * 创建/复制监控看板
      *
      * 创建/复制监控看板
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1290,7 +1293,7 @@ class CesClient extends Client
     /**
      * 批量删除告警规则资源
      *
-     * 批量删除告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口
+     * 批量删除告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1356,6 +1359,7 @@ class CesClient extends Client
      * 批量删除监控看板
      *
      * 批量删除监控看板
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1418,6 +1422,7 @@ class CesClient extends Client
      * 删除指定监控视图
      *
      * 删除指定监控视图
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1553,7 +1558,7 @@ class CesClient extends Client
     /**
      * 查询告警记录列表
      *
-     * 查询告警记录列表
+     * 查询告警记录列表。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1629,6 +1634,12 @@ class CesClient extends Client
         if ($localVarParams['maskStatus'] !== null) {
             $queryParams['mask_status'] = $localVarParams['maskStatus'];
         }
+        if ($localVarParams['dimNames'] !== null) {
+            $queryParams['dim_names'] = $localVarParams['dimNames'];
+        }
+        if ($localVarParams['metricName'] !== null) {
+            $queryParams['metric_name'] = $localVarParams['metricName'];
+        }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
                 ['application/json']
@@ -1660,7 +1671,7 @@ class CesClient extends Client
     /**
      * 查询告警规则资源列表
      *
-     * 根据告警规则ID查询告警规则资源列表
+     * 根据告警规则ID查询告警规则资源列表。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1782,6 +1793,12 @@ class CesClient extends Client
         }
         if ($localVarParams['limit'] !== null) {
             $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['ruleType'] !== null) {
+            $queryParams['rule_type'] = $localVarParams['ruleType'];
+        }
+        if ($localVarParams['resourceGroupId'] !== null) {
+            $queryParams['resource_group_id'] = $localVarParams['resourceGroupId'];
         }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
@@ -1928,9 +1945,6 @@ class CesClient extends Client
         if ($localVarParams['templateName'] !== null) {
             $queryParams['template_name'] = $localVarParams['templateName'];
         }
-        if ($localVarParams['productName'] !== null) {
-            $queryParams['product_name'] = $localVarParams['productName'];
-        }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
                 ['application/json', 'text/plain; charset=utf-8']
@@ -2025,6 +2039,7 @@ class CesClient extends Client
      * 查询监控看板列表
      *
      * 查询监控看板列表
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2099,6 +2114,7 @@ class CesClient extends Client
      * 查询指定监控看板下的监控视图列表
      *
      * 查询指定监控看板下的监控视图列表
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2134,11 +2150,11 @@ class CesClient extends Client
         }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
-                ['application/json', 'text/plain; charset=utf-8', 'widgets']
+                ['application/json', 'text/plain; charset=utf-8']
             );
         } else {
             $headers = $this->headerSelector->selectHeaders(
-                ['application/json', 'text/plain; charset=utf-8', 'widgets'],
+                ['application/json', 'text/plain; charset=utf-8'],
                 []
             );
         }
@@ -2158,6 +2174,74 @@ class CesClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListDashboardWidgetsResponse',
             $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListDashboardWidgetsRequest');
+    }
+
+    /**
+     * 查询国际化信息列表
+     *
+     * 分页查询国际化信息
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listI18ns($request)
+    {
+        return $this->listI18nsWithHttpInfo($request);
+    }
+
+    public function listI18nsWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/ns-i18n';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['xLanguage'] !== null) {
+            $headerParams[$arr['xLanguage']] = $localVarParams['xLanguage'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListI18nsResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListI18nsRequest');
     }
 
     /**
@@ -2229,6 +2313,65 @@ class CesClient extends Client
     }
 
     /**
+     * 查询全局通知策略
+     *
+     * 查询全局通知策略。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listNotificationPolicyConfig($request)
+    {
+        return $this->listNotificationPolicyConfigWithHttpInfo($request);
+    }
+
+    public function listNotificationPolicyConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/config/notification-policy';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListNotificationPolicyConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListNotificationPolicyConfigRequest');
+    }
+
+    /**
      * 查询一键告警列表
      *
      * 查询一键告警列表
@@ -2290,7 +2433,7 @@ class CesClient extends Client
     /**
      * 查询资源分组列表
      *
-     * 查询资源分组列表
+     * 查询资源分组列表。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2463,9 +2606,363 @@ class CesClient extends Client
     }
 
     /**
+     * 云服务事件列表接口
+     *
+     * 云服务事件列表接口，用于获取对应云服务的事件列表。
+     * 可通过云服务命名空间等条件过滤查询，支持分页。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listServiceEventMeta($request)
+    {
+        return $this->listServiceEventMetaWithHttpInfo($request);
+    }
+
+    public function listServiceEventMetaWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/service-event-meta';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['language'] !== null) {
+            $queryParams['language'] = $localVarParams['language'];
+        }
+        if ($localVarParams['namespace'] !== null) {
+            $queryParams['namespace'] = $localVarParams['namespace'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListServiceEventMetaResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListServiceEventMetaRequest');
+    }
+
+    /**
+     * 按条件查询云服务指标TopN资源信息
+     *
+     * 按条件查询云服务指标TopN资源信息。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listSimpleTopNDims($request)
+    {
+        return $this->listSimpleTopNDimsWithHttpInfo($request);
+    }
+
+    public function listSimpleTopNDimsWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/simple-topn-dims';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['namespace'] !== null) {
+            $queryParams['namespace'] = $localVarParams['namespace'];
+        }
+        if ($localVarParams['metricName'] !== null) {
+            $queryParams['metric_name'] = $localVarParams['metricName'];
+        }
+        if ($localVarParams['filterDims'] !== null) {
+            $queryParams['filter_dims'] = $localVarParams['filterDims'];
+        }
+        if ($localVarParams['timestamp'] !== null) {
+            $queryParams['timestamp'] = $localVarParams['timestamp'];
+        }
+        if ($localVarParams['topN'] !== null) {
+            $queryParams['top_n'] = $localVarParams['topN'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListSimpleTopNDimsResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListSimpleTopNDimsRequest');
+    }
+
+    /**
+     * 云服务指标列表接口
+     *
+     * 云服务指标列表接口，用于获取对应云服务的指标列表。
+     * 可通过云服务命名空间、维度名、指标名等条件过滤查询，支持分页。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listSystemMetricMeta($request)
+    {
+        return $this->listSystemMetricMetaWithHttpInfo($request);
+    }
+
+    public function listSystemMetricMetaWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/system-metric-meta';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['language'] !== null) {
+            $queryParams['language'] = $localVarParams['language'];
+        }
+        if ($localVarParams['namespace'] !== null) {
+            $queryParams['namespace'] = $localVarParams['namespace'];
+        }
+        if ($localVarParams['dimName'] !== null) {
+            $queryParams['dim_name'] = $localVarParams['dimName'];
+        }
+        if ($localVarParams['metricName'] !== null) {
+            $queryParams['metric_name'] = $localVarParams['metricName'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListSystemMetricMetaResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListSystemMetricMetaRequest');
+    }
+
+    /**
+     * 查询指定告警模板与资源分组关联关系
+     *
+     * 查询指定告警模板与资源分组关联关系
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listTemplateResourceGroupRelations($request)
+    {
+        return $this->listTemplateResourceGroupRelationsWithHttpInfo($request);
+    }
+
+    public function listTemplateResourceGroupRelationsWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/alarm-templates/{template_id}/resource-groups';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($localVarParams['templateId'] !== null) {
+            $pathParams['template_id'] = $localVarParams['templateId'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json', 'text/plain; charset=utf-8']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json', 'text/plain; charset=utf-8'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ListTemplateResourceGroupRelationsResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ListTemplateResourceGroupRelationsRequest');
+    }
+
+    /**
+     * 查询云服务指标数据存储是否在当前区域
+     *
+     * 查询云服务指标数据存储是否在当前区域。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showMetricDisplayConfig($request)
+    {
+        return $this->showMetricDisplayConfigWithHttpInfo($request);
+    }
+
+    public function showMetricDisplayConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/metric-display-config';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['namespace'] !== null) {
+            $queryParams['namespace'] = $localVarParams['namespace'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json', 'text/plain; charset=utf-8']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json', 'text/plain; charset=utf-8'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\ShowMetricDisplayConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\ShowMetricDisplayConfigRequest');
+    }
+
+    /**
      * 查询指定资源分组详情
      *
-     * 查询指定资源分组详情
+     * 查询指定资源分组详情。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2528,6 +3025,7 @@ class CesClient extends Client
      * 查询指定监控视图信息
      *
      * 查询指定监控视图信息
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2589,7 +3087,7 @@ class CesClient extends Client
     /**
      * 修改告警规则告警通知信息
      *
-     * 修改告警规则告警通知信息，告警策略&amp;资源请使用对应接口
+     * 修改告警规则告警通知信息，告警策略&amp;资源请使用对应接口。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2654,7 +3152,7 @@ class CesClient extends Client
     /**
      * 修改告警规则策略(全量修改)
      *
-     * 修改告警规则策略(全量修改)
+     * 修改告警规则策略(全量修改)。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2720,6 +3218,7 @@ class CesClient extends Client
      * 修改监控看板
      *
      * 修改监控看板
+     * [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -2845,6 +3344,68 @@ class CesClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateNotificationMaskResponse',
             $requestType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateNotificationMaskRequest');
+    }
+
+    /**
+     * 修改全局通知策略
+     *
+     * 修改全局通知策略
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateNotificationPolicyConfig($request)
+    {
+        return $this->updateNotificationPolicyConfigWithHttpInfo($request);
+    }
+
+    public function updateNotificationPolicyConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/config/notification-policy';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                ['application/json', 'text/plain; charset=utf-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateNotificationPolicyConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateNotificationPolicyConfigRequest');
     }
 
     /**
@@ -2978,8 +3539,9 @@ class CesClient extends Client
     }
 
     /**
-     * 资源分组异步关联自定义告警模板
+     * 资源分组异步关联自定义告警模板（已废弃）
      *
+     * 本接口已废弃，请使用新接口[修改资源分组与告警模板关联关系](UpdateResourceGroupTemplateRelations.xml)
      * 提交资源分组批量关联自定义告警模板异步任务，由异步任务覆盖性创建告警规则。每个用户创建处于待执行状态的异步任务数量上限为100个，单个资源分组仅可有1个未完成的任务。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
@@ -3040,6 +3602,138 @@ class CesClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateResourceGroupAssociationAlarmTemplateResponse',
             $requestType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateResourceGroupAssociationAlarmTemplateRequest');
+    }
+
+    /**
+     * 修改资源分组与告警模板关联关系
+     *
+     * 提交资源分组批量关联自定义告警模板异步任务，由异步任务覆盖性创建告警规则。
+     * 每个用户创建处于待执行状态的异步任务数量上限为100个，单个资源分组仅可有1个未完成的任务。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateResourceGroupTemplateRelations($request)
+    {
+        return $this->updateResourceGroupTemplateRelationsWithHttpInfo($request);
+    }
+
+    public function updateResourceGroupTemplateRelationsWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/resource-groups/{group_id}/alarm-templates';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['groupId'] !== null) {
+            $pathParams['group_id'] = $localVarParams['groupId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                ['application/json', 'text/plain; charset=utf-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateResourceGroupTemplateRelationsResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateResourceGroupTemplateRelationsRequest');
+    }
+
+    /**
+     * 修改告警模板与资源分组关联关系
+     *
+     * 提交告警模板批量关联资源分组异步任务，由异步任务覆盖性创建告警规则。
+     * 每个用户创建处于待执行状态的异步任务数量上限为100个，单个告警模板仅可有1个未完成的任务。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateTemplateResourceGroupRelations($request)
+    {
+        return $this->updateTemplateResourceGroupRelationsWithHttpInfo($request);
+    }
+
+    public function updateTemplateResourceGroupRelationsWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/alarm-templates/{template_id}/resource-groups';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['templateId'] !== null) {
+            $pathParams['template_id'] = $localVarParams['templateId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                ['application/json', 'text/plain; charset=utf-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateTemplateResourceGroupRelationsResponse',
+            $requestType='\HuaweiCloud\SDK\Ces\V2\Model\UpdateTemplateResourceGroupRelationsRequest');
     }
 
     protected function callApi(

@@ -20,18 +20,18 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * dashboardId  **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
-    * dashboardName  **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
-    * rowWidgetNum  **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
-    * isFavorite  **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
-    * creatorName  **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
-    * widgetNum  **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    * dashboardId  **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
+    * dashboardName  **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * rowWidgetNum  **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
+    * isFavorite  **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
+    * creatorName  **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
+    * widgetNum  **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     * extendInfo  extendInfo
-    * namespace  **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
-    * subProduct  **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
-    * dashboardTemplateId  **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
+    * subProduct  **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
+    * dashboardTemplateId  **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @var string[]
     */
@@ -52,18 +52,18 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * dashboardId  **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
-    * dashboardName  **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
-    * rowWidgetNum  **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
-    * isFavorite  **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
-    * creatorName  **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
-    * widgetNum  **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    * dashboardId  **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
+    * dashboardName  **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * rowWidgetNum  **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
+    * isFavorite  **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
+    * creatorName  **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
+    * widgetNum  **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     * extendInfo  extendInfo
-    * namespace  **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
-    * subProduct  **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
-    * dashboardTemplateId  **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
+    * subProduct  **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
+    * dashboardTemplateId  **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @var string[]
     */
@@ -105,18 +105,18 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * dashboardId  **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
-    * dashboardName  **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
-    * rowWidgetNum  **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
-    * isFavorite  **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
-    * creatorName  **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
-    * widgetNum  **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    * dashboardId  **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
+    * dashboardName  **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * rowWidgetNum  **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
+    * isFavorite  **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
+    * creatorName  **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
+    * widgetNum  **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     * extendInfo  extendInfo
-    * namespace  **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
-    * subProduct  **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
-    * dashboardTemplateId  **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
+    * subProduct  **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
+    * dashboardTemplateId  **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @var string[]
     */
@@ -137,18 +137,18 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * dashboardId  **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
-    * dashboardName  **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
-    * rowWidgetNum  **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
-    * isFavorite  **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
-    * creatorName  **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
-    * widgetNum  **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    * dashboardId  **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
+    * dashboardName  **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * rowWidgetNum  **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
+    * isFavorite  **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
+    * creatorName  **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
+    * widgetNum  **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     * extendInfo  extendInfo
-    * namespace  **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
-    * subProduct  **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
-    * dashboardTemplateId  **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
+    * subProduct  **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
+    * dashboardTemplateId  **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @var string[]
     */
@@ -169,18 +169,18 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * dashboardId  **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
-    * dashboardName  **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * enterpriseId  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
-    * rowWidgetNum  **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
-    * isFavorite  **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
-    * creatorName  **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
-    * widgetNum  **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    * dashboardId  **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
+    * dashboardName  **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
+    * enterpriseId  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * rowWidgetNum  **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
+    * isFavorite  **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
+    * creatorName  **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
+    * widgetNum  **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     * extendInfo  extendInfo
-    * namespace  **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
-    * subProduct  **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
-    * dashboardTemplateId  **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    * namespace  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
+    * subProduct  **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
+    * dashboardTemplateId  **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @var string[]
     */
@@ -297,11 +297,8 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
             if (!is_null($this->container['creatorName']) && (mb_strlen($this->container['creatorName']) > 128)) {
                 $invalidProperties[] = "invalid value for 'creatorName', the character length must be smaller than or equal to 128.";
             }
-            if (!is_null($this->container['creatorName']) && (mb_strlen($this->container['creatorName']) < 1)) {
-                $invalidProperties[] = "invalid value for 'creatorName', the character length must be bigger than or equal to 1.";
-            }
-            if (!is_null($this->container['creatorName']) && !preg_match("/^([\\u4E00-\\u9FFF]|[a-z]|[A-Z]|[0-9]|_|-)+$/", $this->container['creatorName'])) {
-                $invalidProperties[] = "invalid value for 'creatorName', must be conform to the pattern /^([\\u4E00-\\u9FFF]|[a-z]|[A-Z]|[0-9]|_|-)+$/.";
+            if (!is_null($this->container['creatorName']) && (mb_strlen($this->container['creatorName']) < 0)) {
+                $invalidProperties[] = "invalid value for 'creatorName', the character length must be bigger than or equal to 0.";
             }
             if (!is_null($this->container['createTime']) && ($this->container['createTime'] > 9999999999999)) {
                 $invalidProperties[] = "invalid value for 'createTime', must be smaller than or equal to 9999999999999.";
@@ -349,7 +346,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets dashboardId
-    *  **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
+    *  **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
     *
     * @return string|null
     */
@@ -361,7 +358,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets dashboardId
     *
-    * @param string|null $dashboardId **参数解释**： 监控看板id **取值范围** 以db开头，包含22个字母和数字，长度为24个字符
+    * @param string|null $dashboardId **参数解释**： 监控看板ID。 **取值范围**： 以db开头，包含22个字母和数字，长度为24个字符。
     *
     * @return $this
     */
@@ -373,7 +370,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets dashboardName
-    *  **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
+    *  **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
     *
     * @return string|null
     */
@@ -385,7 +382,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets dashboardName
     *
-    * @param string|null $dashboardName **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
+    * @param string|null $dashboardName **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。
     *
     * @return $this
     */
@@ -397,7 +394,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseId
-    *  **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    *  **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @return string|null
     */
@@ -409,7 +406,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseId
     *
-    * @param string|null $enterpriseId **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
+    * @param string|null $enterpriseId **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。
     *
     * @return $this
     */
@@ -421,7 +418,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets rowWidgetNum
-    *  **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
+    *  **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
     *
     * @return int|null
     */
@@ -433,7 +430,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets rowWidgetNum
     *
-    * @param int|null $rowWidgetNum **参数解释** 每行展示视图数量 **取值范围** - 0:表示自定义坐标 - 1:代表每行1个视图 - 2:代表每行2个视图 - 3:代表每行3个视图 - 4:代表每行4个视图
+    * @param int|null $rowWidgetNum **参数解释**： 每行展示视图数量。 **取值范围**： - 0：表示自定义坐标 - 1：代表每行1个视图 - 2：代表每行2个视图 - 3：代表每行3个视图 - 4：代表每行4个视图
     *
     * @return $this
     */
@@ -445,7 +442,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets isFavorite
-    *  **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
+    *  **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
     *
     * @return bool|null
     */
@@ -457,7 +454,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets isFavorite
     *
-    * @param bool|null $isFavorite **参数解释** 监控看板是否标记收藏 **取值范围** - true: 收藏, - false: 未收藏
+    * @param bool|null $isFavorite **参数解释**： 监控看板是否标记收藏。 **取值范围**： - true：收藏 - false：未收藏
     *
     * @return $this
     */
@@ -469,7 +466,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets creatorName
-    *  **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
+    *  **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
     *
     * @return string|null
     */
@@ -481,7 +478,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets creatorName
     *
-    * @param string|null $creatorName **参数解释** 监控看板的创建用户名 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和-
+    * @param string|null $creatorName **参数解释**： 监控看板的创建用户名。 **取值范围**： 长度为0到128个字符，只允许中文、英文、数字0-9、_和-。
     *
     * @return $this
     */
@@ -493,7 +490,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    *  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @return int|null
     */
@@ -505,7 +502,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param int|null $createTime **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * @param int|null $createTime **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @return $this
     */
@@ -517,7 +514,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets widgetNum
-    *  **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    *  **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     *
     * @return int|null
     */
@@ -529,7 +526,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets widgetNum
     *
-    * @param int|null $widgetNum **参数解释** 看板下的视图总数 **取值范围** 最小值为0，最大值为50
+    * @param int|null $widgetNum **参数解释**： 看板下的视图总数。 **取值范围**： 最小值为0，最大值为50。
     *
     * @return $this
     */
@@ -565,7 +562,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets namespace
-    *  **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
+    *  **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
     *
     * @return string|null
     */
@@ -577,7 +574,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets namespace
     *
-    * @param string|null $namespace **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。
+    * @param string|null $namespace **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。
     *
     * @return $this
     */
@@ -589,7 +586,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets subProduct
-    *  **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
+    *  **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
     *
     * @return string|null
     */
@@ -601,7 +598,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets subProduct
     *
-    * @param string|null $subProduct **参数解释** 子产品标识 **取值范围** 长度为[1,128]个字符
+    * @param string|null $subProduct **参数解释**： 子产品标识。 **取值范围**： 长度为1到128个字符。
     *
     * @return $this
     */
@@ -613,7 +610,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets dashboardTemplateId
-    *  **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    *  **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @return string|null
     */
@@ -625,7 +622,7 @@ class DashBoardInfo implements ModelInterface, ArrayAccess
     /**
     * Sets dashboardTemplateId
     *
-    * @param string|null $dashboardTemplateId **参数解释** 监控大盘模板id **取值范围** 以mb开头，包含22个字母和数字，长度为24个字符
+    * @param string|null $dashboardTemplateId **参数解释**： 监控大盘模板ID。 **取值范围**： 以mb开头，包含22个字母和数字，长度为24个字符
     *
     * @return $this
     */

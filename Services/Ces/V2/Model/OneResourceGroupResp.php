@@ -20,18 +20,18 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
-    * createTime  **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * updateTime  **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
-    * type  **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
-    * status  **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
+    * createTime  **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * updateTime  **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    * type  **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
+    * status  **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * eventStatus  **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     * resourceStatistics  resourceStatistics
-    * relatedEpIds  **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
-    * associationAlarmTemplates  **参数解释** 关联的告警模板列表。
-    * resourceLevel  **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
+    * resourceLevel  **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @var string[]
     */
@@ -52,18 +52,18 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
-    * createTime  **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * updateTime  **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
-    * type  **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
-    * status  **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
+    * createTime  **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * updateTime  **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    * type  **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
+    * status  **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * eventStatus  **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     * resourceStatistics  resourceStatistics
-    * relatedEpIds  **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
-    * associationAlarmTemplates  **参数解释** 关联的告警模板列表。
-    * resourceLevel  **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
+    * resourceLevel  **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @var string[]
     */
@@ -105,18 +105,18 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
-    * createTime  **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * updateTime  **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
-    * type  **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
-    * status  **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
+    * createTime  **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * updateTime  **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    * type  **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
+    * status  **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * eventStatus  **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     * resourceStatistics  resourceStatistics
-    * relatedEpIds  **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
-    * associationAlarmTemplates  **参数解释** 关联的告警模板列表。
-    * resourceLevel  **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
+    * resourceLevel  **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @var string[]
     */
@@ -137,18 +137,18 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
-    * createTime  **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * updateTime  **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
-    * type  **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
-    * status  **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
+    * createTime  **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * updateTime  **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    * type  **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
+    * status  **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * eventStatus  **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     * resourceStatistics  resourceStatistics
-    * relatedEpIds  **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
-    * associationAlarmTemplates  **参数解释** 关联的告警模板列表。
-    * resourceLevel  **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
+    * resourceLevel  **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @var string[]
     */
@@ -169,18 +169,18 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
-    * createTime  **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * updateTime  **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
-    * type  **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
-    * status  **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
+    * createTime  **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * updateTime  **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    * type  **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
+    * status  **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * eventStatus  **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     * resourceStatistics  resourceStatistics
-    * relatedEpIds  **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
-    * associationAlarmTemplates  **参数解释** 关联的告警模板列表。
-    * resourceLevel  **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
+    * resourceLevel  **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @var string[]
     */
@@ -352,8 +352,8 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
         if ($this->container['groupName'] === null) {
             $invalidProperties[] = "'groupName' can't be null";
         }
-            if (!preg_match("/^([一-鿿]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/", $this->container['groupName'])) {
-                $invalidProperties[] = "invalid value for 'groupName', must be conform to the pattern /^([一-鿿]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/.";
+            if (!preg_match("/^([\\u4E00-\\u9FFF]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/", $this->container['groupName'])) {
+                $invalidProperties[] = "invalid value for 'groupName', must be conform to the pattern /^([\\u4E00-\\u9FFF]|[a-z]|[A-Z]|[0-9]|_|-){1,128}$/.";
             }
         if ($this->container['groupId'] === null) {
             $invalidProperties[] = "'groupId' can't be null";
@@ -427,7 +427,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupName
-    *  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+    *  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
     *
     * @return string
     */
@@ -439,7 +439,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets groupName
     *
-    * @param string $groupName **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+    * @param string $groupName **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
     *
     * @return $this
     */
@@ -451,7 +451,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupId
-    *  **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
+    *  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
     *
     * @return string
     */
@@ -463,7 +463,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets groupId
     *
-    * @param string $groupId **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
+    * @param string $groupId **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
     *
     * @return $this
     */
@@ -475,7 +475,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
+    *  **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
     *
     * @return \DateTime
     */
@@ -487,7 +487,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param \DateTime $createTime **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
+    * @param \DateTime $createTime **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
     *
     * @return $this
     */
@@ -499,7 +499,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateTime
-    *  **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
+    *  **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
     *
     * @return \DateTime
     */
@@ -511,7 +511,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets updateTime
     *
-    * @param \DateTime $updateTime **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
+    * @param \DateTime $updateTime **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
     *
     * @return $this
     */
@@ -523,7 +523,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    *  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
     *
     * @return string
     */
@@ -535,7 +535,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string $enterpriseProjectId **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+    * @param string $enterpriseProjectId **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
     *
     * @return $this
     */
@@ -547,7 +547,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+    *  **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
     *
     * @return string
     */
@@ -559,7 +559,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+    * @param string $type **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
     *
     * @return $this
     */
@@ -571,7 +571,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    *  **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     *
     * @return string|null
     */
@@ -583,7 +583,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param string|null $status **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * @param string|null $status **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     *
     * @return $this
     */
@@ -595,7 +595,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets eventStatus
-    *  **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    *  **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     *
     * @return string|null
     */
@@ -607,7 +607,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets eventStatus
     *
-    * @param string|null $eventStatus **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * @param string|null $eventStatus **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
     *
     * @return $this
     */
@@ -643,7 +643,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets relatedEpIds
-    *  **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    *  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
     *
     * @return string[]|null
     */
@@ -655,7 +655,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets relatedEpIds
     *
-    * @param string[]|null $relatedEpIds **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * @param string[]|null $relatedEpIds **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
     *
     * @return $this
     */
@@ -667,7 +667,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets associationAlarmTemplates
-    *  **参数解释** 关联的告警模板列表。
+    *  **参数解释**： 关联的告警模板列表。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\AssociationAlarmTemplate[]|null
     */
@@ -679,7 +679,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets associationAlarmTemplates
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\AssociationAlarmTemplate[]|null $associationAlarmTemplates **参数解释** 关联的告警模板列表。
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\AssociationAlarmTemplate[]|null $associationAlarmTemplates **参数解释**： 关联的告警模板列表。
     *
     * @return $this
     */
@@ -691,7 +691,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceLevel
-    *  **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    *  **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @return string|null
     */
@@ -703,7 +703,7 @@ class OneResourceGroupResp implements ModelInterface, ArrayAccess
     /**
     * Sets resourceLevel
     *
-    * @param string|null $resourceLevel **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+    * @param string|null $resourceLevel **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @return $this
     */

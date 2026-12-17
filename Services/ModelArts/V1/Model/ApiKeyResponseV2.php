@@ -36,7 +36,7 @@ class ApiKeyResponseV2 implements ModelInterface, ArrayAccess
             'keyId' => 'string',
             'name' => 'string',
             'description' => 'string',
-            'createTime' => 'string',
+            'createTime' => 'int',
             'scope' => 'string',
             'domainId' => 'string',
             'projectId' => 'string',
@@ -276,12 +276,6 @@ class ApiKeyResponseV2 implements ModelInterface, ArrayAccess
         if ($this->container['createTime'] === null) {
             $invalidProperties[] = "'createTime' can't be null";
         }
-            if ((mb_strlen($this->container['createTime']) > 13)) {
-                $invalidProperties[] = "invalid value for 'createTime', the character length must be smaller than or equal to 13.";
-            }
-            if ((mb_strlen($this->container['createTime']) < 13)) {
-                $invalidProperties[] = "invalid value for 'createTime', the character length must be bigger than or equal to 13.";
-            }
         if ($this->container['scope'] === null) {
             $invalidProperties[] = "'scope' can't be null";
         }
@@ -411,7 +405,7 @@ class ApiKeyResponseV2 implements ModelInterface, ArrayAccess
     * Gets createTime
     *  **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
-    * @return string
+    * @return int
     */
     public function getCreateTime()
     {
@@ -421,7 +415,7 @@ class ApiKeyResponseV2 implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string $createTime **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
+    * @param int $createTime **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
     *
     * @return $this
     */

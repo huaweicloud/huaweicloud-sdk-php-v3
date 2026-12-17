@@ -20,15 +20,15 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * name  终端节点的名称。
-    * direction  终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
+    * direction  **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * vpcId  终端节点所属的VPC ID。
-    * ipaddressCount  该终端节点下的IP地址数量。
-    * resolverRuleCount  该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * vpcId  **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
+    * ipaddressCount  **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
+    * resolverRuleCount  **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -46,15 +46,15 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * name  终端节点的名称。
-    * direction  终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
+    * direction  **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * vpcId  终端节点所属的VPC ID。
-    * ipaddressCount  该终端节点下的IP地址数量。
-    * resolverRuleCount  该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * vpcId  **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
+    * ipaddressCount  **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
+    * resolverRuleCount  **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -93,15 +93,15 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * name  终端节点的名称。
-    * direction  终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
+    * direction  **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * vpcId  终端节点所属的VPC ID。
-    * ipaddressCount  该终端节点下的IP地址数量。
-    * resolverRuleCount  该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * vpcId  **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
+    * ipaddressCount  **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
+    * resolverRuleCount  **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -119,15 +119,15 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * name  终端节点的名称。
-    * direction  终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
+    * direction  **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * vpcId  终端节点所属的VPC ID。
-    * ipaddressCount  该终端节点下的IP地址数量。
-    * resolverRuleCount  该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * vpcId  **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
+    * ipaddressCount  **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
+    * resolverRuleCount  **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -145,15 +145,15 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  终端节点的ID，UUID形式的一个资源标识。
-    * name  终端节点的名称。
-    * direction  终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    * id  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
+    * direction  **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * vpcId  终端节点所属的VPC ID。
-    * ipaddressCount  该终端节点下的IP地址数量。
-    * resolverRuleCount  该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * vpcId  **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
+    * ipaddressCount  **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
+    * resolverRuleCount  **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -262,7 +262,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  终端节点的ID，UUID形式的一个资源标识。
+    *  **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -274,7 +274,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 终端节点的ID，UUID形式的一个资源标识。
+    * @param string|null $id **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -286,7 +286,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  终端节点的名称。
+    *  **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -298,7 +298,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 终端节点的名称。
+    * @param string|null $name **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -310,7 +310,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets direction
-    *  终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    *  **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     *
     * @return string|null
     */
@@ -322,7 +322,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets direction
     *
-    * @param string|null $direction 终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+    * @param string|null $direction **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
     *
     * @return $this
     */
@@ -358,7 +358,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets vpcId
-    *  终端节点所属的VPC ID。
+    *  **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -370,7 +370,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets vpcId
     *
-    * @param string|null $vpcId 终端节点所属的VPC ID。
+    * @param string|null $vpcId **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -382,7 +382,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipaddressCount
-    *  该终端节点下的IP地址数量。
+    *  **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -394,7 +394,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets ipaddressCount
     *
-    * @param int|null $ipaddressCount 该终端节点下的IP地址数量。
+    * @param int|null $ipaddressCount **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -406,7 +406,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets resolverRuleCount
-    *  该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
+    *  **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -418,7 +418,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets resolverRuleCount
     *
-    * @param int|null $resolverRuleCount 该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
+    * @param int|null $resolverRuleCount **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -430,7 +430,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -442,7 +442,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string|null $createTime 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $createTime **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -454,7 +454,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateTime
-    *  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -466,7 +466,7 @@ class EndpointResp implements ModelInterface, ArrayAccess
     /**
     * Sets updateTime
     *
-    * @param string|null $updateTime 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $updateTime **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

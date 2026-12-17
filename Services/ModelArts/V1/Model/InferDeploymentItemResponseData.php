@@ -36,6 +36,8 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -47,7 +49,7 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
             'status' => 'string',
             'ltsState' => 'string',
             'mirrorTrafficEnable' => 'bool',
-            'mirrorTrafficWeight' => 'string',
+            'mirrorTrafficWeight' => 'int',
             'weight' => 'int',
             'trafficRatio' => 'string',
             'poolId' => 'string',
@@ -55,7 +57,9 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
             'deployType' => 'string',
             'createAt' => 'int',
             'updateAt' => 'int',
-            'frozenInfos' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FrozenInfo[]'
+            'frozenInfos' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FrozenInfo[]',
+            'asyncScheduling' => 'bool',
+            'schedulerOrder' => 'string'
     ];
 
     /**
@@ -76,6 +80,8 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -87,7 +93,7 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
         'status' => null,
         'ltsState' => null,
         'mirrorTrafficEnable' => null,
-        'mirrorTrafficWeight' => null,
+        'mirrorTrafficWeight' => 'int32',
         'weight' => 'int32',
         'trafficRatio' => null,
         'poolId' => null,
@@ -95,7 +101,9 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
         'deployType' => null,
         'createAt' => 'int64',
         'updateAt' => 'int64',
-        'frozenInfos' => null
+        'frozenInfos' => null,
+        'asyncScheduling' => null,
+        'schedulerOrder' => null
     ];
 
     /**
@@ -137,6 +145,8 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -156,7 +166,9 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
             'deployType' => 'deploy_type',
             'createAt' => 'create_at',
             'updateAt' => 'update_at',
-            'frozenInfos' => 'frozen_infos'
+            'frozenInfos' => 'frozen_infos',
+            'asyncScheduling' => 'async_scheduling',
+            'schedulerOrder' => 'scheduler_order'
     ];
 
     /**
@@ -177,6 +189,8 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -196,7 +210,9 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
             'deployType' => 'setDeployType',
             'createAt' => 'setCreateAt',
             'updateAt' => 'setUpdateAt',
-            'frozenInfos' => 'setFrozenInfos'
+            'frozenInfos' => 'setFrozenInfos',
+            'asyncScheduling' => 'setAsyncScheduling',
+            'schedulerOrder' => 'setSchedulerOrder'
     ];
 
     /**
@@ -217,6 +233,8 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     * createAt  **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
     * updateAt  **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
     * frozenInfos  **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
+    * asyncScheduling  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    * schedulerOrder  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -236,7 +254,9 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
             'deployType' => 'getDeployType',
             'createAt' => 'getCreateAt',
             'updateAt' => 'getUpdateAt',
-            'frozenInfos' => 'getFrozenInfos'
+            'frozenInfos' => 'getFrozenInfos',
+            'asyncScheduling' => 'getAsyncScheduling',
+            'schedulerOrder' => 'getSchedulerOrder'
     ];
 
     /**
@@ -313,6 +333,8 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
         $this->container['createAt'] = isset($data['createAt']) ? $data['createAt'] : null;
         $this->container['updateAt'] = isset($data['updateAt']) ? $data['updateAt'] : null;
         $this->container['frozenInfos'] = isset($data['frozenInfos']) ? $data['frozenInfos'] : null;
+        $this->container['asyncScheduling'] = isset($data['asyncScheduling']) ? $data['asyncScheduling'] : null;
+        $this->container['schedulerOrder'] = isset($data['schedulerOrder']) ? $data['schedulerOrder'] : null;
     }
 
     /**
@@ -509,7 +531,7 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     * Gets mirrorTrafficWeight
     *  **参数解释：** 镜像流量权重。 **取值范围：** 50。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getMirrorTrafficWeight()
     {
@@ -519,7 +541,7 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     /**
     * Sets mirrorTrafficWeight
     *
-    * @param string|null $mirrorTrafficWeight **参数解释：** 镜像流量权重。 **取值范围：** 50。
+    * @param int|null $mirrorTrafficWeight **参数解释：** 镜像流量权重。 **取值范围：** 50。
     *
     * @return $this
     */
@@ -718,6 +740,54 @@ class InferDeploymentItemResponseData implements ModelInterface, ArrayAccess
     public function setFrozenInfos($frozenInfos)
     {
         $this->container['frozenInfos'] = $frozenInfos;
+        return $this;
+    }
+
+    /**
+    * Gets asyncScheduling
+    *  **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    *
+    * @return bool|null
+    */
+    public function getAsyncScheduling()
+    {
+        return $this->container['asyncScheduling'];
+    }
+
+    /**
+    * Sets asyncScheduling
+    *
+    * @param bool|null $asyncScheduling **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAsyncScheduling($asyncScheduling)
+    {
+        $this->container['asyncScheduling'] = $asyncScheduling;
+        return $this;
+    }
+
+    /**
+    * Gets schedulerOrder
+    *  **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getSchedulerOrder()
+    {
+        return $this->container['schedulerOrder'];
+    }
+
+    /**
+    * Sets schedulerOrder
+    *
+    * @param string|null $schedulerOrder **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setSchedulerOrder($schedulerOrder)
+    {
+        $this->container['schedulerOrder'] = $schedulerOrder;
         return $this;
     }
 

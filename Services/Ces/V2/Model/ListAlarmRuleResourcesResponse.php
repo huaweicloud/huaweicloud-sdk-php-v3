@@ -22,7 +22,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * resources  **参数解释**： 资源信息。
-    * count  **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    * count  **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @var string[]
     */
@@ -34,7 +34,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * resources  **参数解释**： 资源信息。
-    * count  **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    * count  **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @var string[]
     */
@@ -67,7 +67,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * resources  **参数解释**： 资源信息。
-    * count  **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    * count  **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @var string[]
     */
@@ -79,7 +79,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * resources  **参数解释**： 资源信息。
-    * count  **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    * count  **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @var string[]
     */
@@ -91,7 +91,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * resources  **参数解释**： 资源信息。
-    * count  **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    * count  **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @var string[]
     */
@@ -216,7 +216,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets count
-    *  **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    *  **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @return int|null
     */
@@ -228,7 +228,7 @@ class ListAlarmRuleResourcesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets count
     *
-    * @param int|null $count **参数解释**： 资源总数。 **取值范围**： [0,2147483647]
+    * @param int|null $count **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。
     *
     * @return $this
     */

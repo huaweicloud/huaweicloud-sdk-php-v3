@@ -20,17 +20,17 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  转发规则的ID，UUID形式的一个资源标识。
-    * name  规则名称。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
+    * id  **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 规则名称。 **取值范围：** 不涉及。
+    * domainName  **参数解释：** 域名。 **取值范围：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * ruleType  规则类型。 预留字段，当前默认为FORWARD。
-    * ipaddressCount  当前规则下的IP地址数量。
-    * ipaddresses  规则的目标IP地址。
-    * routers  关联的VPC信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * ruleType  **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
+    * ipaddressCount  **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
+    * routers  **参数解释：** 关联的VPC信息。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -50,17 +50,17 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  转发规则的ID，UUID形式的一个资源标识。
-    * name  规则名称。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
+    * id  **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 规则名称。 **取值范围：** 不涉及。
+    * domainName  **参数解释：** 域名。 **取值范围：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * ruleType  规则类型。 预留字段，当前默认为FORWARD。
-    * ipaddressCount  当前规则下的IP地址数量。
-    * ipaddresses  规则的目标IP地址。
-    * routers  关联的VPC信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * ruleType  **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
+    * ipaddressCount  **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
+    * routers  **参数解释：** 关联的VPC信息。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -101,17 +101,17 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  转发规则的ID，UUID形式的一个资源标识。
-    * name  规则名称。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
+    * id  **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 规则名称。 **取值范围：** 不涉及。
+    * domainName  **参数解释：** 域名。 **取值范围：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * ruleType  规则类型。 预留字段，当前默认为FORWARD。
-    * ipaddressCount  当前规则下的IP地址数量。
-    * ipaddresses  规则的目标IP地址。
-    * routers  关联的VPC信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * ruleType  **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
+    * ipaddressCount  **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
+    * routers  **参数解释：** 关联的VPC信息。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -131,17 +131,17 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  转发规则的ID，UUID形式的一个资源标识。
-    * name  规则名称。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
+    * id  **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 规则名称。 **取值范围：** 不涉及。
+    * domainName  **参数解释：** 域名。 **取值范围：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * ruleType  规则类型。 预留字段，当前默认为FORWARD。
-    * ipaddressCount  当前规则下的IP地址数量。
-    * ipaddresses  规则的目标IP地址。
-    * routers  关联的VPC信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * ruleType  **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
+    * ipaddressCount  **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
+    * routers  **参数解释：** 关联的VPC信息。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -161,17 +161,17 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  转发规则的ID，UUID形式的一个资源标识。
-    * name  规则名称。
-    * domainName  域名。
-    * endpointId  当前规则所属的终端节点ID。
+    * id  **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
+    * name  **参数解释：** 规则名称。 **取值范围：** 不涉及。
+    * domainName  **参数解释：** 域名。 **取值范围：** 不涉及。
+    * endpointId  **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
-    * ruleType  规则类型。 预留字段，当前默认为FORWARD。
-    * ipaddressCount  当前规则下的IP地址数量。
-    * ipaddresses  规则的目标IP地址。
-    * routers  关联的VPC信息。
-    * createTime  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
-    * updateTime  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * ruleType  **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
+    * ipaddressCount  **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
+    * ipaddresses  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
+    * routers  **参数解释：** 关联的VPC信息。
+    * createTime  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateTime  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -284,7 +284,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  转发规则的ID，UUID形式的一个资源标识。
+    *  **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -296,7 +296,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 转发规则的ID，UUID形式的一个资源标识。
+    * @param string|null $id **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -308,7 +308,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  规则名称。
+    *  **参数解释：** 规则名称。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -320,7 +320,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 规则名称。
+    * @param string|null $name **参数解释：** 规则名称。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -332,7 +332,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets domainName
-    *  域名。
+    *  **参数解释：** 域名。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -344,7 +344,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets domainName
     *
-    * @param string|null $domainName 域名。
+    * @param string|null $domainName **参数解释：** 域名。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -356,7 +356,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets endpointId
-    *  当前规则所属的终端节点ID。
+    *  **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -368,7 +368,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets endpointId
     *
-    * @param string|null $endpointId 当前规则所属的终端节点ID。
+    * @param string|null $endpointId **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -404,7 +404,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets ruleType
-    *  规则类型。 预留字段，当前默认为FORWARD。
+    *  **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
     *
     * @return string|null
     */
@@ -416,7 +416,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets ruleType
     *
-    * @param string|null $ruleType 规则类型。 预留字段，当前默认为FORWARD。
+    * @param string|null $ruleType **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
     *
     * @return $this
     */
@@ -428,7 +428,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipaddressCount
-    *  当前规则下的IP地址数量。
+    *  **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
     *
     * @return int|null
     */
@@ -440,7 +440,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets ipaddressCount
     *
-    * @param int|null $ipaddressCount 当前规则下的IP地址数量。
+    * @param int|null $ipaddressCount **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -452,7 +452,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipaddresses
-    *  规则的目标IP地址。
+    *  **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\IpValue[]|null
     */
@@ -464,7 +464,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets ipaddresses
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\IpValue[]|null $ipaddresses 规则的目标IP地址。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\IpValue[]|null $ipaddresses **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。
     *
     * @return $this
     */
@@ -476,7 +476,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets routers
-    *  关联的VPC信息。
+    *  **参数解释：** 关联的VPC信息。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\Router[]|null
     */
@@ -488,7 +488,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets routers
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Router[]|null $routers 关联的VPC信息。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\Router[]|null $routers **参数解释：** 关联的VPC信息。
     *
     * @return $this
     */
@@ -500,7 +500,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -512,7 +512,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string|null $createTime 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $createTime **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -524,7 +524,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateTime
-    *  更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    *  **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -536,7 +536,7 @@ class ShowResolverRuleRespParam implements ModelInterface, ArrayAccess
     /**
     * Sets updateTime
     *
-    * @param string|null $updateTime 更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+    * @param string|null $updateTime **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

@@ -30,6 +30,13 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     * billingModes  **参数解释**：资源规格支持的计费模式。
     * billingCode  **参数解释**：资源规格计费码。 **取值范围**：不涉及。
     * jobFlavors  **参数解释**：资源规格支持的作业类型列表。
+    * dataVolumes  **参数解释**：规格内置的数据盘列表。
+    * rootVolume  rootVolume
+    * nodeConfigTemplate  **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    * creatingSteps  **参数解释**：资源规格支持按步长创建节点的信息。
+    * flavorBootType  **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    * localDiskDetail  **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    * attachableQuantity  attachableQuantity
     *
     * @var string[]
     */
@@ -43,7 +50,14 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
             'dataVolume' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ResourceFlavorSpecDataVolume[]',
             'billingModes' => 'int[]',
             'billingCode' => 'string',
-            'jobFlavors' => 'string[]'
+            'jobFlavors' => 'string[]',
+            'dataVolumes' => '\HuaweiCloud\SDK\ModelArts\V1\Model\DataVolumeItem[]',
+            'rootVolume' => '\HuaweiCloud\SDK\ModelArts\V1\Model\RootVolume',
+            'nodeConfigTemplate' => 'string',
+            'creatingSteps' => '\HuaweiCloud\SDK\ModelArts\V1\Model\FlavorCreatingStepVO[]',
+            'flavorBootType' => 'string',
+            'localDiskDetail' => 'string',
+            'attachableQuantity' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AttachableQuantityVO'
     ];
 
     /**
@@ -58,6 +72,13 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     * billingModes  **参数解释**：资源规格支持的计费模式。
     * billingCode  **参数解释**：资源规格计费码。 **取值范围**：不涉及。
     * jobFlavors  **参数解释**：资源规格支持的作业类型列表。
+    * dataVolumes  **参数解释**：规格内置的数据盘列表。
+    * rootVolume  rootVolume
+    * nodeConfigTemplate  **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    * creatingSteps  **参数解释**：资源规格支持按步长创建节点的信息。
+    * flavorBootType  **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    * localDiskDetail  **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    * attachableQuantity  attachableQuantity
     *
     * @var string[]
     */
@@ -71,7 +92,14 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
         'dataVolume' => null,
         'billingModes' => 'int32',
         'billingCode' => null,
-        'jobFlavors' => null
+        'jobFlavors' => null,
+        'dataVolumes' => null,
+        'rootVolume' => null,
+        'nodeConfigTemplate' => null,
+        'creatingSteps' => null,
+        'flavorBootType' => null,
+        'localDiskDetail' => null,
+        'attachableQuantity' => null
     ];
 
     /**
@@ -107,6 +135,13 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     * billingModes  **参数解释**：资源规格支持的计费模式。
     * billingCode  **参数解释**：资源规格计费码。 **取值范围**：不涉及。
     * jobFlavors  **参数解释**：资源规格支持的作业类型列表。
+    * dataVolumes  **参数解释**：规格内置的数据盘列表。
+    * rootVolume  rootVolume
+    * nodeConfigTemplate  **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    * creatingSteps  **参数解释**：资源规格支持按步长创建节点的信息。
+    * flavorBootType  **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    * localDiskDetail  **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    * attachableQuantity  attachableQuantity
     *
     * @var string[]
     */
@@ -120,7 +155,14 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
             'dataVolume' => 'dataVolume',
             'billingModes' => 'billingModes',
             'billingCode' => 'billingCode',
-            'jobFlavors' => 'jobFlavors'
+            'jobFlavors' => 'jobFlavors',
+            'dataVolumes' => 'dataVolumes',
+            'rootVolume' => 'rootVolume',
+            'nodeConfigTemplate' => 'nodeConfigTemplate',
+            'creatingSteps' => 'creatingSteps',
+            'flavorBootType' => 'flavorBootType',
+            'localDiskDetail' => 'localDiskDetail',
+            'attachableQuantity' => 'attachableQuantity'
     ];
 
     /**
@@ -135,6 +177,13 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     * billingModes  **参数解释**：资源规格支持的计费模式。
     * billingCode  **参数解释**：资源规格计费码。 **取值范围**：不涉及。
     * jobFlavors  **参数解释**：资源规格支持的作业类型列表。
+    * dataVolumes  **参数解释**：规格内置的数据盘列表。
+    * rootVolume  rootVolume
+    * nodeConfigTemplate  **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    * creatingSteps  **参数解释**：资源规格支持按步长创建节点的信息。
+    * flavorBootType  **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    * localDiskDetail  **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    * attachableQuantity  attachableQuantity
     *
     * @var string[]
     */
@@ -148,7 +197,14 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
             'dataVolume' => 'setDataVolume',
             'billingModes' => 'setBillingModes',
             'billingCode' => 'setBillingCode',
-            'jobFlavors' => 'setJobFlavors'
+            'jobFlavors' => 'setJobFlavors',
+            'dataVolumes' => 'setDataVolumes',
+            'rootVolume' => 'setRootVolume',
+            'nodeConfigTemplate' => 'setNodeConfigTemplate',
+            'creatingSteps' => 'setCreatingSteps',
+            'flavorBootType' => 'setFlavorBootType',
+            'localDiskDetail' => 'setLocalDiskDetail',
+            'attachableQuantity' => 'setAttachableQuantity'
     ];
 
     /**
@@ -163,6 +219,13 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     * billingModes  **参数解释**：资源规格支持的计费模式。
     * billingCode  **参数解释**：资源规格计费码。 **取值范围**：不涉及。
     * jobFlavors  **参数解释**：资源规格支持的作业类型列表。
+    * dataVolumes  **参数解释**：规格内置的数据盘列表。
+    * rootVolume  rootVolume
+    * nodeConfigTemplate  **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    * creatingSteps  **参数解释**：资源规格支持按步长创建节点的信息。
+    * flavorBootType  **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    * localDiskDetail  **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    * attachableQuantity  attachableQuantity
     *
     * @var string[]
     */
@@ -176,7 +239,14 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
             'dataVolume' => 'getDataVolume',
             'billingModes' => 'getBillingModes',
             'billingCode' => 'getBillingCode',
-            'jobFlavors' => 'getJobFlavors'
+            'jobFlavors' => 'getJobFlavors',
+            'dataVolumes' => 'getDataVolumes',
+            'rootVolume' => 'getRootVolume',
+            'nodeConfigTemplate' => 'getNodeConfigTemplate',
+            'creatingSteps' => 'getCreatingSteps',
+            'flavorBootType' => 'getFlavorBootType',
+            'localDiskDetail' => 'getLocalDiskDetail',
+            'attachableQuantity' => 'getAttachableQuantity'
     ];
 
     /**
@@ -219,7 +289,22 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const FLAVOR_BOOT_TYPE_LOCAL_DISK = 'LocalDisk';
+    const FLAVOR_BOOT_TYPE_VOLUME = 'Volume';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getFlavorBootTypeAllowableValues()
+    {
+        return [
+            self::FLAVOR_BOOT_TYPE_LOCAL_DISK,
+            self::FLAVOR_BOOT_TYPE_VOLUME,
+        ];
+    }
 
 
     /**
@@ -247,6 +332,13 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
         $this->container['billingModes'] = isset($data['billingModes']) ? $data['billingModes'] : null;
         $this->container['billingCode'] = isset($data['billingCode']) ? $data['billingCode'] : null;
         $this->container['jobFlavors'] = isset($data['jobFlavors']) ? $data['jobFlavors'] : null;
+        $this->container['dataVolumes'] = isset($data['dataVolumes']) ? $data['dataVolumes'] : null;
+        $this->container['rootVolume'] = isset($data['rootVolume']) ? $data['rootVolume'] : null;
+        $this->container['nodeConfigTemplate'] = isset($data['nodeConfigTemplate']) ? $data['nodeConfigTemplate'] : null;
+        $this->container['creatingSteps'] = isset($data['creatingSteps']) ? $data['creatingSteps'] : null;
+        $this->container['flavorBootType'] = isset($data['flavorBootType']) ? $data['flavorBootType'] : null;
+        $this->container['localDiskDetail'] = isset($data['localDiskDetail']) ? $data['localDiskDetail'] : null;
+        $this->container['attachableQuantity'] = isset($data['attachableQuantity']) ? $data['attachableQuantity'] : null;
     }
 
     /**
@@ -257,6 +349,14 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            $allowedValues = $this->getFlavorBootTypeAllowableValues();
+                if (!is_null($this->container['flavorBootType']) && !in_array($this->container['flavorBootType'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'flavorBootType', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
         return $invalidProperties;
     }
 
@@ -508,6 +608,174 @@ class ResourceFlavorSpec implements ModelInterface, ArrayAccess
     public function setJobFlavors($jobFlavors)
     {
         $this->container['jobFlavors'] = $jobFlavors;
+        return $this;
+    }
+
+    /**
+    * Gets dataVolumes
+    *  **参数解释**：规格内置的数据盘列表。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\DataVolumeItem[]|null
+    */
+    public function getDataVolumes()
+    {
+        return $this->container['dataVolumes'];
+    }
+
+    /**
+    * Sets dataVolumes
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\DataVolumeItem[]|null $dataVolumes **参数解释**：规格内置的数据盘列表。
+    *
+    * @return $this
+    */
+    public function setDataVolumes($dataVolumes)
+    {
+        $this->container['dataVolumes'] = $dataVolumes;
+        return $this;
+    }
+
+    /**
+    * Gets rootVolume
+    *  rootVolume
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\RootVolume|null
+    */
+    public function getRootVolume()
+    {
+        return $this->container['rootVolume'];
+    }
+
+    /**
+    * Sets rootVolume
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\RootVolume|null $rootVolume rootVolume
+    *
+    * @return $this
+    */
+    public function setRootVolume($rootVolume)
+    {
+        $this->container['rootVolume'] = $rootVolume;
+        return $this;
+    }
+
+    /**
+    * Gets nodeConfigTemplate
+    *  **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getNodeConfigTemplate()
+    {
+        return $this->container['nodeConfigTemplate'];
+    }
+
+    /**
+    * Sets nodeConfigTemplate
+    *
+    * @param string|null $nodeConfigTemplate **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setNodeConfigTemplate($nodeConfigTemplate)
+    {
+        $this->container['nodeConfigTemplate'] = $nodeConfigTemplate;
+        return $this;
+    }
+
+    /**
+    * Gets creatingSteps
+    *  **参数解释**：资源规格支持按步长创建节点的信息。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\FlavorCreatingStepVO[]|null
+    */
+    public function getCreatingSteps()
+    {
+        return $this->container['creatingSteps'];
+    }
+
+    /**
+    * Sets creatingSteps
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\FlavorCreatingStepVO[]|null $creatingSteps **参数解释**：资源规格支持按步长创建节点的信息。
+    *
+    * @return $this
+    */
+    public function setCreatingSteps($creatingSteps)
+    {
+        $this->container['creatingSteps'] = $creatingSteps;
+        return $this;
+    }
+
+    /**
+    * Gets flavorBootType
+    *  **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    *
+    * @return string|null
+    */
+    public function getFlavorBootType()
+    {
+        return $this->container['flavorBootType'];
+    }
+
+    /**
+    * Sets flavorBootType
+    *
+    * @param string|null $flavorBootType **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+    *
+    * @return $this
+    */
+    public function setFlavorBootType($flavorBootType)
+    {
+        $this->container['flavorBootType'] = $flavorBootType;
+        return $this;
+    }
+
+    /**
+    * Gets localDiskDetail
+    *  **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getLocalDiskDetail()
+    {
+        return $this->container['localDiskDetail'];
+    }
+
+    /**
+    * Sets localDiskDetail
+    *
+    * @param string|null $localDiskDetail **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setLocalDiskDetail($localDiskDetail)
+    {
+        $this->container['localDiskDetail'] = $localDiskDetail;
+        return $this;
+    }
+
+    /**
+    * Gets attachableQuantity
+    *  attachableQuantity
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\AttachableQuantityVO|null
+    */
+    public function getAttachableQuantity()
+    {
+        return $this->container['attachableQuantity'];
+    }
+
+    /**
+    * Sets attachableQuantity
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\AttachableQuantityVO|null $attachableQuantity attachableQuantity
+    *
+    * @return $this
+    */
+    public function setAttachableQuantity($attachableQuantity)
+    {
+        $this->container['attachableQuantity'] = $attachableQuantity;
         return $this;
     }
 

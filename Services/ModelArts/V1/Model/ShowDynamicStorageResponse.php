@@ -21,14 +21,16 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * category  **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    * category  **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     * id  **参数解释**：动态挂载实例ID。 **取值范围**：不涉及。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **取值范围**：不涉及。
     * status  **参数解释**：动态挂载状态。 **取值范围**：枚举类型，取值如下： - MOUNTING：挂载中 - MOUNT_FAILED：挂载失败 - MOUNTED：已挂载 - UNMOUNTING：卸载中 - UNMOUNT_FAILED：卸载失败 - UNMOUNTED：卸载完成
     * uri  **参数解释**：存储路径。 **取值范围**：不涉及。
     * failureReason  **参数解释**：挂载失败原因，动态挂载状态为MOUNT_FAILED时返回。 **取值范围**：不涉及。
-    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
     * mountType  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -39,20 +41,24 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
             'status' => 'string',
             'uri' => 'string',
             'failureReason' => 'string',
+            'mountType' => 'string',
             'efsId' => 'string',
-            'mountType' => 'string'
+            'mountOptions' => 'string[]',
+            'readOnly' => 'bool'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * category  **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    * category  **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     * id  **参数解释**：动态挂载实例ID。 **取值范围**：不涉及。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **取值范围**：不涉及。
     * status  **参数解释**：动态挂载状态。 **取值范围**：枚举类型，取值如下： - MOUNTING：挂载中 - MOUNT_FAILED：挂载失败 - MOUNTED：已挂载 - UNMOUNTING：卸载中 - UNMOUNT_FAILED：卸载失败 - UNMOUNTED：卸载完成
     * uri  **参数解释**：存储路径。 **取值范围**：不涉及。
     * failureReason  **参数解释**：挂载失败原因，动态挂载状态为MOUNT_FAILED时返回。 **取值范围**：不涉及。
-    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
     * mountType  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -63,8 +69,10 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
         'status' => null,
         'uri' => null,
         'failureReason' => null,
+        'mountType' => null,
         'efsId' => null,
-        'mountType' => null
+        'mountOptions' => null,
+        'readOnly' => null
     ];
 
     /**
@@ -90,14 +98,16 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * category  **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    * category  **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     * id  **参数解释**：动态挂载实例ID。 **取值范围**：不涉及。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **取值范围**：不涉及。
     * status  **参数解释**：动态挂载状态。 **取值范围**：枚举类型，取值如下： - MOUNTING：挂载中 - MOUNT_FAILED：挂载失败 - MOUNTED：已挂载 - UNMOUNTING：卸载中 - UNMOUNT_FAILED：卸载失败 - UNMOUNTED：卸载完成
     * uri  **参数解释**：存储路径。 **取值范围**：不涉及。
     * failureReason  **参数解释**：挂载失败原因，动态挂载状态为MOUNT_FAILED时返回。 **取值范围**：不涉及。
-    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
     * mountType  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -108,20 +118,24 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
             'status' => 'status',
             'uri' => 'uri',
             'failureReason' => 'failure_reason',
+            'mountType' => 'mount_type',
             'efsId' => 'efs_id',
-            'mountType' => 'mount_type'
+            'mountOptions' => 'mount_options',
+            'readOnly' => 'read_only'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * category  **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    * category  **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     * id  **参数解释**：动态挂载实例ID。 **取值范围**：不涉及。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **取值范围**：不涉及。
     * status  **参数解释**：动态挂载状态。 **取值范围**：枚举类型，取值如下： - MOUNTING：挂载中 - MOUNT_FAILED：挂载失败 - MOUNTED：已挂载 - UNMOUNTING：卸载中 - UNMOUNT_FAILED：卸载失败 - UNMOUNTED：卸载完成
     * uri  **参数解释**：存储路径。 **取值范围**：不涉及。
     * failureReason  **参数解释**：挂载失败原因，动态挂载状态为MOUNT_FAILED时返回。 **取值范围**：不涉及。
-    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
     * mountType  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -132,20 +146,24 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
             'status' => 'setStatus',
             'uri' => 'setUri',
             'failureReason' => 'setFailureReason',
+            'mountType' => 'setMountType',
             'efsId' => 'setEfsId',
-            'mountType' => 'setMountType'
+            'mountOptions' => 'setMountOptions',
+            'readOnly' => 'setReadOnly'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * category  **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    * category  **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     * id  **参数解释**：动态挂载实例ID。 **取值范围**：不涉及。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **取值范围**：不涉及。
     * status  **参数解释**：动态挂载状态。 **取值范围**：枚举类型，取值如下： - MOUNTING：挂载中 - MOUNT_FAILED：挂载失败 - MOUNTED：已挂载 - UNMOUNTING：卸载中 - UNMOUNT_FAILED：卸载失败 - UNMOUNTED：卸载完成
     * uri  **参数解释**：存储路径。 **取值范围**：不涉及。
     * failureReason  **参数解释**：挂载失败原因，动态挂载状态为MOUNT_FAILED时返回。 **取值范围**：不涉及。
-    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
     * mountType  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * efsId  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：不涉及。
     *
     * @var string[]
     */
@@ -156,8 +174,10 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
             'status' => 'getStatus',
             'uri' => 'getUri',
             'failureReason' => 'getFailureReason',
+            'mountType' => 'getMountType',
             'efsId' => 'getEfsId',
-            'mountType' => 'getMountType'
+            'mountOptions' => 'getMountOptions',
+            'readOnly' => 'getReadOnly'
     ];
 
     /**
@@ -200,9 +220,7 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
-    const CATEGORY_OBS = 'OBS';
     const CATEGORY_OBSFS = 'OBSFS';
-    const CATEGORY_EFS = 'EFS';
     
 
     /**
@@ -213,9 +231,7 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
     public function getCategoryAllowableValues()
     {
         return [
-            self::CATEGORY_OBS,
             self::CATEGORY_OBSFS,
-            self::CATEGORY_EFS,
         ];
     }
 
@@ -241,8 +257,10 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['uri'] = isset($data['uri']) ? $data['uri'] : null;
         $this->container['failureReason'] = isset($data['failureReason']) ? $data['failureReason'] : null;
-        $this->container['efsId'] = isset($data['efsId']) ? $data['efsId'] : null;
         $this->container['mountType'] = isset($data['mountType']) ? $data['mountType'] : null;
+        $this->container['efsId'] = isset($data['efsId']) ? $data['efsId'] : null;
+        $this->container['mountOptions'] = isset($data['mountOptions']) ? $data['mountOptions'] : null;
+        $this->container['readOnly'] = isset($data['readOnly']) ? $data['readOnly'] : null;
     }
 
     /**
@@ -277,7 +295,7 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets category
-    *  **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    *  **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     *
     * @return string|null
     */
@@ -289,7 +307,7 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
     /**
     * Sets category
     *
-    * @param string|null $category **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+    * @param string|null $category **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
     *
     * @return $this
     */
@@ -420,6 +438,30 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets mountType
+    *  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    *
+    * @return string|null
+    */
+    public function getMountType()
+    {
+        return $this->container['mountType'];
+    }
+
+    /**
+    * Sets mountType
+    *
+    * @param string|null $mountType **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    *
+    * @return $this
+    */
+    public function setMountType($mountType)
+    {
+        $this->container['mountType'] = $mountType;
+        return $this;
+    }
+
+    /**
     * Gets efsId
     *  **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
     *
@@ -444,26 +486,50 @@ class ShowDynamicStorageResponse implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets mountType
-    *  **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * Gets mountOptions
+    *  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
     *
-    * @return string|null
+    * @return string[]|null
     */
-    public function getMountType()
+    public function getMountOptions()
     {
-        return $this->container['mountType'];
+        return $this->container['mountOptions'];
     }
 
     /**
-    * Sets mountType
+    * Sets mountOptions
     *
-    * @param string|null $mountType **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * @param string[]|null $mountOptions **参数解释**：挂载参数列表。 **取值范围**：不涉及。
     *
     * @return $this
     */
-    public function setMountType($mountType)
+    public function setMountOptions($mountOptions)
     {
-        $this->container['mountType'] = $mountType;
+        $this->container['mountOptions'] = $mountOptions;
+        return $this;
+    }
+
+    /**
+    * Gets readOnly
+    *  **参数解释**：是否只读。 **取值范围**：不涉及。
+    *
+    * @return bool|null
+    */
+    public function getReadOnly()
+    {
+        return $this->container['readOnly'];
+    }
+
+    /**
+    * Sets readOnly
+    *
+    * @param bool|null $readOnly **参数解释**：是否只读。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setReadOnly($readOnly)
+    {
+        $this->container['readOnly'] = $readOnly;
         return $this;
     }
 

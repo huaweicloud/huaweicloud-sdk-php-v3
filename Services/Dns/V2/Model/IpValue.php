@@ -20,7 +20,7 @@ class IpValue implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ip  IP地址信息。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class IpValue implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ip  IP地址信息。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class IpValue implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ip  IP地址信息。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class IpValue implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ip  IP地址信息。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class IpValue implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ip  IP地址信息。
+    * ip  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -174,7 +174,7 @@ class IpValue implements ModelInterface, ArrayAccess
 
     /**
     * Gets ip
-    *  IP地址信息。
+    *  **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -186,7 +186,7 @@ class IpValue implements ModelInterface, ArrayAccess
     /**
     * Sets ip
     *
-    * @param string|null $ip IP地址信息。
+    * @param string|null $ip **参数解释：** IP地址信息。 **取值范围：** 不涉及。
     *
     * @return $this
     */

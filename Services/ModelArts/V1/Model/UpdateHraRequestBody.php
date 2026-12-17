@@ -20,7 +20,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * hraRules  **参数解释：** HRA规则列表。 **约束限制：** 不涉及。
     * disable  **参数解释：** 用户控制的启用/禁用开关。 **取值范围：** true表示禁用，false表示启用 **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * minReplicas  **参数解释：** 最小副本数。 **取值范围：** 1~128（由于当前版本不会进行实质扩缩，因此该配置值无效）。 **约束限制：** 不涉及。 **默认取值：** 1。
@@ -40,7 +40,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * hraRules  **参数解释：** HRA规则列表。 **约束限制：** 不涉及。
     * disable  **参数解释：** 用户控制的启用/禁用开关。 **取值范围：** true表示禁用，false表示启用 **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * minReplicas  **参数解释：** 最小副本数。 **取值范围：** 1~128（由于当前版本不会进行实质扩缩，因此该配置值无效）。 **约束限制：** 不涉及。 **默认取值：** 1。
@@ -81,7 +81,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * hraRules  **参数解释：** HRA规则列表。 **约束限制：** 不涉及。
     * disable  **参数解释：** 用户控制的启用/禁用开关。 **取值范围：** true表示禁用，false表示启用 **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * minReplicas  **参数解释：** 最小副本数。 **取值范围：** 1~128（由于当前版本不会进行实质扩缩，因此该配置值无效）。 **约束限制：** 不涉及。 **默认取值：** 1。
@@ -101,7 +101,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * hraRules  **参数解释：** HRA规则列表。 **约束限制：** 不涉及。
     * disable  **参数解释：** 用户控制的启用/禁用开关。 **取值范围：** true表示禁用，false表示启用 **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * minReplicas  **参数解释：** 最小副本数。 **取值范围：** 1~128（由于当前版本不会进行实质扩缩，因此该配置值无效）。 **约束限制：** 不涉及。 **默认取值：** 1。
@@ -121,7 +121,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * hraRules  **参数解释：** HRA规则列表。 **约束限制：** 不涉及。
     * disable  **参数解释：** 用户控制的启用/禁用开关。 **取值范围：** true表示禁用，false表示启用 **约束限制：** 不涉及。 **默认取值：** 不涉及。
     * minReplicas  **参数解释：** 最小副本数。 **取值范围：** 1~128（由于当前版本不会进行实质扩缩，因此该配置值无效）。 **约束限制：** 不涉及。 **默认取值：** 1。
@@ -241,7 +241,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets workspaceId
-    *  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    *  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -253,7 +253,7 @@ class UpdateHraRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets workspaceId
     *
-    * @param string $workspaceId **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * @param string $workspaceId **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

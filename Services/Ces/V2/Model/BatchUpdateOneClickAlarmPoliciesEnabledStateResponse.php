@@ -21,7 +21,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * alarmPolicyIds  成功启停的告警规则策略ID列表
+    * alarmPolicyIds  **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @var string[]
     */
@@ -31,7 +31,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * alarmPolicyIds  成功启停的告警规则策略ID列表
+    * alarmPolicyIds  **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @var string[]
     */
@@ -62,7 +62,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * alarmPolicyIds  成功启停的告警规则策略ID列表
+    * alarmPolicyIds  **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @var string[]
     */
@@ -72,7 +72,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * alarmPolicyIds  成功启停的告警规则策略ID列表
+    * alarmPolicyIds  **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @var string[]
     */
@@ -82,7 +82,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * alarmPolicyIds  成功启停的告警规则策略ID列表
+    * alarmPolicyIds  **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @var string[]
     */
@@ -175,7 +175,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
 
     /**
     * Gets alarmPolicyIds
-    *  成功启停的告警规则策略ID列表
+    *  **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @return string[]|null
     */
@@ -187,7 +187,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse implements ModelInter
     /**
     * Sets alarmPolicyIds
     *
-    * @param string[]|null $alarmPolicyIds 成功启停的告警规则策略ID列表
+    * @param string[]|null $alarmPolicyIds **参数解释**： 成功启停的告警规则策略ID列表。
     *
     * @return $this
     */

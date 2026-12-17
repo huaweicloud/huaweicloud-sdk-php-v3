@@ -21,25 +21,25 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
-    * createTime  **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
+    * createTime  **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     * updateTime  **参数解释**： 资源分组的修改时间 **取值范围**： 不涉及。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
-    * type  **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
-    * associationEpIds  该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
-    * tags  当资源匹配规则为匹配标签时,所指定的标签规则
-    * instances  实例名称匹配参数
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    * type  **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
+    * associationEpIds  **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    * tags  **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
+    * instances  **参数解释**： 实例名称匹配参数。
     * combRelation  combRelation
-    * relatedEpIds  当资源匹配规则为匹配企业项目时，指定的企业项目列表
-    * enterpriseProjectIdAndTags  匹配企业项目或匹配标签参数
-    * status  **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * enterpriseProjectIdAndTags  **参数解释**： 匹配企业项目或匹配标签参数。
+    * status  **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
+    * eventStatus  **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     * resourceStatistics  resourceStatistics
-    * resourceLevel  **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
-    * productNames  **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
-    * epResourceStatistics  每个企业项目关联的资源状态
-    * associationAlarmTemplates  关联的告警模板列表
+    * resourceLevel  **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
+    * productNames  **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
+    * epResourceStatistics  **参数解释**： 每个企业项目关联的资源状态。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
     *
     * @var string[]
     */
@@ -51,9 +51,9 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
             'enterpriseProjectId' => 'string',
             'type' => 'string',
             'associationEpIds' => 'string[]',
-            'tags' => '\HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelation[]',
-            'instances' => '\HuaweiCloud\SDK\Ces\V2\Model\Instance[]',
-            'combRelation' => '\HuaweiCloud\SDK\Ces\V2\Model\CombRelation',
+            'tags' => '\HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelationResp[]',
+            'instances' => '\HuaweiCloud\SDK\Ces\V2\Model\InstanceResp[]',
+            'combRelation' => '\HuaweiCloud\SDK\Ces\V2\Model\CombRelationResp',
             'relatedEpIds' => 'string[]',
             'enterpriseProjectIdAndTags' => '\HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]',
             'status' => 'string',
@@ -67,25 +67,25 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
-    * createTime  **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
+    * createTime  **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     * updateTime  **参数解释**： 资源分组的修改时间 **取值范围**： 不涉及。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
-    * type  **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
-    * associationEpIds  该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
-    * tags  当资源匹配规则为匹配标签时,所指定的标签规则
-    * instances  实例名称匹配参数
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    * type  **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
+    * associationEpIds  **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    * tags  **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
+    * instances  **参数解释**： 实例名称匹配参数。
     * combRelation  combRelation
-    * relatedEpIds  当资源匹配规则为匹配企业项目时，指定的企业项目列表
-    * enterpriseProjectIdAndTags  匹配企业项目或匹配标签参数
-    * status  **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * enterpriseProjectIdAndTags  **参数解释**： 匹配企业项目或匹配标签参数。
+    * status  **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
+    * eventStatus  **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     * resourceStatistics  resourceStatistics
-    * resourceLevel  **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
-    * productNames  **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
-    * epResourceStatistics  每个企业项目关联的资源状态
-    * associationAlarmTemplates  关联的告警模板列表
+    * resourceLevel  **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
+    * productNames  **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
+    * epResourceStatistics  **参数解释**： 每个企业项目关联的资源状态。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
     *
     * @var string[]
     */
@@ -134,25 +134,25 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
-    * createTime  **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
+    * createTime  **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     * updateTime  **参数解释**： 资源分组的修改时间 **取值范围**： 不涉及。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
-    * type  **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
-    * associationEpIds  该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
-    * tags  当资源匹配规则为匹配标签时,所指定的标签规则
-    * instances  实例名称匹配参数
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    * type  **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
+    * associationEpIds  **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    * tags  **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
+    * instances  **参数解释**： 实例名称匹配参数。
     * combRelation  combRelation
-    * relatedEpIds  当资源匹配规则为匹配企业项目时，指定的企业项目列表
-    * enterpriseProjectIdAndTags  匹配企业项目或匹配标签参数
-    * status  **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * enterpriseProjectIdAndTags  **参数解释**： 匹配企业项目或匹配标签参数。
+    * status  **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
+    * eventStatus  **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     * resourceStatistics  resourceStatistics
-    * resourceLevel  **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
-    * productNames  **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
-    * epResourceStatistics  每个企业项目关联的资源状态
-    * associationAlarmTemplates  关联的告警模板列表
+    * resourceLevel  **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
+    * productNames  **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
+    * epResourceStatistics  **参数解释**： 每个企业项目关联的资源状态。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
     *
     * @var string[]
     */
@@ -180,25 +180,25 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
-    * createTime  **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
+    * createTime  **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     * updateTime  **参数解释**： 资源分组的修改时间 **取值范围**： 不涉及。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
-    * type  **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
-    * associationEpIds  该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
-    * tags  当资源匹配规则为匹配标签时,所指定的标签规则
-    * instances  实例名称匹配参数
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    * type  **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
+    * associationEpIds  **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    * tags  **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
+    * instances  **参数解释**： 实例名称匹配参数。
     * combRelation  combRelation
-    * relatedEpIds  当资源匹配规则为匹配企业项目时，指定的企业项目列表
-    * enterpriseProjectIdAndTags  匹配企业项目或匹配标签参数
-    * status  **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * enterpriseProjectIdAndTags  **参数解释**： 匹配企业项目或匹配标签参数。
+    * status  **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
+    * eventStatus  **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     * resourceStatistics  resourceStatistics
-    * resourceLevel  **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
-    * productNames  **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
-    * epResourceStatistics  每个企业项目关联的资源状态
-    * associationAlarmTemplates  关联的告警模板列表
+    * resourceLevel  **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
+    * productNames  **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
+    * epResourceStatistics  **参数解释**： 每个企业项目关联的资源状态。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
     *
     * @var string[]
     */
@@ -226,25 +226,25 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * groupName  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
-    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
-    * createTime  **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    * groupName  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
+    * groupId  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
+    * createTime  **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     * updateTime  **参数解释**： 资源分组的修改时间 **取值范围**： 不涉及。
-    * enterpriseProjectId  **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
-    * type  **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
-    * associationEpIds  该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
-    * tags  当资源匹配规则为匹配标签时,所指定的标签规则
-    * instances  实例名称匹配参数
+    * enterpriseProjectId  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    * type  **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
+    * associationEpIds  **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    * tags  **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
+    * instances  **参数解释**： 实例名称匹配参数。
     * combRelation  combRelation
-    * relatedEpIds  当资源匹配规则为匹配企业项目时，指定的企业项目列表
-    * enterpriseProjectIdAndTags  匹配企业项目或匹配标签参数
-    * status  **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
-    * eventStatus  **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * relatedEpIds  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+    * enterpriseProjectIdAndTags  **参数解释**： 匹配企业项目或匹配标签参数。
+    * status  **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
+    * eventStatus  **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     * resourceStatistics  resourceStatistics
-    * resourceLevel  **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
-    * productNames  **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
-    * epResourceStatistics  每个企业项目关联的资源状态
-    * associationAlarmTemplates  关联的告警模板列表
+    * resourceLevel  **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
+    * productNames  **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
+    * epResourceStatistics  **参数解释**： 每个企业项目关联的资源状态。
+    * associationAlarmTemplates  **参数解释**： 关联的告警模板列表。
     *
     * @var string[]
     */
@@ -502,7 +502,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupName
-    *  **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+    *  **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
     *
     * @return string|null
     */
@@ -514,7 +514,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets groupName
     *
-    * @param string|null $groupName **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+    * @param string|null $groupName **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
     *
     * @return $this
     */
@@ -526,7 +526,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupId
-    *  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
+    *  **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
     *
     * @return string|null
     */
@@ -538,7 +538,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets groupId
     *
-    * @param string|null $groupId **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为[2,24]个字符。
+    * @param string|null $groupId **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。长度为2到24个字符。
     *
     * @return $this
     */
@@ -550,7 +550,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    *  **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     *
     * @return \DateTime|null
     */
@@ -562,7 +562,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param \DateTime|null $createTime **参数解释**： 资源分组的创建时间 **取值范围**： 不涉及。
+    * @param \DateTime|null $createTime **参数解释**： 资源分组的创建时间。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -598,7 +598,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    *  **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
     *
     * @return string|null
     */
@@ -610,7 +610,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId **参数解释** 资源分组归属企业项目ID。 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。
+    * @param string|null $enterpriseProjectId **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。
     *
     * @return $this
     */
@@ -622,7 +622,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
+    *  **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
     *
     * @return string|null
     */
@@ -634,7 +634,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string|null $type **参数解释** 资源添加/匹配方式。 **取值范围** 枚举值。 - EPS: 匹配企业项目 - TAG: 匹配标签 - NAME: 匹配实例名称 - COMB: 组合匹配 - Manual: 手动添加
+    * @param string|null $type **参数解释**： 资源添加/匹配方式。 **取值范围**： - EPS：匹配企业项目 - TAG：匹配标签 - NAME：匹配实例名称 - COMB：组合匹配 - Manual：手动添加
     *
     * @return $this
     */
@@ -646,7 +646,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets associationEpIds
-    *  该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    *  **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
     *
     * @return string[]|null
     */
@@ -658,7 +658,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets associationEpIds
     *
-    * @param string[]|null $associationEpIds 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
+    * @param string[]|null $associationEpIds **参数解释**： 该资源分组内包含的资源来源的企业项目ID，type为EPS时必传
     *
     * @return $this
     */
@@ -670,9 +670,9 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  当资源匹配规则为匹配标签时,所指定的标签规则
+    *  **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
     *
-    * @return \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelation[]|null
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelationResp[]|null
     */
     public function getTags()
     {
@@ -682,7 +682,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelation[]|null $tags 当资源匹配规则为匹配标签时,所指定的标签规则
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\ResourceGroupTagRelationResp[]|null $tags **参数解释**： 当资源匹配规则为匹配标签时，所指定的标签规则
     *
     * @return $this
     */
@@ -694,9 +694,9 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets instances
-    *  实例名称匹配参数
+    *  **参数解释**： 实例名称匹配参数。
     *
-    * @return \HuaweiCloud\SDK\Ces\V2\Model\Instance[]|null
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\InstanceResp[]|null
     */
     public function getInstances()
     {
@@ -706,7 +706,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets instances
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\Instance[]|null $instances 实例名称匹配参数
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\InstanceResp[]|null $instances **参数解释**： 实例名称匹配参数。
     *
     * @return $this
     */
@@ -720,7 +720,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     * Gets combRelation
     *  combRelation
     *
-    * @return \HuaweiCloud\SDK\Ces\V2\Model\CombRelation|null
+    * @return \HuaweiCloud\SDK\Ces\V2\Model\CombRelationResp|null
     */
     public function getCombRelation()
     {
@@ -730,7 +730,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets combRelation
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\CombRelation|null $combRelation combRelation
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\CombRelationResp|null $combRelation combRelation
     *
     * @return $this
     */
@@ -742,7 +742,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets relatedEpIds
-    *  当资源匹配规则为匹配企业项目时，指定的企业项目列表
+    *  **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
     *
     * @return string[]|null
     */
@@ -754,7 +754,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets relatedEpIds
     *
-    * @param string[]|null $relatedEpIds 当资源匹配规则为匹配企业项目时，指定的企业项目列表
+    * @param string[]|null $relatedEpIds **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
     *
     * @return $this
     */
@@ -766,7 +766,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectIdAndTags
-    *  匹配企业项目或匹配标签参数
+    *  **参数解释**： 匹配企业项目或匹配标签参数。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]|null
     */
@@ -778,7 +778,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectIdAndTags
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]|null $enterpriseProjectIdAndTags 匹配企业项目或匹配标签参数
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\EnterpriseProjectIdAndTags[]|null $enterpriseProjectIdAndTags **参数解释**： 匹配企业项目或匹配标签参数。
     *
     * @return $this
     */
@@ -790,7 +790,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    *  **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
     *
     * @return string|null
     */
@@ -802,7 +802,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param string|null $status **参数解释** 指标告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * @param string|null $status **参数解释**： 资源分组关联的指标类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的指标类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的指标类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联指标类型告警规则。
     *
     * @return $this
     */
@@ -814,7 +814,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets eventStatus
-    *  **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    *  **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     *
     * @return string|null
     */
@@ -826,7 +826,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets eventStatus
     *
-    * @param string|null $eventStatus **参数解释** 事件告警状态。 **取值范围** 枚举值。 - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+    * @param string|null $eventStatus **参数解释**： 资源分组关联的事件类型告警规则的告警状态。 **取值范围**： - health: 表示资源分组关联的事件类型告警规则未触发告警。 - unhealthy: 表示资源分组关联的事件类型告警规则已触发告警。 - no_alarm_rule: 表示资源分组未关联事件类型告警规则。
     *
     * @return $this
     */
@@ -862,7 +862,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceLevel
-    *  **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
+    *  **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @return string|null
     */
@@ -874,7 +874,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets resourceLevel
     *
-    * @param string|null $resourceLevel **参数解释** 资源等级。 **取值范围** 枚举值。 - product: 云产品 - dimension: 子维度
+    * @param string|null $resourceLevel **参数解释**： 资源等级。 **取值范围**： - product: 云产品 - dimension: 子维度
     *
     * @return $this
     */
@@ -886,7 +886,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets productNames
-    *  **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
+    *  **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
     *
     * @return string|null
     */
@@ -898,7 +898,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets productNames
     *
-    * @param string|null $productNames **参数解释** 创建资源层级为云产品时的云产品名称，一般由\"服务命名空间,服务首层维度名称\"组成，如\"SYS.ECS,instance_id\"。多个云产品则用“;”隔开，如\"SERVICE.BMS,instance_id;SYS.ECS,instance_id\"。 **取值范围** 长度[0,10240]个字符
+    * @param string|null $productNames **参数解释**： 创建资源层级为云产品时的云产品名称，一般由“服务命名空间,服务首层维度名称”组成，如“SYS.ECS,instance_id”。多个云产品则用“;”隔开，如“SERVICE.BMS,instance_id;SYS.ECS,instance_id”。 **取值范围**： 长度0到10240个字符。
     *
     * @return $this
     */
@@ -910,7 +910,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets epResourceStatistics
-    *  每个企业项目关联的资源状态
+    *  **参数解释**： 每个企业项目关联的资源状态。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\EpResourceStatistics[]|null
     */
@@ -922,7 +922,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets epResourceStatistics
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\EpResourceStatistics[]|null $epResourceStatistics 每个企业项目关联的资源状态
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\EpResourceStatistics[]|null $epResourceStatistics **参数解释**： 每个企业项目关联的资源状态。
     *
     * @return $this
     */
@@ -934,7 +934,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets associationAlarmTemplates
-    *  关联的告警模板列表
+    *  **参数解释**： 关联的告警模板列表。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\AssociationAlarmTemplate[]|null
     */
@@ -946,7 +946,7 @@ class ShowResourceGroupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets associationAlarmTemplates
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\AssociationAlarmTemplate[]|null $associationAlarmTemplates 关联的告警模板列表
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\AssociationAlarmTemplate[]|null $associationAlarmTemplates **参数解释**： 关联的告警模板列表。
     *
     * @return $this
     */

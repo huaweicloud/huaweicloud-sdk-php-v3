@@ -21,7 +21,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ipaddresses  列表数据结构。
+    * ipaddresses  **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @var string[]
     */
@@ -31,7 +31,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ipaddresses  列表数据结构。
+    * ipaddresses  **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @var string[]
     */
@@ -62,7 +62,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ipaddresses  列表数据结构。
+    * ipaddresses  **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @var string[]
     */
@@ -72,7 +72,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ipaddresses  列表数据结构。
+    * ipaddresses  **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @var string[]
     */
@@ -82,7 +82,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ipaddresses  列表数据结构。
+    * ipaddresses  **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @var string[]
     */
@@ -175,7 +175,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipaddresses
-    *  列表数据结构。
+    *  **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\IpaddressesData[]|null
     */
@@ -187,7 +187,7 @@ class ListEndpointIpaddressesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets ipaddresses
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\IpaddressesData[]|null $ipaddresses 列表数据结构。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\IpaddressesData[]|null $ipaddresses **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
     *
     * @return $this
     */

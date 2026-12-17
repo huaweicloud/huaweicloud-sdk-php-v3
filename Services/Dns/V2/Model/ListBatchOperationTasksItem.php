@@ -23,7 +23,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
     * id  **参数解释：** 批量操作任务的ID。 **取值范围：** 不涉及。
     * type  **参数解释：** 任务类型。 **取值范围：** - batch_create_zone：批量添加域名 - create：批量添加记录集 - import_recordset：批量导入记录集 - delete：批量删除记录集 - batch_update_rs：批量修改记录集 - transfer：批量转移域名
     * status  **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
-    * createdAt  **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * successCount  **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
     * errorCount  **参数解释：** 批量操作失败的数量。 **取值范围：** 不涉及。
     *
@@ -43,7 +43,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
     * id  **参数解释：** 批量操作任务的ID。 **取值范围：** 不涉及。
     * type  **参数解释：** 任务类型。 **取值范围：** - batch_create_zone：批量添加域名 - create：批量添加记录集 - import_recordset：批量导入记录集 - delete：批量删除记录集 - batch_update_rs：批量修改记录集 - transfer：批量转移域名
     * status  **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
-    * createdAt  **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * successCount  **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
     * errorCount  **参数解释：** 批量操作失败的数量。 **取值范围：** 不涉及。
     *
@@ -84,7 +84,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
     * id  **参数解释：** 批量操作任务的ID。 **取值范围：** 不涉及。
     * type  **参数解释：** 任务类型。 **取值范围：** - batch_create_zone：批量添加域名 - create：批量添加记录集 - import_recordset：批量导入记录集 - delete：批量删除记录集 - batch_update_rs：批量修改记录集 - transfer：批量转移域名
     * status  **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
-    * createdAt  **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * successCount  **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
     * errorCount  **参数解释：** 批量操作失败的数量。 **取值范围：** 不涉及。
     *
@@ -104,7 +104,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
     * id  **参数解释：** 批量操作任务的ID。 **取值范围：** 不涉及。
     * type  **参数解释：** 任务类型。 **取值范围：** - batch_create_zone：批量添加域名 - create：批量添加记录集 - import_recordset：批量导入记录集 - delete：批量删除记录集 - batch_update_rs：批量修改记录集 - transfer：批量转移域名
     * status  **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
-    * createdAt  **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * successCount  **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
     * errorCount  **参数解释：** 批量操作失败的数量。 **取值范围：** 不涉及。
     *
@@ -124,7 +124,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
     * id  **参数解释：** 批量操作任务的ID。 **取值范围：** 不涉及。
     * type  **参数解释：** 任务类型。 **取值范围：** - batch_create_zone：批量添加域名 - create：批量添加记录集 - import_recordset：批量导入记录集 - delete：批量删除记录集 - batch_update_rs：批量修改记录集 - transfer：批量转移域名
     * status  **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
-    * createdAt  **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * successCount  **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
     * errorCount  **参数解释：** 批量操作失败的数量。 **取值范围：** 不涉及。
     *
@@ -301,7 +301,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    *  **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -313,7 +313,7 @@ class ListBatchOperationTasksItem implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+    * @param string|null $createdAt **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */

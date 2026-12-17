@@ -32,6 +32,7 @@ class Workload implements ModelInterface, ArrayAccess
     * status  **参数解释**：作业状态。 **取值范围**：不涉及。
     * userName  **参数解释**：作业创建者。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
+    * resourceRequirementList  **参数解释**：作业按照资源规格分组的资源请求量。
     * priority  **参数解释**：作业的优先级。 **取值范围**：不涉及。
     * runningDuration  **参数解释**：作业的运行时长，以秒为单位。 **取值范围**：不涉及。
     * pendingDuration  **参数解释**：作业的排队时长，以秒为单位。 **取值范围**：不涉及。
@@ -56,6 +57,7 @@ class Workload implements ModelInterface, ArrayAccess
             'status' => 'string',
             'userName' => 'string',
             'resourceRequirement' => '\HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadResourceRequirement',
+            'resourceRequirementList' => '\HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadResourceRequirement[]',
             'priority' => 'string',
             'runningDuration' => 'int',
             'pendingDuration' => 'int',
@@ -80,6 +82,7 @@ class Workload implements ModelInterface, ArrayAccess
     * status  **参数解释**：作业状态。 **取值范围**：不涉及。
     * userName  **参数解释**：作业创建者。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
+    * resourceRequirementList  **参数解释**：作业按照资源规格分组的资源请求量。
     * priority  **参数解释**：作业的优先级。 **取值范围**：不涉及。
     * runningDuration  **参数解释**：作业的运行时长，以秒为单位。 **取值范围**：不涉及。
     * pendingDuration  **参数解释**：作业的排队时长，以秒为单位。 **取值范围**：不涉及。
@@ -104,6 +107,7 @@ class Workload implements ModelInterface, ArrayAccess
         'status' => null,
         'userName' => null,
         'resourceRequirement' => null,
+        'resourceRequirementList' => null,
         'priority' => null,
         'runningDuration' => null,
         'pendingDuration' => null,
@@ -149,6 +153,7 @@ class Workload implements ModelInterface, ArrayAccess
     * status  **参数解释**：作业状态。 **取值范围**：不涉及。
     * userName  **参数解释**：作业创建者。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
+    * resourceRequirementList  **参数解释**：作业按照资源规格分组的资源请求量。
     * priority  **参数解释**：作业的优先级。 **取值范围**：不涉及。
     * runningDuration  **参数解释**：作业的运行时长，以秒为单位。 **取值范围**：不涉及。
     * pendingDuration  **参数解释**：作业的排队时长，以秒为单位。 **取值范围**：不涉及。
@@ -173,6 +178,7 @@ class Workload implements ModelInterface, ArrayAccess
             'status' => 'status',
             'userName' => 'userName',
             'resourceRequirement' => 'resourceRequirement',
+            'resourceRequirementList' => 'resourceRequirementList',
             'priority' => 'priority',
             'runningDuration' => 'runningDuration',
             'pendingDuration' => 'pendingDuration',
@@ -197,6 +203,7 @@ class Workload implements ModelInterface, ArrayAccess
     * status  **参数解释**：作业状态。 **取值范围**：不涉及。
     * userName  **参数解释**：作业创建者。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
+    * resourceRequirementList  **参数解释**：作业按照资源规格分组的资源请求量。
     * priority  **参数解释**：作业的优先级。 **取值范围**：不涉及。
     * runningDuration  **参数解释**：作业的运行时长，以秒为单位。 **取值范围**：不涉及。
     * pendingDuration  **参数解释**：作业的排队时长，以秒为单位。 **取值范围**：不涉及。
@@ -221,6 +228,7 @@ class Workload implements ModelInterface, ArrayAccess
             'status' => 'setStatus',
             'userName' => 'setUserName',
             'resourceRequirement' => 'setResourceRequirement',
+            'resourceRequirementList' => 'setResourceRequirementList',
             'priority' => 'setPriority',
             'runningDuration' => 'setRunningDuration',
             'pendingDuration' => 'setPendingDuration',
@@ -245,6 +253,7 @@ class Workload implements ModelInterface, ArrayAccess
     * status  **参数解释**：作业状态。 **取值范围**：不涉及。
     * userName  **参数解释**：作业创建者。 **取值范围**：不涉及。
     * resourceRequirement  resourceRequirement
+    * resourceRequirementList  **参数解释**：作业按照资源规格分组的资源请求量。
     * priority  **参数解释**：作业的优先级。 **取值范围**：不涉及。
     * runningDuration  **参数解释**：作业的运行时长，以秒为单位。 **取值范围**：不涉及。
     * pendingDuration  **参数解释**：作业的排队时长，以秒为单位。 **取值范围**：不涉及。
@@ -269,6 +278,7 @@ class Workload implements ModelInterface, ArrayAccess
             'status' => 'getStatus',
             'userName' => 'getUserName',
             'resourceRequirement' => 'getResourceRequirement',
+            'resourceRequirementList' => 'getResourceRequirementList',
             'priority' => 'getPriority',
             'runningDuration' => 'getRunningDuration',
             'pendingDuration' => 'getPendingDuration',
@@ -349,6 +359,7 @@ class Workload implements ModelInterface, ArrayAccess
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['userName'] = isset($data['userName']) ? $data['userName'] : null;
         $this->container['resourceRequirement'] = isset($data['resourceRequirement']) ? $data['resourceRequirement'] : null;
+        $this->container['resourceRequirementList'] = isset($data['resourceRequirementList']) ? $data['resourceRequirementList'] : null;
         $this->container['priority'] = isset($data['priority']) ? $data['priority'] : null;
         $this->container['runningDuration'] = isset($data['runningDuration']) ? $data['runningDuration'] : null;
         $this->container['pendingDuration'] = isset($data['pendingDuration']) ? $data['pendingDuration'] : null;
@@ -681,6 +692,30 @@ class Workload implements ModelInterface, ArrayAccess
     public function setResourceRequirement($resourceRequirement)
     {
         $this->container['resourceRequirement'] = $resourceRequirement;
+        return $this;
+    }
+
+    /**
+    * Gets resourceRequirementList
+    *  **参数解释**：作业按照资源规格分组的资源请求量。
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadResourceRequirement[]|null
+    */
+    public function getResourceRequirementList()
+    {
+        return $this->container['resourceRequirementList'];
+    }
+
+    /**
+    * Sets resourceRequirementList
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\WorkloadResourceRequirement[]|null $resourceRequirementList **参数解释**：作业按照资源规格分组的资源请求量。
+    *
+    * @return $this
+    */
+    public function setResourceRequirementList($resourceRequirementList)
+    {
+        $this->container['resourceRequirementList'] = $resourceRequirementList;
         return $this;
     }
 

@@ -21,15 +21,15 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  反向解析记录的ID，格式形如{region}:{floatingip_id}。
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * address  弹性公网IP的IP地址。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
+    * address  **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * action  **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @var string[]
     */
@@ -47,15 +47,15 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  反向解析记录的ID，格式形如{region}:{floatingip_id}。
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * address  弹性公网IP的IP地址。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
+    * address  **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * action  **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @var string[]
     */
@@ -94,15 +94,15 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  反向解析记录的ID，格式形如{region}:{floatingip_id}。
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * address  弹性公网IP的IP地址。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
+    * address  **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * action  **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @var string[]
     */
@@ -120,15 +120,15 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  反向解析记录的ID，格式形如{region}:{floatingip_id}。
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * address  弹性公网IP的IP地址。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
+    * address  **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * action  **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @var string[]
     */
@@ -146,15 +146,15 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  反向解析记录的ID，格式形如{region}:{floatingip_id}。
-    * ptrdname  反向解析记录对应的域名。
-    * description  对反向解析记录的描述。
-    * ttl  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
-    * address  弹性公网IP的IP地址。
+    * id  **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
+    * ptrdname  **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
+    * description  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
+    * ttl  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
+    * address  **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
     * action  **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
     * links  links
-    * enterpriseProjectId  反向解析关联的企业项目ID，长度不超过36个字符。
+    * enterpriseProjectId  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @var string[]
     */
@@ -263,7 +263,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  反向解析记录的ID，格式形如{region}:{floatingip_id}。
+    *  **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
     *
     * @return string|null
     */
@@ -275,7 +275,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 反向解析记录的ID，格式形如{region}:{floatingip_id}。
+    * @param string|null $id **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
     *
     * @return $this
     */
@@ -287,7 +287,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets ptrdname
-    *  反向解析记录对应的域名。
+    *  **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -299,7 +299,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets ptrdname
     *
-    * @param string|null $ptrdname 反向解析记录对应的域名。
+    * @param string|null $ptrdname **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -311,7 +311,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  对反向解析记录的描述。
+    *  **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -323,7 +323,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 对反向解析记录的描述。
+    * @param string|null $description **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -335,7 +335,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets ttl
-    *  反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    *  **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     *
     * @return int|null
     */
@@ -347,7 +347,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets ttl
     *
-    * @param int|null $ttl 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+    * @param int|null $ttl **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
     *
     * @return $this
     */
@@ -359,7 +359,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets address
-    *  弹性公网IP的IP地址。
+    *  **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -371,7 +371,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets address
     *
-    * @param string|null $address 弹性公网IP的IP地址。
+    * @param string|null $address **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -455,7 +455,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  反向解析关联的企业项目ID，长度不超过36个字符。
+    *  **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @return string|null
     */
@@ -467,7 +467,7 @@ class CreateEipRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId 反向解析关联的企业项目ID，长度不超过36个字符。
+    * @param string|null $enterpriseProjectId **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
     *
     * @return $this
     */

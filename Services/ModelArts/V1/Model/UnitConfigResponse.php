@@ -31,7 +31,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
     * codes  **参数解释：** 代码相关配置，用户可以在此处选择代码所在的obs路径等。
     * dumps  **参数解释：** 转储相关配置，用户可以在此处选择转储的目的obs路径等。
     * count  **参数解释：** 配置实例个数。 **取值范围：** 不涉及。
-    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     * groupCount  **参数解释：** 单元副本数，当部署类型deploy_type为SINGLE或工作负载类型workload_type为DEPLOYMENT时，该参数无效。 **取值范围：** [1, 100] 或者为空。 **默认取值：** 默认值为1。
     * cmd  **参数解释：** 启动命令。 **取值范围：** 不涉及。
     * envs  **参数解释：** 环境变量。
@@ -93,7 +93,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
     * codes  **参数解释：** 代码相关配置，用户可以在此处选择代码所在的obs路径等。
     * dumps  **参数解释：** 转储相关配置，用户可以在此处选择转储的目的obs路径等。
     * count  **参数解释：** 配置实例个数。 **取值范围：** 不涉及。
-    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     * groupCount  **参数解释：** 单元副本数，当部署类型deploy_type为SINGLE或工作负载类型workload_type为DEPLOYMENT时，该参数无效。 **取值范围：** [1, 100] 或者为空。 **默认取值：** 默认值为1。
     * cmd  **参数解释：** 启动命令。 **取值范围：** 不涉及。
     * envs  **参数解释：** 环境变量。
@@ -176,7 +176,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
     * codes  **参数解释：** 代码相关配置，用户可以在此处选择代码所在的obs路径等。
     * dumps  **参数解释：** 转储相关配置，用户可以在此处选择转储的目的obs路径等。
     * count  **参数解释：** 配置实例个数。 **取值范围：** 不涉及。
-    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     * groupCount  **参数解释：** 单元副本数，当部署类型deploy_type为SINGLE或工作负载类型workload_type为DEPLOYMENT时，该参数无效。 **取值范围：** [1, 100] 或者为空。 **默认取值：** 默认值为1。
     * cmd  **参数解释：** 启动命令。 **取值范围：** 不涉及。
     * envs  **参数解释：** 环境变量。
@@ -238,7 +238,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
     * codes  **参数解释：** 代码相关配置，用户可以在此处选择代码所在的obs路径等。
     * dumps  **参数解释：** 转储相关配置，用户可以在此处选择转储的目的obs路径等。
     * count  **参数解释：** 配置实例个数。 **取值范围：** 不涉及。
-    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     * groupCount  **参数解释：** 单元副本数，当部署类型deploy_type为SINGLE或工作负载类型workload_type为DEPLOYMENT时，该参数无效。 **取值范围：** [1, 100] 或者为空。 **默认取值：** 默认值为1。
     * cmd  **参数解释：** 启动命令。 **取值范围：** 不涉及。
     * envs  **参数解释：** 环境变量。
@@ -300,7 +300,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
     * codes  **参数解释：** 代码相关配置，用户可以在此处选择代码所在的obs路径等。
     * dumps  **参数解释：** 转储相关配置，用户可以在此处选择转储的目的obs路径等。
     * count  **参数解释：** 配置实例个数。 **取值范围：** 不涉及。
-    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    * cpuAffinity  **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     * groupCount  **参数解释：** 单元副本数，当部署类型deploy_type为SINGLE或工作负载类型workload_type为DEPLOYMENT时，该参数无效。 **取值范围：** [1, 100] 或者为空。 **默认取值：** 默认值为1。
     * cmd  **参数解释：** 启动命令。 **取值范围：** 不涉及。
     * envs  **参数解释：** 环境变量。
@@ -733,7 +733,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets cpuAffinity
-    *  **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    *  **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     *
     * @return bool|null
     */
@@ -745,7 +745,7 @@ class UnitConfigResponse implements ModelInterface, ArrayAccess
     /**
     * Sets cpuAffinity
     *
-    * @param bool|null $cpuAffinity **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+    * @param bool|null $cpuAffinity **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
     *
     * @return $this
     */

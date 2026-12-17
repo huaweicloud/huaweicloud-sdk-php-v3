@@ -22,7 +22,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * id  **参数解释：** 部署ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 部署名称。 **取值范围：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。
@@ -33,7 +33,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** 不涉及。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **取值范围：** - true: 高可用开启 - false: 高可用关闭。
     * framework  **参数解释：** 算法框架。 **取值范围：** - COMMON： 普通在线服务。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - DELETED: 已删除。 - RESTARTING: 重启中。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
     * runningCount  **参数解释：** 部署场景下，服务运行实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
@@ -50,6 +50,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * description  **参数解释：** 部署描述。
     * createAt  参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     * scheduleStrategy  **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -73,24 +74,25 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
             'runningCount' => 'int',
             'deployType' => 'string',
             'mirrorTrafficEnable' => 'bool',
-            'mirrorTrafficWeight' => 'string',
+            'mirrorTrafficWeight' => 'int',
             'versionCount' => 'int',
             'workloadType' => 'string',
             'updateAt' => 'int',
             'ltsState' => 'string',
             'inferName' => 'string',
             'model' => '\HuaweiCloud\SDK\ModelArts\V1\Model\InferModelResponse',
-            'advancedConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig',
+            'advancedConfig' => '\HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfigResponse',
             'description' => 'string',
-            'createAt' => 'string',
-            'scheduleStrategy' => 'string'
+            'createAt' => 'int',
+            'scheduleStrategy' => 'string',
+            'agencyName' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * id  **参数解释：** 部署ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 部署名称。 **取值范围：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。
@@ -101,7 +103,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** 不涉及。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **取值范围：** - true: 高可用开启 - false: 高可用关闭。
     * framework  **参数解释：** 算法框架。 **取值范围：** - COMMON： 普通在线服务。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - DELETED: 已删除。 - RESTARTING: 重启中。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
     * runningCount  **参数解释：** 部署场景下，服务运行实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
@@ -118,6 +120,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * description  **参数解释：** 部署描述。
     * createAt  参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     * scheduleStrategy  **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -141,7 +144,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
         'runningCount' => 'int32',
         'deployType' => null,
         'mirrorTrafficEnable' => null,
-        'mirrorTrafficWeight' => null,
+        'mirrorTrafficWeight' => 'int32',
         'versionCount' => 'int32',
         'workloadType' => null,
         'updateAt' => 'int64',
@@ -150,8 +153,9 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
         'model' => null,
         'advancedConfig' => null,
         'description' => null,
-        'createAt' => null,
-        'scheduleStrategy' => null
+        'createAt' => 'int64',
+        'scheduleStrategy' => null,
+        'agencyName' => null
     ];
 
     /**
@@ -179,7 +183,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * and the value is the original name
     * id  **参数解释：** 部署ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 部署名称。 **取值范围：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。
@@ -190,7 +194,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** 不涉及。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **取值范围：** - true: 高可用开启 - false: 高可用关闭。
     * framework  **参数解释：** 算法框架。 **取值范围：** - COMMON： 普通在线服务。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - DELETED: 已删除。 - RESTARTING: 重启中。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
     * runningCount  **参数解释：** 部署场景下，服务运行实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
@@ -207,6 +211,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * description  **参数解释：** 部署描述。
     * createAt  参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     * scheduleStrategy  **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -240,14 +245,15 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
             'advancedConfig' => 'advanced_config',
             'description' => 'description',
             'createAt' => 'create_at',
-            'scheduleStrategy' => 'schedule_strategy'
+            'scheduleStrategy' => 'schedule_strategy',
+            'agencyName' => 'agency_name'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * id  **参数解释：** 部署ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 部署名称。 **取值范围：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。
@@ -258,7 +264,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** 不涉及。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **取值范围：** - true: 高可用开启 - false: 高可用关闭。
     * framework  **参数解释：** 算法框架。 **取值范围：** - COMMON： 普通在线服务。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - DELETED: 已删除。 - RESTARTING: 重启中。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
     * runningCount  **参数解释：** 部署场景下，服务运行实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
@@ -275,6 +281,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * description  **参数解释：** 部署描述。
     * createAt  参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     * scheduleStrategy  **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -308,14 +315,15 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
             'advancedConfig' => 'setAdvancedConfig',
             'description' => 'setDescription',
             'createAt' => 'setCreateAt',
-            'scheduleStrategy' => 'setScheduleStrategy'
+            'scheduleStrategy' => 'setScheduleStrategy',
+            'agencyName' => 'setAgencyName'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * id  **参数解释：** 部署ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 部署名称。 **取值范围：** 不涉及。
-    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    * poolId  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * count  **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
     * systemLogDumpEnable  **参数解释：** 系统日志转储开关。 **约束限制：** 只有NPU资源池有，且逻辑池是没有的。 **取值范围：** 不涉及。 **默认取值：** false。
     * unitConfigs  **参数解释：** 推理单元配置。
@@ -326,7 +334,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * priority  **参数解释：** 服务优先级。 **约束限制：** 不涉及。 **取值范围：** [1, 3]。 **默认取值：** 不涉及。
     * highAvailSwitch  **参数解释：** 高可用开关，开启后不同实例的pod将尽量均匀分布到不同的节点上。（准备下线，请使用schedule_strategy字段） **取值范围：** - true: 高可用开启 - false: 高可用关闭。
     * framework  **参数解释：** 算法框架。 **取值范围：** - COMMON： 普通在线服务。
-    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * version  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     * versionId  **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     * status  **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - DELETED: 已删除。 - RESTARTING: 重启中。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
     * runningCount  **参数解释：** 部署场景下，服务运行实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
@@ -343,6 +351,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * description  **参数解释：** 部署描述。
     * createAt  参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     * scheduleStrategy  **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
+    * agencyName  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -376,7 +385,8 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
             'advancedConfig' => 'getAdvancedConfig',
             'description' => 'getDescription',
             'createAt' => 'getCreateAt',
-            'scheduleStrategy' => 'getScheduleStrategy'
+            'scheduleStrategy' => 'getScheduleStrategy',
+            'agencyName' => 'getAgencyName'
     ];
 
     /**
@@ -467,6 +477,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
         $this->container['description'] = isset($data['description']) ? $data['description'] : null;
         $this->container['createAt'] = isset($data['createAt']) ? $data['createAt'] : null;
         $this->container['scheduleStrategy'] = isset($data['scheduleStrategy']) ? $data['scheduleStrategy'] : null;
+        $this->container['agencyName'] = isset($data['agencyName']) ? $data['agencyName'] : null;
     }
 
     /**
@@ -547,7 +558,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets poolId
-    *  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    *  **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -559,7 +570,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     /**
     * Sets poolId
     *
-    * @param string|null $poolId **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+    * @param string|null $poolId **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -811,7 +822,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets version
-    *  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    *  **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -823,7 +834,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     /**
     * Sets version
     *
-    * @param string|null $version **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+    * @param string|null $version **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -957,7 +968,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * Gets mirrorTrafficWeight
     *  **参数解释：** 镜像流量权重。 **取值范围：** 50。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getMirrorTrafficWeight()
     {
@@ -967,7 +978,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     /**
     * Sets mirrorTrafficWeight
     *
-    * @param string|null $mirrorTrafficWeight **参数解释：** 镜像流量权重。 **取值范围：** 50。
+    * @param int|null $mirrorTrafficWeight **参数解释：** 镜像流量权重。 **取值范围：** 50。
     *
     * @return $this
     */
@@ -1125,7 +1136,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * Gets advancedConfig
     *  advancedConfig
     *
-    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig|null
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfigResponse|null
     */
     public function getAdvancedConfig()
     {
@@ -1135,7 +1146,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     /**
     * Sets advancedConfig
     *
-    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfig|null $advancedConfig advancedConfig
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\AdvancedConfigResponse|null $advancedConfig advancedConfig
     *
     * @return $this
     */
@@ -1173,7 +1184,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     * Gets createAt
     *  参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getCreateAt()
     {
@@ -1183,7 +1194,7 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createAt
     *
-    * @param string|null $createAt 参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
+    * @param int|null $createAt 参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
     *
     * @return $this
     */
@@ -1214,6 +1225,30 @@ class GroupConfigResponse implements ModelInterface, ArrayAccess
     public function setScheduleStrategy($scheduleStrategy)
     {
         $this->container['scheduleStrategy'] = $scheduleStrategy;
+        return $this;
+    }
+
+    /**
+    * Gets agencyName
+    *  **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
+    *
+    * @return string|null
+    */
+    public function getAgencyName()
+    {
+        return $this->container['agencyName'];
+    }
+
+    /**
+    * Sets agencyName
+    *
+    * @param string|null $agencyName **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
+    *
+    * @return $this
+    */
+    public function setAgencyName($agencyName)
+    {
+        $this->container['agencyName'] = $agencyName;
         return $this;
     }
 

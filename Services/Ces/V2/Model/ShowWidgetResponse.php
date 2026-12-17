@@ -21,18 +21,18 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * widgetId  **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
-    * groupId  **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
-    * metrics  **参数解释** 指标列表
-    * title  **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
-    * threshold  **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
-    * thresholdEnabled  **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
-    * view  **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
-    * metricDisplayMode  **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    * widgetId  **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
+    * groupId  **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
+    * metrics  **参数解释**： 指标列表。
+    * title  **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
+    * view  **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **取值范围** 长度为[0,32]个字符
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * unit  **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @var string[]
     */
@@ -53,18 +53,18 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * widgetId  **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
-    * groupId  **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
-    * metrics  **参数解释** 指标列表
-    * title  **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
-    * threshold  **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
-    * thresholdEnabled  **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
-    * view  **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
-    * metricDisplayMode  **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    * widgetId  **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
+    * groupId  **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
+    * metrics  **参数解释**： 指标列表。
+    * title  **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
+    * view  **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **取值范围** 长度为[0,32]个字符
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * unit  **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @var string[]
     */
@@ -106,18 +106,18 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * widgetId  **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
-    * groupId  **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
-    * metrics  **参数解释** 指标列表
-    * title  **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
-    * threshold  **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
-    * thresholdEnabled  **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
-    * view  **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
-    * metricDisplayMode  **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    * widgetId  **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
+    * groupId  **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
+    * metrics  **参数解释**： 指标列表。
+    * title  **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
+    * view  **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **取值范围** 长度为[0,32]个字符
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * unit  **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @var string[]
     */
@@ -138,18 +138,18 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * widgetId  **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
-    * groupId  **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
-    * metrics  **参数解释** 指标列表
-    * title  **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
-    * threshold  **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
-    * thresholdEnabled  **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
-    * view  **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
-    * metricDisplayMode  **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    * widgetId  **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
+    * groupId  **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
+    * metrics  **参数解释**： 指标列表。
+    * title  **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
+    * view  **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **取值范围** 长度为[0,32]个字符
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * unit  **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @var string[]
     */
@@ -170,18 +170,18 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * widgetId  **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
-    * groupId  **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
-    * metrics  **参数解释** 指标列表
-    * title  **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
-    * threshold  **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
-    * thresholdEnabled  **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
-    * view  **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
-    * metricDisplayMode  **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    * widgetId  **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
+    * groupId  **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
+    * metrics  **参数解释**： 指标列表。
+    * title  **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
+    * threshold  **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
+    * thresholdEnabled  **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
+    * view  **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
+    * metricDisplayMode  **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     * properties  properties
     * location  location
-    * unit  **参数解释** 单位 **取值范围** 长度为[0,32]个字符
-    * createTime  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * unit  **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
+    * createTime  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @var string[]
     */
@@ -387,7 +387,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets widgetId
-    *  **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
+    *  **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
     *
     * @return string|null
     */
@@ -399,7 +399,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets widgetId
     *
-    * @param string|null $widgetId **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符
+    * @param string|null $widgetId **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。
     *
     * @return $this
     */
@@ -411,7 +411,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets groupId
-    *  **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
+    *  **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
     *
     * @return string|null
     */
@@ -423,7 +423,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets groupId
     *
-    * @param string|null $groupId **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组
+    * @param string|null $groupId **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。
     *
     * @return $this
     */
@@ -435,7 +435,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets metrics
-    *  **参数解释** 指标列表
+    *  **参数解释**： 指标列表。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\WidgetMetricResp[]|null
     */
@@ -447,7 +447,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets metrics
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\WidgetMetricResp[]|null $metrics **参数解释** 指标列表
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\WidgetMetricResp[]|null $metrics **参数解释**： 指标列表。
     *
     * @return $this
     */
@@ -459,7 +459,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets title
-    *  **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
+    *  **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
     *
     * @return string|null
     */
@@ -471,7 +471,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets title
     *
-    * @param string|null $title **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -
+    * @param string|null $title **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。
     *
     * @return $this
     */
@@ -483,7 +483,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets threshold
-    *  **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
+    *  **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
     *
     * @return double|null
     */
@@ -495,7 +495,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets threshold
     *
-    * @param double|null $threshold **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308
+    * @param double|null $threshold **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。
     *
     * @return $this
     */
@@ -507,7 +507,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets thresholdEnabled
-    *  **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
+    *  **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
     *
     * @return bool|null
     */
@@ -519,7 +519,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets thresholdEnabled
     *
-    * @param bool|null $thresholdEnabled **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示
+    * @param bool|null $thresholdEnabled **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示
     *
     * @return $this
     */
@@ -531,7 +531,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets view
-    *  **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
+    *  **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
     *
     * @return string|null
     */
@@ -543,7 +543,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets view
     *
-    * @param string|null $view **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字
+    * @param string|null $view **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字
     *
     * @return $this
     */
@@ -555,7 +555,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets metricDisplayMode
-    *  **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    *  **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     *
     * @return string|null
     */
@@ -567,7 +567,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets metricDisplayMode
     *
-    * @param string|null $metricDisplayMode **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示
+    * @param string|null $metricDisplayMode **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示
     *
     * @return $this
     */
@@ -627,7 +627,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets unit
-    *  **参数解释** 单位 **取值范围** 长度为[0,32]个字符
+    *  **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
     *
     * @return string|null
     */
@@ -639,7 +639,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets unit
     *
-    * @param string|null $unit **参数解释** 单位 **取值范围** 长度为[0,32]个字符
+    * @param string|null $unit **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。
     *
     * @return $this
     */
@@ -651,7 +651,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    *  **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @return int|null
     */
@@ -663,7 +663,7 @@ class ShowWidgetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param int|null $createTime **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999
+    * @param int|null $createTime **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。
     *
     * @return $this
     */

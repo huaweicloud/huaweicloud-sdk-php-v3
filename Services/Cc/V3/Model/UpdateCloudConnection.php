@@ -22,24 +22,28 @@ class UpdateCloudConnection implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * name  实例名称。
     * description  实例描述。不支持 <>。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'name' => 'string',
-            'description' => 'string'
+            'description' => 'string',
+            'syncTag' => 'string[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * name  实例名称。
     * description  实例描述。不支持 <>。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'name' => null,
-        'description' => null
+        'description' => null,
+        'syncTag' => null
     ];
 
     /**
@@ -67,36 +71,42 @@ class UpdateCloudConnection implements ModelInterface, ArrayAccess
     * and the value is the original name
     * name  实例名称。
     * description  实例描述。不支持 <>。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'name' => 'name',
-            'description' => 'description'
+            'description' => 'description',
+            'syncTag' => 'sync_tag'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * name  实例名称。
     * description  实例描述。不支持 <>。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $setters = [
             'name' => 'setName',
-            'description' => 'setDescription'
+            'description' => 'setDescription',
+            'syncTag' => 'setSyncTag'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * name  实例名称。
     * description  实例描述。不支持 <>。
+    * syncTag  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
     *
     * @var string[]
     */
     protected static $getters = [
             'name' => 'getName',
-            'description' => 'getDescription'
+            'description' => 'getDescription',
+            'syncTag' => 'getSyncTag'
     ];
 
     /**
@@ -139,7 +149,20 @@ class UpdateCloudConnection implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const SYNC_TAG_GCB = 'gcb';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getSyncTagAllowableValues()
+    {
+        return [
+            self::SYNC_TAG_GCB,
+        ];
+    }
 
 
     /**
@@ -159,6 +182,7 @@ class UpdateCloudConnection implements ModelInterface, ArrayAccess
     {
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
         $this->container['description'] = isset($data['description']) ? $data['description'] : null;
+        $this->container['syncTag'] = isset($data['syncTag']) ? $data['syncTag'] : null;
     }
 
     /**
@@ -246,6 +270,30 @@ class UpdateCloudConnection implements ModelInterface, ArrayAccess
     public function setDescription($description)
     {
         $this->container['description'] = $description;
+        return $this;
+    }
+
+    /**
+    * Gets syncTag
+    *  - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+    *
+    * @return string[]|null
+    */
+    public function getSyncTag()
+    {
+        return $this->container['syncTag'];
+    }
+
+    /**
+    * Sets syncTag
+    *
+    * @param string[]|null $syncTag - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+    *
+    * @return $this
+    */
+    public function setSyncTag($syncTag)
+    {
+        $this->container['syncTag'] = $syncTag;
         return $this;
     }
 

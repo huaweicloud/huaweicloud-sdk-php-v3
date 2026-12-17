@@ -22,17 +22,17 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * invocationId  **参数解释**: 任务id **取值范围**: 以字母或数字开头，后续可以包含字母、数字、下划线（_）或连字符（-），长度至少为1，且不允许出现其他字符
     * instanceId  **参数解释**: 主机id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
-    * instanceName  **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    * instanceName  **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器
-    * intranetIps  **参数解释**: 内网ip列表
-    * elasticIps  **参数解释**: 弹性公网ip列表
+    * intranetIps  **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
+    * elasticIps  **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationStatus  **参数解释**: 任务状态 **取值范围**: - PENDING：待执行 - RUNNING：运行中 - TIMEOUT：超时 - FAILED：失败 - SUCCEEDED：成功 - CANCELED：取消 - ROLLBACKED：已回退
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **取值范围**: - telescope: 主机监控插件telescope
-    * createTime  **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * updateTime  **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * currentVersion  **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
-    * targetVersion  **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    * createTime  **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * updateTime  **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * currentVersion  **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
+    * targetVersion  **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     * resultMsg  **参数解释**: 任务执行结果信息 **取值范围**: 字符串长度范围为[1,5000]
     *
     * @var string[]
@@ -58,17 +58,17 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * invocationId  **参数解释**: 任务id **取值范围**: 以字母或数字开头，后续可以包含字母、数字、下划线（_）或连字符（-），长度至少为1，且不允许出现其他字符
     * instanceId  **参数解释**: 主机id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
-    * instanceName  **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    * instanceName  **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器
-    * intranetIps  **参数解释**: 内网ip列表
-    * elasticIps  **参数解释**: 弹性公网ip列表
+    * intranetIps  **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
+    * elasticIps  **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationStatus  **参数解释**: 任务状态 **取值范围**: - PENDING：待执行 - RUNNING：运行中 - TIMEOUT：超时 - FAILED：失败 - SUCCEEDED：成功 - CANCELED：取消 - ROLLBACKED：已回退
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **取值范围**: - telescope: 主机监控插件telescope
-    * createTime  **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * updateTime  **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * currentVersion  **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
-    * targetVersion  **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    * createTime  **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * updateTime  **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * currentVersion  **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
+    * targetVersion  **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     * resultMsg  **参数解释**: 任务执行结果信息 **取值范围**: 字符串长度范围为[1,5000]
     *
     * @var string[]
@@ -115,17 +115,17 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     * and the value is the original name
     * invocationId  **参数解释**: 任务id **取值范围**: 以字母或数字开头，后续可以包含字母、数字、下划线（_）或连字符（-），长度至少为1，且不允许出现其他字符
     * instanceId  **参数解释**: 主机id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
-    * instanceName  **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    * instanceName  **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器
-    * intranetIps  **参数解释**: 内网ip列表
-    * elasticIps  **参数解释**: 弹性公网ip列表
+    * intranetIps  **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
+    * elasticIps  **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationStatus  **参数解释**: 任务状态 **取值范围**: - PENDING：待执行 - RUNNING：运行中 - TIMEOUT：超时 - FAILED：失败 - SUCCEEDED：成功 - CANCELED：取消 - ROLLBACKED：已回退
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **取值范围**: - telescope: 主机监控插件telescope
-    * createTime  **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * updateTime  **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * currentVersion  **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
-    * targetVersion  **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    * createTime  **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * updateTime  **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * currentVersion  **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
+    * targetVersion  **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     * resultMsg  **参数解释**: 任务执行结果信息 **取值范围**: 字符串长度范围为[1,5000]
     *
     * @var string[]
@@ -151,17 +151,17 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * invocationId  **参数解释**: 任务id **取值范围**: 以字母或数字开头，后续可以包含字母、数字、下划线（_）或连字符（-），长度至少为1，且不允许出现其他字符
     * instanceId  **参数解释**: 主机id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
-    * instanceName  **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    * instanceName  **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器
-    * intranetIps  **参数解释**: 内网ip列表
-    * elasticIps  **参数解释**: 弹性公网ip列表
+    * intranetIps  **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
+    * elasticIps  **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationStatus  **参数解释**: 任务状态 **取值范围**: - PENDING：待执行 - RUNNING：运行中 - TIMEOUT：超时 - FAILED：失败 - SUCCEEDED：成功 - CANCELED：取消 - ROLLBACKED：已回退
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **取值范围**: - telescope: 主机监控插件telescope
-    * createTime  **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * updateTime  **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * currentVersion  **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
-    * targetVersion  **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    * createTime  **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * updateTime  **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * currentVersion  **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
+    * targetVersion  **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     * resultMsg  **参数解释**: 任务执行结果信息 **取值范围**: 字符串长度范围为[1,5000]
     *
     * @var string[]
@@ -187,17 +187,17 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * invocationId  **参数解释**: 任务id **取值范围**: 以字母或数字开头，后续可以包含字母、数字、下划线（_）或连字符（-），长度至少为1，且不允许出现其他字符
     * instanceId  **参数解释**: 主机id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
-    * instanceName  **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    * instanceName  **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     * instanceType  **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器
-    * intranetIps  **参数解释**: 内网ip列表
-    * elasticIps  **参数解释**: 弹性公网ip列表
+    * intranetIps  **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
+    * elasticIps  **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     * invocationType  **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装
     * invocationStatus  **参数解释**: 任务状态 **取值范围**: - PENDING：待执行 - RUNNING：运行中 - TIMEOUT：超时 - FAILED：失败 - SUCCEEDED：成功 - CANCELED：取消 - ROLLBACKED：已回退
     * invocationTarget  **参数解释**: 任务对象, 支持telescope监控 **取值范围**: - telescope: 主机监控插件telescope
-    * createTime  **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * updateTime  **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
-    * currentVersion  **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
-    * targetVersion  **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    * createTime  **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * updateTime  **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * currentVersion  **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
+    * targetVersion  **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     * resultMsg  **参数解释**: 任务执行结果信息 **取值范围**: 字符串长度范围为[1,5000]
     *
     * @var string[]
@@ -515,7 +515,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceName
-    *  **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    *  **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @return string|null
     */
@@ -527,7 +527,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets instanceName
     *
-    * @param string|null $instanceName **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128]
+    * @param string|null $instanceName **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @return $this
     */
@@ -563,7 +563,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets intranetIps
-    *  **参数解释**: 内网ip列表
+    *  **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     *
     * @return string[]|null
     */
@@ -575,7 +575,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets intranetIps
     *
-    * @param string[]|null $intranetIps **参数解释**: 内网ip列表
+    * @param string[]|null $intranetIps **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     *
     * @return $this
     */
@@ -587,7 +587,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets elasticIps
-    *  **参数解释**: 弹性公网ip列表
+    *  **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     *
     * @return string[]|null
     */
@@ -599,7 +599,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets elasticIps
     *
-    * @param string[]|null $elasticIps **参数解释**: 弹性公网ip列表
+    * @param string[]|null $elasticIps **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及
     *
     * @return $this
     */
@@ -683,7 +683,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    *  **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
     *
     * @return int|null
     */
@@ -695,7 +695,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param int|null $createTime **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * @param int|null $createTime **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
     *
     * @return $this
     */
@@ -707,7 +707,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateTime
-    *  **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    *  **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
     *
     * @return int|null
     */
@@ -719,7 +719,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets updateTime
     *
-    * @param int|null $updateTime **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999]
+    * @param int|null $updateTime **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999]
     *
     * @return $this
     */
@@ -731,7 +731,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets currentVersion
-    *  **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
+    *  **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
     *
     * @return string|null
     */
@@ -743,7 +743,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets currentVersion
     *
-    * @param string|null $currentVersion **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64]
+    * @param string|null $currentVersion **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64]
     *
     * @return $this
     */
@@ -755,7 +755,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets targetVersion
-    *  **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    *  **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     *
     * @return string|null
     */
@@ -767,7 +767,7 @@ class InvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets targetVersion
     *
-    * @param string|null $targetVersion **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64]
+    * @param string|null $targetVersion **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64]
     *
     * @return $this
     */

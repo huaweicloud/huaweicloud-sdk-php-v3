@@ -23,13 +23,15 @@ class Value implements ModelInterface, ArrayAccess
     * cpu  cpu量，即计算资源量。
     * memory  内存。
     * tnt004  GPU卡的数量。
+    * card  NPU/GPU卡的数量。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'cpu' => 'string',
             'memory' => 'string',
-            'tnt004' => 'string'
+            'tnt004' => 'string',
+            'card' => 'string'
     ];
 
     /**
@@ -37,13 +39,15 @@ class Value implements ModelInterface, ArrayAccess
     * cpu  cpu量，即计算资源量。
     * memory  内存。
     * tnt004  GPU卡的数量。
+    * card  NPU/GPU卡的数量。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'cpu' => null,
         'memory' => null,
-        'tnt004' => null
+        'tnt004' => null,
+        'card' => null
     ];
 
     /**
@@ -72,13 +76,15 @@ class Value implements ModelInterface, ArrayAccess
     * cpu  cpu量，即计算资源量。
     * memory  内存。
     * tnt004  GPU卡的数量。
+    * card  NPU/GPU卡的数量。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'cpu' => 'cpu',
             'memory' => 'memory',
-            'tnt004' => 'tnt004'
+            'tnt004' => 'tnt004',
+            'card' => 'card'
     ];
 
     /**
@@ -86,13 +92,15 @@ class Value implements ModelInterface, ArrayAccess
     * cpu  cpu量，即计算资源量。
     * memory  内存。
     * tnt004  GPU卡的数量。
+    * card  NPU/GPU卡的数量。
     *
     * @var string[]
     */
     protected static $setters = [
             'cpu' => 'setCpu',
             'memory' => 'setMemory',
-            'tnt004' => 'setTnt004'
+            'tnt004' => 'setTnt004',
+            'card' => 'setCard'
     ];
 
     /**
@@ -100,13 +108,15 @@ class Value implements ModelInterface, ArrayAccess
     * cpu  cpu量，即计算资源量。
     * memory  内存。
     * tnt004  GPU卡的数量。
+    * card  NPU/GPU卡的数量。
     *
     * @var string[]
     */
     protected static $getters = [
             'cpu' => 'getCpu',
             'memory' => 'getMemory',
-            'tnt004' => 'getTnt004'
+            'tnt004' => 'getTnt004',
+            'card' => 'getCard'
     ];
 
     /**
@@ -170,6 +180,7 @@ class Value implements ModelInterface, ArrayAccess
         $this->container['cpu'] = isset($data['cpu']) ? $data['cpu'] : null;
         $this->container['memory'] = isset($data['memory']) ? $data['memory'] : null;
         $this->container['tnt004'] = isset($data['tnt004']) ? $data['tnt004'] : null;
+        $this->container['card'] = isset($data['card']) ? $data['card'] : null;
     }
 
     /**
@@ -263,6 +274,30 @@ class Value implements ModelInterface, ArrayAccess
     public function setTnt004($tnt004)
     {
         $this->container['tnt004'] = $tnt004;
+        return $this;
+    }
+
+    /**
+    * Gets card
+    *  NPU/GPU卡的数量。
+    *
+    * @return string|null
+    */
+    public function getCard()
+    {
+        return $this->container['card'];
+    }
+
+    /**
+    * Sets card
+    *
+    * @param string|null $card NPU/GPU卡的数量。
+    *
+    * @return $this
+    */
+    public function setCard($card)
+    {
+        $this->container['card'] = $card;
         return $this;
     }
 

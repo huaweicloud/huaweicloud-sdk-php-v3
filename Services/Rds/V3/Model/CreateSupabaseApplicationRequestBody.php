@@ -23,9 +23,9 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * name  Supabase应用名称，4~64个字符。
     * basicConfig  basicConfig
     * version  Supabase版本号，格式 x.y.z。
-    * mode  部署模式。当前仅支持Single。
-    * flavorRef  规格码，格式 rds.supabase.{...}。
-    * availabilityZone  可用区ID。Single模式下为1个可用区。
+    * mode  部署模式。Single为单机，Ha为主备（两个节点）。
+    * flavorRef  规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
+    * availabilityZone  可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     * dataVip  指定实例内网IP（可选）。IPv4格式。
     * securityGroupId  指定实例所属安全组（可选）。UUID格式。
     * password  默认用户supabase的密码。
@@ -33,6 +33,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * manageType  实例纳管方式。默认newly_instance。
     * managedInstance  managedInstance
     * existingInstance  existingInstance
+    * eip  eip
     *
     * @var string[]
     */
@@ -49,7 +50,8 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
             'storageComponent' => '\HuaweiCloud\SDK\Rds\V3\Model\SupabaseStorageComponentConfig',
             'manageType' => 'string',
             'managedInstance' => '\HuaweiCloud\SDK\Rds\V3\Model\SupabaseInstanceCreateRequest',
-            'existingInstance' => '\HuaweiCloud\SDK\Rds\V3\Model\SupabaseExistingInstanceRequest'
+            'existingInstance' => '\HuaweiCloud\SDK\Rds\V3\Model\SupabaseExistingInstanceRequest',
+            'eip' => '\HuaweiCloud\SDK\Rds\V3\Model\SupabaseEipConfig'
     ];
 
     /**
@@ -57,9 +59,9 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * name  Supabase应用名称，4~64个字符。
     * basicConfig  basicConfig
     * version  Supabase版本号，格式 x.y.z。
-    * mode  部署模式。当前仅支持Single。
-    * flavorRef  规格码，格式 rds.supabase.{...}。
-    * availabilityZone  可用区ID。Single模式下为1个可用区。
+    * mode  部署模式。Single为单机，Ha为主备（两个节点）。
+    * flavorRef  规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
+    * availabilityZone  可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     * dataVip  指定实例内网IP（可选）。IPv4格式。
     * securityGroupId  指定实例所属安全组（可选）。UUID格式。
     * password  默认用户supabase的密码。
@@ -67,6 +69,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * manageType  实例纳管方式。默认newly_instance。
     * managedInstance  managedInstance
     * existingInstance  existingInstance
+    * eip  eip
     *
     * @var string[]
     */
@@ -83,7 +86,8 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
         'storageComponent' => null,
         'manageType' => null,
         'managedInstance' => null,
-        'existingInstance' => null
+        'existingInstance' => null,
+        'eip' => null
     ];
 
     /**
@@ -112,9 +116,9 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * name  Supabase应用名称，4~64个字符。
     * basicConfig  basicConfig
     * version  Supabase版本号，格式 x.y.z。
-    * mode  部署模式。当前仅支持Single。
-    * flavorRef  规格码，格式 rds.supabase.{...}。
-    * availabilityZone  可用区ID。Single模式下为1个可用区。
+    * mode  部署模式。Single为单机，Ha为主备（两个节点）。
+    * flavorRef  规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
+    * availabilityZone  可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     * dataVip  指定实例内网IP（可选）。IPv4格式。
     * securityGroupId  指定实例所属安全组（可选）。UUID格式。
     * password  默认用户supabase的密码。
@@ -122,6 +126,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * manageType  实例纳管方式。默认newly_instance。
     * managedInstance  managedInstance
     * existingInstance  existingInstance
+    * eip  eip
     *
     * @var string[]
     */
@@ -138,7 +143,8 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
             'storageComponent' => 'storage_component',
             'manageType' => 'manage_type',
             'managedInstance' => 'managed_instance',
-            'existingInstance' => 'existing_instance'
+            'existingInstance' => 'existing_instance',
+            'eip' => 'eip'
     ];
 
     /**
@@ -146,9 +152,9 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * name  Supabase应用名称，4~64个字符。
     * basicConfig  basicConfig
     * version  Supabase版本号，格式 x.y.z。
-    * mode  部署模式。当前仅支持Single。
-    * flavorRef  规格码，格式 rds.supabase.{...}。
-    * availabilityZone  可用区ID。Single模式下为1个可用区。
+    * mode  部署模式。Single为单机，Ha为主备（两个节点）。
+    * flavorRef  规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
+    * availabilityZone  可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     * dataVip  指定实例内网IP（可选）。IPv4格式。
     * securityGroupId  指定实例所属安全组（可选）。UUID格式。
     * password  默认用户supabase的密码。
@@ -156,6 +162,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * manageType  实例纳管方式。默认newly_instance。
     * managedInstance  managedInstance
     * existingInstance  existingInstance
+    * eip  eip
     *
     * @var string[]
     */
@@ -172,7 +179,8 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
             'storageComponent' => 'setStorageComponent',
             'manageType' => 'setManageType',
             'managedInstance' => 'setManagedInstance',
-            'existingInstance' => 'setExistingInstance'
+            'existingInstance' => 'setExistingInstance',
+            'eip' => 'setEip'
     ];
 
     /**
@@ -180,9 +188,9 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * name  Supabase应用名称，4~64个字符。
     * basicConfig  basicConfig
     * version  Supabase版本号，格式 x.y.z。
-    * mode  部署模式。当前仅支持Single。
-    * flavorRef  规格码，格式 rds.supabase.{...}。
-    * availabilityZone  可用区ID。Single模式下为1个可用区。
+    * mode  部署模式。Single为单机，Ha为主备（两个节点）。
+    * flavorRef  规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
+    * availabilityZone  可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     * dataVip  指定实例内网IP（可选）。IPv4格式。
     * securityGroupId  指定实例所属安全组（可选）。UUID格式。
     * password  默认用户supabase的密码。
@@ -190,6 +198,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     * manageType  实例纳管方式。默认newly_instance。
     * managedInstance  managedInstance
     * existingInstance  existingInstance
+    * eip  eip
     *
     * @var string[]
     */
@@ -206,7 +215,8 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
             'storageComponent' => 'getStorageComponent',
             'manageType' => 'getManageType',
             'managedInstance' => 'getManagedInstance',
-            'existingInstance' => 'getExistingInstance'
+            'existingInstance' => 'getExistingInstance',
+            'eip' => 'getEip'
     ];
 
     /**
@@ -250,6 +260,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
         return self::$openAPIModelName;
     }
     const MODE_SINGLE = 'Single';
+    const MODE_HA = 'Ha';
     const MANAGE_TYPE_NEWLY_INSTANCE = 'newly_instance';
     const MANAGE_TYPE_EXISTED_INSTANCE = 'existed_instance';
     
@@ -263,6 +274,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     {
         return [
             self::MODE_SINGLE,
+            self::MODE_HA,
         ];
     }
 
@@ -308,6 +320,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
         $this->container['manageType'] = isset($data['manageType']) ? $data['manageType'] : null;
         $this->container['managedInstance'] = isset($data['managedInstance']) ? $data['managedInstance'] : null;
         $this->container['existingInstance'] = isset($data['existingInstance']) ? $data['existingInstance'] : null;
+        $this->container['eip'] = isset($data['eip']) ? $data['eip'] : null;
     }
 
     /**
@@ -356,6 +369,9 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
         if ($this->container['availabilityZone'] === null) {
             $invalidProperties[] = "'availabilityZone' can't be null";
         }
+            if (!preg_match("/^[a-zA-Z0-9-]+(,[a-zA-Z0-9-]+)*$/", $this->container['availabilityZone'])) {
+                $invalidProperties[] = "invalid value for 'availabilityZone', must be conform to the pattern /^[a-zA-Z0-9-]+(,[a-zA-Z0-9-]+)*$/.";
+            }
         if ($this->container['password'] === null) {
             $invalidProperties[] = "'password' can't be null";
         }
@@ -458,7 +474,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Gets mode
-    *  部署模式。当前仅支持Single。
+    *  部署模式。Single为单机，Ha为主备（两个节点）。
     *
     * @return string
     */
@@ -470,7 +486,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     /**
     * Sets mode
     *
-    * @param string $mode 部署模式。当前仅支持Single。
+    * @param string $mode 部署模式。Single为单机，Ha为主备（两个节点）。
     *
     * @return $this
     */
@@ -482,7 +498,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Gets flavorRef
-    *  规格码，格式 rds.supabase.{...}。
+    *  规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
     *
     * @return string
     */
@@ -494,7 +510,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     /**
     * Sets flavorRef
     *
-    * @param string $flavorRef 规格码，格式 rds.supabase.{...}。
+    * @param string $flavorRef 规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
     *
     * @return $this
     */
@@ -506,7 +522,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Gets availabilityZone
-    *  可用区ID。Single模式下为1个可用区。
+    *  可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     *
     * @return string
     */
@@ -518,7 +534,7 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     /**
     * Sets availabilityZone
     *
-    * @param string $availabilityZone 可用区ID。Single模式下为1个可用区。
+    * @param string $availabilityZone 可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
     *
     * @return $this
     */
@@ -693,6 +709,30 @@ class CreateSupabaseApplicationRequestBody implements ModelInterface, ArrayAcces
     public function setExistingInstance($existingInstance)
     {
         $this->container['existingInstance'] = $existingInstance;
+        return $this;
+    }
+
+    /**
+    * Gets eip
+    *  eip
+    *
+    * @return \HuaweiCloud\SDK\Rds\V3\Model\SupabaseEipConfig|null
+    */
+    public function getEip()
+    {
+        return $this->container['eip'];
+    }
+
+    /**
+    * Sets eip
+    *
+    * @param \HuaweiCloud\SDK\Rds\V3\Model\SupabaseEipConfig|null $eip eip
+    *
+    * @return $this
+    */
+    public function setEip($eip)
+    {
+        $this->container['eip'] = $eip;
         return $this;
     }
 

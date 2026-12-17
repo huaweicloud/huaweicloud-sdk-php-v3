@@ -20,8 +20,8 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * threshold  **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
-    * thresholdColor  **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    * threshold  **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
+    * thresholdColor  **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * threshold  **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
-    * thresholdColor  **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    * threshold  **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
+    * thresholdColor  **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * threshold  **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
-    * thresholdColor  **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    * threshold  **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
+    * thresholdColor  **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * threshold  **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
-    * thresholdColor  **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    * threshold  **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
+    * thresholdColor  **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * threshold  **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
-    * thresholdColor  **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    * threshold  **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
+    * thresholdColor  **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @var string[]
     */
@@ -218,7 +218,7 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets threshold
-    *  **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
+    *  **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
     *
     * @return float|null
     */
@@ -230,7 +230,7 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets threshold
     *
-    * @param float|null $threshold **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647
+    * @param float|null $threshold **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。
     *
     * @return $this
     */
@@ -242,7 +242,7 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets thresholdColor
-    *  **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    *  **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @return string|null
     */
@@ -254,7 +254,7 @@ class ThresholdInfoResp implements ModelInterface, ArrayAccess
     /**
     * Sets thresholdColor
     *
-    * @param string|null $thresholdColor **参数解释** 监控视图辅助线的颜色        **取值范围** - \"#B50E65\":紫色 - \"#F23030\":红色 - \"#FF8800\":橙色 - \"#F2E70C\":黄色
+    * @param string|null $thresholdColor **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色
     *
     * @return $this
     */

@@ -21,21 +21,25 @@ class NetworkMetadataUpdate implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * annotations  annotations
+    * labels  labels
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'annotations' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NetworkMetadataAnnotations'
+            'annotations' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NetworkMetadataAnnotations',
+            'labels' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NetworkUpdateLabels'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * annotations  annotations
+    * labels  labels
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'annotations' => null
+        'annotations' => null,
+        'labels' => null
     ];
 
     /**
@@ -62,31 +66,37 @@ class NetworkMetadataUpdate implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * annotations  annotations
+    * labels  labels
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'annotations' => 'annotations'
+            'annotations' => 'annotations',
+            'labels' => 'labels'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * annotations  annotations
+    * labels  labels
     *
     * @var string[]
     */
     protected static $setters = [
-            'annotations' => 'setAnnotations'
+            'annotations' => 'setAnnotations',
+            'labels' => 'setLabels'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * annotations  annotations
+    * labels  labels
     *
     * @var string[]
     */
     protected static $getters = [
-            'annotations' => 'getAnnotations'
+            'annotations' => 'getAnnotations',
+            'labels' => 'getLabels'
     ];
 
     /**
@@ -148,6 +158,7 @@ class NetworkMetadataUpdate implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['annotations'] = isset($data['annotations']) ? $data['annotations'] : null;
+        $this->container['labels'] = isset($data['labels']) ? $data['labels'] : null;
     }
 
     /**
@@ -193,6 +204,30 @@ class NetworkMetadataUpdate implements ModelInterface, ArrayAccess
     public function setAnnotations($annotations)
     {
         $this->container['annotations'] = $annotations;
+        return $this;
+    }
+
+    /**
+    * Gets labels
+    *  labels
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NetworkUpdateLabels|null
+    */
+    public function getLabels()
+    {
+        return $this->container['labels'];
+    }
+
+    /**
+    * Sets labels
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NetworkUpdateLabels|null $labels labels
+    *
+    * @return $this
+    */
+    public function setLabels($labels)
+    {
+        $this->container['labels'] = $labels;
         return $this;
     }
 

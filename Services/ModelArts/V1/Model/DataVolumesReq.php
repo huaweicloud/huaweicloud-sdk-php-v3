@@ -20,10 +20,12 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **约束限制**：必须是/data目录的子目录。 **取值范围**：限制长度为256个字符，必须在Notebook的/data/的子目录下。 **默认取值**：无。
-    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     * efsId  **参数解释**：高性能弹性文件服务SFS Turbo实例id。 **约束限制**：若category字段为EFS，则此字段必填。 **取值范围**：合法UUID类型。 **默认取值**：无
+    * readOnly  **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    * mountOptions  **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
     *
     * @var string[]
     */
@@ -31,15 +33,19 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
             'category' => 'string',
             'mountPath' => 'string',
             'uri' => 'string',
-            'efsId' => 'string'
+            'efsId' => 'string',
+            'readOnly' => 'bool',
+            'mountOptions' => 'string[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **约束限制**：必须是/data目录的子目录。 **取值范围**：限制长度为256个字符，必须在Notebook的/data/的子目录下。 **默认取值**：无。
-    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     * efsId  **参数解释**：高性能弹性文件服务SFS Turbo实例id。 **约束限制**：若category字段为EFS，则此字段必填。 **取值范围**：合法UUID类型。 **默认取值**：无
+    * readOnly  **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    * mountOptions  **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
     *
     * @var string[]
     */
@@ -47,7 +53,9 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
         'category' => null,
         'mountPath' => null,
         'uri' => null,
-        'efsId' => null
+        'efsId' => null,
+        'readOnly' => null,
+        'mountOptions' => null
     ];
 
     /**
@@ -73,10 +81,12 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **约束限制**：必须是/data目录的子目录。 **取值范围**：限制长度为256个字符，必须在Notebook的/data/的子目录下。 **默认取值**：无。
-    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     * efsId  **参数解释**：高性能弹性文件服务SFS Turbo实例id。 **约束限制**：若category字段为EFS，则此字段必填。 **取值范围**：合法UUID类型。 **默认取值**：无
+    * readOnly  **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    * mountOptions  **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
     *
     * @var string[]
     */
@@ -84,15 +94,19 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
             'category' => 'category',
             'mountPath' => 'mount_path',
             'uri' => 'uri',
-            'efsId' => 'efs_id'
+            'efsId' => 'efs_id',
+            'readOnly' => 'read_only',
+            'mountOptions' => 'mount_options'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **约束限制**：必须是/data目录的子目录。 **取值范围**：限制长度为256个字符，必须在Notebook的/data/的子目录下。 **默认取值**：无。
-    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     * efsId  **参数解释**：高性能弹性文件服务SFS Turbo实例id。 **约束限制**：若category字段为EFS，则此字段必填。 **取值范围**：合法UUID类型。 **默认取值**：无
+    * readOnly  **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    * mountOptions  **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
     *
     * @var string[]
     */
@@ -100,15 +114,19 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
             'category' => 'setCategory',
             'mountPath' => 'setMountPath',
             'uri' => 'setUri',
-            'efsId' => 'setEfsId'
+            'efsId' => 'setEfsId',
+            'readOnly' => 'setReadOnly',
+            'mountOptions' => 'setMountOptions'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    * category  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     * mountPath  **参数解释**：在Notebook实例中挂载的路径。 **约束限制**：必须是/data目录的子目录。 **取值范围**：限制长度为256个字符，必须在Notebook的/data/的子目录下。 **默认取值**：无。
-    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    * uri  **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     * efsId  **参数解释**：高性能弹性文件服务SFS Turbo实例id。 **约束限制**：若category字段为EFS，则此字段必填。 **取值范围**：合法UUID类型。 **默认取值**：无
+    * readOnly  **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    * mountOptions  **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
     *
     * @var string[]
     */
@@ -116,7 +134,9 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
             'category' => 'getCategory',
             'mountPath' => 'getMountPath',
             'uri' => 'getUri',
-            'efsId' => 'getEfsId'
+            'efsId' => 'getEfsId',
+            'readOnly' => 'getReadOnly',
+            'mountOptions' => 'getMountOptions'
     ];
 
     /**
@@ -159,9 +179,8 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
-    const CATEGORY_OBS = 'OBS';
     const CATEGORY_OBSFS = 'OBSFS';
-    const CATEGORY_EFS = 'EFS';
+    const CATEGORY_OBS = 'OBS';
     
 
     /**
@@ -172,9 +191,8 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
     public function getCategoryAllowableValues()
     {
         return [
-            self::CATEGORY_OBS,
             self::CATEGORY_OBSFS,
-            self::CATEGORY_EFS,
+            self::CATEGORY_OBS,
         ];
     }
 
@@ -198,6 +216,8 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
         $this->container['mountPath'] = isset($data['mountPath']) ? $data['mountPath'] : null;
         $this->container['uri'] = isset($data['uri']) ? $data['uri'] : null;
         $this->container['efsId'] = isset($data['efsId']) ? $data['efsId'] : null;
+        $this->container['readOnly'] = isset($data['readOnly']) ? $data['readOnly'] : null;
+        $this->container['mountOptions'] = isset($data['mountOptions']) ? $data['mountOptions'] : null;
     }
 
     /**
@@ -225,9 +245,6 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
         if ($this->container['uri'] === null) {
             $invalidProperties[] = "'uri' can't be null";
         }
-            if (!is_null($this->container['efsId']) && !preg_match("/^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/", $this->container['efsId'])) {
-                $invalidProperties[] = "invalid value for 'efsId', must be conform to the pattern /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.";
-            }
         return $invalidProperties;
     }
 
@@ -244,7 +261,7 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets category
-    *  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    *  **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     *
     * @return string
     */
@@ -256,7 +273,7 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
     /**
     * Sets category
     *
-    * @param string $category **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+    * @param string $category **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
     *
     * @return $this
     */
@@ -292,7 +309,7 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets uri
-    *  **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    *  **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     *
     * @return string
     */
@@ -304,7 +321,7 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
     /**
     * Sets uri
     *
-    * @param string $uri **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+    * @param string $uri **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
     *
     * @return $this
     */
@@ -335,6 +352,54 @@ class DataVolumesReq implements ModelInterface, ArrayAccess
     public function setEfsId($efsId)
     {
         $this->container['efsId'] = $efsId;
+        return $this;
+    }
+
+    /**
+    * Gets readOnly
+    *  **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    *
+    * @return bool|null
+    */
+    public function getReadOnly()
+    {
+        return $this->container['readOnly'];
+    }
+
+    /**
+    * Sets readOnly
+    *
+    * @param bool|null $readOnly **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+    *
+    * @return $this
+    */
+    public function setReadOnly($readOnly)
+    {
+        $this->container['readOnly'] = $readOnly;
+        return $this;
+    }
+
+    /**
+    * Gets mountOptions
+    *  **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
+    *
+    * @return string[]|null
+    */
+    public function getMountOptions()
+    {
+        return $this->container['mountOptions'];
+    }
+
+    /**
+    * Sets mountOptions
+    *
+    * @param string[]|null $mountOptions **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
+    *
+    * @return $this
+    */
+    public function setMountOptions($mountOptions)
+    {
+        $this->container['mountOptions'] = $mountOptions;
         return $this;
     }
 

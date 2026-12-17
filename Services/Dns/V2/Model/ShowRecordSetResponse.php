@@ -28,14 +28,14 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     * zoneName  **参数解释：** 托管该记录的域名。 **取值范围：** 不涉及。
     * type  **参数解释：** 记录类型。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - SOA：提供域名的基本信息和权威服务器的详细信息。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。 - PTR：指定IP地址反向解析记录，仅支持内网域名解析。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
-    * createAt  **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updateAt  **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
+    * createAt  **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateAt  **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
-    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     * projectId  **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
     * links  links
-    * bundle  **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    * bundle  **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -66,14 +66,14 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     * zoneName  **参数解释：** 托管该记录的域名。 **取值范围：** 不涉及。
     * type  **参数解释：** 记录类型。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - SOA：提供域名的基本信息和权威服务器的详细信息。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。 - PTR：指定IP地址反向解析记录，仅支持内网域名解析。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
-    * createAt  **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updateAt  **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
+    * createAt  **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateAt  **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
-    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     * projectId  **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
     * links  links
-    * bundle  **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    * bundle  **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -125,14 +125,14 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     * zoneName  **参数解释：** 托管该记录的域名。 **取值范围：** 不涉及。
     * type  **参数解释：** 记录类型。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - SOA：提供域名的基本信息和权威服务器的详细信息。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。 - PTR：指定IP地址反向解析记录，仅支持内网域名解析。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
-    * createAt  **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updateAt  **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
+    * createAt  **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateAt  **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
-    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     * projectId  **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
     * links  links
-    * bundle  **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    * bundle  **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -163,14 +163,14 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     * zoneName  **参数解释：** 托管该记录的域名。 **取值范围：** 不涉及。
     * type  **参数解释：** 记录类型。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - SOA：提供域名的基本信息和权威服务器的详细信息。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。 - PTR：指定IP地址反向解析记录，仅支持内网域名解析。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
-    * createAt  **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updateAt  **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
+    * createAt  **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateAt  **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
-    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     * projectId  **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
     * links  links
-    * bundle  **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    * bundle  **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -201,14 +201,14 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     * zoneName  **参数解释：** 托管该记录的域名。 **取值范围：** 不涉及。
     * type  **参数解释：** 记录类型。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - SOA：提供域名的基本信息和权威服务器的详细信息。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。 - PTR：指定IP地址反向解析记录，仅支持内网域名解析。
     * ttl  **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
-    * records  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
-    * createAt  **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updateAt  **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * records  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
+    * createAt  **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updateAt  **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * status  **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
-    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    * default  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     * projectId  **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
     * links  links
-    * bundle  **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    * bundle  **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -497,7 +497,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets records
-    *  **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    *  **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     *
     * @return string[]|null
     */
@@ -509,7 +509,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets records
     *
-    * @param string[]|null $records **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+    * @param string[]|null $records **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
     *
     * @return $this
     */
@@ -521,7 +521,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createAt
-    *  **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -533,7 +533,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createAt
     *
-    * @param string|null $createAt **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $createAt **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -545,7 +545,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateAt
-    *  **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -557,7 +557,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updateAt
     *
-    * @param string|null $updateAt **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $updateAt **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -593,7 +593,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets default
-    *  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    *  **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     *
     * @return bool|null
     */
@@ -605,7 +605,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets default
     *
-    * @param bool|null $default **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+    * @param bool|null $default **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
     *
     * @return $this
     */
@@ -665,7 +665,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets bundle
-    *  **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    *  **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -677,7 +677,7 @@ class ShowRecordSetResponse implements ModelInterface, ArrayAccess
     /**
     * Sets bundle
     *
-    * @param string|null $bundle **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+    * @param string|null $bundle **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
     *
     * @return $this
     */

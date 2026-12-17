@@ -21,21 +21,25 @@ class SetConfigurationRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * defaultBackupMethod  备份方式 - EBACKUP - PHYSICALBACKUP
+    * enableStandbyBackup  是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'defaultBackupMethod' => 'string'
+            'defaultBackupMethod' => 'string',
+            'enableStandbyBackup' => 'bool'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * defaultBackupMethod  备份方式 - EBACKUP - PHYSICALBACKUP
+    * enableStandbyBackup  是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'defaultBackupMethod' => null
+        'defaultBackupMethod' => null,
+        'enableStandbyBackup' => null
     ];
 
     /**
@@ -62,31 +66,37 @@ class SetConfigurationRequestBody implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * defaultBackupMethod  备份方式 - EBACKUP - PHYSICALBACKUP
+    * enableStandbyBackup  是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'defaultBackupMethod' => 'default_backup_method'
+            'defaultBackupMethod' => 'default_backup_method',
+            'enableStandbyBackup' => 'enable_standby_backup'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * defaultBackupMethod  备份方式 - EBACKUP - PHYSICALBACKUP
+    * enableStandbyBackup  是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
     *
     * @var string[]
     */
     protected static $setters = [
-            'defaultBackupMethod' => 'setDefaultBackupMethod'
+            'defaultBackupMethod' => 'setDefaultBackupMethod',
+            'enableStandbyBackup' => 'setEnableStandbyBackup'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * defaultBackupMethod  备份方式 - EBACKUP - PHYSICALBACKUP
+    * enableStandbyBackup  是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
     *
     * @var string[]
     */
     protected static $getters = [
-            'defaultBackupMethod' => 'getDefaultBackupMethod'
+            'defaultBackupMethod' => 'getDefaultBackupMethod',
+            'enableStandbyBackup' => 'getEnableStandbyBackup'
     ];
 
     /**
@@ -148,6 +158,7 @@ class SetConfigurationRequestBody implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['defaultBackupMethod'] = isset($data['defaultBackupMethod']) ? $data['defaultBackupMethod'] : null;
+        $this->container['enableStandbyBackup'] = isset($data['enableStandbyBackup']) ? $data['enableStandbyBackup'] : null;
     }
 
     /**
@@ -158,13 +169,10 @@ class SetConfigurationRequestBody implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-        if ($this->container['defaultBackupMethod'] === null) {
-            $invalidProperties[] = "'defaultBackupMethod' can't be null";
-        }
-            if ((mb_strlen($this->container['defaultBackupMethod']) > 36)) {
+            if (!is_null($this->container['defaultBackupMethod']) && (mb_strlen($this->container['defaultBackupMethod']) > 36)) {
                 $invalidProperties[] = "invalid value for 'defaultBackupMethod', the character length must be smaller than or equal to 36.";
             }
-            if ((mb_strlen($this->container['defaultBackupMethod']) < 0)) {
+            if (!is_null($this->container['defaultBackupMethod']) && (mb_strlen($this->container['defaultBackupMethod']) < 0)) {
                 $invalidProperties[] = "invalid value for 'defaultBackupMethod', the character length must be bigger than or equal to 0.";
             }
         return $invalidProperties;
@@ -185,7 +193,7 @@ class SetConfigurationRequestBody implements ModelInterface, ArrayAccess
     * Gets defaultBackupMethod
     *  备份方式 - EBACKUP - PHYSICALBACKUP
     *
-    * @return string
+    * @return string|null
     */
     public function getDefaultBackupMethod()
     {
@@ -195,13 +203,37 @@ class SetConfigurationRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets defaultBackupMethod
     *
-    * @param string $defaultBackupMethod 备份方式 - EBACKUP - PHYSICALBACKUP
+    * @param string|null $defaultBackupMethod 备份方式 - EBACKUP - PHYSICALBACKUP
     *
     * @return $this
     */
     public function setDefaultBackupMethod($defaultBackupMethod)
     {
         $this->container['defaultBackupMethod'] = $defaultBackupMethod;
+        return $this;
+    }
+
+    /**
+    * Gets enableStandbyBackup
+    *  是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
+    *
+    * @return bool|null
+    */
+    public function getEnableStandbyBackup()
+    {
+        return $this->container['enableStandbyBackup'];
+    }
+
+    /**
+    * Sets enableStandbyBackup
+    *
+    * @param bool|null $enableStandbyBackup 是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
+    *
+    * @return $this
+    */
+    public function setEnableStandbyBackup($enableStandbyBackup)
+    {
+        $this->container['enableStandbyBackup'] = $enableStandbyBackup;
         return $this;
     }
 

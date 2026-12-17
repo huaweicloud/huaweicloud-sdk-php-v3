@@ -42,7 +42,7 @@ class MigrateResourceSpec implements ModelInterface, ArrayAccess
             'dataVolumes' => '\HuaweiCloud\SDK\ModelArts\V1\Model\DataVolumeItem[]',
             'volumeGroupConfigs' => '\HuaweiCloud\SDK\ModelArts\V1\Model\VolumeGroupConfig[]',
             'labels' => 'map[string,string]',
-            'taints' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Taints[]',
+            'taints' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Taint[]',
             'tags' => '\HuaweiCloud\SDK\ModelArts\V1\Model\UserTags[]',
             'network' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodeNetwork',
             'extendParams' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ResourceExtendParams'
@@ -457,7 +457,7 @@ class MigrateResourceSpec implements ModelInterface, ArrayAccess
     * Gets taints
     *  **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
     *
-    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\Taints[]|null
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\Taint[]|null
     */
     public function getTaints()
     {
@@ -467,7 +467,7 @@ class MigrateResourceSpec implements ModelInterface, ArrayAccess
     /**
     * Sets taints
     *
-    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\Taints[]|null $taints **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\Taint[]|null $taints **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
     *
     * @return $this
     */

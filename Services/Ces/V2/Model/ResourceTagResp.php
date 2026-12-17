@@ -20,8 +20,8 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * key  **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
-    * value  **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    * key  **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
+    * value  **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * key  **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
-    * value  **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    * key  **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
+    * value  **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * key  **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
-    * value  **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    * key  **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
+    * value  **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * key  **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
-    * value  **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    * key  **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
+    * value  **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * key  **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
-    * value  **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    * key  **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
+    * value  **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @var string[]
     */
@@ -203,7 +203,7 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets key
-    *  **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
+    *  **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
     *
     * @return string|null
     */
@@ -215,7 +215,7 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
     /**
     * Sets key
     *
-    * @param string|null $key **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。
+    * @param string|null $key **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。
     *
     * @return $this
     */
@@ -227,7 +227,7 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets value
-    *  **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    *  **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @return string|null
     */
@@ -239,7 +239,7 @@ class ResourceTagResp implements ModelInterface, ArrayAccess
     /**
     * Sets value
     *
-    * @param string|null $value **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。
+    * @param string|null $value **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。
     *
     * @return $this
     */

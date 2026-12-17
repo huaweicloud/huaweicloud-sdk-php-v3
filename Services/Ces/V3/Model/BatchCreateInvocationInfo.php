@@ -24,7 +24,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
     * invocationId  **参数解释**: 任务id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
     * retStatus  **参数解释**: 任务结果, successful成功，error失败 **取值范围**: - successful: 成功 - error: 失败
     * errorCode  **参数解释**: 错误码 **取值范围**: 以\"invocationmgr.\"开头且后跟4位数字的完整字符串
-    * errorMsg  **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    * errorMsg  **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @var string[]
     */
@@ -42,7 +42,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
     * invocationId  **参数解释**: 任务id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
     * retStatus  **参数解释**: 任务结果, successful成功，error失败 **取值范围**: - successful: 成功 - error: 失败
     * errorCode  **参数解释**: 错误码 **取值范围**: 以\"invocationmgr.\"开头且后跟4位数字的完整字符串
-    * errorMsg  **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    * errorMsg  **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
     * invocationId  **参数解释**: 任务id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
     * retStatus  **参数解释**: 任务结果, successful成功，error失败 **取值范围**: - successful: 成功 - error: 失败
     * errorCode  **参数解释**: 错误码 **取值范围**: 以\"invocationmgr.\"开头且后跟4位数字的完整字符串
-    * errorMsg  **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    * errorMsg  **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @var string[]
     */
@@ -99,7 +99,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
     * invocationId  **参数解释**: 任务id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
     * retStatus  **参数解释**: 任务结果, successful成功，error失败 **取值范围**: - successful: 成功 - error: 失败
     * errorCode  **参数解释**: 错误码 **取值范围**: 以\"invocationmgr.\"开头且后跟4位数字的完整字符串
-    * errorMsg  **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    * errorMsg  **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @var string[]
     */
@@ -117,7 +117,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
     * invocationId  **参数解释**: 任务id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符
     * retStatus  **参数解释**: 任务结果, successful成功，error失败 **取值范围**: - successful: 成功 - error: 失败
     * errorCode  **参数解释**: 错误码 **取值范围**: 以\"invocationmgr.\"开头且后跟4位数字的完整字符串
-    * errorMsg  **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    * errorMsg  **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @var string[]
     */
@@ -352,7 +352,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets errorMsg
-    *  **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    *  **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @return string|null
     */
@@ -364,7 +364,7 @@ class BatchCreateInvocationInfo implements ModelInterface, ArrayAccess
     /**
     * Sets errorMsg
     *
-    * @param string|null $errorMsg **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128]
+    * @param string|null $errorMsg **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128]
     *
     * @return $this
     */

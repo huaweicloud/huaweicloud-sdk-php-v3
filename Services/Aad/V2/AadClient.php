@@ -27,6 +27,74 @@ class AadClient extends Client
 
 
     /**
+     * 添加频率控制规则
+     *
+     * 添加频率控制规则。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function addFrequencyControlRule($request)
+    {
+        return $this->addFrequencyControlRuleWithHttpInfo($request);
+    }
+
+    public function addFrequencyControlRuleWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/aad/policies/waf/frequency-control-rule';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['domainName'] !== null) {
+            $queryParams['domain_name'] = $localVarParams['domainName'];
+        }
+        if ($localVarParams['overseasType'] !== null) {
+            $queryParams['overseas_type'] = $localVarParams['overseasType'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\AddFrequencyControlRuleResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\AddFrequencyControlRuleRequest');
+    }
+
+    /**
      * 防护策略web-cc黑白名单-创建黑白名单规则
      *
      * 防护策略web-cc黑白名单-创建黑白名单规则
@@ -86,6 +154,254 @@ class AadClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Aad\V2\Model\AddWafWhiteIpRuleResponse',
             $requestType='\HuaweiCloud\SDK\Aad\V2\Model\AddWafWhiteIpRuleRequest');
+    }
+
+    /**
+     * 批量删除高级告警通知配置
+     *
+     * 批量删除高级告警通知配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchDeleteAdvancedAlarmConfig($request)
+    {
+        return $this->batchDeleteAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function batchDeleteAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/aad/alarms/batch-delete';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\BatchDeleteAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\BatchDeleteAdvancedAlarmConfigRequest');
+    }
+
+    /**
+     * 批量删除高级高警配置
+     *
+     * 批量删除高级高警配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchDeleteCnadAdvancedAlarmConfig($request)
+    {
+        return $this->batchDeleteCnadAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function batchDeleteCnadAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/cnad/alarms/batch-delete';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\BatchDeleteCnadAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\BatchDeleteCnadAdvancedAlarmConfigRequest');
+    }
+
+    /**
+     * 创建高级告警通知配置
+     *
+     * 创建高级告警通知配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function createAdvancedAlarmConfig($request)
+    {
+        return $this->createAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function createAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/aad/alarms';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\CreateAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\CreateAdvancedAlarmConfigRequest');
+    }
+
+    /**
+     * 设置高级告警配置
+     *
+     * 设置告警配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function createCnadAdvancedAlarmConfig($request)
+    {
+        return $this->createCnadAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function createCnadAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/cnad/alarm-config';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\CreateCnadAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\CreateCnadAdvancedAlarmConfigRequest');
     }
 
     /**
@@ -151,6 +467,68 @@ class AadClient extends Client
     }
 
     /**
+     * 创建实例
+     *
+     * 创建实例
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function createInstance($request)
+    {
+        return $this->createInstanceWithHttpInfo($request);
+    }
+
+    public function createInstanceWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/aad/instance';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\CreateInstanceResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\CreateInstanceRequest');
+    }
+
+    /**
      * 删除防护域名
      *
      * 删除防护域名
@@ -210,6 +588,74 @@ class AadClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Aad\V2\Model\DeleteDomainResponse',
             $requestType='\HuaweiCloud\SDK\Aad\V2\Model\DeleteDomainRequest');
+    }
+
+    /**
+     * 删除频率控制规则
+     *
+     * 删除频率控制规则。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function deleteFrequencyControlRule($request)
+    {
+        return $this->deleteFrequencyControlRuleWithHttpInfo($request);
+    }
+
+    public function deleteFrequencyControlRuleWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/aad/policies/{policy_id}/waf/frequency-control-rule';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['domainName'] !== null) {
+            $queryParams['domain_name'] = $localVarParams['domainName'];
+        }
+        if ($localVarParams['overseasType'] !== null) {
+            $queryParams['overseas_type'] = $localVarParams['overseasType'];
+        }
+        if ($localVarParams['policyId'] !== null) {
+            $pathParams['policy_id'] = $localVarParams['policyId'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='DELETE',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\DeleteFrequencyControlRuleResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\DeleteFrequencyControlRuleRequest');
     }
 
     /**
@@ -592,6 +1038,9 @@ class AadClient extends Client
         if ($localVarParams['domainName'] !== null) {
             $queryParams['domain_name'] = $localVarParams['domainName'];
         }
+        if ($localVarParams['overseasType'] !== null) {
+            $queryParams['overseas_type'] = $localVarParams['overseasType'];
+        }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
                 ['application/json']
@@ -777,6 +1226,9 @@ class AadClient extends Client
             $getter = $request::getters()[$k];
             $value = $request->$getter();
             $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['overseasType'] !== null) {
+            $queryParams['overseas_type'] = $localVarParams['overseasType'];
         }
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
@@ -1307,6 +1759,71 @@ class AadClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Aad\V2\Model\ListWhiteBlackIpRuleResponse',
             $requestType='\HuaweiCloud\SDK\Aad\V2\Model\ListWhiteBlackIpRuleRequest');
+    }
+
+    /**
+     * 查询高级告警通知配置
+     *
+     * 查询高级告警通知配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function showAdvancedAlarmConfig($request)
+    {
+        return $this->showAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function showAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/aad/alarms';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\ShowAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\ShowAdvancedAlarmConfigRequest');
     }
 
     /**
@@ -1892,6 +2409,136 @@ class AadClient extends Client
     }
 
     /**
+     * 更新高级告警通知配置
+     *
+     * 更新高级告警通知配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateAdvancedAlarmConfig($request)
+    {
+        return $this->updateAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function updateAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/aad/alarms/{alarm_id}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['alarmId'] !== null) {
+            $pathParams['alarm_id'] = $localVarParams['alarmId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateAdvancedAlarmConfigRequest');
+    }
+
+    /**
+     * 更新高级告警配置
+     *
+     * 更新高级告警配置。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateCnadAdvancedAlarmConfig($request)
+    {
+        return $this->updateCnadAdvancedAlarmConfigWithHttpInfo($request);
+    }
+
+    public function updateCnadAdvancedAlarmConfigWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/cnad/alarms/{alarm_id}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['alarmId'] !== null) {
+            $pathParams['alarm_id'] = $localVarParams['alarmId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateCnadAdvancedAlarmConfigResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateCnadAdvancedAlarmConfigRequest');
+    }
+
+    /**
      * 修改域名配置
      *
      * 修改域名配置
@@ -2025,6 +2672,142 @@ class AadClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateForwardRuleResponse',
             $requestType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateForwardRuleRequest');
+    }
+
+    /**
+     * 修改频率控制规则
+     *
+     * 修改频率控制规则。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateFrequencyControlRule($request)
+    {
+        return $this->updateFrequencyControlRuleWithHttpInfo($request);
+    }
+
+    public function updateFrequencyControlRuleWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/aad/policies/{policy_id}/waf/frequency-control-rule';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['domainName'] !== null) {
+            $queryParams['domain_name'] = $localVarParams['domainName'];
+        }
+        if ($localVarParams['overseasType'] !== null) {
+            $queryParams['overseas_type'] = $localVarParams['overseasType'];
+        }
+        if ($localVarParams['policyId'] !== null) {
+            $pathParams['policy_id'] = $localVarParams['policyId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateFrequencyControlRuleResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateFrequencyControlRuleRequest');
+    }
+
+    /**
+     * 修改实例名称
+     *
+     * 修改实例名称
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateInstanceName($request)
+    {
+        return $this->updateInstanceNameWithHttpInfo($request);
+    }
+
+    public function updateInstanceNameWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/aad/instances/{instance_id}/name';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['instanceId'] !== null) {
+            $pathParams['instance_id'] = $localVarParams['instanceId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateInstanceNameResponse',
+            $requestType='\HuaweiCloud\SDK\Aad\V2\Model\UpdateInstanceNameRequest');
     }
 
     /**

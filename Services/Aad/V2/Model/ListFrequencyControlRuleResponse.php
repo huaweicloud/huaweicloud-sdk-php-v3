@@ -21,8 +21,8 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * total  total
-    * items  items
+    * total  总数。
+    * items  项目。
     *
     * @var string[]
     */
@@ -33,8 +33,8 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * total  total
-    * items  items
+    * total  总数。
+    * items  项目。
     *
     * @var string[]
     */
@@ -66,8 +66,8 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * total  total
-    * items  items
+    * total  总数。
+    * items  项目。
     *
     * @var string[]
     */
@@ -78,8 +78,8 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * total  total
-    * items  items
+    * total  总数。
+    * items  项目。
     *
     * @var string[]
     */
@@ -90,8 +90,8 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * total  total
-    * items  items
+    * total  总数。
+    * items  项目。
     *
     * @var string[]
     */
@@ -186,7 +186,7 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets total
-    *  total
+    *  总数。
     *
     * @return int|null
     */
@@ -198,7 +198,7 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
     /**
     * Sets total
     *
-    * @param int|null $total total
+    * @param int|null $total 总数。
     *
     * @return $this
     */
@@ -210,7 +210,7 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets items
-    *  items
+    *  项目。
     *
     * @return \HuaweiCloud\SDK\Aad\V2\Model\FrequencyControlRule[]|null
     */
@@ -222,7 +222,7 @@ class ListFrequencyControlRuleResponse implements ModelInterface, ArrayAccess
     /**
     * Sets items
     *
-    * @param \HuaweiCloud\SDK\Aad\V2\Model\FrequencyControlRule[]|null $items items
+    * @param \HuaweiCloud\SDK\Aad\V2\Model\FrequencyControlRule[]|null $items 项目。
     *
     * @return $this
     */

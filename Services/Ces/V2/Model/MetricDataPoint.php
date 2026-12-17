@@ -20,10 +20,10 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * dimensions  **参数解释**： 维度信息
-    * timestamp  **参数解释**： 指标采集时间 **取值范围**： 最小值为0
-    * value  **参数解释**： 指标值 **取值范围**： 不涉及
-    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    * dimensions  **参数解释**： 维度信息。
+    * timestamp  **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
+    * value  **参数解释**： 指标值。 **取值范围**： 不涉及。
+    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * dimensions  **参数解释**： 维度信息
-    * timestamp  **参数解释**： 指标采集时间 **取值范围**： 最小值为0
-    * value  **参数解释**： 指标值 **取值范围**： 不涉及
-    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    * dimensions  **参数解释**： 维度信息。
+    * timestamp  **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
+    * value  **参数解释**： 指标值。 **取值范围**： 不涉及。
+    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * dimensions  **参数解释**： 维度信息
-    * timestamp  **参数解释**： 指标采集时间 **取值范围**： 最小值为0
-    * value  **参数解释**： 指标值 **取值范围**： 不涉及
-    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    * dimensions  **参数解释**： 维度信息。
+    * timestamp  **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
+    * value  **参数解释**： 指标值。 **取值范围**： 不涉及。
+    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * dimensions  **参数解释**： 维度信息
-    * timestamp  **参数解释**： 指标采集时间 **取值范围**： 最小值为0
-    * value  **参数解释**： 指标值 **取值范围**： 不涉及
-    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    * dimensions  **参数解释**： 维度信息。
+    * timestamp  **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
+    * value  **参数解释**： 指标值。 **取值范围**： 不涉及。
+    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * dimensions  **参数解释**： 维度信息
-    * timestamp  **参数解释**： 指标采集时间 **取值范围**： 最小值为0
-    * value  **参数解释**： 指标值 **取值范围**： 不涉及
-    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    * dimensions  **参数解释**： 维度信息。
+    * timestamp  **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
+    * value  **参数解释**： 指标值。 **取值范围**： 不涉及。
+    * unit  **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @var string[]
     */
@@ -216,7 +216,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Gets dimensions
-    *  **参数解释**： 维度信息
+    *  **参数解释**： 维度信息。
     *
     * @return \HuaweiCloud\SDK\Ces\V2\Model\MetricDataPointDimensions[]|null
     */
@@ -228,7 +228,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
     /**
     * Sets dimensions
     *
-    * @param \HuaweiCloud\SDK\Ces\V2\Model\MetricDataPointDimensions[]|null $dimensions **参数解释**： 维度信息
+    * @param \HuaweiCloud\SDK\Ces\V2\Model\MetricDataPointDimensions[]|null $dimensions **参数解释**： 维度信息。
     *
     * @return $this
     */
@@ -240,7 +240,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Gets timestamp
-    *  **参数解释**： 指标采集时间 **取值范围**： 最小值为0
+    *  **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
     *
     * @return int|null
     */
@@ -252,7 +252,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
     /**
     * Sets timestamp
     *
-    * @param int|null $timestamp **参数解释**： 指标采集时间 **取值范围**： 最小值为0
+    * @param int|null $timestamp **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。
     *
     * @return $this
     */
@@ -264,7 +264,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Gets value
-    *  **参数解释**： 指标值 **取值范围**： 不涉及
+    *  **参数解释**： 指标值。 **取值范围**： 不涉及。
     *
     * @return double|null
     */
@@ -276,7 +276,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
     /**
     * Sets value
     *
-    * @param double|null $value **参数解释**： 指标值 **取值范围**： 不涉及
+    * @param double|null $value **参数解释**： 指标值。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -288,7 +288,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
 
     /**
     * Gets unit
-    *  **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    *  **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @return string|null
     */
@@ -300,7 +300,7 @@ class MetricDataPoint implements ModelInterface, ArrayAccess
     /**
     * Sets unit
     *
-    * @param string|null $unit **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。
+    * @param string|null $unit **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。
     *
     * @return $this
     */

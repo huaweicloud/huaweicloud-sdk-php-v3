@@ -60,8 +60,8 @@ class IntranetConnectionInfo implements ModelInterface, ArrayAccess
             'maosNetworkName' => 'string',
             'serviceType' => 'string',
             'poolId' => 'string',
-            'createAt' => 'string',
-            'updateAt' => 'string'
+            'createAt' => 'int',
+            'updateAt' => 'int'
     ];
 
     /**
@@ -106,8 +106,8 @@ class IntranetConnectionInfo implements ModelInterface, ArrayAccess
         'maosNetworkName' => null,
         'serviceType' => null,
         'poolId' => null,
-        'createAt' => null,
-        'updateAt' => null
+        'createAt' => 'int64',
+        'updateAt' => 'int64'
     ];
 
     /**
@@ -805,7 +805,7 @@ class IntranetConnectionInfo implements ModelInterface, ArrayAccess
     * Gets createAt
     *  **参数解释：** 创建时间。 **取值范围：** 不涉及。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getCreateAt()
     {
@@ -815,7 +815,7 @@ class IntranetConnectionInfo implements ModelInterface, ArrayAccess
     /**
     * Sets createAt
     *
-    * @param string|null $createAt **参数解释：** 创建时间。 **取值范围：** 不涉及。
+    * @param int|null $createAt **参数解释：** 创建时间。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -829,7 +829,7 @@ class IntranetConnectionInfo implements ModelInterface, ArrayAccess
     * Gets updateAt
     *  **参数解释：** 修改时间。 **取值范围：** 不涉及。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getUpdateAt()
     {
@@ -839,7 +839,7 @@ class IntranetConnectionInfo implements ModelInterface, ArrayAccess
     /**
     * Sets updateAt
     *
-    * @param string|null $updateAt **参数解释：** 修改时间。 **取值范围：** 不涉及。
+    * @param int|null $updateAt **参数解释：** 修改时间。 **取值范围：** 不涉及。
     *
     * @return $this
     */

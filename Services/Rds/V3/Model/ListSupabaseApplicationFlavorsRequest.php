@@ -25,7 +25,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     * specCode  specCode
     * azCode  azCode
     * isFree  isFree
-    * mode  mode
+    * mode  部署模式。Single为单机，Ha为主备。
     *
     * @var string[]
     */
@@ -45,7 +45,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     * specCode  specCode
     * azCode  azCode
     * isFree  isFree
-    * mode  mode
+    * mode  部署模式。Single为单机，Ha为主备。
     *
     * @var string[]
     */
@@ -86,7 +86,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     * specCode  specCode
     * azCode  azCode
     * isFree  isFree
-    * mode  mode
+    * mode  部署模式。Single为单机，Ha为主备。
     *
     * @var string[]
     */
@@ -106,7 +106,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     * specCode  specCode
     * azCode  azCode
     * isFree  isFree
-    * mode  mode
+    * mode  部署模式。Single为单机，Ha为主备。
     *
     * @var string[]
     */
@@ -126,7 +126,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     * specCode  specCode
     * azCode  azCode
     * isFree  isFree
-    * mode  mode
+    * mode  部署模式。Single为单机，Ha为主备。
     *
     * @var string[]
     */
@@ -182,6 +182,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     const X_LANGUAGE_ZH_CN = 'zh-cn';
     const X_LANGUAGE_EN_US = 'en-us';
     const MODE_SINGLE = 'Single';
+    const MODE_HA = 'Ha';
     
 
     /**
@@ -206,6 +207,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     {
         return [
             self::MODE_SINGLE,
+            self::MODE_HA,
         ];
     }
 
@@ -393,7 +395,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
 
     /**
     * Gets mode
-    *  mode
+    *  部署模式。Single为单机，Ha为主备。
     *
     * @return string|null
     */
@@ -405,7 +407,7 @@ class ListSupabaseApplicationFlavorsRequest implements ModelInterface, ArrayAcce
     /**
     * Sets mode
     *
-    * @param string|null $mode mode
+    * @param string|null $mode 部署模式。Single为单机，Ha为主备。
     *
     * @return $this
     */

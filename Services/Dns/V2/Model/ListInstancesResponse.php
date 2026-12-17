@@ -21,7 +21,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instances  返回查询到的解析量资源实例。
+    * instances  **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @var string[]
     */
@@ -31,7 +31,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instances  返回查询到的解析量资源实例。
+    * instances  **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @var string[]
     */
@@ -62,7 +62,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instances  返回查询到的解析量资源实例。
+    * instances  **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @var string[]
     */
@@ -72,7 +72,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instances  返回查询到的解析量资源实例。
+    * instances  **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @var string[]
     */
@@ -82,7 +82,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instances  返回查询到的解析量资源实例。
+    * instances  **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @var string[]
     */
@@ -175,7 +175,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets instances
-    *  返回查询到的解析量资源实例。
+    *  **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\ResolutionInstances[]|null
     */
@@ -187,7 +187,7 @@ class ListInstancesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets instances
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\ResolutionInstances[]|null $instances 返回查询到的解析量资源实例。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\ResolutionInstances[]|null $instances **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
     *
     * @return $this
     */

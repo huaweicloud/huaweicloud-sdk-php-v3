@@ -21,7 +21,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Array of property to type mappings. Used for (de)serialization
     * oneClickAlarmIds  **参数解释**： 需要批量删除的一键告警ID列表。 **约束限制**： 一键告警ID数量最多为100个，至少1个。
-    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -33,7 +33,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Array of property to format mappings. Used for (de)serialization
     * oneClickAlarmIds  **参数解释**： 需要批量删除的一键告警ID列表。 **约束限制**： 一键告警ID数量最多为100个，至少1个。
-    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -66,7 +66,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * oneClickAlarmIds  **参数解释**： 需要批量删除的一键告警ID列表。 **约束限制**： 一键告警ID数量最多为100个，至少1个。
-    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -78,7 +78,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * oneClickAlarmIds  **参数解释**： 需要批量删除的一键告警ID列表。 **约束限制**： 一键告警ID数量最多为100个，至少1个。
-    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -90,7 +90,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * oneClickAlarmIds  **参数解释**： 需要批量删除的一键告警ID列表。 **约束限制**： 一键告警ID数量最多为100个，至少1个。
-    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    * actionType  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -218,7 +218,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Gets actionType
-    *  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    *  **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @return string|null
     */
@@ -230,7 +230,7 @@ class BatchDeleteOneClickAlarmsRequestBody implements ModelInterface, ArrayAcces
     /**
     * Sets actionType
     *
-    * @param string|null $actionType **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。
+    * @param string|null $actionType **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。
     *
     * @return $this
     */

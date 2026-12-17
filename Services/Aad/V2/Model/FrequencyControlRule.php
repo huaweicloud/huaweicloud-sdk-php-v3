@@ -21,40 +21,34 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * id  id
-    * producer  判断是否是智能cc生成的规则
-    * name  规则名称
-    * url  规则应用的url
-    * limitNum  限速频率，单位为次，范围为1~2147483647
-    * limitPeriod  限速周期，单位为秒，范围1~3600
-    * lockTime  阻断时间，单位为秒，范围为0~65535
-    * tagType  限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
-    * tagIndex  用户标识，当限速模式为用户限速(cookie或header)时
+    * name  规则名称。
+    * limitNum  限制频率。
+    * limitPeriod  限速周期。
+    * lockTime  阻断时长。
+    * tagType  限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
+    * tagIndex  用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     * tagCondition  tagCondition
     * action  action
-    * mode  cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    * conditions  cc规则防护规则限速条件
-    * unlockNum  放行频率，单位为次，范围为0~2147483647
-    * domainAggregation  域名聚合统计
-    * regionAggregation  全局计数
-    * captchaLockTime  锁定验证时间
-    * grayscaleTime  是否灰度生效
+    * conditions  限速条件。
+    * unlockNum  放行频率。
+    * domainAggregation  域名聚合统计。
+    * regionAggregation  全局计数。
+    * captchaLockTime  锁定验证。
+    * grayscaleTime  是否灰度生效。 - false：立即生效。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'id' => 'string',
-            'producer' => 'int',
             'name' => 'string',
-            'url' => 'string',
-            'limitNum' => 'string',
-            'limitPeriod' => 'string',
-            'lockTime' => 'string',
+            'limitNum' => 'int',
+            'limitPeriod' => 'int',
+            'lockTime' => 'int',
             'tagType' => 'string',
             'tagIndex' => 'string',
             'tagCondition' => '\HuaweiCloud\SDK\Aad\V2\Model\TagCondition',
             'action' => '\HuaweiCloud\SDK\Aad\V2\Model\ActionInfo',
-            'mode' => 'string',
-            'conditions' => '\HuaweiCloud\SDK\Aad\V2\Model\Condition[]',
+            'conditions' => '\HuaweiCloud\SDK\Aad\V2\Model\FrequencyControlCondition[]',
             'unlockNum' => 'int',
             'domainAggregation' => 'bool',
             'regionAggregation' => 'bool',
@@ -65,39 +59,33 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * id  id
-    * producer  判断是否是智能cc生成的规则
-    * name  规则名称
-    * url  规则应用的url
-    * limitNum  限速频率，单位为次，范围为1~2147483647
-    * limitPeriod  限速周期，单位为秒，范围1~3600
-    * lockTime  阻断时间，单位为秒，范围为0~65535
-    * tagType  限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
-    * tagIndex  用户标识，当限速模式为用户限速(cookie或header)时
+    * name  规则名称。
+    * limitNum  限制频率。
+    * limitPeriod  限速周期。
+    * lockTime  阻断时长。
+    * tagType  限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
+    * tagIndex  用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     * tagCondition  tagCondition
     * action  action
-    * mode  cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    * conditions  cc规则防护规则限速条件
-    * unlockNum  放行频率，单位为次，范围为0~2147483647
-    * domainAggregation  域名聚合统计
-    * regionAggregation  全局计数
-    * captchaLockTime  锁定验证时间
-    * grayscaleTime  是否灰度生效
+    * conditions  限速条件。
+    * unlockNum  放行频率。
+    * domainAggregation  域名聚合统计。
+    * regionAggregation  全局计数。
+    * captchaLockTime  锁定验证。
+    * grayscaleTime  是否灰度生效。 - false：立即生效。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'id' => null,
-        'producer' => 'int32',
         'name' => null,
-        'url' => null,
-        'limitNum' => null,
-        'limitPeriod' => null,
-        'lockTime' => null,
+        'limitNum' => 'int32',
+        'limitPeriod' => 'int32',
+        'lockTime' => 'int32',
         'tagType' => null,
         'tagIndex' => null,
         'tagCondition' => null,
         'action' => null,
-        'mode' => null,
         'conditions' => null,
         'unlockNum' => 'int32',
         'domainAggregation' => null,
@@ -130,31 +118,26 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * id  id
-    * producer  判断是否是智能cc生成的规则
-    * name  规则名称
-    * url  规则应用的url
-    * limitNum  限速频率，单位为次，范围为1~2147483647
-    * limitPeriod  限速周期，单位为秒，范围1~3600
-    * lockTime  阻断时间，单位为秒，范围为0~65535
-    * tagType  限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
-    * tagIndex  用户标识，当限速模式为用户限速(cookie或header)时
+    * name  规则名称。
+    * limitNum  限制频率。
+    * limitPeriod  限速周期。
+    * lockTime  阻断时长。
+    * tagType  限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
+    * tagIndex  用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     * tagCondition  tagCondition
     * action  action
-    * mode  cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    * conditions  cc规则防护规则限速条件
-    * unlockNum  放行频率，单位为次，范围为0~2147483647
-    * domainAggregation  域名聚合统计
-    * regionAggregation  全局计数
-    * captchaLockTime  锁定验证时间
-    * grayscaleTime  是否灰度生效
+    * conditions  限速条件。
+    * unlockNum  放行频率。
+    * domainAggregation  域名聚合统计。
+    * regionAggregation  全局计数。
+    * captchaLockTime  锁定验证。
+    * grayscaleTime  是否灰度生效。 - false：立即生效。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'id' => 'id',
-            'producer' => 'producer',
             'name' => 'name',
-            'url' => 'url',
             'limitNum' => 'limit_num',
             'limitPeriod' => 'limit_period',
             'lockTime' => 'lock_time',
@@ -162,7 +145,6 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
             'tagIndex' => 'tag_index',
             'tagCondition' => 'tag_condition',
             'action' => 'action',
-            'mode' => 'mode',
             'conditions' => 'conditions',
             'unlockNum' => 'unlock_num',
             'domainAggregation' => 'domain_aggregation',
@@ -174,31 +156,26 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * id  id
-    * producer  判断是否是智能cc生成的规则
-    * name  规则名称
-    * url  规则应用的url
-    * limitNum  限速频率，单位为次，范围为1~2147483647
-    * limitPeriod  限速周期，单位为秒，范围1~3600
-    * lockTime  阻断时间，单位为秒，范围为0~65535
-    * tagType  限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
-    * tagIndex  用户标识，当限速模式为用户限速(cookie或header)时
+    * name  规则名称。
+    * limitNum  限制频率。
+    * limitPeriod  限速周期。
+    * lockTime  阻断时长。
+    * tagType  限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
+    * tagIndex  用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     * tagCondition  tagCondition
     * action  action
-    * mode  cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    * conditions  cc规则防护规则限速条件
-    * unlockNum  放行频率，单位为次，范围为0~2147483647
-    * domainAggregation  域名聚合统计
-    * regionAggregation  全局计数
-    * captchaLockTime  锁定验证时间
-    * grayscaleTime  是否灰度生效
+    * conditions  限速条件。
+    * unlockNum  放行频率。
+    * domainAggregation  域名聚合统计。
+    * regionAggregation  全局计数。
+    * captchaLockTime  锁定验证。
+    * grayscaleTime  是否灰度生效。 - false：立即生效。
     *
     * @var string[]
     */
     protected static $setters = [
             'id' => 'setId',
-            'producer' => 'setProducer',
             'name' => 'setName',
-            'url' => 'setUrl',
             'limitNum' => 'setLimitNum',
             'limitPeriod' => 'setLimitPeriod',
             'lockTime' => 'setLockTime',
@@ -206,7 +183,6 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
             'tagIndex' => 'setTagIndex',
             'tagCondition' => 'setTagCondition',
             'action' => 'setAction',
-            'mode' => 'setMode',
             'conditions' => 'setConditions',
             'unlockNum' => 'setUnlockNum',
             'domainAggregation' => 'setDomainAggregation',
@@ -218,31 +194,26 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * id  id
-    * producer  判断是否是智能cc生成的规则
-    * name  规则名称
-    * url  规则应用的url
-    * limitNum  限速频率，单位为次，范围为1~2147483647
-    * limitPeriod  限速周期，单位为秒，范围1~3600
-    * lockTime  阻断时间，单位为秒，范围为0~65535
-    * tagType  限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
-    * tagIndex  用户标识，当限速模式为用户限速(cookie或header)时
+    * name  规则名称。
+    * limitNum  限制频率。
+    * limitPeriod  限速周期。
+    * lockTime  阻断时长。
+    * tagType  限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
+    * tagIndex  用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     * tagCondition  tagCondition
     * action  action
-    * mode  cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    * conditions  cc规则防护规则限速条件
-    * unlockNum  放行频率，单位为次，范围为0~2147483647
-    * domainAggregation  域名聚合统计
-    * regionAggregation  全局计数
-    * captchaLockTime  锁定验证时间
-    * grayscaleTime  是否灰度生效
+    * conditions  限速条件。
+    * unlockNum  放行频率。
+    * domainAggregation  域名聚合统计。
+    * regionAggregation  全局计数。
+    * captchaLockTime  锁定验证。
+    * grayscaleTime  是否灰度生效。 - false：立即生效。
     *
     * @var string[]
     */
     protected static $getters = [
             'id' => 'getId',
-            'producer' => 'getProducer',
             'name' => 'getName',
-            'url' => 'getUrl',
             'limitNum' => 'getLimitNum',
             'limitPeriod' => 'getLimitPeriod',
             'lockTime' => 'getLockTime',
@@ -250,7 +221,6 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
             'tagIndex' => 'getTagIndex',
             'tagCondition' => 'getTagCondition',
             'action' => 'getAction',
-            'mode' => 'getMode',
             'conditions' => 'getConditions',
             'unlockNum' => 'getUnlockNum',
             'domainAggregation' => 'getDomainAggregation',
@@ -318,9 +288,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['id'] = isset($data['id']) ? $data['id'] : null;
-        $this->container['producer'] = isset($data['producer']) ? $data['producer'] : null;
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
-        $this->container['url'] = isset($data['url']) ? $data['url'] : null;
         $this->container['limitNum'] = isset($data['limitNum']) ? $data['limitNum'] : null;
         $this->container['limitPeriod'] = isset($data['limitPeriod']) ? $data['limitPeriod'] : null;
         $this->container['lockTime'] = isset($data['lockTime']) ? $data['lockTime'] : null;
@@ -328,7 +296,6 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
         $this->container['tagIndex'] = isset($data['tagIndex']) ? $data['tagIndex'] : null;
         $this->container['tagCondition'] = isset($data['tagCondition']) ? $data['tagCondition'] : null;
         $this->container['action'] = isset($data['action']) ? $data['action'] : null;
-        $this->container['mode'] = isset($data['mode']) ? $data['mode'] : null;
         $this->container['conditions'] = isset($data['conditions']) ? $data['conditions'] : null;
         $this->container['unlockNum'] = isset($data['unlockNum']) ? $data['unlockNum'] : null;
         $this->container['domainAggregation'] = isset($data['domainAggregation']) ? $data['domainAggregation'] : null;
@@ -345,11 +312,41 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-            if (!is_null($this->container['unlockNum']) && ($this->container['unlockNum'] > 2147483647)) {
-                $invalidProperties[] = "invalid value for 'unlockNum', must be smaller than or equal to 2147483647.";
+            if (!is_null($this->container['name']) && (mb_strlen($this->container['name']) > 128)) {
+                $invalidProperties[] = "invalid value for 'name', the character length must be smaller than or equal to 128.";
             }
-            if (!is_null($this->container['unlockNum']) && ($this->container['unlockNum'] < 0)) {
-                $invalidProperties[] = "invalid value for 'unlockNum', must be bigger than or equal to 0.";
+            if (!is_null($this->container['name']) && (mb_strlen($this->container['name']) < 1)) {
+                $invalidProperties[] = "invalid value for 'name', the character length must be bigger than or equal to 1.";
+            }
+            if (!is_null($this->container['limitNum']) && ($this->container['limitNum'] > 2147483647)) {
+                $invalidProperties[] = "invalid value for 'limitNum', must be smaller than or equal to 2147483647.";
+            }
+            if (!is_null($this->container['limitNum']) && ($this->container['limitNum'] < 1)) {
+                $invalidProperties[] = "invalid value for 'limitNum', must be bigger than or equal to 1.";
+            }
+            if (!is_null($this->container['limitPeriod']) && ($this->container['limitPeriod'] > 3600)) {
+                $invalidProperties[] = "invalid value for 'limitPeriod', must be smaller than or equal to 3600.";
+            }
+            if (!is_null($this->container['limitPeriod']) && ($this->container['limitPeriod'] < 1)) {
+                $invalidProperties[] = "invalid value for 'limitPeriod', must be bigger than or equal to 1.";
+            }
+            if (!is_null($this->container['lockTime']) && ($this->container['lockTime'] > 65535)) {
+                $invalidProperties[] = "invalid value for 'lockTime', must be smaller than or equal to 65535.";
+            }
+            if (!is_null($this->container['lockTime']) && ($this->container['lockTime'] < 0)) {
+                $invalidProperties[] = "invalid value for 'lockTime', must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['tagType']) && (mb_strlen($this->container['tagType']) > 32768)) {
+                $invalidProperties[] = "invalid value for 'tagType', the character length must be smaller than or equal to 32768.";
+            }
+            if (!is_null($this->container['tagType']) && (mb_strlen($this->container['tagType']) < 0)) {
+                $invalidProperties[] = "invalid value for 'tagType', the character length must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['tagIndex']) && (mb_strlen($this->container['tagIndex']) > 2048)) {
+                $invalidProperties[] = "invalid value for 'tagIndex', the character length must be smaller than or equal to 2048.";
+            }
+            if (!is_null($this->container['tagIndex']) && (mb_strlen($this->container['tagIndex']) < 0)) {
+                $invalidProperties[] = "invalid value for 'tagIndex', the character length must be bigger than or equal to 0.";
             }
             if (!is_null($this->container['captchaLockTime']) && ($this->container['captchaLockTime'] > 3600)) {
                 $invalidProperties[] = "invalid value for 'captchaLockTime', must be smaller than or equal to 3600.";
@@ -396,32 +393,8 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets producer
-    *  判断是否是智能cc生成的规则
-    *
-    * @return int|null
-    */
-    public function getProducer()
-    {
-        return $this->container['producer'];
-    }
-
-    /**
-    * Sets producer
-    *
-    * @param int|null $producer 判断是否是智能cc生成的规则
-    *
-    * @return $this
-    */
-    public function setProducer($producer)
-    {
-        $this->container['producer'] = $producer;
-        return $this;
-    }
-
-    /**
     * Gets name
-    *  规则名称
+    *  规则名称。
     *
     * @return string|null
     */
@@ -433,7 +406,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 规则名称
+    * @param string|null $name 规则名称。
     *
     * @return $this
     */
@@ -444,34 +417,10 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets url
-    *  规则应用的url
-    *
-    * @return string|null
-    */
-    public function getUrl()
-    {
-        return $this->container['url'];
-    }
-
-    /**
-    * Sets url
-    *
-    * @param string|null $url 规则应用的url
-    *
-    * @return $this
-    */
-    public function setUrl($url)
-    {
-        $this->container['url'] = $url;
-        return $this;
-    }
-
-    /**
     * Gets limitNum
-    *  限速频率，单位为次，范围为1~2147483647
+    *  限制频率。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getLimitNum()
     {
@@ -481,7 +430,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets limitNum
     *
-    * @param string|null $limitNum 限速频率，单位为次，范围为1~2147483647
+    * @param int|null $limitNum 限制频率。
     *
     * @return $this
     */
@@ -493,9 +442,9 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets limitPeriod
-    *  限速周期，单位为秒，范围1~3600
+    *  限速周期。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getLimitPeriod()
     {
@@ -505,7 +454,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets limitPeriod
     *
-    * @param string|null $limitPeriod 限速周期，单位为秒，范围1~3600
+    * @param int|null $limitPeriod 限速周期。
     *
     * @return $this
     */
@@ -517,9 +466,9 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets lockTime
-    *  阻断时间，单位为秒，范围为0~65535
+    *  阻断时长。
     *
-    * @return string|null
+    * @return int|null
     */
     public function getLockTime()
     {
@@ -529,7 +478,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets lockTime
     *
-    * @param string|null $lockTime 阻断时间，单位为秒，范围为0~65535
+    * @param int|null $lockTime 阻断时长。
     *
     * @return $this
     */
@@ -541,7 +490,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets tagType
-    *  限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
+    *  限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
     *
     * @return string|null
     */
@@ -553,7 +502,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets tagType
     *
-    * @param string|null $tagType 限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
+    * @param string|null $tagType 限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
     *
     * @return $this
     */
@@ -565,7 +514,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets tagIndex
-    *  用户标识，当限速模式为用户限速(cookie或header)时
+    *  用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     *
     * @return string|null
     */
@@ -577,7 +526,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets tagIndex
     *
-    * @param string|null $tagIndex 用户标识，当限速模式为用户限速(cookie或header)时
+    * @param string|null $tagIndex 用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
     *
     * @return $this
     */
@@ -636,34 +585,10 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets mode
-    *  cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    *
-    * @return string|null
-    */
-    public function getMode()
-    {
-        return $this->container['mode'];
-    }
-
-    /**
-    * Sets mode
-    *
-    * @param string|null $mode cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-    *
-    * @return $this
-    */
-    public function setMode($mode)
-    {
-        $this->container['mode'] = $mode;
-        return $this;
-    }
-
-    /**
     * Gets conditions
-    *  cc规则防护规则限速条件
+    *  限速条件。
     *
-    * @return \HuaweiCloud\SDK\Aad\V2\Model\Condition[]|null
+    * @return \HuaweiCloud\SDK\Aad\V2\Model\FrequencyControlCondition[]|null
     */
     public function getConditions()
     {
@@ -673,7 +598,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets conditions
     *
-    * @param \HuaweiCloud\SDK\Aad\V2\Model\Condition[]|null $conditions cc规则防护规则限速条件
+    * @param \HuaweiCloud\SDK\Aad\V2\Model\FrequencyControlCondition[]|null $conditions 限速条件。
     *
     * @return $this
     */
@@ -685,7 +610,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets unlockNum
-    *  放行频率，单位为次，范围为0~2147483647
+    *  放行频率。
     *
     * @return int|null
     */
@@ -697,7 +622,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets unlockNum
     *
-    * @param int|null $unlockNum 放行频率，单位为次，范围为0~2147483647
+    * @param int|null $unlockNum 放行频率。
     *
     * @return $this
     */
@@ -709,7 +634,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets domainAggregation
-    *  域名聚合统计
+    *  域名聚合统计。
     *
     * @return bool|null
     */
@@ -721,7 +646,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets domainAggregation
     *
-    * @param bool|null $domainAggregation 域名聚合统计
+    * @param bool|null $domainAggregation 域名聚合统计。
     *
     * @return $this
     */
@@ -733,7 +658,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets regionAggregation
-    *  全局计数
+    *  全局计数。
     *
     * @return bool|null
     */
@@ -745,7 +670,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets regionAggregation
     *
-    * @param bool|null $regionAggregation 全局计数
+    * @param bool|null $regionAggregation 全局计数。
     *
     * @return $this
     */
@@ -757,7 +682,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets captchaLockTime
-    *  锁定验证时间
+    *  锁定验证。
     *
     * @return int|null
     */
@@ -769,7 +694,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets captchaLockTime
     *
-    * @param int|null $captchaLockTime 锁定验证时间
+    * @param int|null $captchaLockTime 锁定验证。
     *
     * @return $this
     */
@@ -781,7 +706,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
 
     /**
     * Gets grayscaleTime
-    *  是否灰度生效
+    *  是否灰度生效。 - false：立即生效。
     *
     * @return bool|null
     */
@@ -793,7 +718,7 @@ class FrequencyControlRule implements ModelInterface, ArrayAccess
     /**
     * Sets grayscaleTime
     *
-    * @param bool|null $grayscaleTime 是否灰度生效
+    * @param bool|null $grayscaleTime 是否灰度生效。 - false：立即生效。
     *
     * @return $this
     */

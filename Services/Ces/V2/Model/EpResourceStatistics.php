@@ -20,11 +20,11 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * extendRelationId  **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * extendRelationId  **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
+    * unhealthy  **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -38,11 +38,11 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * extendRelationId  **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * extendRelationId  **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
+    * unhealthy  **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -77,11 +77,11 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * extendRelationId  **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * extendRelationId  **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
+    * unhealthy  **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -95,11 +95,11 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * extendRelationId  **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * extendRelationId  **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
+    * unhealthy  **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -113,11 +113,11 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * extendRelationId  **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
-    * unhealthy  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
-    * total  **参数解释** 资源总数。 **取值范围** 0-9999999
-    * eventUnhealthy  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
-    * namespaces  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * extendRelationId  **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
+    * unhealthy  **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * total  **参数解释**： 资源总数。 **取值范围**： 0-9999999
+    * eventUnhealthy  **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
+    * namespaces  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @var string[]
     */
@@ -251,7 +251,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets extendRelationId
-    *  **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
+    *  **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
     *
     * @return string|null
     */
@@ -263,7 +263,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets extendRelationId
     *
-    * @param string|null $extendRelationId **参数解释** 企业项目ID。 **取值范围** 长度[0,64]个字符.
+    * @param string|null $extendRelationId **参数解释**： 企业项目ID。 **取值范围**： 长度0到64个字符。
     *
     * @return $this
     */
@@ -275,7 +275,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets unhealthy
-    *  **参数解释** 告警中的资源数。 **取值范围** 0-9999999
+    *  **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -287,7 +287,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets unhealthy
     *
-    * @param int|null $unhealthy **参数解释** 告警中的资源数。 **取值范围** 0-9999999
+    * @param int|null $unhealthy **参数解释**： 当前企业项目下指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return $this
     */
@@ -299,7 +299,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets total
-    *  **参数解释** 资源总数。 **取值范围** 0-9999999
+    *  **参数解释**： 资源总数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -311,7 +311,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets total
     *
-    * @param int|null $total **参数解释** 资源总数。 **取值范围** 0-9999999
+    * @param int|null $total **参数解释**： 资源总数。 **取值范围**： 0-9999999
     *
     * @return $this
     */
@@ -323,7 +323,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets eventUnhealthy
-    *  **参数解释** 已触发的资源数。 **取值范围** 0-9999999
+    *  **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -335,7 +335,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets eventUnhealthy
     *
-    * @param int|null $eventUnhealthy **参数解释** 已触发的资源数。 **取值范围** 0-9999999
+    * @param int|null $eventUnhealthy **参数解释**： 当前企业项目下事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999
     *
     * @return $this
     */
@@ -347,7 +347,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets namespaces
-    *  **参数解释** 资源类型数。 **取值范围** 0-9999999
+    *  **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @return int|null
     */
@@ -359,7 +359,7 @@ class EpResourceStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets namespaces
     *
-    * @param int|null $namespaces **参数解释** 资源类型数。 **取值范围** 0-9999999
+    * @param int|null $namespaces **参数解释**： 资源类型数。 **取值范围**： 0-9999999
     *
     * @return $this
     */

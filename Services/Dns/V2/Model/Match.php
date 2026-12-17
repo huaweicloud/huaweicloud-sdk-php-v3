@@ -20,8 +20,8 @@ class Match implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * key  键。当前值限定为resource_name。
-    * value  值。每个值最大长度255个unicode字符。
+    * key  **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
+    * value  **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class Match implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * key  键。当前值限定为resource_name。
-    * value  值。每个值最大长度255个unicode字符。
+    * key  **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
+    * value  **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class Match implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * key  键。当前值限定为resource_name。
-    * value  值。每个值最大长度255个unicode字符。
+    * key  **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
+    * value  **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class Match implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * key  键。当前值限定为resource_name。
-    * value  值。每个值最大长度255个unicode字符。
+    * key  **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
+    * value  **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class Match implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * key  键。当前值限定为resource_name。
-    * value  值。每个值最大长度255个unicode字符。
+    * key  **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
+    * value  **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -188,7 +188,7 @@ class Match implements ModelInterface, ArrayAccess
 
     /**
     * Gets key
-    *  键。当前值限定为resource_name。
+    *  **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -200,7 +200,7 @@ class Match implements ModelInterface, ArrayAccess
     /**
     * Sets key
     *
-    * @param string $key 键。当前值限定为resource_name。
+    * @param string $key **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -212,7 +212,7 @@ class Match implements ModelInterface, ArrayAccess
 
     /**
     * Gets value
-    *  值。每个值最大长度255个unicode字符。
+    *  **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -224,7 +224,7 @@ class Match implements ModelInterface, ArrayAccess
     /**
     * Sets value
     *
-    * @param string|null $value 值。每个值最大长度255个unicode字符。
+    * @param string|null $value **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
     *
     * @return $this
     */

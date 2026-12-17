@@ -25,6 +25,8 @@ class VolumeResponse implements ModelInterface, ArrayAccess
     * url  **参数解释**：当category为OBS、OBSFS时，挂载存储源路径。 **参数约束**：不涉及
     * status  **参数解释**：存储状态 - MOUNTING: 正在挂载中； - MOUNTED: 已挂载成功； - UNMOUNTING: 正在卸载中； - UNMOUNTED: 已卸载完成； - MOUNT_FAILED: 挂载失败 - UNMOUNT_FAILED：卸载失败； **参数约束**：不涉及
     * mountType  **参数解释**：存储挂载类型，枚举类。 **约束限制**：无限制。 - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
     *
     * @var string[]
     */
@@ -33,7 +35,9 @@ class VolumeResponse implements ModelInterface, ArrayAccess
             'mountPath' => 'string',
             'url' => 'string',
             'status' => 'string',
-            'mountType' => 'string'
+            'mountType' => 'string',
+            'mountOptions' => 'string[]',
+            'readOnly' => 'bool'
     ];
 
     /**
@@ -43,6 +47,8 @@ class VolumeResponse implements ModelInterface, ArrayAccess
     * url  **参数解释**：当category为OBS、OBSFS时，挂载存储源路径。 **参数约束**：不涉及
     * status  **参数解释**：存储状态 - MOUNTING: 正在挂载中； - MOUNTED: 已挂载成功； - UNMOUNTING: 正在卸载中； - UNMOUNTED: 已卸载完成； - MOUNT_FAILED: 挂载失败 - UNMOUNT_FAILED：卸载失败； **参数约束**：不涉及
     * mountType  **参数解释**：存储挂载类型，枚举类。 **约束限制**：无限制。 - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
     *
     * @var string[]
     */
@@ -51,7 +57,9 @@ class VolumeResponse implements ModelInterface, ArrayAccess
         'mountPath' => null,
         'url' => null,
         'status' => null,
-        'mountType' => null
+        'mountType' => null,
+        'mountOptions' => null,
+        'readOnly' => null
     ];
 
     /**
@@ -82,6 +90,8 @@ class VolumeResponse implements ModelInterface, ArrayAccess
     * url  **参数解释**：当category为OBS、OBSFS时，挂载存储源路径。 **参数约束**：不涉及
     * status  **参数解释**：存储状态 - MOUNTING: 正在挂载中； - MOUNTED: 已挂载成功； - UNMOUNTING: 正在卸载中； - UNMOUNTED: 已卸载完成； - MOUNT_FAILED: 挂载失败 - UNMOUNT_FAILED：卸载失败； **参数约束**：不涉及
     * mountType  **参数解释**：存储挂载类型，枚举类。 **约束限制**：无限制。 - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
     *
     * @var string[]
     */
@@ -90,7 +100,9 @@ class VolumeResponse implements ModelInterface, ArrayAccess
             'mountPath' => 'mount_path',
             'url' => 'url',
             'status' => 'status',
-            'mountType' => 'mount_type'
+            'mountType' => 'mount_type',
+            'mountOptions' => 'mount_options',
+            'readOnly' => 'read_only'
     ];
 
     /**
@@ -100,6 +112,8 @@ class VolumeResponse implements ModelInterface, ArrayAccess
     * url  **参数解释**：当category为OBS、OBSFS时，挂载存储源路径。 **参数约束**：不涉及
     * status  **参数解释**：存储状态 - MOUNTING: 正在挂载中； - MOUNTED: 已挂载成功； - UNMOUNTING: 正在卸载中； - UNMOUNTED: 已卸载完成； - MOUNT_FAILED: 挂载失败 - UNMOUNT_FAILED：卸载失败； **参数约束**：不涉及
     * mountType  **参数解释**：存储挂载类型，枚举类。 **约束限制**：无限制。 - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
     *
     * @var string[]
     */
@@ -108,7 +122,9 @@ class VolumeResponse implements ModelInterface, ArrayAccess
             'mountPath' => 'setMountPath',
             'url' => 'setUrl',
             'status' => 'setStatus',
-            'mountType' => 'setMountType'
+            'mountType' => 'setMountType',
+            'mountOptions' => 'setMountOptions',
+            'readOnly' => 'setReadOnly'
     ];
 
     /**
@@ -118,6 +134,8 @@ class VolumeResponse implements ModelInterface, ArrayAccess
     * url  **参数解释**：当category为OBS、OBSFS时，挂载存储源路径。 **参数约束**：不涉及
     * status  **参数解释**：存储状态 - MOUNTING: 正在挂载中； - MOUNTED: 已挂载成功； - UNMOUNTING: 正在卸载中； - UNMOUNTED: 已卸载完成； - MOUNT_FAILED: 挂载失败 - UNMOUNT_FAILED：卸载失败； **参数约束**：不涉及
     * mountType  **参数解释**：存储挂载类型，枚举类。 **约束限制**：无限制。 - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+    * mountOptions  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    * readOnly  **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
     *
     * @var string[]
     */
@@ -126,7 +144,9 @@ class VolumeResponse implements ModelInterface, ArrayAccess
             'mountPath' => 'getMountPath',
             'url' => 'getUrl',
             'status' => 'getStatus',
-            'mountType' => 'getMountType'
+            'mountType' => 'getMountType',
+            'mountOptions' => 'getMountOptions',
+            'readOnly' => 'getReadOnly'
     ];
 
     /**
@@ -247,6 +267,8 @@ class VolumeResponse implements ModelInterface, ArrayAccess
         $this->container['url'] = isset($data['url']) ? $data['url'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['mountType'] = isset($data['mountType']) ? $data['mountType'] : null;
+        $this->container['mountOptions'] = isset($data['mountOptions']) ? $data['mountOptions'] : null;
+        $this->container['readOnly'] = isset($data['readOnly']) ? $data['readOnly'] : null;
     }
 
     /**
@@ -424,6 +446,54 @@ class VolumeResponse implements ModelInterface, ArrayAccess
     public function setMountType($mountType)
     {
         $this->container['mountType'] = $mountType;
+        return $this;
+    }
+
+    /**
+    * Gets mountOptions
+    *  **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    *
+    * @return string[]|null
+    */
+    public function getMountOptions()
+    {
+        return $this->container['mountOptions'];
+    }
+
+    /**
+    * Sets mountOptions
+    *
+    * @param string[]|null $mountOptions **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+    *
+    * @return $this
+    */
+    public function setMountOptions($mountOptions)
+    {
+        $this->container['mountOptions'] = $mountOptions;
+        return $this;
+    }
+
+    /**
+    * Gets readOnly
+    *  **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
+    *
+    * @return bool|null
+    */
+    public function getReadOnly()
+    {
+        return $this->container['readOnly'];
+    }
+
+    /**
+    * Sets readOnly
+    *
+    * @param bool|null $readOnly **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
+    *
+    * @return $this
+    */
+    public function setReadOnly($readOnly)
+    {
+        $this->container['readOnly'] = $readOnly;
         return $this;
     }
 

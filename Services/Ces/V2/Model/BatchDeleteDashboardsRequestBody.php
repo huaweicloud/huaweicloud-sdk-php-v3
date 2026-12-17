@@ -20,7 +20,7 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * dashboardIds  **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    * dashboardIds  **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * dashboardIds  **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    * dashboardIds  **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * dashboardIds  **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    * dashboardIds  **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * dashboardIds  **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    * dashboardIds  **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * dashboardIds  **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    * dashboardIds  **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
     * @var string[]
     */
@@ -158,6 +158,9 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+        if ($this->container['dashboardIds'] === null) {
+            $invalidProperties[] = "'dashboardIds' can't be null";
+        }
         return $invalidProperties;
     }
 
@@ -174,9 +177,9 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets dashboardIds
-    *  **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    *  **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
-    * @return string[]|null
+    * @return string[]
     */
     public function getDashboardIds()
     {
@@ -186,7 +189,7 @@ class BatchDeleteDashboardsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets dashboardIds
     *
-    * @param string[]|null $dashboardIds **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50]
+    * @param string[] $dashboardIds **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。
     *
     * @return $this
     */

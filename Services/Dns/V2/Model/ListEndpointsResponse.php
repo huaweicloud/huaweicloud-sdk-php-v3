@@ -21,7 +21,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * endpoints  查询终端节点列表响应。
+    * endpoints  **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * endpoints  查询终端节点列表响应。
+    * endpoints  **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * endpoints  查询终端节点列表响应。
+    * endpoints  **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * endpoints  查询终端节点列表响应。
+    * endpoints  **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * endpoints  查询终端节点列表响应。
+    * endpoints  **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     * metadata  metadata
     *
     * @var string[]
@@ -186,7 +186,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets endpoints
-    *  查询终端节点列表响应。
+    *  **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\EndpointResp[]|null
     */
@@ -198,7 +198,7 @@ class ListEndpointsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets endpoints
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\EndpointResp[]|null $endpoints 查询终端节点列表响应。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\EndpointResp[]|null $endpoints **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
     *
     * @return $this
     */

@@ -23,18 +23,18 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * id  **参数解释：** 域名ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 域名。 **取值范围：** 不涉及。
-    * description  **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    * description  **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     * email  **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **取值范围：** 不涉及。
-    * zoneType  **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    * zoneType  **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     * ttl  **参数解释：** 该域名下SOA记录中的有效缓存时间，以秒为单位。 **取值范围：** 1~2147483647。
     * serial  **参数解释：** 该域名下SOA记录中用于标识域名文件变更的序列值，用于主从节点同步。 **取值范围：** 不涉及。
     * status  **参数解释：** 公网域名状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
     * recordNum  **参数解释：** 该域名下的记录集个数。 **取值范围：** 不涉及。
     * poolId  **参数解释：** 托管该域名的pool，由系统分配。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * enterpriseProjectId  **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。
-    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     * links  links
     * projectId  **参数解释：** 域名所属的项目ID。 **取值范围：** 不涉及。
     *
@@ -63,18 +63,18 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * id  **参数解释：** 域名ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 域名。 **取值范围：** 不涉及。
-    * description  **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    * description  **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     * email  **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **取值范围：** 不涉及。
-    * zoneType  **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    * zoneType  **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     * ttl  **参数解释：** 该域名下SOA记录中的有效缓存时间，以秒为单位。 **取值范围：** 1~2147483647。
     * serial  **参数解释：** 该域名下SOA记录中用于标识域名文件变更的序列值，用于主从节点同步。 **取值范围：** 不涉及。
     * status  **参数解释：** 公网域名状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
     * recordNum  **参数解释：** 该域名下的记录集个数。 **取值范围：** 不涉及。
     * poolId  **参数解释：** 托管该域名的pool，由系统分配。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * enterpriseProjectId  **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。
-    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     * links  links
     * projectId  **参数解释：** 域名所属的项目ID。 **取值范围：** 不涉及。
     *
@@ -124,18 +124,18 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     * and the value is the original name
     * id  **参数解释：** 域名ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 域名。 **取值范围：** 不涉及。
-    * description  **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    * description  **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     * email  **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **取值范围：** 不涉及。
-    * zoneType  **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    * zoneType  **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     * ttl  **参数解释：** 该域名下SOA记录中的有效缓存时间，以秒为单位。 **取值范围：** 1~2147483647。
     * serial  **参数解释：** 该域名下SOA记录中用于标识域名文件变更的序列值，用于主从节点同步。 **取值范围：** 不涉及。
     * status  **参数解释：** 公网域名状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
     * recordNum  **参数解释：** 该域名下的记录集个数。 **取值范围：** 不涉及。
     * poolId  **参数解释：** 托管该域名的pool，由系统分配。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * enterpriseProjectId  **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。
-    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     * links  links
     * projectId  **参数解释：** 域名所属的项目ID。 **取值范围：** 不涉及。
     *
@@ -164,18 +164,18 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * id  **参数解释：** 域名ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 域名。 **取值范围：** 不涉及。
-    * description  **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    * description  **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     * email  **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **取值范围：** 不涉及。
-    * zoneType  **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    * zoneType  **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     * ttl  **参数解释：** 该域名下SOA记录中的有效缓存时间，以秒为单位。 **取值范围：** 1~2147483647。
     * serial  **参数解释：** 该域名下SOA记录中用于标识域名文件变更的序列值，用于主从节点同步。 **取值范围：** 不涉及。
     * status  **参数解释：** 公网域名状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
     * recordNum  **参数解释：** 该域名下的记录集个数。 **取值范围：** 不涉及。
     * poolId  **参数解释：** 托管该域名的pool，由系统分配。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * enterpriseProjectId  **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。
-    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     * links  links
     * projectId  **参数解释：** 域名所属的项目ID。 **取值范围：** 不涉及。
     *
@@ -204,18 +204,18 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * id  **参数解释：** 域名ID。 **取值范围：** 不涉及。
     * name  **参数解释：** 域名。 **取值范围：** 不涉及。
-    * description  **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    * description  **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     * email  **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **取值范围：** 不涉及。
-    * zoneType  **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    * zoneType  **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     * ttl  **参数解释：** 该域名下SOA记录中的有效缓存时间，以秒为单位。 **取值范围：** 1~2147483647。
     * serial  **参数解释：** 该域名下SOA记录中用于标识域名文件变更的序列值，用于主从节点同步。 **取值范围：** 不涉及。
     * status  **参数解释：** 公网域名状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
     * recordNum  **参数解释：** 该域名下的记录集个数。 **取值范围：** 不涉及。
     * poolId  **参数解释：** 托管该域名的pool，由系统分配。 **取值范围：** 不涉及。
-    * createdAt  **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
-    * updatedAt  **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * createdAt  **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
+    * updatedAt  **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     * enterpriseProjectId  **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。
-    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    * masters  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     * links  links
     * projectId  **参数解释：** 域名所属的项目ID。 **取值范围：** 不涉及。
     *
@@ -388,7 +388,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    *  **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -400,7 +400,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+    * @param string|null $description **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -436,7 +436,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets zoneType
-    *  **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    *  **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     *
     * @return string|null
     */
@@ -448,7 +448,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     /**
     * Sets zoneType
     *
-    * @param string|null $zoneType **参数解释：** 域名类型。 **取值范围：** public：公网域名
+    * @param string|null $zoneType **参数解释：** 域名类型。 **取值范围：** - public：公网域名
     *
     * @return $this
     */
@@ -580,7 +580,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -592,7 +592,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $createdAt **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -604,7 +604,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    *  **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -616,7 +616,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+    * @param string|null $updatedAt **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -652,7 +652,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets masters
-    *  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    *  **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     *
     * @return string[]|null
     */
@@ -664,7 +664,7 @@ class ShowPublicZoneResponse implements ModelInterface, ArrayAccess
     /**
     * Sets masters
     *
-    * @param string[]|null $masters **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+    * @param string[]|null $masters **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
     *
     * @return $this
     */

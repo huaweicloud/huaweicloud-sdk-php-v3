@@ -21,7 +21,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * quotas  配额项数据。
+    * quotas  **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @var string[]
     */
@@ -31,7 +31,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * quotas  配额项数据。
+    * quotas  **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @var string[]
     */
@@ -62,7 +62,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * quotas  配额项数据。
+    * quotas  **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @var string[]
     */
@@ -72,7 +72,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * quotas  配额项数据。
+    * quotas  **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @var string[]
     */
@@ -82,7 +82,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * quotas  配额项数据。
+    * quotas  **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @var string[]
     */
@@ -175,7 +175,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets quotas
-    *  配额项数据。
+    *  **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\DomainQuotaResponseQuotas[]|null
     */
@@ -187,7 +187,7 @@ class ShowDomainQuotaResponse implements ModelInterface, ArrayAccess
     /**
     * Sets quotas
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\DomainQuotaResponseQuotas[]|null $quotas 配额项数据。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\DomainQuotaResponseQuotas[]|null $quotas **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
     *
     * @return $this
     */

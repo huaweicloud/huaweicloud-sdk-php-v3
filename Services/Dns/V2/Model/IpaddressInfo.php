@@ -20,8 +20,8 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * subnetId  子网的ID。
-    * ip  自定义IP地址，需在子网的网段内部。
+    * subnetId  **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ip  **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * subnetId  子网的ID。
-    * ip  自定义IP地址，需在子网的网段内部。
+    * subnetId  **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ip  **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * subnetId  子网的ID。
-    * ip  自定义IP地址，需在子网的网段内部。
+    * subnetId  **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ip  **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * subnetId  子网的ID。
-    * ip  自定义IP地址，需在子网的网段内部。
+    * subnetId  **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ip  **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * subnetId  子网的ID。
-    * ip  自定义IP地址，需在子网的网段内部。
+    * subnetId  **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+    * ip  **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -194,7 +194,7 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets subnetId
-    *  子网的ID。
+    *  **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -206,7 +206,7 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
     /**
     * Sets subnetId
     *
-    * @param string $subnetId 子网的ID。
+    * @param string $subnetId **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -218,7 +218,7 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets ip
-    *  自定义IP地址，需在子网的网段内部。
+    *  **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -230,7 +230,7 @@ class IpaddressInfo implements ModelInterface, ArrayAccess
     /**
     * Sets ip
     *
-    * @param string|null $ip 自定义IP地址，需在子网的网段内部。
+    * @param string|null $ip **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

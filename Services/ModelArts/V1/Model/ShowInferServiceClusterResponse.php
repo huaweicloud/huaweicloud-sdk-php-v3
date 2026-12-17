@@ -21,7 +21,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     * logicClusterId  **参数解释：** 资源池cceID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源当前状态。 **取值范围：** - ACTIVE ：开启。 - PENDING ：待处理。 - INITIALIZING ：初始化中。 - INITIALIZE_FAILED ：初始化失败。 - DELETED ：已删除。 - DELETING ：删除中。 - DELETE_FAILED ：删除失败。 - MIGRATING : 迁移中。
     * poolId  **参数解释：** 专属资源池ID。 **取值范围：** 不涉及。
@@ -53,7 +53,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     * logicClusterId  **参数解释：** 资源池cceID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源当前状态。 **取值范围：** - ACTIVE ：开启。 - PENDING ：待处理。 - INITIALIZING ：初始化中。 - INITIALIZE_FAILED ：初始化失败。 - DELETED ：已删除。 - DELETING ：删除中。 - DELETE_FAILED ：删除失败。 - MIGRATING : 迁移中。
     * poolId  **参数解释：** 专属资源池ID。 **取值范围：** 不涉及。
@@ -106,7 +106,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     * logicClusterId  **参数解释：** 资源池cceID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源当前状态。 **取值范围：** - ACTIVE ：开启。 - PENDING ：待处理。 - INITIALIZING ：初始化中。 - INITIALIZE_FAILED ：初始化失败。 - DELETED ：已删除。 - DELETING ：删除中。 - DELETE_FAILED ：删除失败。 - MIGRATING : 迁移中。
     * poolId  **参数解释：** 专属资源池ID。 **取值范围：** 不涉及。
@@ -138,7 +138,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     * logicClusterId  **参数解释：** 资源池cceID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源当前状态。 **取值范围：** - ACTIVE ：开启。 - PENDING ：待处理。 - INITIALIZING ：初始化中。 - INITIALIZE_FAILED ：初始化失败。 - DELETED ：已删除。 - DELETING ：删除中。 - DELETE_FAILED ：删除失败。 - MIGRATING : 迁移中。
     * poolId  **参数解释：** 专属资源池ID。 **取值范围：** 不涉及。
@@ -170,7 +170,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * workspaceId  **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     * logicClusterId  **参数解释：** 资源池cceID。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源当前状态。 **取值范围：** - ACTIVE ：开启。 - PENDING ：待处理。 - INITIALIZING ：初始化中。 - INITIALIZE_FAILED ：初始化失败。 - DELETED ：已删除。 - DELETING ：删除中。 - DELETE_FAILED ：删除失败。 - MIGRATING : 迁移中。
     * poolId  **参数解释：** 专属资源池ID。 **取值范围：** 不涉及。
@@ -381,7 +381,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets workspaceId
-    *  **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    *  **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -393,7 +393,7 @@ class ShowInferServiceClusterResponse implements ModelInterface, ArrayAccess
     /**
     * Sets workspaceId
     *
-    * @param string|null $workspaceId **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+    * @param string|null $workspaceId **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
     *
     * @return $this
     */

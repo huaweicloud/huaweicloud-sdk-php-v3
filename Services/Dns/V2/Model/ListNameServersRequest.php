@@ -20,8 +20,8 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * type  待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
-    * region  待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    * type  **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
+    * region  **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * type  待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
-    * region  待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    * type  **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
+    * region  **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * type  待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
-    * region  待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    * type  **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
+    * region  **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * type  待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
-    * region  待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    * type  **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
+    * region  **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * type  待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
-    * region  待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    * type  **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
+    * region  **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -185,7 +185,7 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
+    *  **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -197,7 +197,7 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string|null $type 待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
+    * @param string|null $type **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
     *
     * @return $this
     */
@@ -209,7 +209,7 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets region
-    *  待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    *  **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return string|null
     */
@@ -221,7 +221,7 @@ class ListNameServersRequest implements ModelInterface, ArrayAccess
     /**
     * Sets region
     *
-    * @param string|null $region 待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+    * @param string|null $region **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
     *
     * @return $this
     */

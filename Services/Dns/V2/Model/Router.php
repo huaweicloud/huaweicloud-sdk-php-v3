@@ -20,8 +20,8 @@ class Router implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * routerId  关联VPC的ID。
-    * routerRegion  关联VPC所在的region。
+    * routerId  **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
+    * routerRegion  **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
     *
     * @var string[]
@@ -34,8 +34,8 @@ class Router implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * routerId  关联VPC的ID。
-    * routerRegion  关联VPC所在的region。
+    * routerId  **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
+    * routerRegion  **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
     *
     * @var string[]
@@ -69,8 +69,8 @@ class Router implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * routerId  关联VPC的ID。
-    * routerRegion  关联VPC所在的region。
+    * routerId  **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
+    * routerRegion  **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
     *
     * @var string[]
@@ -83,8 +83,8 @@ class Router implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * routerId  关联VPC的ID。
-    * routerRegion  关联VPC所在的region。
+    * routerId  **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
+    * routerRegion  **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
     *
     * @var string[]
@@ -97,8 +97,8 @@ class Router implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * routerId  关联VPC的ID。
-    * routerRegion  关联VPC所在的region。
+    * routerId  **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
+    * routerRegion  **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     * status  **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
     *
     * @var string[]
@@ -199,7 +199,7 @@ class Router implements ModelInterface, ArrayAccess
 
     /**
     * Gets routerId
-    *  关联VPC的ID。
+    *  **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
     *
     * @return string
     */
@@ -211,7 +211,7 @@ class Router implements ModelInterface, ArrayAccess
     /**
     * Sets routerId
     *
-    * @param string $routerId 关联VPC的ID。
+    * @param string $routerId **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -223,7 +223,7 @@ class Router implements ModelInterface, ArrayAccess
 
     /**
     * Gets routerRegion
-    *  关联VPC所在的region。
+    *  **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -235,7 +235,7 @@ class Router implements ModelInterface, ArrayAccess
     /**
     * Sets routerRegion
     *
-    * @param string|null $routerRegion 关联VPC所在的region。
+    * @param string|null $routerRegion **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
     *
     * @return $this
     */

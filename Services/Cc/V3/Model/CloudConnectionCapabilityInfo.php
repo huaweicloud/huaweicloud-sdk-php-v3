@@ -28,7 +28,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
     * isSupport  是否支持云连接能力。
     * bandwidth  bandwidth
     * supportRegions  租户支持的区域列表。
-    * supportSites  租户支持的Site列表。
+    * supportList  租户支持的列表。
     * resourceType  resourceType
     *
     * @var string[]
@@ -42,7 +42,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
             'isSupport' => 'bool',
             'bandwidth' => '\HuaweiCloud\SDK\Cc\V3\Model\CloudConnectionDomainBandwidthValue',
             'supportRegions' => 'string[]',
-            'supportSites' => 'string[]',
+            'supportList' => 'string[]',
             'resourceType' => '\HuaweiCloud\SDK\Cc\V3\Model\CloudConnectionCapabilityKeyEnum'
     ];
 
@@ -56,7 +56,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
     * isSupport  是否支持云连接能力。
     * bandwidth  bandwidth
     * supportRegions  租户支持的区域列表。
-    * supportSites  租户支持的Site列表。
+    * supportList  租户支持的列表。
     * resourceType  resourceType
     *
     * @var string[]
@@ -70,7 +70,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
         'isSupport' => null,
         'bandwidth' => null,
         'supportRegions' => null,
-        'supportSites' => null,
+        'supportList' => null,
         'resourceType' => null
     ];
 
@@ -105,7 +105,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
     * isSupport  是否支持云连接能力。
     * bandwidth  bandwidth
     * supportRegions  租户支持的区域列表。
-    * supportSites  租户支持的Site列表。
+    * supportList  租户支持的列表。
     * resourceType  resourceType
     *
     * @var string[]
@@ -119,7 +119,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
             'isSupport' => 'is_support',
             'bandwidth' => 'bandwidth',
             'supportRegions' => 'support_regions',
-            'supportSites' => 'support_sites',
+            'supportList' => 'support_list',
             'resourceType' => 'resource_type'
     ];
 
@@ -133,7 +133,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
     * isSupport  是否支持云连接能力。
     * bandwidth  bandwidth
     * supportRegions  租户支持的区域列表。
-    * supportSites  租户支持的Site列表。
+    * supportList  租户支持的列表。
     * resourceType  resourceType
     *
     * @var string[]
@@ -147,7 +147,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
             'isSupport' => 'setIsSupport',
             'bandwidth' => 'setBandwidth',
             'supportRegions' => 'setSupportRegions',
-            'supportSites' => 'setSupportSites',
+            'supportList' => 'setSupportList',
             'resourceType' => 'setResourceType'
     ];
 
@@ -161,7 +161,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
     * isSupport  是否支持云连接能力。
     * bandwidth  bandwidth
     * supportRegions  租户支持的区域列表。
-    * supportSites  租户支持的Site列表。
+    * supportList  租户支持的列表。
     * resourceType  resourceType
     *
     * @var string[]
@@ -175,7 +175,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
             'isSupport' => 'getIsSupport',
             'bandwidth' => 'getBandwidth',
             'supportRegions' => 'getSupportRegions',
-            'supportSites' => 'getSupportSites',
+            'supportList' => 'getSupportList',
             'resourceType' => 'getResourceType'
     ];
 
@@ -245,7 +245,7 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
         $this->container['isSupport'] = isset($data['isSupport']) ? $data['isSupport'] : null;
         $this->container['bandwidth'] = isset($data['bandwidth']) ? $data['bandwidth'] : null;
         $this->container['supportRegions'] = isset($data['supportRegions']) ? $data['supportRegions'] : null;
-        $this->container['supportSites'] = isset($data['supportSites']) ? $data['supportSites'] : null;
+        $this->container['supportList'] = isset($data['supportList']) ? $data['supportList'] : null;
         $this->container['resourceType'] = isset($data['resourceType']) ? $data['resourceType'] : null;
     }
 
@@ -305,8 +305,8 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
         if ($this->container['supportRegions'] === null) {
             $invalidProperties[] = "'supportRegions' can't be null";
         }
-        if ($this->container['supportSites'] === null) {
-            $invalidProperties[] = "'supportSites' can't be null";
+        if ($this->container['supportList'] === null) {
+            $invalidProperties[] = "'supportList' can't be null";
         }
         return $invalidProperties;
     }
@@ -515,26 +515,26 @@ class CloudConnectionCapabilityInfo implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets supportSites
-    *  租户支持的Site列表。
+    * Gets supportList
+    *  租户支持的列表。
     *
     * @return string[]
     */
-    public function getSupportSites()
+    public function getSupportList()
     {
-        return $this->container['supportSites'];
+        return $this->container['supportList'];
     }
 
     /**
-    * Sets supportSites
+    * Sets supportList
     *
-    * @param string[] $supportSites 租户支持的Site列表。
+    * @param string[] $supportList 租户支持的列表。
     *
     * @return $this
     */
-    public function setSupportSites($supportSites)
+    public function setSupportList($supportList)
     {
-        $this->container['supportSites'] = $supportSites;
+        $this->container['supportList'] = $supportList;
         return $this;
     }
 

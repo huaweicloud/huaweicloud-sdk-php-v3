@@ -22,6 +22,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * id  id
     * name  name
+    * mode  部署模式。Single为单机，Ha为主备。
     * status  status
     * managedInstanceId  关联的PG实例ID。
     *
@@ -30,6 +31,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     protected static $openAPITypes = [
             'id' => 'string',
             'name' => 'string',
+            'mode' => 'string',
             'status' => 'string',
             'managedInstanceId' => 'string'
     ];
@@ -38,6 +40,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * id  id
     * name  name
+    * mode  部署模式。Single为单机，Ha为主备。
     * status  status
     * managedInstanceId  关联的PG实例ID。
     *
@@ -46,6 +49,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     protected static $openAPIFormats = [
         'id' => null,
         'name' => null,
+        'mode' => null,
         'status' => null,
         'managedInstanceId' => null
     ];
@@ -75,6 +79,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     * and the value is the original name
     * id  id
     * name  name
+    * mode  部署模式。Single为单机，Ha为主备。
     * status  status
     * managedInstanceId  关联的PG实例ID。
     *
@@ -83,6 +88,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     protected static $attributeMap = [
             'id' => 'id',
             'name' => 'name',
+            'mode' => 'mode',
             'status' => 'status',
             'managedInstanceId' => 'managed_instance_id'
     ];
@@ -91,6 +97,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * id  id
     * name  name
+    * mode  部署模式。Single为单机，Ha为主备。
     * status  status
     * managedInstanceId  关联的PG实例ID。
     *
@@ -99,6 +106,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     protected static $setters = [
             'id' => 'setId',
             'name' => 'setName',
+            'mode' => 'setMode',
             'status' => 'setStatus',
             'managedInstanceId' => 'setManagedInstanceId'
     ];
@@ -107,6 +115,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * id  id
     * name  name
+    * mode  部署模式。Single为单机，Ha为主备。
     * status  status
     * managedInstanceId  关联的PG实例ID。
     *
@@ -115,6 +124,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     protected static $getters = [
             'id' => 'getId',
             'name' => 'getName',
+            'mode' => 'getMode',
             'status' => 'getStatus',
             'managedInstanceId' => 'getManagedInstanceId'
     ];
@@ -159,7 +169,22 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const MODE_SINGLE = 'Single';
+    const MODE_HA = 'Ha';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getModeAllowableValues()
+    {
+        return [
+            self::MODE_SINGLE,
+            self::MODE_HA,
+        ];
+    }
 
 
     /**
@@ -179,6 +204,7 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     {
         $this->container['id'] = isset($data['id']) ? $data['id'] : null;
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
+        $this->container['mode'] = isset($data['mode']) ? $data['mode'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['managedInstanceId'] = isset($data['managedInstanceId']) ? $data['managedInstanceId'] : null;
     }
@@ -191,6 +217,14 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            $allowedValues = $this->getModeAllowableValues();
+                if (!is_null($this->container['mode']) && !in_array($this->container['mode'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'mode', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
         return $invalidProperties;
     }
 
@@ -250,6 +284,30 @@ class AIApplicationListItem implements ModelInterface, ArrayAccess
     public function setName($name)
     {
         $this->container['name'] = $name;
+        return $this;
+    }
+
+    /**
+    * Gets mode
+    *  部署模式。Single为单机，Ha为主备。
+    *
+    * @return string|null
+    */
+    public function getMode()
+    {
+        return $this->container['mode'];
+    }
+
+    /**
+    * Sets mode
+    *
+    * @param string|null $mode 部署模式。Single为单机，Ha为主备。
+    *
+    * @return $this
+    */
+    public function setMode($mode)
+    {
+        $this->container['mode'] = $mode;
         return $this;
     }
 

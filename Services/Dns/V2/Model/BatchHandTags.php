@@ -20,20 +20,20 @@ class BatchHandTags implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * tags  标签列表。删除时tags结构体不能缺失。
-    * action  操作标识（区分大小写）：create（创建）、delete（删除）。
+    * tags  **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\Tag[]',
+            'tags' => '\HuaweiCloud\SDK\Dns\V2\Model\TagReq[]',
             'action' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * tags  标签列表。删除时tags结构体不能缺失。
-    * action  操作标识（区分大小写）：create（创建）、delete（删除）。
+    * tags  **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BatchHandTags implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * tags  标签列表。删除时tags结构体不能缺失。
-    * action  操作标识（区分大小写）：create（创建）、delete（删除）。
+    * tags  **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BatchHandTags implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * tags  标签列表。删除时tags结构体不能缺失。
-    * action  操作标识（区分大小写）：create（创建）、delete（删除）。
+    * tags  **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BatchHandTags implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * tags  标签列表。删除时tags结构体不能缺失。
-    * action  操作标识（区分大小写）：create（创建）、delete（删除）。
+    * tags  **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
+    * action  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @var string[]
     */
@@ -191,9 +191,9 @@ class BatchHandTags implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  标签列表。删除时tags结构体不能缺失。
+    *  **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
     *
-    * @return \HuaweiCloud\SDK\Dns\V2\Model\Tag[]
+    * @return \HuaweiCloud\SDK\Dns\V2\Model\TagReq[]
     */
     public function getTags()
     {
@@ -203,7 +203,7 @@ class BatchHandTags implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[] $tags 标签列表。删除时tags结构体不能缺失。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\TagReq[] $tags **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
     *
     * @return $this
     */
@@ -215,7 +215,7 @@ class BatchHandTags implements ModelInterface, ArrayAccess
 
     /**
     * Gets action
-    *  操作标识（区分大小写）：create（创建）、delete（删除）。
+    *  **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @return string
     */
@@ -227,7 +227,7 @@ class BatchHandTags implements ModelInterface, ArrayAccess
     /**
     * Sets action
     *
-    * @param string $action 操作标识（区分大小写）：create（创建）、delete（删除）。
+    * @param string $action **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
     *
     * @return $this
     */

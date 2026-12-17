@@ -20,10 +20,10 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * resourceId  资源ID
-    * resourceDetail  资源详情。资源对象，用于扩展，默认为空。
-    * tags  标签列表，没有标签默认为空数组。
-    * resourceName  资源名称，没有默认为空字符串
+    * resourceId  **参数解释：** 资源ID。 **取值范围：** 不涉及。
+    * resourceDetail  **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
+    * tags  **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
+    * resourceName  **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * resourceId  资源ID
-    * resourceDetail  资源详情。资源对象，用于扩展，默认为空。
-    * tags  标签列表，没有标签默认为空数组。
-    * resourceName  资源名称，没有默认为空字符串
+    * resourceId  **参数解释：** 资源ID。 **取值范围：** 不涉及。
+    * resourceDetail  **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
+    * tags  **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
+    * resourceName  **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class ResourceItem implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * resourceId  资源ID
-    * resourceDetail  资源详情。资源对象，用于扩展，默认为空。
-    * tags  标签列表，没有标签默认为空数组。
-    * resourceName  资源名称，没有默认为空字符串
+    * resourceId  **参数解释：** 资源ID。 **取值范围：** 不涉及。
+    * resourceDetail  **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
+    * tags  **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
+    * resourceName  **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * resourceId  资源ID
-    * resourceDetail  资源详情。资源对象，用于扩展，默认为空。
-    * tags  标签列表，没有标签默认为空数组。
-    * resourceName  资源名称，没有默认为空字符串
+    * resourceId  **参数解释：** 资源ID。 **取值范围：** 不涉及。
+    * resourceDetail  **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
+    * tags  **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
+    * resourceName  **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * resourceId  资源ID
-    * resourceDetail  资源详情。资源对象，用于扩展，默认为空。
-    * tags  标签列表，没有标签默认为空数组。
-    * resourceName  资源名称，没有默认为空字符串
+    * resourceId  **参数解释：** 资源ID。 **取值范围：** 不涉及。
+    * resourceDetail  **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
+    * tags  **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
+    * resourceName  **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @var string[]
     */
@@ -207,7 +207,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceId
-    *  资源ID
+    *  **参数解释：** 资源ID。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -219,7 +219,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
     /**
     * Sets resourceId
     *
-    * @param string|null $resourceId 资源ID
+    * @param string|null $resourceId **参数解释：** 资源ID。 **取值范围：** 不涉及。
     *
     * @return $this
     */
@@ -231,7 +231,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceDetail
-    *  资源详情。资源对象，用于扩展，默认为空。
+    *  **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
     *
     * @return object|null
     */
@@ -243,7 +243,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
     /**
     * Sets resourceDetail
     *
-    * @param object|null $resourceDetail 资源详情。资源对象，用于扩展，默认为空。
+    * @param object|null $resourceDetail **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
     *
     * @return $this
     */
@@ -255,7 +255,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  标签列表，没有标签默认为空数组。
+    *  **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
     *
     * @return \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null
     */
@@ -267,7 +267,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null $tags 标签列表，没有标签默认为空数组。
+    * @param \HuaweiCloud\SDK\Dns\V2\Model\Tag[]|null $tags **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
     *
     * @return $this
     */
@@ -279,7 +279,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceName
-    *  资源名称，没有默认为空字符串
+    *  **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @return string|null
     */
@@ -291,7 +291,7 @@ class ResourceItem implements ModelInterface, ArrayAccess
     /**
     * Sets resourceName
     *
-    * @param string|null $resourceName 资源名称，没有默认为空字符串
+    * @param string|null $resourceName **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
     *
     * @return $this
     */

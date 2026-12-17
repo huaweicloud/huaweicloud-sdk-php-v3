@@ -27,6 +27,7 @@ class InstanceInfo implements ModelInterface, ArrayAccess
     * serviceBandwidth  业务带宽
     * instanceStatus  实例状态
     * enterpriseProjectId  企业项目ID
+    * overseasType  实例类型，0-大陆，1-海外
     *
     * @var string[]
     */
@@ -37,7 +38,8 @@ class InstanceInfo implements ModelInterface, ArrayAccess
             'expireTime' => 'int',
             'serviceBandwidth' => 'int',
             'instanceStatus' => 'int',
-            'enterpriseProjectId' => 'string'
+            'enterpriseProjectId' => 'string',
+            'overseasType' => 'int'
     ];
 
     /**
@@ -49,6 +51,7 @@ class InstanceInfo implements ModelInterface, ArrayAccess
     * serviceBandwidth  业务带宽
     * instanceStatus  实例状态
     * enterpriseProjectId  企业项目ID
+    * overseasType  实例类型，0-大陆，1-海外
     *
     * @var string[]
     */
@@ -59,7 +62,8 @@ class InstanceInfo implements ModelInterface, ArrayAccess
         'expireTime' => 'int64',
         'serviceBandwidth' => 'int32',
         'instanceStatus' => 'int32',
-        'enterpriseProjectId' => null
+        'enterpriseProjectId' => null,
+        'overseasType' => 'int32'
     ];
 
     /**
@@ -92,6 +96,7 @@ class InstanceInfo implements ModelInterface, ArrayAccess
     * serviceBandwidth  业务带宽
     * instanceStatus  实例状态
     * enterpriseProjectId  企业项目ID
+    * overseasType  实例类型，0-大陆，1-海外
     *
     * @var string[]
     */
@@ -102,7 +107,8 @@ class InstanceInfo implements ModelInterface, ArrayAccess
             'expireTime' => 'expire_time',
             'serviceBandwidth' => 'service_bandwidth',
             'instanceStatus' => 'instance_status',
-            'enterpriseProjectId' => 'enterprise_project_id'
+            'enterpriseProjectId' => 'enterprise_project_id',
+            'overseasType' => 'overseas_type'
     ];
 
     /**
@@ -114,6 +120,7 @@ class InstanceInfo implements ModelInterface, ArrayAccess
     * serviceBandwidth  业务带宽
     * instanceStatus  实例状态
     * enterpriseProjectId  企业项目ID
+    * overseasType  实例类型，0-大陆，1-海外
     *
     * @var string[]
     */
@@ -124,7 +131,8 @@ class InstanceInfo implements ModelInterface, ArrayAccess
             'expireTime' => 'setExpireTime',
             'serviceBandwidth' => 'setServiceBandwidth',
             'instanceStatus' => 'setInstanceStatus',
-            'enterpriseProjectId' => 'setEnterpriseProjectId'
+            'enterpriseProjectId' => 'setEnterpriseProjectId',
+            'overseasType' => 'setOverseasType'
     ];
 
     /**
@@ -136,6 +144,7 @@ class InstanceInfo implements ModelInterface, ArrayAccess
     * serviceBandwidth  业务带宽
     * instanceStatus  实例状态
     * enterpriseProjectId  企业项目ID
+    * overseasType  实例类型，0-大陆，1-海外
     *
     * @var string[]
     */
@@ -146,7 +155,8 @@ class InstanceInfo implements ModelInterface, ArrayAccess
             'expireTime' => 'getExpireTime',
             'serviceBandwidth' => 'getServiceBandwidth',
             'instanceStatus' => 'getInstanceStatus',
-            'enterpriseProjectId' => 'getEnterpriseProjectId'
+            'enterpriseProjectId' => 'getEnterpriseProjectId',
+            'overseasType' => 'getOverseasType'
     ];
 
     /**
@@ -214,6 +224,7 @@ class InstanceInfo implements ModelInterface, ArrayAccess
         $this->container['serviceBandwidth'] = isset($data['serviceBandwidth']) ? $data['serviceBandwidth'] : null;
         $this->container['instanceStatus'] = isset($data['instanceStatus']) ? $data['instanceStatus'] : null;
         $this->container['enterpriseProjectId'] = isset($data['enterpriseProjectId']) ? $data['enterpriseProjectId'] : null;
+        $this->container['overseasType'] = isset($data['overseasType']) ? $data['overseasType'] : null;
     }
 
     /**
@@ -403,6 +414,30 @@ class InstanceInfo implements ModelInterface, ArrayAccess
     public function setEnterpriseProjectId($enterpriseProjectId)
     {
         $this->container['enterpriseProjectId'] = $enterpriseProjectId;
+        return $this;
+    }
+
+    /**
+    * Gets overseasType
+    *  实例类型，0-大陆，1-海外
+    *
+    * @return int|null
+    */
+    public function getOverseasType()
+    {
+        return $this->container['overseasType'];
+    }
+
+    /**
+    * Sets overseasType
+    *
+    * @param int|null $overseasType 实例类型，0-大陆，1-海外
+    *
+    * @return $this
+    */
+    public function setOverseasType($overseasType)
+    {
+        $this->container['overseasType'] = $overseasType;
         return $this;
     }
 
