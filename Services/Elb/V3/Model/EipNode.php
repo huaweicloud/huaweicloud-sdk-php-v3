@@ -20,9 +20,9 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：不涉及EIP id。  **取值范围**：不涉及
-    * ipAddress  **参数解释**：EIP地址。  **取值范围**：不涉及
-    * ipVersion  **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    * id  **参数解释**： EIP ID。  **取值范围**： 不涉及
+    * ipAddress  **参数解释**： EIP地址。  **取值范围**： 不涉及
+    * ipVersion  **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：不涉及EIP id。  **取值范围**：不涉及
-    * ipAddress  **参数解释**：EIP地址。  **取值范围**：不涉及
-    * ipVersion  **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    * id  **参数解释**： EIP ID。  **取值范围**： 不涉及
+    * ipAddress  **参数解释**： EIP地址。  **取值范围**： 不涉及
+    * ipVersion  **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class EipNode implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：不涉及EIP id。  **取值范围**：不涉及
-    * ipAddress  **参数解释**：EIP地址。  **取值范围**：不涉及
-    * ipVersion  **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    * id  **参数解释**： EIP ID。  **取值范围**： 不涉及
+    * ipAddress  **参数解释**： EIP地址。  **取值范围**： 不涉及
+    * ipVersion  **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：不涉及EIP id。  **取值范围**：不涉及
-    * ipAddress  **参数解释**：EIP地址。  **取值范围**：不涉及
-    * ipVersion  **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    * id  **参数解释**： EIP ID。  **取值范围**： 不涉及
+    * ipAddress  **参数解释**： EIP地址。  **取值范围**： 不涉及
+    * ipVersion  **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：不涉及EIP id。  **取值范围**：不涉及
-    * ipAddress  **参数解释**：EIP地址。  **取值范围**：不涉及
-    * ipVersion  **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    * id  **参数解释**： EIP ID。  **取值范围**： 不涉及
+    * ipAddress  **参数解释**： EIP地址。  **取值范围**： 不涉及
+    * ipVersion  **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @var string[]
     */
@@ -205,7 +205,7 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：不涉及EIP id。  **取值范围**：不涉及
+    *  **参数解释**： EIP ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -217,7 +217,7 @@ class EipNode implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：不涉及EIP id。  **取值范围**：不涉及
+    * @param string $id **参数解释**： EIP ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -229,7 +229,7 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipAddress
-    *  **参数解释**：EIP地址。  **取值范围**：不涉及
+    *  **参数解释**： EIP地址。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -241,7 +241,7 @@ class EipNode implements ModelInterface, ArrayAccess
     /**
     * Sets ipAddress
     *
-    * @param string $ipAddress **参数解释**：EIP地址。  **取值范围**：不涉及
+    * @param string $ipAddress **参数解释**： EIP地址。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -253,7 +253,7 @@ class EipNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipVersion
-    *  **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    *  **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @return int
     */
@@ -265,7 +265,7 @@ class EipNode implements ModelInterface, ArrayAccess
     /**
     * Sets ipVersion
     *
-    * @param int $ipVersion **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+    * @param int $ipVersion **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
     *
     * @return $this
     */

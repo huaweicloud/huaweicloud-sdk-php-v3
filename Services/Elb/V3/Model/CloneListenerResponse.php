@@ -22,8 +22,8 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * listenerList  **参数解释**：新监听器相关信息。
-    * requestId  **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * requestId  **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @var string[]
     */
@@ -36,8 +36,8 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * listenerList  **参数解释**：新监听器相关信息。
-    * requestId  **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * requestId  **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @var string[]
     */
@@ -71,8 +71,8 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * listenerList  **参数解释**：新监听器相关信息。
-    * requestId  **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * requestId  **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @var string[]
     */
@@ -85,8 +85,8 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * listenerList  **参数解释**：新监听器相关信息。
-    * requestId  **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * requestId  **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @var string[]
     */
@@ -99,8 +99,8 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * listenerList  **参数解释**：新监听器相关信息。
-    * requestId  **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * requestId  **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @var string[]
     */
@@ -227,7 +227,7 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets requestId
-    *  **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    *  **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @return string|null
     */
@@ -239,7 +239,7 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets requestId
     *
-    * @param string|null $requestId **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * @param string|null $requestId **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @return $this
     */
@@ -251,7 +251,7 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobId
-    *  **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    *  **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @return string|null
     */
@@ -263,7 +263,7 @@ class CloneListenerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets jobId
     *
-    * @param string|null $jobId **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * @param string|null $jobId **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @return $this
     */

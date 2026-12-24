@@ -26,6 +26,7 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     * periodNum  订购周期的周期数。 取值范围： period_type=month时，取值范围为[1,9]。 period_type=year时，取值范围为[1,3]。
     * autoPay  是否自动支付。 true：自动支付，需要确保账户余额充足，如果余额不足则会生成异常订单，只能作废此订单 false：只生成订单不扣费 默认值为false
     * autoRenew  是否自动续费。默认值：false
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -35,7 +36,8 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
             'periodType' => 'string',
             'periodNum' => 'string',
             'autoPay' => 'bool',
-            'autoRenew' => 'bool'
+            'autoRenew' => 'bool',
+            'feeInstallMode' => 'string'
     ];
 
     /**
@@ -46,6 +48,7 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     * periodNum  订购周期的周期数。 取值范围： period_type=month时，取值范围为[1,9]。 period_type=year时，取值范围为[1,3]。
     * autoPay  是否自动支付。 true：自动支付，需要确保账户余额充足，如果余额不足则会生成异常订单，只能作废此订单 false：只生成订单不扣费 默认值为false
     * autoRenew  是否自动续费。默认值：false
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -55,7 +58,8 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
         'periodType' => null,
         'periodNum' => null,
         'autoPay' => null,
-        'autoRenew' => null
+        'autoRenew' => null,
+        'feeInstallMode' => null
     ];
 
     /**
@@ -87,6 +91,7 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     * periodNum  订购周期的周期数。 取值范围： period_type=month时，取值范围为[1,9]。 period_type=year时，取值范围为[1,3]。
     * autoPay  是否自动支付。 true：自动支付，需要确保账户余额充足，如果余额不足则会生成异常订单，只能作废此订单 false：只生成订单不扣费 默认值为false
     * autoRenew  是否自动续费。默认值：false
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -96,7 +101,8 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
             'periodType' => 'period_type',
             'periodNum' => 'period_num',
             'autoPay' => 'auto_pay',
-            'autoRenew' => 'auto_renew'
+            'autoRenew' => 'auto_renew',
+            'feeInstallMode' => 'fee_install_mode'
     ];
 
     /**
@@ -107,6 +113,7 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     * periodNum  订购周期的周期数。 取值范围： period_type=month时，取值范围为[1,9]。 period_type=year时，取值范围为[1,3]。
     * autoPay  是否自动支付。 true：自动支付，需要确保账户余额充足，如果余额不足则会生成异常订单，只能作废此订单 false：只生成订单不扣费 默认值为false
     * autoRenew  是否自动续费。默认值：false
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -116,7 +123,8 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
             'periodType' => 'setPeriodType',
             'periodNum' => 'setPeriodNum',
             'autoPay' => 'setAutoPay',
-            'autoRenew' => 'setAutoRenew'
+            'autoRenew' => 'setAutoRenew',
+            'feeInstallMode' => 'setFeeInstallMode'
     ];
 
     /**
@@ -127,6 +135,7 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     * periodNum  订购周期的周期数。 取值范围： period_type=month时，取值范围为[1,9]。 period_type=year时，取值范围为[1,3]。
     * autoPay  是否自动支付。 true：自动支付，需要确保账户余额充足，如果余额不足则会生成异常订单，只能作废此订单 false：只生成订单不扣费 默认值为false
     * autoRenew  是否自动续费。默认值：false
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -136,7 +145,8 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
             'periodType' => 'getPeriodType',
             'periodNum' => 'getPeriodNum',
             'autoPay' => 'getAutoPay',
-            'autoRenew' => 'getAutoRenew'
+            'autoRenew' => 'getAutoRenew',
+            'feeInstallMode' => 'getFeeInstallMode'
     ];
 
     /**
@@ -179,7 +189,20 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const FEE_INSTALL_MODE_ZERO_PAY = 'zero_pay';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getFeeInstallModeAllowableValues()
+    {
+        return [
+            self::FEE_INSTALL_MODE_ZERO_PAY,
+        ];
+    }
 
 
     /**
@@ -203,6 +226,7 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
         $this->container['periodNum'] = isset($data['periodNum']) ? $data['periodNum'] : null;
         $this->container['autoPay'] = isset($data['autoPay']) ? $data['autoPay'] : null;
         $this->container['autoRenew'] = isset($data['autoRenew']) ? $data['autoRenew'] : null;
+        $this->container['feeInstallMode'] = isset($data['feeInstallMode']) ? $data['feeInstallMode'] : null;
     }
 
     /**
@@ -219,6 +243,14 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
         if ($this->container['periodNum'] === null) {
             $invalidProperties[] = "'periodNum' can't be null";
         }
+            $allowedValues = $this->getFeeInstallModeAllowableValues();
+                if (!is_null($this->container['feeInstallMode']) && !in_array($this->container['feeInstallMode'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'feeInstallMode', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
         return $invalidProperties;
     }
 
@@ -374,6 +406,30 @@ class ChangeServerChargeModePrepaidOption implements ModelInterface, ArrayAccess
     public function setAutoRenew($autoRenew)
     {
         $this->container['autoRenew'] = $autoRenew;
+        return $this;
+    }
+
+    /**
+    * Gets feeInstallMode
+    *  费用分期模式。
+    *
+    * @return string|null
+    */
+    public function getFeeInstallMode()
+    {
+        return $this->container['feeInstallMode'];
+    }
+
+    /**
+    * Sets feeInstallMode
+    *
+    * @param string|null $feeInstallMode 费用分期模式。
+    *
+    * @return $this
+    */
+    public function setFeeInstallMode($feeInstallMode)
+    {
+        $this->container['feeInstallMode'] = $feeInstallMode;
         return $this;
     }
 

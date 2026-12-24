@@ -20,12 +20,12 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * provisioningStatus  **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
-    * name  **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    * provisioningStatus  **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    * name  **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     * healthmonitor  healthmonitor
     * members  **参数解释**：当前后端服务器组下所有后端服务器的状态信息。
-    * id  **参数解释**：后端服务器组ID。  **取值范围**：不涉及
-    * operatingStatus  **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    * id  **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
+    * operatingStatus  **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @var string[]
     */
@@ -40,12 +40,12 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * provisioningStatus  **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
-    * name  **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    * provisioningStatus  **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    * name  **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     * healthmonitor  healthmonitor
     * members  **参数解释**：当前后端服务器组下所有后端服务器的状态信息。
-    * id  **参数解释**：后端服务器组ID。  **取值范围**：不涉及
-    * operatingStatus  **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    * id  **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
+    * operatingStatus  **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @var string[]
     */
@@ -81,12 +81,12 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * provisioningStatus  **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
-    * name  **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    * provisioningStatus  **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    * name  **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     * healthmonitor  healthmonitor
     * members  **参数解释**：当前后端服务器组下所有后端服务器的状态信息。
-    * id  **参数解释**：后端服务器组ID。  **取值范围**：不涉及
-    * operatingStatus  **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    * id  **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
+    * operatingStatus  **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @var string[]
     */
@@ -101,12 +101,12 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * provisioningStatus  **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
-    * name  **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    * provisioningStatus  **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    * name  **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     * healthmonitor  healthmonitor
     * members  **参数解释**：当前后端服务器组下所有后端服务器的状态信息。
-    * id  **参数解释**：后端服务器组ID。  **取值范围**：不涉及
-    * operatingStatus  **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    * id  **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
+    * operatingStatus  **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @var string[]
     */
@@ -121,12 +121,12 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * provisioningStatus  **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
-    * name  **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    * provisioningStatus  **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    * name  **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     * healthmonitor  healthmonitor
     * members  **参数解释**：当前后端服务器组下所有后端服务器的状态信息。
-    * id  **参数解释**：后端服务器组ID。  **取值范围**：不涉及
-    * operatingStatus  **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    * id  **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
+    * operatingStatus  **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @var string[]
     */
@@ -235,7 +235,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Gets provisioningStatus
-    *  **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    *  **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
     *
     * @return string|null
     */
@@ -247,7 +247,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
     /**
     * Sets provisioningStatus
     *
-    * @param string|null $provisioningStatus **参数解释**：后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
+    * @param string|null $provisioningStatus **参数解释**： 后端服务器组的配置状态。  **取值范围**： - ACTIVE：使用中。
     *
     * @return $this
     */
@@ -259,7 +259,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    *  **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -271,7 +271,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name **参数解释**：后端服务器组名称。  **取值范围**：不涉及
+    * @param string|null $name **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -331,7 +331,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：后端服务器组ID。  **取值范围**：不涉及
+    *  **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -343,7 +343,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id **参数解释**：后端服务器组ID。  **取值范围**：不涉及
+    * @param string|null $id **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -355,7 +355,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
 
     /**
     * Gets operatingStatus
-    *  **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    *  **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @return string|null
     */
@@ -367,7 +367,7 @@ class LoadBalancerStatusPool implements ModelInterface, ArrayAccess
     /**
     * Sets operatingStatus
     *
-    * @param string|null $operatingStatus **参数解释**：后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表后端服务器组正常。 - DEGRADED：该后端服务器组下存在member为的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
+    * @param string|null $operatingStatus **参数解释**： 后端服务器组的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示后端服务器组正常。 - DEGRADED：该后端服务器组下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或后端服务器组的admin_state_up=false。  > DEGRADED和DISABLED仅在当前接口返回， 查询后端服务器组详情等其他接口返回的operating_status字段不存在这两个状态值。
     *
     * @return $this
     */

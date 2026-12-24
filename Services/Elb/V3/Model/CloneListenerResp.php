@@ -20,10 +20,10 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * loadbalancerId  **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * protocolPort  **参数解释**：新监听器监听端口。 **取值范围**：1-65535
-    * portRanges  **参数解释**：端口监听范围（闭区间)。
+    * id  **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * loadbalancerId  **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * protocolPort  **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
+    * portRanges  **参数解释**：端口监听范围（闭区间）。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * loadbalancerId  **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * protocolPort  **参数解释**：新监听器监听端口。 **取值范围**：1-65535
-    * portRanges  **参数解释**：端口监听范围（闭区间)。
+    * id  **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * loadbalancerId  **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * protocolPort  **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
+    * portRanges  **参数解释**：端口监听范围（闭区间）。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * loadbalancerId  **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * protocolPort  **参数解释**：新监听器监听端口。 **取值范围**：1-65535
-    * portRanges  **参数解释**：端口监听范围（闭区间)。
+    * id  **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * loadbalancerId  **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * protocolPort  **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
+    * portRanges  **参数解释**：端口监听范围（闭区间）。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * loadbalancerId  **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * protocolPort  **参数解释**：新监听器监听端口。 **取值范围**：1-65535
-    * portRanges  **参数解释**：端口监听范围（闭区间)。
+    * id  **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * loadbalancerId  **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * protocolPort  **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
+    * portRanges  **参数解释**：端口监听范围（闭区间）。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * loadbalancerId  **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
-    * protocolPort  **参数解释**：新监听器监听端口。 **取值范围**：1-65535
-    * portRanges  **参数解释**：端口监听范围（闭区间)。
+    * id  **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * loadbalancerId  **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
+    * protocolPort  **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
+    * portRanges  **参数解释**：端口监听范围（闭区间）。
     *
     * @var string[]
     */
@@ -225,7 +225,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+    *  **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @return string|null
     */
@@ -237,7 +237,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * @param string|null $id **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @return $this
     */
@@ -249,7 +249,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets loadbalancerId
-    *  **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+    *  **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @return string|null
     */
@@ -261,7 +261,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
     /**
     * Sets loadbalancerId
     *
-    * @param string|null $loadbalancerId **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+    * @param string|null $loadbalancerId **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
     *
     * @return $this
     */
@@ -273,7 +273,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocolPort
-    *  **参数解释**：新监听器监听端口。 **取值范围**：1-65535
+    *  **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
     *
     * @return int|null
     */
@@ -285,7 +285,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
     /**
     * Sets protocolPort
     *
-    * @param int|null $protocolPort **参数解释**：新监听器监听端口。 **取值范围**：1-65535
+    * @param int|null $protocolPort **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
     *
     * @return $this
     */
@@ -297,7 +297,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets portRanges
-    *  **参数解释**：端口监听范围（闭区间)。
+    *  **参数解释**：端口监听范围（闭区间）。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\ResPortRange[]|null
     */
@@ -309,7 +309,7 @@ class CloneListenerResp implements ModelInterface, ArrayAccess
     /**
     * Sets portRanges
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\ResPortRange[]|null $portRanges **参数解释**：端口监听范围（闭区间)。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\ResPortRange[]|null $portRanges **参数解释**：端口监听范围（闭区间）。
     *
     * @return $this
     */

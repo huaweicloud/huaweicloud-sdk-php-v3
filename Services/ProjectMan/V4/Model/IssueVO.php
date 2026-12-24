@@ -184,7 +184,7 @@ class IssueVO implements ModelInterface, ArrayAccess
             'category' => 'string',
             'collaborativeStatus' => 'string[]',
             'project' => '\HuaweiCloud\SDK\ProjectMan\V4\Model\DomainVO',
-            'childIssues' => 'map[string,\HuaweiCloud\SDK\ProjectMan\V4\Model\IssueVO]',
+            'childIssues' => '\HuaweiCloud\SDK\ProjectMan\V4\Model\IssueVO[]',
             'activateTimes' => 'string',
             'baseline' => '\HuaweiCloud\SDK\ProjectMan\V4\Model\OptionVO',
             'businessDomain' => '\HuaweiCloud\SDK\ProjectMan\V4\Model\OptionVO',
@@ -2653,7 +2653,7 @@ class IssueVO implements ModelInterface, ArrayAccess
     * Gets childIssues
     *  **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
     *
-    * @return map[string,\HuaweiCloud\SDK\ProjectMan\V4\Model\IssueVO]|null
+    * @return \HuaweiCloud\SDK\ProjectMan\V4\Model\IssueVO[]|null
     */
     public function getChildIssues()
     {
@@ -2663,7 +2663,7 @@ class IssueVO implements ModelInterface, ArrayAccess
     /**
     * Sets childIssues
     *
-    * @param map[string,\HuaweiCloud\SDK\ProjectMan\V4\Model\IssueVO]|null $childIssues **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
+    * @param \HuaweiCloud\SDK\ProjectMan\V4\Model\IssueVO[]|null $childIssues **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
     *
     * @return $this
     */

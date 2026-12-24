@@ -20,7 +20,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * certificateId  **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * certificateId  **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * certificateId  **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * certificateId  **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * certificateId  **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * certificateId  **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * certificateId  **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * certificateId  **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * certificateId  **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * certificateId  **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets certificateId
-    *  **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string
     */
@@ -189,7 +189,7 @@ class ShowCertificateRequest implements ModelInterface, ArrayAccess
     /**
     * Sets certificateId
     *
-    * @param string $certificateId **参数解释**：证书ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string $certificateId **参数解释**： 证书ID。获取方式请参见[查询证书列表](ListCertificates.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */

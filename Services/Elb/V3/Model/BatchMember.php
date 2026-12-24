@@ -20,23 +20,23 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * name  **参数解释**：后端服务器名称。  **取值范围**：不涉及
-    * projectId  **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
-    * subnetCidrId  **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
-    * protocolPort  **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
-    * weight  **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
-    * address  **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
-    * operatingStatus  **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * name  **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
+    * subnetCidrId  **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    * protocolPort  **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    * weight  **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
+    * address  **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    * operatingStatus  **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     * reason  reason
-    * status  **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
-    * memberType  **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
-    * instanceId  **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
-    * portId  **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
-    * retStatus  **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
-    * createdAt  **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * status  **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    * memberType  **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    * instanceId  **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
+    * portId  **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
+    * retStatus  **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    * createdAt  **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -62,23 +62,23 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * name  **参数解释**：后端服务器名称。  **取值范围**：不涉及
-    * projectId  **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
-    * subnetCidrId  **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
-    * protocolPort  **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
-    * weight  **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
-    * address  **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
-    * operatingStatus  **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * name  **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
+    * subnetCidrId  **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    * protocolPort  **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    * weight  **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
+    * address  **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    * operatingStatus  **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     * reason  reason
-    * status  **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
-    * memberType  **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
-    * instanceId  **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
-    * portId  **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
-    * retStatus  **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
-    * createdAt  **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * status  **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    * memberType  **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    * instanceId  **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
+    * portId  **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
+    * retStatus  **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    * createdAt  **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -125,23 +125,23 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * name  **参数解释**：后端服务器名称。  **取值范围**：不涉及
-    * projectId  **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
-    * subnetCidrId  **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
-    * protocolPort  **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
-    * weight  **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
-    * address  **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
-    * operatingStatus  **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * name  **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
+    * subnetCidrId  **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    * protocolPort  **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    * weight  **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
+    * address  **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    * operatingStatus  **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     * reason  reason
-    * status  **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
-    * memberType  **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
-    * instanceId  **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
-    * portId  **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
-    * retStatus  **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
-    * createdAt  **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * status  **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    * memberType  **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    * instanceId  **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
+    * portId  **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
+    * retStatus  **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    * createdAt  **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -167,23 +167,23 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * name  **参数解释**：后端服务器名称。  **取值范围**：不涉及
-    * projectId  **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
-    * subnetCidrId  **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
-    * protocolPort  **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
-    * weight  **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
-    * address  **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
-    * operatingStatus  **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * name  **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
+    * subnetCidrId  **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    * protocolPort  **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    * weight  **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
+    * address  **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    * operatingStatus  **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     * reason  reason
-    * status  **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
-    * memberType  **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
-    * instanceId  **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
-    * portId  **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
-    * retStatus  **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
-    * createdAt  **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * status  **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    * memberType  **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    * instanceId  **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
+    * portId  **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
+    * retStatus  **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    * createdAt  **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -209,23 +209,23 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * name  **参数解释**：后端服务器名称。  **取值范围**：不涉及
-    * projectId  **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
-    * subnetCidrId  **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
-    * protocolPort  **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
-    * weight  **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
-    * address  **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
-    * operatingStatus  **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * name  **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
+    * subnetCidrId  **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    * protocolPort  **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    * weight  **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
+    * address  **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    * operatingStatus  **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     * reason  reason
-    * status  **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
-    * memberType  **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
-    * instanceId  **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
-    * portId  **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
-    * retStatus  **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
-    * createdAt  **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * status  **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    * memberType  **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    * instanceId  **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
+    * portId  **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
+    * retStatus  **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    * createdAt  **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -392,7 +392,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    *  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
     *
     * @return string
     */
@@ -404,7 +404,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * @param string $id **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
     *
     * @return $this
     */
@@ -416,7 +416,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：后端服务器名称。  **取值范围**：不涉及
+    *  **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -428,7 +428,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：后端服务器名称。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 后端服务器名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -440,7 +440,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
+    *  **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -452,7 +452,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string $projectId **参数解释**：后端服务器所在的项目ID。  **取值范围**：不涉及
+    * @param string $projectId **参数解释**： 后端服务器所在的项目ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -464,7 +464,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets adminStateUp
-    *  **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
+    *  **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
     *
     * @return bool
     */
@@ -476,7 +476,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets adminStateUp
     *
-    * @param bool $adminStateUp **参数解释**：后端服务器的管理状态。  **取值范围**：true、false。
+    * @param bool $adminStateUp **参数解释**： 后端服务器的管理状态。  **取值范围**： true、false。
     *
     * @return $this
     */
@@ -488,7 +488,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets subnetCidrId
-    *  **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    *  **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
     *
     * @return string|null
     */
@@ -500,7 +500,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets subnetCidrId
     *
-    * @param string|null $subnetCidrId **参数解释**：后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
+    * @param string|null $subnetCidrId **参数解释**： 后端服务器所在的子网，可以是IPv4或IPv6子网。若是IPv4子网，使用对应子网的子网ID（neutron_subnet_id）；若是IPv6子网，使用对应子网的网络ID（neutron_network_id）。 ipv4子网的子网ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_subnet_id得到 ipv6子网的网络ID可以通过GET https://{VPC_Endpoint}/v1/{project_id}/subnets 响应参数中的neutron_network_id得到  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6子网ID。](tag:dt)
     *
     * @return $this
     */
@@ -512,7 +512,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocolPort
-    *  **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    *  **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
     *
     * @return int
     */
@@ -524,7 +524,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets protocolPort
     *
-    * @param int $protocolPort **参数解释**：后端服务器业务端口。  **取值范围**：不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
+    * @param int $protocolPort **参数解释**： 后端服务器业务端口。  **取值范围**： 不涉及  >在开启端口透传的pool下创建member传该字段不生效，可不传该字段。
     *
     * @return $this
     */
@@ -536,7 +536,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets weight
-    *  **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
+    *  **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
     *
     * @return int
     */
@@ -548,7 +548,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets weight
     *
-    * @param int $weight **参数解释**：后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**：0-100  **取值范围**：不涉及
+    * @param int $weight **参数解释**： 后端服务器的权重，请求将根据pool配置的负载均衡算法和后端服务器的权重进行负载分发。权重值越大，分发的请求越多。权重为0的后端不再接受新的请求。  **取值范围**： 0-100
     *
     * @return $this
     */
@@ -560,7 +560,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets address
-    *  **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    *  **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
     *
     * @return string
     */
@@ -572,7 +572,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets address
     *
-    * @param string $address **参数解释**：后端服务器对应的IP地址。  **取值范围**：不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
+    * @param string $address **参数解释**： 后端服务器对应的IP地址。  **取值范围**： 不涉及  [不支持IPv6，请勿设置为IPv6地址。](tag:dt)
     *
     * @return $this
     */
@@ -584,7 +584,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets operatingStatus
-    *  **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    *  **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     *
     * @return string
     */
@@ -596,7 +596,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets operatingStatus
     *
-    * @param string $operatingStatus **参数解释**：后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
+    * @param string $operatingStatus **参数解释**： 后端服务器的健康状态。  **取值范围**： - NO_MONITOR：后端服务器所在的服务器组没有开启健康检查。 - INITIAL：初始化中，表示负载均衡实例配置了健康检查，但查不到数据。 - ONLINE：后端服务器正常。 - OFFLINE：后端服务器关联的ECS服务器不存在或已关机。 - UNKNOWN：未关联LB实例的pool下的member，或者创建后从未关联ECS的云服务器类型member，状态置为UNKNOWN。
     *
     * @return $this
     */
@@ -632,7 +632,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    *  **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\MemberStatus[]|null
     */
@@ -644,7 +644,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\MemberStatus[]|null $status **参数解释**：后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\MemberStatus[]|null $status **参数解释**： 后端服务器监听器粒度的健康状态。 若绑定的监听器在该字段中，则以该字段中监听器对应的operating_status为准。 若绑定的监听器不在该字段中，则以外层的operating_status为准。
     *
     * @return $this
     */
@@ -656,7 +656,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets memberType
-    *  **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    *  **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
     *
     * @return string|null
     */
@@ -668,7 +668,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets memberType
     *
-    * @param string|null $memberType **参数解释**：后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
+    * @param string|null $memberType **参数解释**： 后端服务器的类型。  **取值范围**： - ip：IP类型的member。 - instance：关联到ECS的member。
     *
     * @return $this
     */
@@ -680,7 +680,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceId
-    *  **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
+    *  **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -692,7 +692,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets instanceId
     *
-    * @param string|null $instanceId **参数解释**：member关联的实例ID，空表示IP类型场景的member。  **取值范围**：不涉及
+    * @param string|null $instanceId **参数解释**： member关联的实例ID，空表示IP类型场景的member。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -704,7 +704,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets portId
-    *  **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
+    *  **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -716,7 +716,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets portId
     *
-    * @param string $portId **参数解释**：IP地址对应的VPC port ID  **取值范围**：不涉及
+    * @param string $portId **参数解释**： IP地址对应的VPC port ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -728,7 +728,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets retStatus
-    *  **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    *  **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
     *
     * @return string
     */
@@ -740,7 +740,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets retStatus
     *
-    * @param string $retStatus **参数解释**：当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
+    * @param string $retStatus **参数解释**： 当前后端服务器创建结果状态。  **取值范围**： - successful：添加成功。 - existed：member已存在。
     *
     * @return $this
     */
@@ -752,7 +752,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    *  **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @return string|null
     */
@@ -764,7 +764,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt **参数解释**：创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * @param string|null $createdAt **参数解释**： 创建时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @return $this
     */
@@ -776,7 +776,7 @@ class BatchMember implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    *  **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @return string|null
     */
@@ -788,7 +788,7 @@ class BatchMember implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt **参数解释**：更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**：不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+    * @param string|null $updatedAt **参数解释**： 更新时间。格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  **取值范围**： 不涉及  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
     *
     * @return $this
     */

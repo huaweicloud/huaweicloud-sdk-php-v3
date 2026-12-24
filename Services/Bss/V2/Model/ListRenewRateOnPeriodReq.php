@@ -22,7 +22,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * resourceIds  资源ID列表。只支持传入主资源ID，最多10个资源ID。
     * periodType  周期类型。2：月 3：年
-    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     * includeRelativeResources  是否包含关联资源一起续费询价。该参数非必填，true:包含。false:不包含。此参数不携带或携带值为空串时，默认值为“false”。
     *
     * @var string[]
@@ -38,7 +38,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
     * Array of property to format mappings. Used for (de)serialization
     * resourceIds  资源ID列表。只支持传入主资源ID，最多10个资源ID。
     * periodType  周期类型。2：月 3：年
-    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     * includeRelativeResources  是否包含关联资源一起续费询价。该参数非必填，true:包含。false:不包含。此参数不携带或携带值为空串时，默认值为“false”。
     *
     * @var string[]
@@ -75,7 +75,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
     * and the value is the original name
     * resourceIds  资源ID列表。只支持传入主资源ID，最多10个资源ID。
     * periodType  周期类型。2：月 3：年
-    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     * includeRelativeResources  是否包含关联资源一起续费询价。该参数非必填，true:包含。false:不包含。此参数不携带或携带值为空串时，默认值为“false”。
     *
     * @var string[]
@@ -91,7 +91,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
     * Array of attributes to setter functions (for deserialization of responses)
     * resourceIds  资源ID列表。只支持传入主资源ID，最多10个资源ID。
     * periodType  周期类型。2：月 3：年
-    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     * includeRelativeResources  是否包含关联资源一起续费询价。该参数非必填，true:包含。false:不包含。此参数不携带或携带值为空串时，默认值为“false”。
     *
     * @var string[]
@@ -107,7 +107,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
     * Array of attributes to getter functions (for serialization of requests)
     * resourceIds  资源ID列表。只支持传入主资源ID，最多10个资源ID。
     * periodType  周期类型。2：月 3：年
-    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    * periodNum  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     * includeRelativeResources  是否包含关联资源一起续费询价。该参数非必填，true:包含。false:不包含。此参数不携带或携带值为空串时，默认值为“false”。
     *
     * @var string[]
@@ -276,7 +276,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
 
     /**
     * Gets periodNum
-    *  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    *  周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     *
     * @return int
     */
@@ -288,7 +288,7 @@ class ListRenewRateOnPeriodReq implements ModelInterface, ArrayAccess
     /**
     * Sets periodNum
     *
-    * @param int $periodNum 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+    * @param int $periodNum 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
     *
     * @return $this
     */

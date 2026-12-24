@@ -20,7 +20,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * targetListenerParams  **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    * targetListenerParams  **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * targetListenerParams  **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    * targetListenerParams  **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * targetListenerParams  **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    * targetListenerParams  **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * targetListenerParams  **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    * targetListenerParams  **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * targetListenerParams  **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    * targetListenerParams  **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets targetListenerParams
-    *  **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    *  **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\CloneListenerOption[]
     */
@@ -189,7 +189,7 @@ class CloneListenerRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets targetListenerParams
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\CloneListenerOption[] $targetListenerParams **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\CloneListenerOption[] $targetListenerParams **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
     *
     * @return $this
     */

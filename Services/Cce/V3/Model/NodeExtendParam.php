@@ -35,6 +35,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
     * alphaCcePreInstall  安装前执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64
     * alphaCcePostInstall  安装后执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64。
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时使用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * chargingMode  节点的计费模式。已废弃，请使用NodeSpec中的billingMode字段。
     * marketType  **参数解释**： 创建竞价实例时，需指定该参数的值为“spot”。 **约束限制**： 仅当billingMode=0时此参数生效 **取值范围**： 不涉及 **默认取值**： 不涉及
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅当billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -69,6 +70,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePreInstall' => 'string',
             'alphaCcePostInstall' => 'string',
             'alphaCceNodeImageId' => 'string',
+            'enabledCesMonitoring' => 'bool',
             'chargingMode' => 'int',
             'marketType' => 'string',
             'spotPrice' => 'string',
@@ -103,6 +105,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
     * alphaCcePreInstall  安装前执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64
     * alphaCcePostInstall  安装后执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64。
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时使用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * chargingMode  节点的计费模式。已废弃，请使用NodeSpec中的billingMode字段。
     * marketType  **参数解释**： 创建竞价实例时，需指定该参数的值为“spot”。 **约束限制**： 仅当billingMode=0时此参数生效 **取值范围**： 不涉及 **默认取值**： 不涉及
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅当billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -137,6 +140,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
         'alphaCcePreInstall' => null,
         'alphaCcePostInstall' => null,
         'alphaCceNodeImageId' => null,
+        'enabledCesMonitoring' => null,
         'chargingMode' => 'int32',
         'marketType' => null,
         'spotPrice' => null,
@@ -192,6 +196,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
     * alphaCcePreInstall  安装前执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64
     * alphaCcePostInstall  安装后执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64。
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时使用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * chargingMode  节点的计费模式。已废弃，请使用NodeSpec中的billingMode字段。
     * marketType  **参数解释**： 创建竞价实例时，需指定该参数的值为“spot”。 **约束限制**： 仅当billingMode=0时此参数生效 **取值范围**： 不涉及 **默认取值**： 不涉及
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅当billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -226,6 +231,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePreInstall' => 'alpha.cce/preInstall',
             'alphaCcePostInstall' => 'alpha.cce/postInstall',
             'alphaCceNodeImageId' => 'alpha.cce/NodeImageID',
+            'enabledCesMonitoring' => 'enabledCESMonitoring',
             'chargingMode' => 'chargingMode',
             'marketType' => 'marketType',
             'spotPrice' => 'spotPrice',
@@ -260,6 +266,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
     * alphaCcePreInstall  安装前执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64
     * alphaCcePostInstall  安装后执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64。
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时使用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * chargingMode  节点的计费模式。已废弃，请使用NodeSpec中的billingMode字段。
     * marketType  **参数解释**： 创建竞价实例时，需指定该参数的值为“spot”。 **约束限制**： 仅当billingMode=0时此参数生效 **取值范围**： 不涉及 **默认取值**： 不涉及
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅当billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -294,6 +301,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePreInstall' => 'setAlphaCcePreInstall',
             'alphaCcePostInstall' => 'setAlphaCcePostInstall',
             'alphaCceNodeImageId' => 'setAlphaCceNodeImageId',
+            'enabledCesMonitoring' => 'setEnabledCesMonitoring',
             'chargingMode' => 'setChargingMode',
             'marketType' => 'setMarketType',
             'spotPrice' => 'setSpotPrice',
@@ -328,6 +336,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
     * alphaCcePreInstall  安装前执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64
     * alphaCcePostInstall  安装后执行脚本 > 输入的值需要经过Base64编码，方法为echo -n \"待编码内容\" | base64。
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时使用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * chargingMode  节点的计费模式。已废弃，请使用NodeSpec中的billingMode字段。
     * marketType  **参数解释**： 创建竞价实例时，需指定该参数的值为“spot”。 **约束限制**： 仅当billingMode=0时此参数生效 **取值范围**： 不涉及 **默认取值**： 不涉及
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅当billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -362,6 +371,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePreInstall' => 'getAlphaCcePreInstall',
             'alphaCcePostInstall' => 'getAlphaCcePostInstall',
             'alphaCceNodeImageId' => 'getAlphaCceNodeImageId',
+            'enabledCesMonitoring' => 'getEnabledCesMonitoring',
             'chargingMode' => 'getChargingMode',
             'marketType' => 'getMarketType',
             'spotPrice' => 'getSpotPrice',
@@ -480,6 +490,7 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
         $this->container['alphaCcePreInstall'] = isset($data['alphaCcePreInstall']) ? $data['alphaCcePreInstall'] : null;
         $this->container['alphaCcePostInstall'] = isset($data['alphaCcePostInstall']) ? $data['alphaCcePostInstall'] : null;
         $this->container['alphaCceNodeImageId'] = isset($data['alphaCceNodeImageId']) ? $data['alphaCceNodeImageId'] : null;
+        $this->container['enabledCesMonitoring'] = isset($data['enabledCesMonitoring']) ? $data['enabledCesMonitoring'] : null;
         $this->container['chargingMode'] = isset($data['chargingMode']) ? $data['chargingMode'] : null;
         $this->container['marketType'] = isset($data['marketType']) ? $data['marketType'] : null;
         $this->container['spotPrice'] = isset($data['spotPrice']) ? $data['spotPrice'] : null;
@@ -904,6 +915,30 @@ class NodeExtendParam implements ModelInterface, ArrayAccess
     public function setAlphaCceNodeImageId($alphaCceNodeImageId)
     {
         $this->container['alphaCceNodeImageId'] = $alphaCceNodeImageId;
+        return $this;
+    }
+
+    /**
+    * Gets enabledCesMonitoring
+    *  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+    *
+    * @return bool|null
+    */
+    public function getEnabledCesMonitoring()
+    {
+        return $this->container['enabledCesMonitoring'];
+    }
+
+    /**
+    * Sets enabledCesMonitoring
+    *
+    * @param bool|null $enabledCesMonitoring **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+    *
+    * @return $this
+    */
+    public function setEnabledCesMonitoring($enabledCesMonitoring)
+    {
+        $this->container['enabledCesMonitoring'] = $enabledCesMonitoring;
         return $this;
     }
 

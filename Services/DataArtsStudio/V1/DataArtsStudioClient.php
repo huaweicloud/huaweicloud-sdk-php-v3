@@ -647,6 +647,71 @@ class DataArtsStudioClient extends Client
     /**
      * 批量审批通过工单
      *
+     * 第三方审批系统批量回调接口。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchApproveApprovalOpenApi($request)
+    {
+        return $this->batchApproveApprovalOpenApiWithHttpInfo($request);
+    }
+
+    public function batchApproveApprovalOpenApiWithHttpInfo($request)
+    {
+        $resourcePath = '/v1/{project_id}/datamap/approval/batch-approve';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['instance'] !== null) {
+            $headerParams[$arr['instance']] = $localVarParams['instance'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\BatchApproveApprovalOpenApiResponse',
+            $requestType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\BatchApproveApprovalOpenApiRequest');
+    }
+
+    /**
+     * 批量审批通过工单
+     *
      * 批量审批通过工单
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
@@ -1852,6 +1917,71 @@ class DataArtsStudioClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\BatchPublishResponse',
             $requestType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\BatchPublishRequest');
+    }
+
+    /**
+     * 批量审批拒绝工单
+     *
+     * 第三方审批系统批量回调接口。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function batchRejectApprovalOpenApi($request)
+    {
+        return $this->batchRejectApprovalOpenApiWithHttpInfo($request);
+    }
+
+    public function batchRejectApprovalOpenApiWithHttpInfo($request)
+    {
+        $resourcePath = '/v1/{project_id}/datamap/approval/batch-reject';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['instance'] !== null) {
+            $headerParams[$arr['instance']] = $localVarParams['instance'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\BatchRejectApprovalOpenApiResponse',
+            $requestType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\BatchRejectApprovalOpenApiRequest');
     }
 
     /**

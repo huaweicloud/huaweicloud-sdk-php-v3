@@ -20,7 +20,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * enable  **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    * enable  **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * enable  **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    * enable  **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * enable  **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    * enable  **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * enable  **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    * enable  **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * enable  **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    * enable  **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @var string[]
     */
@@ -174,7 +174,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets enable
-    *  **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    *  **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @return bool|null
     */
@@ -186,7 +186,7 @@ class RecycleBinRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets enable
     *
-    * @param bool|null $enable **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+    * @param bool|null $enable **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
     *
     * @return $this
     */

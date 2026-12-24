@@ -32,6 +32,7 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     * tobedeleted  是否使用包周期集群删除参数预置模式（仅对包周期集群生效）。  需要和其他删除选项参数一起使用，未指定的参数，则使用默认值。  使用该参数，集群不执行真正的删除，仅将本次请求的全部query参数都预置到集群数据库中，用于包周期集群退订时识别用户要删除的资源。  允许重复执行，覆盖预置的删除参数。  枚举取值： - true  (预置模式，仅预置query参数，不执行删除)
     * ondemandNodePolicy  集群下所有按需节点处理策略， 枚举取值： - delete (删除服务器) - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
     * periodicNodePolicy  集群下所有包周期节点处理策略， 枚举取值： - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -47,7 +48,8 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
             'ltsReclaimPolicy' => 'string',
             'tobedeleted' => 'string',
             'ondemandNodePolicy' => 'string',
-            'periodicNodePolicy' => 'string'
+            'periodicNodePolicy' => 'string',
+            'deleteBackups' => 'string'
     ];
 
     /**
@@ -64,6 +66,7 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     * tobedeleted  是否使用包周期集群删除参数预置模式（仅对包周期集群生效）。  需要和其他删除选项参数一起使用，未指定的参数，则使用默认值。  使用该参数，集群不执行真正的删除，仅将本次请求的全部query参数都预置到集群数据库中，用于包周期集群退订时识别用户要删除的资源。  允许重复执行，覆盖预置的删除参数。  枚举取值： - true  (预置模式，仅预置query参数，不执行删除)
     * ondemandNodePolicy  集群下所有按需节点处理策略， 枚举取值： - delete (删除服务器) - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
     * periodicNodePolicy  集群下所有包周期节点处理策略， 枚举取值： - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -79,7 +82,8 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
         'ltsReclaimPolicy' => null,
         'tobedeleted' => null,
         'ondemandNodePolicy' => null,
-        'periodicNodePolicy' => null
+        'periodicNodePolicy' => null,
+        'deleteBackups' => null
     ];
 
     /**
@@ -117,6 +121,7 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     * tobedeleted  是否使用包周期集群删除参数预置模式（仅对包周期集群生效）。  需要和其他删除选项参数一起使用，未指定的参数，则使用默认值。  使用该参数，集群不执行真正的删除，仅将本次请求的全部query参数都预置到集群数据库中，用于包周期集群退订时识别用户要删除的资源。  允许重复执行，覆盖预置的删除参数。  枚举取值： - true  (预置模式，仅预置query参数，不执行删除)
     * ondemandNodePolicy  集群下所有按需节点处理策略， 枚举取值： - delete (删除服务器) - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
     * periodicNodePolicy  集群下所有包周期节点处理策略， 枚举取值： - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -132,7 +137,8 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
             'ltsReclaimPolicy' => 'lts_reclaim_policy',
             'tobedeleted' => 'tobedeleted',
             'ondemandNodePolicy' => 'ondemand_node_policy',
-            'periodicNodePolicy' => 'periodic_node_policy'
+            'periodicNodePolicy' => 'periodic_node_policy',
+            'deleteBackups' => 'delete_backups'
     ];
 
     /**
@@ -149,6 +155,7 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     * tobedeleted  是否使用包周期集群删除参数预置模式（仅对包周期集群生效）。  需要和其他删除选项参数一起使用，未指定的参数，则使用默认值。  使用该参数，集群不执行真正的删除，仅将本次请求的全部query参数都预置到集群数据库中，用于包周期集群退订时识别用户要删除的资源。  允许重复执行，覆盖预置的删除参数。  枚举取值： - true  (预置模式，仅预置query参数，不执行删除)
     * ondemandNodePolicy  集群下所有按需节点处理策略， 枚举取值： - delete (删除服务器) - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
     * periodicNodePolicy  集群下所有包周期节点处理策略， 枚举取值： - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -164,7 +171,8 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
             'ltsReclaimPolicy' => 'setLtsReclaimPolicy',
             'tobedeleted' => 'setTobedeleted',
             'ondemandNodePolicy' => 'setOndemandNodePolicy',
-            'periodicNodePolicy' => 'setPeriodicNodePolicy'
+            'periodicNodePolicy' => 'setPeriodicNodePolicy',
+            'deleteBackups' => 'setDeleteBackups'
     ];
 
     /**
@@ -181,6 +189,7 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     * tobedeleted  是否使用包周期集群删除参数预置模式（仅对包周期集群生效）。  需要和其他删除选项参数一起使用，未指定的参数，则使用默认值。  使用该参数，集群不执行真正的删除，仅将本次请求的全部query参数都预置到集群数据库中，用于包周期集群退订时识别用户要删除的资源。  允许重复执行，覆盖预置的删除参数。  枚举取值： - true  (预置模式，仅预置query参数，不执行删除)
     * ondemandNodePolicy  集群下所有按需节点处理策略， 枚举取值： - delete (删除服务器) - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
     * periodicNodePolicy  集群下所有包周期节点处理策略， 枚举取值： - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -196,7 +205,8 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
             'ltsReclaimPolicy' => 'getLtsReclaimPolicy',
             'tobedeleted' => 'getTobedeleted',
             'ondemandNodePolicy' => 'getOndemandNodePolicy',
-            'periodicNodePolicy' => 'getPeriodicNodePolicy'
+            'periodicNodePolicy' => 'getPeriodicNodePolicy',
+            'deleteBackups' => 'getDeleteBackups'
     ];
 
     /**
@@ -285,6 +295,11 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     const ONDEMAND_NODE_POLICY_RETAIN = 'retain';
     const PERIODIC_NODE_POLICY_RESET = 'reset';
     const PERIODIC_NODE_POLICY_RETAIN = 'retain';
+    const DELETE_BACKUPS_TRUE = 'true';
+    const DELETE_BACKUPS_BLOCK = 'block';
+    const DELETE_BACKUPS__TRY = 'try';
+    const DELETE_BACKUPS_FALSE = 'false';
+    const DELETE_BACKUPS_SKIP = 'skip';
     
 
     /**
@@ -454,6 +469,22 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
         ];
     }
 
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getDeleteBackupsAllowableValues()
+    {
+        return [
+            self::DELETE_BACKUPS_TRUE,
+            self::DELETE_BACKUPS_BLOCK,
+            self::DELETE_BACKUPS__TRY,
+            self::DELETE_BACKUPS_FALSE,
+            self::DELETE_BACKUPS_SKIP,
+        ];
+    }
+
 
     /**
     * Associative array for storing property values
@@ -482,6 +513,7 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
         $this->container['tobedeleted'] = isset($data['tobedeleted']) ? $data['tobedeleted'] : null;
         $this->container['ondemandNodePolicy'] = isset($data['ondemandNodePolicy']) ? $data['ondemandNodePolicy'] : null;
         $this->container['periodicNodePolicy'] = isset($data['periodicNodePolicy']) ? $data['periodicNodePolicy'] : null;
+        $this->container['deleteBackups'] = isset($data['deleteBackups']) ? $data['deleteBackups'] : null;
     }
 
     /**
@@ -582,6 +614,14 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
                 if (!is_null($this->container['periodicNodePolicy']) && !in_array($this->container['periodicNodePolicy'], $allowedValues, true)) {
                 $invalidProperties[] = sprintf(
                 "invalid value for 'periodicNodePolicy', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
+            $allowedValues = $this->getDeleteBackupsAllowableValues();
+                if (!is_null($this->container['deleteBackups']) && !in_array($this->container['deleteBackups'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'deleteBackups', must be one of '%s'",
                 implode("', '", $allowedValues)
                 );
             }
@@ -885,6 +925,30 @@ class DeleteClusterRequest implements ModelInterface, ArrayAccess
     public function setPeriodicNodePolicy($periodicNodePolicy)
     {
         $this->container['periodicNodePolicy'] = $periodicNodePolicy;
+        return $this;
+    }
+
+    /**
+    * Gets deleteBackups
+    *  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+    *
+    * @return string|null
+    */
+    public function getDeleteBackups()
+    {
+        return $this->container['deleteBackups'];
+    }
+
+    /**
+    * Sets deleteBackups
+    *
+    * @param string|null $deleteBackups **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+    *
+    * @return $this
+    */
+    public function setDeleteBackups($deleteBackups)
+    {
+        $this->container['deleteBackups'] = $deleteBackups;
         return $this;
     }
 

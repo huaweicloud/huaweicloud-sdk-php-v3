@@ -49,6 +49,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
     * deletionProtection  集群删除保护，默认为false关闭，如果开启后用户将无法删除该集群。
     * configurationsOverride  覆盖集群默认组件配置  若指定了不支持的组件或组件不支持的参数，该配置项将被忽略。  当前支持的可配置组件及其参数详见 [[配置管理](https://support.huaweicloud.com/usermanual-cce/cce_10_0213.html)](tag:hws) [[配置管理](https://support.huaweicloud.com/intl/zh-cn/usermanual-cce/cce_10_0213.html)](tag:hws_hk)
     * clusterOps  clusterOps
+    * oidcProvider  oidcProvider
     * encryptionConfig  encryptionConfig
     * certificateAuthority  certificateAuthority
     * secretConfig  secretConfig
@@ -85,6 +86,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
             'deletionProtection' => 'bool',
             'configurationsOverride' => '\HuaweiCloud\SDK\Cce\V3\Model\PackageConfiguration[]',
             'clusterOps' => '\HuaweiCloud\SDK\Cce\V3\Model\ClusterOps',
+            'oidcProvider' => '\HuaweiCloud\SDK\Cce\V3\Model\ClusterSpecOidcProvider',
             'encryptionConfig' => '\HuaweiCloud\SDK\Cce\V3\Model\EncryptionConfig',
             'certificateAuthority' => '\HuaweiCloud\SDK\Cce\V3\Model\CertificateAuthority',
             'secretConfig' => '\HuaweiCloud\SDK\Cce\V3\Model\SecretConfig'
@@ -121,6 +123,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
     * deletionProtection  集群删除保护，默认为false关闭，如果开启后用户将无法删除该集群。
     * configurationsOverride  覆盖集群默认组件配置  若指定了不支持的组件或组件不支持的参数，该配置项将被忽略。  当前支持的可配置组件及其参数详见 [[配置管理](https://support.huaweicloud.com/usermanual-cce/cce_10_0213.html)](tag:hws) [[配置管理](https://support.huaweicloud.com/intl/zh-cn/usermanual-cce/cce_10_0213.html)](tag:hws_hk)
     * clusterOps  clusterOps
+    * oidcProvider  oidcProvider
     * encryptionConfig  encryptionConfig
     * certificateAuthority  certificateAuthority
     * secretConfig  secretConfig
@@ -157,6 +160,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
         'deletionProtection' => null,
         'configurationsOverride' => null,
         'clusterOps' => null,
+        'oidcProvider' => null,
         'encryptionConfig' => null,
         'certificateAuthority' => null,
         'secretConfig' => null
@@ -214,6 +218,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
     * deletionProtection  集群删除保护，默认为false关闭，如果开启后用户将无法删除该集群。
     * configurationsOverride  覆盖集群默认组件配置  若指定了不支持的组件或组件不支持的参数，该配置项将被忽略。  当前支持的可配置组件及其参数详见 [[配置管理](https://support.huaweicloud.com/usermanual-cce/cce_10_0213.html)](tag:hws) [[配置管理](https://support.huaweicloud.com/intl/zh-cn/usermanual-cce/cce_10_0213.html)](tag:hws_hk)
     * clusterOps  clusterOps
+    * oidcProvider  oidcProvider
     * encryptionConfig  encryptionConfig
     * certificateAuthority  certificateAuthority
     * secretConfig  secretConfig
@@ -250,6 +255,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
             'deletionProtection' => 'deletionProtection',
             'configurationsOverride' => 'configurationsOverride',
             'clusterOps' => 'clusterOps',
+            'oidcProvider' => 'oidcProvider',
             'encryptionConfig' => 'encryptionConfig',
             'certificateAuthority' => 'certificateAuthority',
             'secretConfig' => 'secretConfig'
@@ -286,6 +292,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
     * deletionProtection  集群删除保护，默认为false关闭，如果开启后用户将无法删除该集群。
     * configurationsOverride  覆盖集群默认组件配置  若指定了不支持的组件或组件不支持的参数，该配置项将被忽略。  当前支持的可配置组件及其参数详见 [[配置管理](https://support.huaweicloud.com/usermanual-cce/cce_10_0213.html)](tag:hws) [[配置管理](https://support.huaweicloud.com/intl/zh-cn/usermanual-cce/cce_10_0213.html)](tag:hws_hk)
     * clusterOps  clusterOps
+    * oidcProvider  oidcProvider
     * encryptionConfig  encryptionConfig
     * certificateAuthority  certificateAuthority
     * secretConfig  secretConfig
@@ -322,6 +329,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
             'deletionProtection' => 'setDeletionProtection',
             'configurationsOverride' => 'setConfigurationsOverride',
             'clusterOps' => 'setClusterOps',
+            'oidcProvider' => 'setOidcProvider',
             'encryptionConfig' => 'setEncryptionConfig',
             'certificateAuthority' => 'setCertificateAuthority',
             'secretConfig' => 'setSecretConfig'
@@ -358,6 +366,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
     * deletionProtection  集群删除保护，默认为false关闭，如果开启后用户将无法删除该集群。
     * configurationsOverride  覆盖集群默认组件配置  若指定了不支持的组件或组件不支持的参数，该配置项将被忽略。  当前支持的可配置组件及其参数详见 [[配置管理](https://support.huaweicloud.com/usermanual-cce/cce_10_0213.html)](tag:hws) [[配置管理](https://support.huaweicloud.com/intl/zh-cn/usermanual-cce/cce_10_0213.html)](tag:hws_hk)
     * clusterOps  clusterOps
+    * oidcProvider  oidcProvider
     * encryptionConfig  encryptionConfig
     * certificateAuthority  certificateAuthority
     * secretConfig  secretConfig
@@ -394,6 +403,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
             'deletionProtection' => 'getDeletionProtection',
             'configurationsOverride' => 'getConfigurationsOverride',
             'clusterOps' => 'getClusterOps',
+            'oidcProvider' => 'getOidcProvider',
             'encryptionConfig' => 'getEncryptionConfig',
             'certificateAuthority' => 'getCertificateAuthority',
             'secretConfig' => 'getSecretConfig'
@@ -533,6 +543,7 @@ class ClusterSpec implements ModelInterface, ArrayAccess
         $this->container['deletionProtection'] = isset($data['deletionProtection']) ? $data['deletionProtection'] : null;
         $this->container['configurationsOverride'] = isset($data['configurationsOverride']) ? $data['configurationsOverride'] : null;
         $this->container['clusterOps'] = isset($data['clusterOps']) ? $data['clusterOps'] : null;
+        $this->container['oidcProvider'] = isset($data['oidcProvider']) ? $data['oidcProvider'] : null;
         $this->container['encryptionConfig'] = isset($data['encryptionConfig']) ? $data['encryptionConfig'] : null;
         $this->container['certificateAuthority'] = isset($data['certificateAuthority']) ? $data['certificateAuthority'] : null;
         $this->container['secretConfig'] = isset($data['secretConfig']) ? $data['secretConfig'] : null;
@@ -1292,6 +1303,30 @@ class ClusterSpec implements ModelInterface, ArrayAccess
     public function setClusterOps($clusterOps)
     {
         $this->container['clusterOps'] = $clusterOps;
+        return $this;
+    }
+
+    /**
+    * Gets oidcProvider
+    *  oidcProvider
+    *
+    * @return \HuaweiCloud\SDK\Cce\V3\Model\ClusterSpecOidcProvider|null
+    */
+    public function getOidcProvider()
+    {
+        return $this->container['oidcProvider'];
+    }
+
+    /**
+    * Sets oidcProvider
+    *
+    * @param \HuaweiCloud\SDK\Cce\V3\Model\ClusterSpecOidcProvider|null $oidcProvider oidcProvider
+    *
+    * @return $this
+    */
+    public function setOidcProvider($oidcProvider)
+    {
+        $this->container['oidcProvider'] = $oidcProvider;
         return $this;
     }
 

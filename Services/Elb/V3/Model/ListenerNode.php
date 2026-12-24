@@ -20,11 +20,11 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：监听器id。  **取值范围**：不涉及
-    * name  **参数解释**：监听器名称。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器协议。  **取值范围**：不涉及
-    * protocolPort  **参数解释**：监听器监听端口。  **取值范围**：不涉及
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 监听器名称。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器协议。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
+    * portRanges  **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @var string[]
     */
@@ -38,11 +38,11 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：监听器id。  **取值范围**：不涉及
-    * name  **参数解释**：监听器名称。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器协议。  **取值范围**：不涉及
-    * protocolPort  **参数解释**：监听器监听端口。  **取值范围**：不涉及
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 监听器名称。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器协议。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
+    * portRanges  **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @var string[]
     */
@@ -77,11 +77,11 @@ class ListenerNode implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：监听器id。  **取值范围**：不涉及
-    * name  **参数解释**：监听器名称。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器协议。  **取值范围**：不涉及
-    * protocolPort  **参数解释**：监听器监听端口。  **取值范围**：不涉及
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 监听器名称。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器协议。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
+    * portRanges  **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @var string[]
     */
@@ -95,11 +95,11 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：监听器id。  **取值范围**：不涉及
-    * name  **参数解释**：监听器名称。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器协议。  **取值范围**：不涉及
-    * protocolPort  **参数解释**：监听器监听端口。  **取值范围**：不涉及
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 监听器名称。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器协议。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
+    * portRanges  **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @var string[]
     */
@@ -113,11 +113,11 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：监听器id。  **取值范围**：不涉及
-    * name  **参数解释**：监听器名称。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器协议。  **取值范围**：不涉及
-    * protocolPort  **参数解释**：监听器监听端口。  **取值范围**：不涉及
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 监听器名称。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器协议。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
+    * portRanges  **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @var string[]
     */
@@ -230,7 +230,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：监听器id。  **取值范围**：不涉及
+    *  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -242,7 +242,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：监听器id。  **取值范围**：不涉及
+    * @param string $id **参数解释**： 监听器ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -254,7 +254,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：监听器名称。  **取值范围**：不涉及
+    *  **参数解释**： 监听器名称。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -266,7 +266,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：监听器名称。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 监听器名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -278,7 +278,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocol
-    *  **参数解释**：监听器协议。  **取值范围**：不涉及
+    *  **参数解释**： 监听器协议。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -290,7 +290,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
     /**
     * Sets protocol
     *
-    * @param string $protocol **参数解释**：监听器协议。  **取值范围**：不涉及
+    * @param string $protocol **参数解释**： 监听器协议。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -302,7 +302,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocolPort
-    *  **参数解释**：监听器监听端口。  **取值范围**：不涉及
+    *  **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
     *
     * @return int
     */
@@ -314,7 +314,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
     /**
     * Sets protocolPort
     *
-    * @param int $protocolPort **参数解释**：监听器监听端口。  **取值范围**：不涉及
+    * @param int $protocolPort **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -326,7 +326,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets portRanges
-    *  **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    *  **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\PortRange[]|null
     */
@@ -338,7 +338,7 @@ class ListenerNode implements ModelInterface, ArrayAccess
     /**
     * Sets portRanges
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\PortRange[]|null $portRanges **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\PortRange[]|null $portRanges **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
     *
     * @return $this
     */

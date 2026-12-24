@@ -20,8 +20,8 @@ class ListTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
-    * values  **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
+    * values  **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ListTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
-    * values  **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
+    * values  **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ListTag implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
-    * values  **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
+    * values  **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ListTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
-    * values  **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
+    * values  **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ListTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
-    * values  **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
+    * values  **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @var string[]
     */
@@ -191,7 +191,7 @@ class ListTag implements ModelInterface, ArrayAccess
 
     /**
     * Gets key
-    *  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
+    *  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
     *
     * @return string
     */
@@ -203,7 +203,7 @@ class ListTag implements ModelInterface, ArrayAccess
     /**
     * Sets key
     *
-    * @param string $key **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
+    * @param string $key **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
     *
     * @return $this
     */
@@ -215,7 +215,7 @@ class ListTag implements ModelInterface, ArrayAccess
 
     /**
     * Gets values
-    *  **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    *  **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @return string[]
     */
@@ -227,7 +227,7 @@ class ListTag implements ModelInterface, ArrayAccess
     /**
     * Sets values
     *
-    * @param string[] $values **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+    * @param string[] $values **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
     *
     * @return $this
     */

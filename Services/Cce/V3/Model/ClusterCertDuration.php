@@ -20,26 +20,30 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
-    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
+    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * durationMinutes  **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'duration' => 'int',
-            'expireAt' => 'string'
+            'expireAt' => 'string',
+            'durationMinutes' => 'int'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
-    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
+    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * durationMinutes  **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'duration' => 'int32',
-        'expireAt' => null
+        'expireAt' => null,
+        'durationMinutes' => 'int32'
     ];
 
     /**
@@ -65,38 +69,44 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
-    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
+    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * durationMinutes  **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'duration' => 'duration',
-            'expireAt' => 'expire_at'
+            'expireAt' => 'expire_at',
+            'durationMinutes' => 'duration_minutes'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
-    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
+    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * durationMinutes  **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $setters = [
             'duration' => 'setDuration',
-            'expireAt' => 'setExpireAt'
+            'expireAt' => 'setExpireAt',
+            'durationMinutes' => 'setDurationMinutes'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
-    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * duration  **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
+    * expireAt  **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * durationMinutes  **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $getters = [
             'duration' => 'getDuration',
-            'expireAt' => 'getExpireAt'
+            'expireAt' => 'getExpireAt',
+            'durationMinutes' => 'getDurationMinutes'
     ];
 
     /**
@@ -159,6 +169,7 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
     {
         $this->container['duration'] = isset($data['duration']) ? $data['duration'] : null;
         $this->container['expireAt'] = isset($data['expireAt']) ? $data['expireAt'] : null;
+        $this->container['durationMinutes'] = isset($data['durationMinutes']) ? $data['durationMinutes'] : null;
     }
 
     /**
@@ -172,8 +183,14 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
             if (!is_null($this->container['duration']) && ($this->container['duration'] > 1827)) {
                 $invalidProperties[] = "invalid value for 'duration', must be smaller than or equal to 1827.";
             }
-            if (!is_null($this->container['duration']) && ($this->container['duration'] < 1)) {
-                $invalidProperties[] = "invalid value for 'duration', must be bigger than or equal to 1.";
+            if (!is_null($this->container['duration']) && ($this->container['duration'] < -1)) {
+                $invalidProperties[] = "invalid value for 'duration', must be bigger than or equal to -1.";
+            }
+            if (!is_null($this->container['durationMinutes']) && ($this->container['durationMinutes'] > 2630880)) {
+                $invalidProperties[] = "invalid value for 'durationMinutes', must be smaller than or equal to 2630880.";
+            }
+            if (!is_null($this->container['durationMinutes']) && ($this->container['durationMinutes'] < 15)) {
+                $invalidProperties[] = "invalid value for 'durationMinutes', must be bigger than or equal to 15.";
             }
         return $invalidProperties;
     }
@@ -191,7 +208,7 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
 
     /**
     * Gets duration
-    *  **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
+    *  **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
     *
     * @return int|null
     */
@@ -203,7 +220,7 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
     /**
     * Sets duration
     *
-    * @param int|null $duration **参数解释：** 集群证书有效时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）；若填-1则为最大值5年 **默认取值：** 不涉及
+    * @param int|null $duration **参数解释：** 集群证书有效时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** -1或[1,1827] > - 最小值为1天，最大值为5年，因此取值范围为1-1827（以天为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为1826天）； > - 若填-1则为最大值5年。 **默认取值：** 不涉及
     *
     * @return $this
     */
@@ -215,7 +232,7 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
 
     /**
     * Gets expireAt
-    *  **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    *  **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
     *
     * @return string|null
     */
@@ -227,13 +244,37 @@ class ClusterCertDuration implements ModelInterface, ArrayAccess
     /**
     * Sets expireAt
     *
-    * @param string|null $expireAt **参数解释：** 集群证书到期时间。 **约束限制：** duration和expire_at参数至少需要指定一个，若同时指定则以expire_at参数为准。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
+    * @param string|null $expireAt **参数解释：** 集群证书到期时间。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 证书到期时间须在当前时间后15分钟至5年之间，参数格式为：2025-01-01 16:00:00 +0000 UTC。 **默认取值：** 不涉及
     *
     * @return $this
     */
     public function setExpireAt($expireAt)
     {
         $this->container['expireAt'] = $expireAt;
+        return $this;
+    }
+
+    /**
+    * Gets durationMinutes
+    *  **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
+    *
+    * @return int|null
+    */
+    public function getDurationMinutes()
+    {
+        return $this->container['durationMinutes'];
+    }
+
+    /**
+    * Sets durationMinutes
+    *
+    * @param int|null $durationMinutes **参数解释：** 集群证书有效时间，单位为分钟。 **约束限制：** duration、duration_minutes和expire_at参数至少需要指定一个，参数生效的优先级为：expire_at > duration_minutes > duration。 **取值范围：** 最小值为15分钟，最大值为5年，因此取值范围为15-2630880（以分钟为单位，实际上限取决于5年内闰年的数量，例如5年内存在一个闰年则上限为2629440分钟）。 **默认取值：** 不涉及
+    *
+    * @return $this
+    */
+    public function setDurationMinutes($durationMinutes)
+    {
+        $this->container['durationMinutes'] = $durationMinutes;
         return $this;
     }
 

@@ -26,6 +26,7 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围：** 不涉及 **默认取值：** 不涉及
     * securityReinforcementType  **参数解释**： 指定节点安全加固类型，当前仅支持HCE2.0镜像等保2.0三级安全加固。 等保加固会对身份鉴别、访问控制、安全审计、入侵防范、恶意代码防范进行检查并加固。[详情请参见[Huawei Cloud EulerOS 2.0等保2.0三级版镜像概述](https://support.huaweicloud.com/productdesc-hce/hce_sec_0001.html)。](tag:hws) 若未指定此参数，则尝试用原有的值补全。如：原先HCE2.0镜像已配置安全加固，更新节点池时未指定此参数，则仍旧保持安全加固配置，若要取消，需显式指定参数值为\"null\"。 **约束限制**： 不涉及 **取值范围**： - 空值：表示不开启等保加固 - cybersecurity：表示开启等保加固  **默认取值**： 不涉及
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     *
     * @var string[]
     */
@@ -35,7 +36,8 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePostInstall' => 'string',
             'spotPrice' => 'string',
             'securityReinforcementType' => 'string',
-            'alphaCceNodeImageId' => 'string'
+            'alphaCceNodeImageId' => 'string',
+            'enabledCesMonitoring' => 'bool'
     ];
 
     /**
@@ -46,6 +48,7 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围：** 不涉及 **默认取值：** 不涉及
     * securityReinforcementType  **参数解释**： 指定节点安全加固类型，当前仅支持HCE2.0镜像等保2.0三级安全加固。 等保加固会对身份鉴别、访问控制、安全审计、入侵防范、恶意代码防范进行检查并加固。[详情请参见[Huawei Cloud EulerOS 2.0等保2.0三级版镜像概述](https://support.huaweicloud.com/productdesc-hce/hce_sec_0001.html)。](tag:hws) 若未指定此参数，则尝试用原有的值补全。如：原先HCE2.0镜像已配置安全加固，更新节点池时未指定此参数，则仍旧保持安全加固配置，若要取消，需显式指定参数值为\"null\"。 **约束限制**： 不涉及 **取值范围**： - 空值：表示不开启等保加固 - cybersecurity：表示开启等保加固  **默认取值**： 不涉及
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     *
     * @var string[]
     */
@@ -55,7 +58,8 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
         'alphaCcePostInstall' => null,
         'spotPrice' => null,
         'securityReinforcementType' => null,
-        'alphaCceNodeImageId' => null
+        'alphaCceNodeImageId' => null,
+        'enabledCesMonitoring' => null
     ];
 
     /**
@@ -87,6 +91,7 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围：** 不涉及 **默认取值：** 不涉及
     * securityReinforcementType  **参数解释**： 指定节点安全加固类型，当前仅支持HCE2.0镜像等保2.0三级安全加固。 等保加固会对身份鉴别、访问控制、安全审计、入侵防范、恶意代码防范进行检查并加固。[详情请参见[Huawei Cloud EulerOS 2.0等保2.0三级版镜像概述](https://support.huaweicloud.com/productdesc-hce/hce_sec_0001.html)。](tag:hws) 若未指定此参数，则尝试用原有的值补全。如：原先HCE2.0镜像已配置安全加固，更新节点池时未指定此参数，则仍旧保持安全加固配置，若要取消，需显式指定参数值为\"null\"。 **约束限制**： 不涉及 **取值范围**： - 空值：表示不开启等保加固 - cybersecurity：表示开启等保加固  **默认取值**： 不涉及
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     *
     * @var string[]
     */
@@ -96,7 +101,8 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePostInstall' => 'alpha.cce/postInstall',
             'spotPrice' => 'spotPrice',
             'securityReinforcementType' => 'securityReinforcementType',
-            'alphaCceNodeImageId' => 'alpha.cce/NodeImageID'
+            'alphaCceNodeImageId' => 'alpha.cce/NodeImageID',
+            'enabledCesMonitoring' => 'enabledCESMonitoring'
     ];
 
     /**
@@ -107,6 +113,7 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围：** 不涉及 **默认取值：** 不涉及
     * securityReinforcementType  **参数解释**： 指定节点安全加固类型，当前仅支持HCE2.0镜像等保2.0三级安全加固。 等保加固会对身份鉴别、访问控制、安全审计、入侵防范、恶意代码防范进行检查并加固。[详情请参见[Huawei Cloud EulerOS 2.0等保2.0三级版镜像概述](https://support.huaweicloud.com/productdesc-hce/hce_sec_0001.html)。](tag:hws) 若未指定此参数，则尝试用原有的值补全。如：原先HCE2.0镜像已配置安全加固，更新节点池时未指定此参数，则仍旧保持安全加固配置，若要取消，需显式指定参数值为\"null\"。 **约束限制**： 不涉及 **取值范围**： - 空值：表示不开启等保加固 - cybersecurity：表示开启等保加固  **默认取值**： 不涉及
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     *
     * @var string[]
     */
@@ -116,7 +123,8 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePostInstall' => 'setAlphaCcePostInstall',
             'spotPrice' => 'setSpotPrice',
             'securityReinforcementType' => 'setSecurityReinforcementType',
-            'alphaCceNodeImageId' => 'setAlphaCceNodeImageId'
+            'alphaCceNodeImageId' => 'setAlphaCceNodeImageId',
+            'enabledCesMonitoring' => 'setEnabledCesMonitoring'
     ];
 
     /**
@@ -127,6 +135,7 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
     * spotPrice  **参数解释**： 用户愿意为竞价实例每小时支付的最高价格。 **约束限制**： - 仅billingMode=0且marketType=spot时，该参数设置后生效。 - 当billingMode=0且marketType=spot时，如果不传递spotPrice，默认使用按需购买的价格作为竞价。 - spotPrice需要小于等于按需价格并大于等于云服务器市场价格。  **取值范围：** 不涉及 **默认取值：** 不涉及
     * securityReinforcementType  **参数解释**： 指定节点安全加固类型，当前仅支持HCE2.0镜像等保2.0三级安全加固。 等保加固会对身份鉴别、访问控制、安全审计、入侵防范、恶意代码防范进行检查并加固。[详情请参见[Huawei Cloud EulerOS 2.0等保2.0三级版镜像概述](https://support.huaweicloud.com/productdesc-hce/hce_sec_0001.html)。](tag:hws) 若未指定此参数，则尝试用原有的值补全。如：原先HCE2.0镜像已配置安全加固，更新节点池时未指定此参数，则仍旧保持安全加固配置，若要取消，需显式指定参数值为\"null\"。 **约束限制**： 不涉及 **取值范围**： - 空值：表示不开启等保加固 - cybersecurity：表示开启等保加固  **默认取值**： 不涉及
     * alphaCceNodeImageId  **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时用此参数。 **约束限制**： 不涉及 [> - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     *
     * @var string[]
     */
@@ -136,7 +145,8 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
             'alphaCcePostInstall' => 'getAlphaCcePostInstall',
             'spotPrice' => 'getSpotPrice',
             'securityReinforcementType' => 'getSecurityReinforcementType',
-            'alphaCceNodeImageId' => 'getAlphaCceNodeImageId'
+            'alphaCceNodeImageId' => 'getAlphaCceNodeImageId',
+            'enabledCesMonitoring' => 'getEnabledCesMonitoring'
     ];
 
     /**
@@ -218,6 +228,7 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
         $this->container['spotPrice'] = isset($data['spotPrice']) ? $data['spotPrice'] : null;
         $this->container['securityReinforcementType'] = isset($data['securityReinforcementType']) ? $data['securityReinforcementType'] : null;
         $this->container['alphaCceNodeImageId'] = isset($data['alphaCceNodeImageId']) ? $data['alphaCceNodeImageId'] : null;
+        $this->container['enabledCesMonitoring'] = isset($data['enabledCesMonitoring']) ? $data['enabledCesMonitoring'] : null;
     }
 
     /**
@@ -391,6 +402,30 @@ class NodePoolUpdateExtendParam implements ModelInterface, ArrayAccess
     public function setAlphaCceNodeImageId($alphaCceNodeImageId)
     {
         $this->container['alphaCceNodeImageId'] = $alphaCceNodeImageId;
+        return $this;
+    }
+
+    /**
+    * Gets enabledCesMonitoring
+    *  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+    *
+    * @return bool|null
+    */
+    public function getEnabledCesMonitoring()
+    {
+        return $this->container['enabledCesMonitoring'];
+    }
+
+    /**
+    * Sets enabledCesMonitoring
+    *
+    * @param bool|null $enabledCesMonitoring **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+    *
+    * @return $this
+    */
+    public function setEnabledCesMonitoring($enabledCesMonitoring)
+    {
+        $this->container['enabledCesMonitoring'] = $enabledCesMonitoring;
         return $this;
     }
 

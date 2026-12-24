@@ -21,8 +21,8 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ips  **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * ips  **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @var string[]
     */
@@ -33,8 +33,8 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ips  **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * ips  **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @var string[]
     */
@@ -66,8 +66,8 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ips  **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * ips  **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @var string[]
     */
@@ -78,8 +78,8 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ips  **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * ips  **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @var string[]
     */
@@ -90,8 +90,8 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ips  **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * ips  **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @var string[]
     */
@@ -186,7 +186,7 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets ips
-    *  **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\DnsIpResponse[]|null
     */
@@ -198,7 +198,7 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets ips
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\DnsIpResponse[]|null $ips **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\DnsIpResponse[]|null $ips **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -210,7 +210,7 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets requestId
-    *  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    *  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @return string|null
     */
@@ -222,7 +222,7 @@ class BatchDisableDomainIPsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets requestId
     *
-    * @param string|null $requestId **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * @param string|null $requestId **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @return $this
     */

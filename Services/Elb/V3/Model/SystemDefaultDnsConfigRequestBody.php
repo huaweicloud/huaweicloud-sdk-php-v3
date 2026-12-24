@@ -20,10 +20,10 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * privateDomainNameEnable  **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
-    * privateDnsRecordSetTtl  **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
-    * publicDomainNameEnable  **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
-    * publicDnsRecordSetTtl  **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * privateDomainNameEnable  **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
+    * privateDnsRecordSetTtl  **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
+    * publicDomainNameEnable  **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
+    * publicDnsRecordSetTtl  **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * privateDomainNameEnable  **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
-    * privateDnsRecordSetTtl  **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
-    * publicDomainNameEnable  **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
-    * publicDnsRecordSetTtl  **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * privateDomainNameEnable  **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
+    * privateDnsRecordSetTtl  **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
+    * publicDomainNameEnable  **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
+    * publicDnsRecordSetTtl  **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * privateDomainNameEnable  **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
-    * privateDnsRecordSetTtl  **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
-    * publicDomainNameEnable  **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
-    * publicDnsRecordSetTtl  **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * privateDomainNameEnable  **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
+    * privateDnsRecordSetTtl  **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
+    * publicDomainNameEnable  **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
+    * publicDnsRecordSetTtl  **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * privateDomainNameEnable  **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
-    * privateDnsRecordSetTtl  **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
-    * publicDomainNameEnable  **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
-    * publicDnsRecordSetTtl  **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * privateDomainNameEnable  **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
+    * privateDnsRecordSetTtl  **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
+    * publicDomainNameEnable  **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
+    * publicDnsRecordSetTtl  **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * privateDomainNameEnable  **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
-    * privateDnsRecordSetTtl  **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
-    * publicDomainNameEnable  **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
-    * publicDnsRecordSetTtl  **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * privateDomainNameEnable  **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
+    * privateDnsRecordSetTtl  **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
+    * publicDomainNameEnable  **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
+    * publicDnsRecordSetTtl  **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @var string[]
     */
@@ -207,7 +207,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets privateDomainNameEnable
-    *  **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
+    *  **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
     *
     * @return bool|null
     */
@@ -219,7 +219,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets privateDomainNameEnable
     *
-    * @param bool|null $privateDomainNameEnable **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
+    * @param bool|null $privateDomainNameEnable **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
     *
     * @return $this
     */
@@ -231,7 +231,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets privateDnsRecordSetTtl
-    *  **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    *  **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @return int|null
     */
@@ -243,7 +243,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets privateDnsRecordSetTtl
     *
-    * @param int|null $privateDnsRecordSetTtl **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * @param int|null $privateDnsRecordSetTtl **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @return $this
     */
@@ -255,7 +255,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicDomainNameEnable
-    *  **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
+    *  **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
     *
     * @return bool|null
     */
@@ -267,7 +267,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets publicDomainNameEnable
     *
-    * @param bool|null $publicDomainNameEnable **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
+    * @param bool|null $publicDomainNameEnable **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
     *
     * @return $this
     */
@@ -279,7 +279,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicDnsRecordSetTtl
-    *  **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    *  **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @return int|null
     */
@@ -291,7 +291,7 @@ class SystemDefaultDnsConfigRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets publicDnsRecordSetTtl
     *
-    * @param int|null $publicDnsRecordSetTtl **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+    * @param int|null $publicDnsRecordSetTtl **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
     *
     * @return $this
     */

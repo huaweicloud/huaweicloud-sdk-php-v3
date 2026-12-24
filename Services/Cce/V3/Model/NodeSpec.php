@@ -20,8 +20,9 @@ class NodeSpec implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * flavor  节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
-    * az  待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    * flavor  **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * az  **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * provisionOptions  provisionOptions
     * os  **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
     * login  login
     * rootVolume  rootVolume
@@ -44,12 +45,14 @@ class NodeSpec implements ModelInterface, ArrayAccess
     * serverEnterpriseProjectId  服务器企业项目ID。CCE服务不实现EPS相关特性，该字段仅用于同步服务器企业项目ID。 创建节点/节点池场景：可指定已存在企业项目，当取值为空时，该字段继承集群企业项目属性。 更新节点池场景：配置修改后仅会对新增节点的服务器生效，存量节点需前往EPS界面迁移。 如果更新时不指定值，不会更新该字段。 当该字段为空时，返回集群企业项目。
     * partition  **参数解释**： 表示节点所属分区。分区可以选择中心云[或者[边缘小站](https://support.huaweicloud.com/usermanual-cloudpond/ies_02_0401.html)。](tag:hws)[或者[边缘小站](https://support.huaweicloud.com/intl/zh-cn/usermanual-cloudpond/ies_02_0401.html)。](tag:hws_hk) **约束限制**： 仅开启了对分布式云支持的Turbo集群支持指定该字段。 **取值范围**： - center: 中心云 - 边缘小站的可用区ID  **默认取值**： 不涉及
     * nodeNameTemplate  nodeNameTemplate
+    * customSecurityGroups  **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'flavor' => 'string',
             'az' => 'string',
+            'provisionOptions' => '\HuaweiCloud\SDK\Cce\V3\Model\NodeProvisionOptions',
             'os' => 'string',
             'login' => '\HuaweiCloud\SDK\Cce\V3\Model\Login',
             'rootVolume' => '\HuaweiCloud\SDK\Cce\V3\Model\Volume',
@@ -71,13 +74,15 @@ class NodeSpec implements ModelInterface, ArrayAccess
             'hostnameConfig' => '\HuaweiCloud\SDK\Cce\V3\Model\HostnameConfig',
             'serverEnterpriseProjectId' => 'string',
             'partition' => 'string',
-            'nodeNameTemplate' => '\HuaweiCloud\SDK\Cce\V3\Model\NodeSpecNodeNameTemplate'
+            'nodeNameTemplate' => '\HuaweiCloud\SDK\Cce\V3\Model\NodeSpecNodeNameTemplate',
+            'customSecurityGroups' => 'string[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * flavor  节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
-    * az  待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    * flavor  **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * az  **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * provisionOptions  provisionOptions
     * os  **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
     * login  login
     * rootVolume  rootVolume
@@ -100,12 +105,14 @@ class NodeSpec implements ModelInterface, ArrayAccess
     * serverEnterpriseProjectId  服务器企业项目ID。CCE服务不实现EPS相关特性，该字段仅用于同步服务器企业项目ID。 创建节点/节点池场景：可指定已存在企业项目，当取值为空时，该字段继承集群企业项目属性。 更新节点池场景：配置修改后仅会对新增节点的服务器生效，存量节点需前往EPS界面迁移。 如果更新时不指定值，不会更新该字段。 当该字段为空时，返回集群企业项目。
     * partition  **参数解释**： 表示节点所属分区。分区可以选择中心云[或者[边缘小站](https://support.huaweicloud.com/usermanual-cloudpond/ies_02_0401.html)。](tag:hws)[或者[边缘小站](https://support.huaweicloud.com/intl/zh-cn/usermanual-cloudpond/ies_02_0401.html)。](tag:hws_hk) **约束限制**： 仅开启了对分布式云支持的Turbo集群支持指定该字段。 **取值范围**： - center: 中心云 - 边缘小站的可用区ID  **默认取值**： 不涉及
     * nodeNameTemplate  nodeNameTemplate
+    * customSecurityGroups  **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'flavor' => null,
         'az' => null,
+        'provisionOptions' => null,
         'os' => null,
         'login' => null,
         'rootVolume' => null,
@@ -127,7 +134,8 @@ class NodeSpec implements ModelInterface, ArrayAccess
         'hostnameConfig' => null,
         'serverEnterpriseProjectId' => null,
         'partition' => null,
-        'nodeNameTemplate' => null
+        'nodeNameTemplate' => null,
+        'customSecurityGroups' => null
     ];
 
     /**
@@ -153,8 +161,9 @@ class NodeSpec implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * flavor  节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
-    * az  待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    * flavor  **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * az  **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * provisionOptions  provisionOptions
     * os  **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
     * login  login
     * rootVolume  rootVolume
@@ -177,12 +186,14 @@ class NodeSpec implements ModelInterface, ArrayAccess
     * serverEnterpriseProjectId  服务器企业项目ID。CCE服务不实现EPS相关特性，该字段仅用于同步服务器企业项目ID。 创建节点/节点池场景：可指定已存在企业项目，当取值为空时，该字段继承集群企业项目属性。 更新节点池场景：配置修改后仅会对新增节点的服务器生效，存量节点需前往EPS界面迁移。 如果更新时不指定值，不会更新该字段。 当该字段为空时，返回集群企业项目。
     * partition  **参数解释**： 表示节点所属分区。分区可以选择中心云[或者[边缘小站](https://support.huaweicloud.com/usermanual-cloudpond/ies_02_0401.html)。](tag:hws)[或者[边缘小站](https://support.huaweicloud.com/intl/zh-cn/usermanual-cloudpond/ies_02_0401.html)。](tag:hws_hk) **约束限制**： 仅开启了对分布式云支持的Turbo集群支持指定该字段。 **取值范围**： - center: 中心云 - 边缘小站的可用区ID  **默认取值**： 不涉及
     * nodeNameTemplate  nodeNameTemplate
+    * customSecurityGroups  **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'flavor' => 'flavor',
             'az' => 'az',
+            'provisionOptions' => 'provisionOptions',
             'os' => 'os',
             'login' => 'login',
             'rootVolume' => 'rootVolume',
@@ -204,13 +215,15 @@ class NodeSpec implements ModelInterface, ArrayAccess
             'hostnameConfig' => 'hostnameConfig',
             'serverEnterpriseProjectId' => 'serverEnterpriseProjectID',
             'partition' => 'partition',
-            'nodeNameTemplate' => 'nodeNameTemplate'
+            'nodeNameTemplate' => 'nodeNameTemplate',
+            'customSecurityGroups' => 'customSecurityGroups'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * flavor  节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
-    * az  待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    * flavor  **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * az  **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * provisionOptions  provisionOptions
     * os  **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
     * login  login
     * rootVolume  rootVolume
@@ -233,12 +246,14 @@ class NodeSpec implements ModelInterface, ArrayAccess
     * serverEnterpriseProjectId  服务器企业项目ID。CCE服务不实现EPS相关特性，该字段仅用于同步服务器企业项目ID。 创建节点/节点池场景：可指定已存在企业项目，当取值为空时，该字段继承集群企业项目属性。 更新节点池场景：配置修改后仅会对新增节点的服务器生效，存量节点需前往EPS界面迁移。 如果更新时不指定值，不会更新该字段。 当该字段为空时，返回集群企业项目。
     * partition  **参数解释**： 表示节点所属分区。分区可以选择中心云[或者[边缘小站](https://support.huaweicloud.com/usermanual-cloudpond/ies_02_0401.html)。](tag:hws)[或者[边缘小站](https://support.huaweicloud.com/intl/zh-cn/usermanual-cloudpond/ies_02_0401.html)。](tag:hws_hk) **约束限制**： 仅开启了对分布式云支持的Turbo集群支持指定该字段。 **取值范围**： - center: 中心云 - 边缘小站的可用区ID  **默认取值**： 不涉及
     * nodeNameTemplate  nodeNameTemplate
+    * customSecurityGroups  **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
     *
     * @var string[]
     */
     protected static $setters = [
             'flavor' => 'setFlavor',
             'az' => 'setAz',
+            'provisionOptions' => 'setProvisionOptions',
             'os' => 'setOs',
             'login' => 'setLogin',
             'rootVolume' => 'setRootVolume',
@@ -260,13 +275,15 @@ class NodeSpec implements ModelInterface, ArrayAccess
             'hostnameConfig' => 'setHostnameConfig',
             'serverEnterpriseProjectId' => 'setServerEnterpriseProjectId',
             'partition' => 'setPartition',
-            'nodeNameTemplate' => 'setNodeNameTemplate'
+            'nodeNameTemplate' => 'setNodeNameTemplate',
+            'customSecurityGroups' => 'setCustomSecurityGroups'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * flavor  节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
-    * az  待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    * flavor  **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * az  **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * provisionOptions  provisionOptions
     * os  **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
     * login  login
     * rootVolume  rootVolume
@@ -289,12 +306,14 @@ class NodeSpec implements ModelInterface, ArrayAccess
     * serverEnterpriseProjectId  服务器企业项目ID。CCE服务不实现EPS相关特性，该字段仅用于同步服务器企业项目ID。 创建节点/节点池场景：可指定已存在企业项目，当取值为空时，该字段继承集群企业项目属性。 更新节点池场景：配置修改后仅会对新增节点的服务器生效，存量节点需前往EPS界面迁移。 如果更新时不指定值，不会更新该字段。 当该字段为空时，返回集群企业项目。
     * partition  **参数解释**： 表示节点所属分区。分区可以选择中心云[或者[边缘小站](https://support.huaweicloud.com/usermanual-cloudpond/ies_02_0401.html)。](tag:hws)[或者[边缘小站](https://support.huaweicloud.com/intl/zh-cn/usermanual-cloudpond/ies_02_0401.html)。](tag:hws_hk) **约束限制**： 仅开启了对分布式云支持的Turbo集群支持指定该字段。 **取值范围**： - center: 中心云 - 边缘小站的可用区ID  **默认取值**： 不涉及
     * nodeNameTemplate  nodeNameTemplate
+    * customSecurityGroups  **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
     *
     * @var string[]
     */
     protected static $getters = [
             'flavor' => 'getFlavor',
             'az' => 'getAz',
+            'provisionOptions' => 'getProvisionOptions',
             'os' => 'getOs',
             'login' => 'getLogin',
             'rootVolume' => 'getRootVolume',
@@ -316,7 +335,8 @@ class NodeSpec implements ModelInterface, ArrayAccess
             'hostnameConfig' => 'getHostnameConfig',
             'serverEnterpriseProjectId' => 'getServerEnterpriseProjectId',
             'partition' => 'getPartition',
-            'nodeNameTemplate' => 'getNodeNameTemplate'
+            'nodeNameTemplate' => 'getNodeNameTemplate',
+            'customSecurityGroups' => 'getCustomSecurityGroups'
     ];
 
     /**
@@ -394,6 +414,7 @@ class NodeSpec implements ModelInterface, ArrayAccess
     {
         $this->container['flavor'] = isset($data['flavor']) ? $data['flavor'] : null;
         $this->container['az'] = isset($data['az']) ? $data['az'] : null;
+        $this->container['provisionOptions'] = isset($data['provisionOptions']) ? $data['provisionOptions'] : null;
         $this->container['os'] = isset($data['os']) ? $data['os'] : null;
         $this->container['login'] = isset($data['login']) ? $data['login'] : null;
         $this->container['rootVolume'] = isset($data['rootVolume']) ? $data['rootVolume'] : null;
@@ -416,6 +437,7 @@ class NodeSpec implements ModelInterface, ArrayAccess
         $this->container['serverEnterpriseProjectId'] = isset($data['serverEnterpriseProjectId']) ? $data['serverEnterpriseProjectId'] : null;
         $this->container['partition'] = isset($data['partition']) ? $data['partition'] : null;
         $this->container['nodeNameTemplate'] = isset($data['nodeNameTemplate']) ? $data['nodeNameTemplate'] : null;
+        $this->container['customSecurityGroups'] = isset($data['customSecurityGroups']) ? $data['customSecurityGroups'] : null;
     }
 
     /**
@@ -426,22 +448,16 @@ class NodeSpec implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
-        if ($this->container['flavor'] === null) {
-            $invalidProperties[] = "'flavor' can't be null";
-        }
-            if ((mb_strlen($this->container['flavor']) > 50)) {
+            if (!is_null($this->container['flavor']) && (mb_strlen($this->container['flavor']) > 50)) {
                 $invalidProperties[] = "invalid value for 'flavor', the character length must be smaller than or equal to 50.";
             }
-            if ((mb_strlen($this->container['flavor']) < 1)) {
+            if (!is_null($this->container['flavor']) && (mb_strlen($this->container['flavor']) < 1)) {
                 $invalidProperties[] = "invalid value for 'flavor', the character length must be bigger than or equal to 1.";
             }
-            if (!preg_match("/^[A-Za-z0-9-_.]+$/", $this->container['flavor'])) {
+            if (!is_null($this->container['flavor']) && !preg_match("/^[A-Za-z0-9-_.]+$/", $this->container['flavor'])) {
                 $invalidProperties[] = "invalid value for 'flavor', must be conform to the pattern /^[A-Za-z0-9-_.]+$/.";
             }
-        if ($this->container['az'] === null) {
-            $invalidProperties[] = "'az' can't be null";
-        }
-            if ((mb_strlen($this->container['az']) > 200)) {
+            if (!is_null($this->container['az']) && (mb_strlen($this->container['az']) > 200)) {
                 $invalidProperties[] = "invalid value for 'az', the character length must be smaller than or equal to 200.";
             }
         if ($this->container['rootVolume'] === null) {
@@ -474,9 +490,9 @@ class NodeSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets flavor
-    *  节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
+    *  **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
-    * @return string
+    * @return string|null
     */
     public function getFlavor()
     {
@@ -486,7 +502,7 @@ class NodeSpec implements ModelInterface, ArrayAccess
     /**
     * Sets flavor
     *
-    * @param string $flavor 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。
+    * @param string|null $flavor **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -498,9 +514,9 @@ class NodeSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets az
-    *  待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    *  **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
-    * @return string
+    * @return string|null
     */
     public function getAz()
     {
@@ -510,13 +526,37 @@ class NodeSpec implements ModelInterface, ArrayAccess
     /**
     * Sets az
     *
-    * @param string $az 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk)
+    * @param string|null $az **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @return $this
     */
     public function setAz($az)
     {
         $this->container['az'] = $az;
+        return $this;
+    }
+
+    /**
+    * Gets provisionOptions
+    *  provisionOptions
+    *
+    * @return \HuaweiCloud\SDK\Cce\V3\Model\NodeProvisionOptions|null
+    */
+    public function getProvisionOptions()
+    {
+        return $this->container['provisionOptions'];
+    }
+
+    /**
+    * Sets provisionOptions
+    *
+    * @param \HuaweiCloud\SDK\Cce\V3\Model\NodeProvisionOptions|null $provisionOptions provisionOptions
+    *
+    * @return $this
+    */
+    public function setProvisionOptions($provisionOptions)
+    {
+        $this->container['provisionOptions'] = $provisionOptions;
         return $this;
     }
 
@@ -1045,6 +1085,30 @@ class NodeSpec implements ModelInterface, ArrayAccess
     public function setNodeNameTemplate($nodeNameTemplate)
     {
         $this->container['nodeNameTemplate'] = $nodeNameTemplate;
+        return $this;
+    }
+
+    /**
+    * Gets customSecurityGroups
+    *  **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
+    *
+    * @return string[]|null
+    */
+    public function getCustomSecurityGroups()
+    {
+        return $this->container['customSecurityGroups'];
+    }
+
+    /**
+    * Sets customSecurityGroups
+    *
+    * @param string[]|null $customSecurityGroups **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
+    *
+    * @return $this
+    */
+    public function setCustomSecurityGroups($customSecurityGroups)
+    {
+        $this->container['customSecurityGroups'] = $customSecurityGroups;
         return $this;
     }
 

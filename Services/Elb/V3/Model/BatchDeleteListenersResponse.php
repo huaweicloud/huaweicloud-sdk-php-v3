@@ -21,8 +21,8 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * jobId  批量删除任务id
-    * listenerIds  待删除的监听器id列表。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -33,8 +33,8 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * jobId  批量删除任务id
-    * listenerIds  待删除的监听器id列表。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -66,8 +66,8 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * jobId  批量删除任务id
-    * listenerIds  待删除的监听器id列表。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -78,8 +78,8 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * jobId  批量删除任务id
-    * listenerIds  待删除的监听器id列表。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -90,8 +90,8 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * jobId  批量删除任务id
-    * listenerIds  待删除的监听器id列表。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -186,7 +186,7 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobId
-    *  批量删除任务id
+    *  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -198,7 +198,7 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets jobId
     *
-    * @param string|null $jobId 批量删除任务id
+    * @param string|null $jobId **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -210,7 +210,7 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets listenerIds
-    *  待删除的监听器id列表。
+    *  **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @return string[]|null
     */
@@ -222,7 +222,7 @@ class BatchDeleteListenersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets listenerIds
     *
-    * @param string[]|null $listenerIds 待删除的监听器id列表。
+    * @param string[]|null $listenerIds **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
     *
     * @return $this
     */

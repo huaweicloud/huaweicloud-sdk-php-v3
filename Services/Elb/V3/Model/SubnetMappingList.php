@@ -20,8 +20,8 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * subnetCidrId  **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
-    * dstSubnetCidrId  **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * subnetCidrId  **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
+    * dstSubnetCidrId  **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * subnetCidrId  **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
-    * dstSubnetCidrId  **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * subnetCidrId  **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
+    * dstSubnetCidrId  **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * subnetCidrId  **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
-    * dstSubnetCidrId  **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * subnetCidrId  **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
+    * dstSubnetCidrId  **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * subnetCidrId  **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
-    * dstSubnetCidrId  **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * subnetCidrId  **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
+    * dstSubnetCidrId  **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * subnetCidrId  **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
-    * dstSubnetCidrId  **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * subnetCidrId  **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
+    * dstSubnetCidrId  **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -203,7 +203,7 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
 
     /**
     * Gets subnetCidrId
-    *  **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    *  **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @return string
     */
@@ -215,7 +215,7 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
     /**
     * Sets subnetCidrId
     *
-    * @param string $subnetCidrId **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * @param string $subnetCidrId **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -227,7 +227,7 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
 
     /**
     * Gets dstSubnetCidrId
-    *  **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    *  **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @return string
     */
@@ -239,7 +239,7 @@ class SubnetMappingList implements ModelInterface, ArrayAccess
     /**
     * Sets dstSubnetCidrId
     *
-    * @param string $dstSubnetCidrId **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+    * @param string $dstSubnetCidrId **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
     *
     * @return $this
     */

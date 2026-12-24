@@ -20,13 +20,13 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * loadbalancerId  **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerId  **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolId  **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerName  **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocol  **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocolPort  **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolName  **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * loadbalancerId  **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerId  **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolId  **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerName  **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocol  **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocolPort  **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolName  **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -42,13 +42,13 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * loadbalancerId  **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerId  **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolId  **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerName  **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocol  **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocolPort  **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolName  **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * loadbalancerId  **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerId  **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolId  **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerName  **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocol  **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocolPort  **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolName  **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -85,13 +85,13 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * loadbalancerId  **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerId  **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolId  **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerName  **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocol  **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocolPort  **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolName  **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * loadbalancerId  **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerId  **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolId  **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerName  **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocol  **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocolPort  **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolName  **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -107,13 +107,13 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * loadbalancerId  **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerId  **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolId  **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerName  **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocol  **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocolPort  **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolName  **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * loadbalancerId  **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerId  **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolId  **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerName  **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocol  **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocolPort  **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolName  **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -129,13 +129,13 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * loadbalancerId  **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerId  **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolId  **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerName  **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocol  **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * listenerProtocolPort  **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * poolName  **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * loadbalancerId  **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerId  **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolId  **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerName  **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocol  **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * listenerProtocolPort  **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
+    * poolName  **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -243,7 +243,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets loadbalancerId
-    *  **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string
     */
@@ -255,7 +255,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets loadbalancerId
     *
-    * @param string $loadbalancerId **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string $loadbalancerId **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -267,7 +267,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets listenerId
-    *  **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -279,7 +279,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets listenerId
     *
-    * @param string|null $listenerId **参数解释**：监听器的ID。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string|null $listenerId **参数解释**： 监听器的ID。获取方式请参见[查询监听器列表](ListListeners.xml)。  支持多值查询，查询条件格式：*listener_id=xxx&listener_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -291,7 +291,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets poolId
-    *  **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -303,7 +303,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets poolId
     *
-    * @param string|null $poolId **参数解释**：后端服务器组的ID。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string|null $poolId **参数解释**： 后端服务器组的ID。获取方式请参见[查询后端服务器组列表](ListPools.xml)。  支持多值查询，查询条件格式：*pool_id=xxx&pool_id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -315,7 +315,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets listenerName
-    *  **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -327,7 +327,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets listenerName
     *
-    * @param string|null $listenerName **参数解释**：监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string|null $listenerName **参数解释**： 监听器的名称。  支持多值查询，查询条件格式：*listener_name=xxx&listener_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -339,7 +339,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets listenerProtocol
-    *  **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -351,7 +351,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets listenerProtocol
     *
-    * @param string|null $listenerProtocol **参数解释**：监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string|null $listenerProtocol **参数解释**： 监听器的协议。  支持多值查询，查询条件格式：*listener_protocol=xxx&listener_protocol=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -363,7 +363,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets listenerProtocolPort
-    *  **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return int|null
     */
@@ -375,7 +375,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets listenerProtocolPort
     *
-    * @param int|null $listenerProtocolPort **参数解释**：监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param int|null $listenerProtocolPort **参数解释**： 监听器的监听端口。  支持多值查询，查询条件格式：*listener_protocol_port=xxx&listener_protocol_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -387,7 +387,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets poolName
-    *  **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -399,7 +399,7 @@ class ShowLoadBalancerTopologyRequest implements ModelInterface, ArrayAccess
     /**
     * Sets poolName
     *
-    * @param string|null $poolName **参数解释**：后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string|null $poolName **参数解释**： 后端服务器组的名称。  支持多值查询，查询条件格式：*pool_name=xxx&pool_name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */

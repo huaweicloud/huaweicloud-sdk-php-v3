@@ -20,7 +20,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * availabilityZoneList  **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * availabilityZoneList  **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * availabilityZoneList  **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * availabilityZoneList  **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * availabilityZoneList  **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * availabilityZoneList  **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * availabilityZoneList  **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * availabilityZoneList  **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * availabilityZoneList  **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * availabilityZoneList  **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
 
     /**
     * Gets availabilityZoneList
-    *  **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return string[]
     */
@@ -189,7 +189,7 @@ class BatchRemoveAvailableZonesRequestBody implements ModelInterface, ArrayAcces
     /**
     * Sets availabilityZoneList
     *
-    * @param string[] $availabilityZoneList **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string[] $availabilityZoneList **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */

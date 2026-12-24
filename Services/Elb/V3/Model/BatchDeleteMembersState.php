@@ -20,25 +20,33 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * retStatus  **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * address  **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    * retStatus  **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'id' => 'string',
+            'address' => 'string',
+            'protocolPort' => 'int',
             'retStatus' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * retStatus  **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * address  **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    * retStatus  **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'id' => null,
+        'address' => null,
+        'protocolPort' => 'int32',
         'retStatus' => null
     ];
 
@@ -65,37 +73,49 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * retStatus  **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * address  **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    * retStatus  **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'id' => 'id',
+            'address' => 'address',
+            'protocolPort' => 'protocol_port',
             'retStatus' => 'ret_status'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * retStatus  **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * address  **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    * retStatus  **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @var string[]
     */
     protected static $setters = [
             'id' => 'setId',
+            'address' => 'setAddress',
+            'protocolPort' => 'setProtocolPort',
             'retStatus' => 'setRetStatus'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
-    * retStatus  **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    * id  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * address  **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    * protocolPort  **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    * retStatus  **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @var string[]
     */
     protected static $getters = [
             'id' => 'getId',
+            'address' => 'getAddress',
+            'protocolPort' => 'getProtocolPort',
             'retStatus' => 'getRetStatus'
     ];
 
@@ -158,6 +178,8 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['id'] = isset($data['id']) ? $data['id'] : null;
+        $this->container['address'] = isset($data['address']) ? $data['address'] : null;
+        $this->container['protocolPort'] = isset($data['protocolPort']) ? $data['protocolPort'] : null;
         $this->container['retStatus'] = isset($data['retStatus']) ? $data['retStatus'] : null;
     }
 
@@ -191,7 +213,7 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    *  **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
     *
     * @return string
     */
@@ -203,7 +225,7 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：后端服务器ID。  **取值范围**：不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
+    * @param string $id **参数解释**： 后端服务器ID。  **取值范围**： 不涉及  > 此处并非ECS服务器的ID，而是ELB为绑定的后端服务器自动生成的member ID。
     *
     * @return $this
     */
@@ -214,8 +236,56 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
     }
 
     /**
+    * Gets address
+    *  **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    *
+    * @return string|null
+    */
+    public function getAddress()
+    {
+        return $this->container['address'];
+    }
+
+    /**
+    * Sets address
+    *
+    * @param string|null $address **参数解释**： 后端服务器IP地址。  **取值范围**： 不涉及
+    *
+    * @return $this
+    */
+    public function setAddress($address)
+    {
+        $this->container['address'] = $address;
+        return $this;
+    }
+
+    /**
+    * Gets protocolPort
+    *  **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    *
+    * @return int|null
+    */
+    public function getProtocolPort()
+    {
+        return $this->container['protocolPort'];
+    }
+
+    /**
+    * Sets protocolPort
+    *
+    * @param int|null $protocolPort **参数解释**： 后端服务器端口。  **取值范围**： [1, 65536]
+    *
+    * @return $this
+    */
+    public function setProtocolPort($protocolPort)
+    {
+        $this->container['protocolPort'] = $protocolPort;
+        return $this;
+    }
+
+    /**
     * Gets retStatus
-    *  **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    *  **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @return string
     */
@@ -227,7 +297,7 @@ class BatchDeleteMembersState implements ModelInterface, ArrayAccess
     /**
     * Sets retStatus
     *
-    * @param string $retStatus **参数解释**：当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
+    * @param string $retStatus **参数解释**： 当前后端服务器删除结果状态。  **取值范围**： - successful：删除成功。 - not found：member不存在。
     *
     * @return $this
     */

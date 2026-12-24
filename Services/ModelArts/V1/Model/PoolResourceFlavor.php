@@ -25,6 +25,7 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
     * maxCount  **参数解释**：资源规格的弹性资源量。物理池中该值和count必须一致。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * extendParams  extendParams
     * os  os
+    * driver  driver
     *
     * @var string[]
     */
@@ -33,7 +34,8 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
             'count' => 'int',
             'maxCount' => 'int',
             'extendParams' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolResourceFlavorExtendParams',
-            'os' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Os'
+            'os' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Os',
+            'driver' => '\HuaweiCloud\SDK\ModelArts\V1\Model\NodeDriver'
     ];
 
     /**
@@ -43,6 +45,7 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
     * maxCount  **参数解释**：资源规格的弹性资源量。物理池中该值和count必须一致。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * extendParams  extendParams
     * os  os
+    * driver  driver
     *
     * @var string[]
     */
@@ -51,7 +54,8 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
         'count' => 'int32',
         'maxCount' => 'int32',
         'extendParams' => null,
-        'os' => null
+        'os' => null,
+        'driver' => null
     ];
 
     /**
@@ -82,6 +86,7 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
     * maxCount  **参数解释**：资源规格的弹性资源量。物理池中该值和count必须一致。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * extendParams  extendParams
     * os  os
+    * driver  driver
     *
     * @var string[]
     */
@@ -90,7 +95,8 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
             'count' => 'count',
             'maxCount' => 'maxCount',
             'extendParams' => 'extendParams',
-            'os' => 'os'
+            'os' => 'os',
+            'driver' => 'driver'
     ];
 
     /**
@@ -100,6 +106,7 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
     * maxCount  **参数解释**：资源规格的弹性资源量。物理池中该值和count必须一致。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * extendParams  extendParams
     * os  os
+    * driver  driver
     *
     * @var string[]
     */
@@ -108,7 +115,8 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
             'count' => 'setCount',
             'maxCount' => 'setMaxCount',
             'extendParams' => 'setExtendParams',
-            'os' => 'setOs'
+            'os' => 'setOs',
+            'driver' => 'setDriver'
     ];
 
     /**
@@ -118,6 +126,7 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
     * maxCount  **参数解释**：资源规格的弹性资源量。物理池中该值和count必须一致。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * extendParams  extendParams
     * os  os
+    * driver  driver
     *
     * @var string[]
     */
@@ -126,7 +135,8 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
             'count' => 'getCount',
             'maxCount' => 'getMaxCount',
             'extendParams' => 'getExtendParams',
-            'os' => 'getOs'
+            'os' => 'getOs',
+            'driver' => 'getDriver'
     ];
 
     /**
@@ -192,6 +202,7 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
         $this->container['maxCount'] = isset($data['maxCount']) ? $data['maxCount'] : null;
         $this->container['extendParams'] = isset($data['extendParams']) ? $data['extendParams'] : null;
         $this->container['os'] = isset($data['os']) ? $data['os'] : null;
+        $this->container['driver'] = isset($data['driver']) ? $data['driver'] : null;
     }
 
     /**
@@ -339,6 +350,30 @@ class PoolResourceFlavor implements ModelInterface, ArrayAccess
     public function setOs($os)
     {
         $this->container['os'] = $os;
+        return $this;
+    }
+
+    /**
+    * Gets driver
+    *  driver
+    *
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\NodeDriver|null
+    */
+    public function getDriver()
+    {
+        return $this->container['driver'];
+    }
+
+    /**
+    * Sets driver
+    *
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\NodeDriver|null $driver driver
+    *
+    * @return $this
+    */
+    public function setDriver($driver)
+    {
+        $this->container['driver'] = $driver;
         return $this;
     }
 

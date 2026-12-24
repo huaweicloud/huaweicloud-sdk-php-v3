@@ -20,9 +20,9 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * unboundedPool  解绑后的游离pool是否被删除
-    * publicIp  是否删除公网IP
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * unboundedPool  **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
+    * publicIp  **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * unboundedPool  解绑后的游离pool是否被删除
-    * publicIp  是否删除公网IP
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * unboundedPool  **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
+    * publicIp  **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * unboundedPool  解绑后的游离pool是否被删除
-    * publicIp  是否删除公网IP
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * unboundedPool  **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
+    * publicIp  **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * unboundedPool  解绑后的游离pool是否被删除
-    * publicIp  是否删除公网IP
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * unboundedPool  **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
+    * publicIp  **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * unboundedPool  解绑后的游离pool是否被删除
-    * publicIp  是否删除公网IP
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * unboundedPool  **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
+    * publicIp  **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -199,7 +199,7 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets unboundedPool
-    *  解绑后的游离pool是否被删除
+    *  **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
     *
     * @return bool|null
     */
@@ -211,7 +211,7 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets unboundedPool
     *
-    * @param bool|null $unboundedPool 解绑后的游离pool是否被删除
+    * @param bool|null $unboundedPool **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
     *
     * @return $this
     */
@@ -223,7 +223,7 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicIp
-    *  是否删除公网IP
+    *  **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
     *
     * @return bool|null
     */
@@ -235,7 +235,7 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets publicIp
     *
-    * @param bool|null $publicIp 是否删除公网IP
+    * @param bool|null $publicIp **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
     *
     * @return $this
     */
@@ -247,7 +247,7 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets loadbalancerIds
-    *  待删除的负载均衡器id列表。
+    *  **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @return string[]
     */
@@ -259,7 +259,7 @@ class BatchDeleteLoadbalancersRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets loadbalancerIds
     *
-    * @param string[] $loadbalancerIds 待删除的负载均衡器id列表。
+    * @param string[] $loadbalancerIds **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
     *
     * @return $this
     */

@@ -20,14 +20,14 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * connection  **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
-    * cps  **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * tlsConnection  **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
-    * tlsCps  **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * qps  **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
-    * bandwidth  **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
-    * lcu  **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
-    * httpsCps  **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    * connection  **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * cps  **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * tlsConnection  **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * tlsCps  **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * qps  **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
+    * bandwidth  **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
+    * lcu  **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    * httpsCps  **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -44,14 +44,14 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * connection  **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
-    * cps  **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * tlsConnection  **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
-    * tlsCps  **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * qps  **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
-    * bandwidth  **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
-    * lcu  **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
-    * httpsCps  **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    * connection  **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * cps  **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * tlsConnection  **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * tlsCps  **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * qps  **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
+    * bandwidth  **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
+    * lcu  **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    * httpsCps  **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -89,14 +89,14 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * connection  **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
-    * cps  **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * tlsConnection  **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
-    * tlsCps  **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * qps  **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
-    * bandwidth  **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
-    * lcu  **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
-    * httpsCps  **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    * connection  **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * cps  **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * tlsConnection  **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * tlsCps  **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * qps  **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
+    * bandwidth  **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
+    * lcu  **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    * httpsCps  **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -113,14 +113,14 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * connection  **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
-    * cps  **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * tlsConnection  **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
-    * tlsCps  **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * qps  **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
-    * bandwidth  **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
-    * lcu  **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
-    * httpsCps  **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    * connection  **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * cps  **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * tlsConnection  **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * tlsCps  **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * qps  **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
+    * bandwidth  **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
+    * lcu  **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    * httpsCps  **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -137,14 +137,14 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * connection  **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
-    * cps  **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * tlsConnection  **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
-    * tlsCps  **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
-    * qps  **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
-    * bandwidth  **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
-    * lcu  **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
-    * httpsCps  **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    * connection  **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * cps  **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * tlsConnection  **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
+    * tlsCps  **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
+    * qps  **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
+    * bandwidth  **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
+    * lcu  **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    * httpsCps  **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -257,7 +257,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets connection
-    *  **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
+    *  **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return int
     */
@@ -269,7 +269,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets connection
     *
-    * @param int $connection **参数解释**：最大并发连接数。单位：个。  **取值范围**：不涉及
+    * @param int $connection **参数解释**： 最大并发连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -281,7 +281,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets cps
-    *  **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
+    *  **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return int
     */
@@ -293,7 +293,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets cps
     *
-    * @param int $cps **参数解释**：每秒新建连接数。单位：个。  **取值范围**：不涉及
+    * @param int $cps **参数解释**： 每秒新建连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -305,7 +305,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets tlsConnection
-    *  **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
+    *  **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -317,7 +317,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets tlsConnection
     *
-    * @param int|null $tlsConnection **参数解释**：tls最大并发连接数。单位：个。  **取值范围**：不涉及
+    * @param int|null $tlsConnection **参数解释**： TLS最大并发连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -329,7 +329,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets tlsCps
-    *  **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
+    *  **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -341,7 +341,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets tlsCps
     *
-    * @param int|null $tlsCps **参数解释**：tls每秒新建连接数。单位：个。  **取值范围**：不涉及
+    * @param int|null $tlsCps **参数解释**： TLS每秒新建连接数。单位：个。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -353,7 +353,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets qps
-    *  **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
+    *  **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -365,7 +365,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets qps
     *
-    * @param int|null $qps **参数解释**：每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**：不涉及
+    * @param int|null $qps **参数解释**： 每秒查询速率。单位：个。仅7层LB有该指标。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -377,7 +377,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets bandwidth
-    *  **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
+    *  **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -389,7 +389,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets bandwidth
     *
-    * @param int|null $bandwidth **参数解释**：带宽。单位：Kbit/s。  **取值范围**：不涉及
+    * @param int|null $bandwidth **参数解释**： 带宽。单位：Kbit/s。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -401,7 +401,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets lcu
-    *  **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    *  **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
     *
     * @return int|null
     */
@@ -413,7 +413,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets lcu
     *
-    * @param int|null $lcu **参数解释**：当前flavor对应的lcu数量。单位：个。  **取值范围**：不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
+    * @param int|null $lcu **参数解释**： 当前flavor对应的LCU数量。单位：个。  **取值范围**： 不涉及  > LCU是用来衡量独享型ELB处理性能综合指标，LCU值越大，性能越好。
     *
     * @return $this
     */
@@ -425,7 +425,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets httpsCps
-    *  **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    *  **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -437,7 +437,7 @@ class FlavorInfo implements ModelInterface, ArrayAccess
     /**
     * Sets httpsCps
     *
-    * @param int|null $httpsCps **参数解释**：https新建连接数，仅7层LB有该指标。单位：个。  **取值范围**：不涉及
+    * @param int|null $httpsCps **参数解释**： HTTPS新建连接数，仅7层LB有该指标。单位：个。  **取值范围**： 不涉及
     *
     * @return $this
     */

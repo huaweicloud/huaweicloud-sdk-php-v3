@@ -295,7 +295,7 @@ class CceClient extends Client
      * &gt;集群管理的URL格式为：https://Endpoint/uri。其中uri为资源路径，也即API访问的路径。
      * &gt;按需节点池中的节点转成包年/包月时，需要将集群升级到v1.19.16-r40、v1.21.11-r0、v1.23.9-r0、v1.25.4-r0以及其他更高版本的集群。
      * &gt;当按需节点池中的节点转成包年/包月后，该节点不支持弹性缩容。
-     * &gt;按需计费节点绑定的资源（弹性公网IP）可能不支持同步变更计费模式，详情请参见[弹性云服务器ECS按需转包年/包月说明](https://support.huaweicloud.com/price-ecs/ecs_billing_5002.html)。
+     * &gt;按需计费节点绑定的资源（弹性公网IP）可能不支持同步变更计费模式[，详情请参见[弹性云服务器ECS按需转包年/包月说明](https://support.huaweicloud.com/price-ecs/ecs_billing_5002.html)](tag:hws)[，详情请参见[弹性云服务器ECS按需转包年/包月说明](https://support.huaweicloud.com/intl/zh-cn/price-ecs/ecs_billing_5002.html)](tag:hws_hk)。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -1144,7 +1144,7 @@ class CceClient extends Client
      *
      * 该API用于在指定集群下创建节点池。仅支持集群在处于可用、扩容、缩容状态时调用。
      * 
-     * 1.21版本的集群创建节点池时支持绑定安全组，每个节点池最多绑定五个安全组。
+     * 1.19版本及以上的集群创建节点池时支持绑定安全组，每个节点池最多绑定100个安全组。
      * 
      * 更新节点池的安全组后，只针对新创的pod生效，建议驱逐节点上原有的pod。
      * 
@@ -1931,6 +1931,9 @@ class CceClient extends Client
         if ($localVarParams['periodicNodePolicy'] !== null) {
             $queryParams['periodic_node_policy'] = $localVarParams['periodicNodePolicy'];
         }
+        if ($localVarParams['deleteBackups'] !== null) {
+            $queryParams['delete_backups'] = $localVarParams['deleteBackups'];
+        }
         if ($localVarParams['clusterId'] !== null) {
             $pathParams['cluster_id'] = $localVarParams['clusterId'];
         }
@@ -2192,9 +2195,6 @@ class CceClient extends Client
             $getter = $request::getters()[$k];
             $value = $request->$getter();
             $localVarParams[$k] = $value;
-        }
-        if ($localVarParams['showResources'] !== null) {
-            $queryParams['show_resources'] = $localVarParams['showResources'];
         }
         if ($localVarParams['name'] !== null) {
             $pathParams['name'] = $localVarParams['name'];
@@ -4809,7 +4809,7 @@ class CceClient extends Client
      * 该API用于轮转指定集群的证书
      * 
      * &gt; 只支持1.15.11及以上集群版本
-     * &gt; 操作完成后，用户集群组件的证书有效期会续期5年。
+     * &gt; 操作完成后，用户集群组件的证书会轮转，有效期5年。
      * 
      * Please refer to HUAWEI cloud API Explorer for details.
      *
@@ -7591,9 +7591,6 @@ class CceClient extends Client
             $value = $request->$getter();
             $localVarParams[$k] = $value;
         }
-        if ($localVarParams['showResources'] !== null) {
-            $queryParams['show_resources'] = $localVarParams['showResources'];
-        }
         if ($localVarParams['name'] !== null) {
             $pathParams['name'] = $localVarParams['name'];
         }
@@ -8855,6 +8852,9 @@ class CceClient extends Client
         }
         if ($localVarParams['ltsReclaimPolicy'] !== null) {
             $queryParams['lts_reclaim_policy'] = $localVarParams['ltsReclaimPolicy'];
+        }
+        if ($localVarParams['deleteBackups'] !== null) {
+            $queryParams['delete_backups'] = $localVarParams['deleteBackups'];
         }
         if ($localVarParams['clusterId'] !== null) {
             $pathParams['cluster_id'] = $localVarParams['clusterId'];

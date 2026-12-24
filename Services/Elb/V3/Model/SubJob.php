@@ -20,16 +20,16 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * status  任务状态
-    * beginTime  任务开始时间
-    * endTime  任务结束时间
-    * jobId  任务ID
-    * jobType  任务类型
-    * errorCode  任务的错误码
-    * errorMsg  任务的错误信息
-    * projectId  项目ID
-    * resourceId  **参数解释**：资源ID。
-    * entities  **参数解释**：任务关联的资源列表。
+    * status  **参数解释**：任务状态
+    * beginTime  **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * endTime  **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * jobId  **参数解释**： 任务ID。 **取值范围**： 不涉及。
+    * jobType  **参数解释**： 任务类型。 **取值范围**： 不涉及。
+    * errorCode  **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
+    * errorMsg  **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
+    * projectId  **参数解释**： 项目ID。 **取值范围**： 不涉及。
+    * resourceId  **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
+    * entities  **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -48,16 +48,16 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * status  任务状态
-    * beginTime  任务开始时间
-    * endTime  任务结束时间
-    * jobId  任务ID
-    * jobType  任务类型
-    * errorCode  任务的错误码
-    * errorMsg  任务的错误信息
-    * projectId  项目ID
-    * resourceId  **参数解释**：资源ID。
-    * entities  **参数解释**：任务关联的资源列表。
+    * status  **参数解释**：任务状态
+    * beginTime  **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * endTime  **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * jobId  **参数解释**： 任务ID。 **取值范围**： 不涉及。
+    * jobType  **参数解释**： 任务类型。 **取值范围**： 不涉及。
+    * errorCode  **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
+    * errorMsg  **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
+    * projectId  **参数解释**： 项目ID。 **取值范围**： 不涉及。
+    * resourceId  **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
+    * entities  **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -97,16 +97,16 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * status  任务状态
-    * beginTime  任务开始时间
-    * endTime  任务结束时间
-    * jobId  任务ID
-    * jobType  任务类型
-    * errorCode  任务的错误码
-    * errorMsg  任务的错误信息
-    * projectId  项目ID
-    * resourceId  **参数解释**：资源ID。
-    * entities  **参数解释**：任务关联的资源列表。
+    * status  **参数解释**：任务状态
+    * beginTime  **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * endTime  **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * jobId  **参数解释**： 任务ID。 **取值范围**： 不涉及。
+    * jobType  **参数解释**： 任务类型。 **取值范围**： 不涉及。
+    * errorCode  **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
+    * errorMsg  **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
+    * projectId  **参数解释**： 项目ID。 **取值范围**： 不涉及。
+    * resourceId  **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
+    * entities  **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -125,16 +125,16 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * status  任务状态
-    * beginTime  任务开始时间
-    * endTime  任务结束时间
-    * jobId  任务ID
-    * jobType  任务类型
-    * errorCode  任务的错误码
-    * errorMsg  任务的错误信息
-    * projectId  项目ID
-    * resourceId  **参数解释**：资源ID。
-    * entities  **参数解释**：任务关联的资源列表。
+    * status  **参数解释**：任务状态
+    * beginTime  **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * endTime  **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * jobId  **参数解释**： 任务ID。 **取值范围**： 不涉及。
+    * jobType  **参数解释**： 任务类型。 **取值范围**： 不涉及。
+    * errorCode  **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
+    * errorMsg  **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
+    * projectId  **参数解释**： 项目ID。 **取值范围**： 不涉及。
+    * resourceId  **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
+    * entities  **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -153,16 +153,16 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * status  任务状态
-    * beginTime  任务开始时间
-    * endTime  任务结束时间
-    * jobId  任务ID
-    * jobType  任务类型
-    * errorCode  任务的错误码
-    * errorMsg  任务的错误信息
-    * projectId  项目ID
-    * resourceId  **参数解释**：资源ID。
-    * entities  **参数解释**：任务关联的资源列表。
+    * status  **参数解释**：任务状态
+    * beginTime  **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * endTime  **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
+    * jobId  **参数解释**： 任务ID。 **取值范围**： 不涉及。
+    * jobType  **参数解释**： 任务类型。 **取值范围**： 不涉及。
+    * errorCode  **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
+    * errorMsg  **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
+    * projectId  **参数解释**： 项目ID。 **取值范围**： 不涉及。
+    * resourceId  **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
+    * entities  **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -308,7 +308,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets status
-    *  任务状态
+    *  **参数解释**：任务状态
     *
     * @return string|null
     */
@@ -320,7 +320,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets status
     *
-    * @param string|null $status 任务状态
+    * @param string|null $status **参数解释**：任务状态
     *
     * @return $this
     */
@@ -332,7 +332,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets beginTime
-    *  任务开始时间
+    *  **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -344,7 +344,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets beginTime
     *
-    * @param string|null $beginTime 任务开始时间
+    * @param string|null $beginTime **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -356,7 +356,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets endTime
-    *  任务结束时间
+    *  **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -368,7 +368,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets endTime
     *
-    * @param string|null $endTime 任务结束时间
+    * @param string|null $endTime **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -380,7 +380,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobId
-    *  任务ID
+    *  **参数解释**： 任务ID。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -392,7 +392,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets jobId
     *
-    * @param string|null $jobId 任务ID
+    * @param string|null $jobId **参数解释**： 任务ID。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -404,7 +404,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobType
-    *  任务类型
+    *  **参数解释**： 任务类型。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -416,7 +416,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets jobType
     *
-    * @param string|null $jobType 任务类型
+    * @param string|null $jobType **参数解释**： 任务类型。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -428,7 +428,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets errorCode
-    *  任务的错误码
+    *  **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -440,7 +440,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets errorCode
     *
-    * @param string|null $errorCode 任务的错误码
+    * @param string|null $errorCode **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -452,7 +452,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets errorMsg
-    *  任务的错误信息
+    *  **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -464,7 +464,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets errorMsg
     *
-    * @param string|null $errorMsg 任务的错误信息
+    * @param string|null $errorMsg **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -476,7 +476,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  项目ID
+    *  **参数解释**： 项目ID。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -488,7 +488,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string|null $projectId 项目ID
+    * @param string|null $projectId **参数解释**： 项目ID。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -500,7 +500,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets resourceId
-    *  **参数解释**：资源ID。
+    *  **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -512,7 +512,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets resourceId
     *
-    * @param string|null $resourceId **参数解释**：资源ID。
+    * @param string|null $resourceId **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -524,7 +524,7 @@ class SubJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets entities
-    *  **参数解释**：任务关联的资源列表。
+    *  **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\JobEntities[]|null
     */
@@ -536,7 +536,7 @@ class SubJob implements ModelInterface, ArrayAccess
     /**
     * Sets entities
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\JobEntities[]|null $entities **参数解释**：任务关联的资源列表。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\JobEntities[]|null $entities **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
     *
     * @return $this
     */

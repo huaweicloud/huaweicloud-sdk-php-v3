@@ -22,24 +22,28 @@ class UpgradeEndpointServiceRequest implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * projectId  项目ID。
     * vpcEndpointServiceId  终端节点服务的ID。
+    * body  body
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'projectId' => 'string',
-            'vpcEndpointServiceId' => 'string'
+            'vpcEndpointServiceId' => 'string',
+            'body' => '\HuaweiCloud\SDK\Vpcep\V1\Model\UpgradeEndpointServiceRequestBody'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * projectId  项目ID。
     * vpcEndpointServiceId  终端节点服务的ID。
+    * body  body
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'projectId' => null,
-        'vpcEndpointServiceId' => null
+        'vpcEndpointServiceId' => null,
+        'body' => null
     ];
 
     /**
@@ -67,36 +71,42 @@ class UpgradeEndpointServiceRequest implements ModelInterface, ArrayAccess
     * and the value is the original name
     * projectId  项目ID。
     * vpcEndpointServiceId  终端节点服务的ID。
+    * body  body
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'projectId' => 'project_id',
-            'vpcEndpointServiceId' => 'vpc_endpoint_service_id'
+            'vpcEndpointServiceId' => 'vpc_endpoint_service_id',
+            'body' => 'body'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * projectId  项目ID。
     * vpcEndpointServiceId  终端节点服务的ID。
+    * body  body
     *
     * @var string[]
     */
     protected static $setters = [
             'projectId' => 'setProjectId',
-            'vpcEndpointServiceId' => 'setVpcEndpointServiceId'
+            'vpcEndpointServiceId' => 'setVpcEndpointServiceId',
+            'body' => 'setBody'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * projectId  项目ID。
     * vpcEndpointServiceId  终端节点服务的ID。
+    * body  body
     *
     * @var string[]
     */
     protected static $getters = [
             'projectId' => 'getProjectId',
-            'vpcEndpointServiceId' => 'getVpcEndpointServiceId'
+            'vpcEndpointServiceId' => 'getVpcEndpointServiceId',
+            'body' => 'getBody'
     ];
 
     /**
@@ -159,6 +169,7 @@ class UpgradeEndpointServiceRequest implements ModelInterface, ArrayAccess
     {
         $this->container['projectId'] = isset($data['projectId']) ? $data['projectId'] : null;
         $this->container['vpcEndpointServiceId'] = isset($data['vpcEndpointServiceId']) ? $data['vpcEndpointServiceId'] : null;
+        $this->container['body'] = isset($data['body']) ? $data['body'] : null;
     }
 
     /**
@@ -246,6 +257,30 @@ class UpgradeEndpointServiceRequest implements ModelInterface, ArrayAccess
     public function setVpcEndpointServiceId($vpcEndpointServiceId)
     {
         $this->container['vpcEndpointServiceId'] = $vpcEndpointServiceId;
+        return $this;
+    }
+
+    /**
+    * Gets body
+    *  body
+    *
+    * @return \HuaweiCloud\SDK\Vpcep\V1\Model\UpgradeEndpointServiceRequestBody|null
+    */
+    public function getBody()
+    {
+        return $this->container['body'];
+    }
+
+    /**
+    * Sets body
+    *
+    * @param \HuaweiCloud\SDK\Vpcep\V1\Model\UpgradeEndpointServiceRequestBody|null $body body
+    *
+    * @return $this
+    */
+    public function setBody($body)
+    {
+        $this->container['body'] = $body;
         return $this;
     }
 

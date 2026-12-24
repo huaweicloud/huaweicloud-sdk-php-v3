@@ -20,8 +20,8 @@ class ResPortRange implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * startPort  **参数解释**：起始端口。 **取值范围**：1-65535
-    * endPort  **参数解释**：结束端口。 **取值范围**：1-65535
+    * startPort  **参数解释**： 起始端口。 **取值范围**： 1-65535
+    * endPort  **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ResPortRange implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * startPort  **参数解释**：起始端口。 **取值范围**：1-65535
-    * endPort  **参数解释**：结束端口。 **取值范围**：1-65535
+    * startPort  **参数解释**： 起始端口。 **取值范围**： 1-65535
+    * endPort  **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ResPortRange implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * startPort  **参数解释**：起始端口。 **取值范围**：1-65535
-    * endPort  **参数解释**：结束端口。 **取值范围**：1-65535
+    * startPort  **参数解释**： 起始端口。 **取值范围**： 1-65535
+    * endPort  **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ResPortRange implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * startPort  **参数解释**：起始端口。 **取值范围**：1-65535
-    * endPort  **参数解释**：结束端口。 **取值范围**：1-65535
+    * startPort  **参数解释**： 起始端口。 **取值范围**： 1-65535
+    * endPort  **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ResPortRange implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * startPort  **参数解释**：起始端口。 **取值范围**：1-65535
-    * endPort  **参数解释**：结束端口。 **取值范围**：1-65535
+    * startPort  **参数解释**： 起始端口。 **取值范围**： 1-65535
+    * endPort  **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @var string[]
     */
@@ -191,7 +191,7 @@ class ResPortRange implements ModelInterface, ArrayAccess
 
     /**
     * Gets startPort
-    *  **参数解释**：起始端口。 **取值范围**：1-65535
+    *  **参数解释**： 起始端口。 **取值范围**： 1-65535
     *
     * @return int
     */
@@ -203,7 +203,7 @@ class ResPortRange implements ModelInterface, ArrayAccess
     /**
     * Sets startPort
     *
-    * @param int $startPort **参数解释**：起始端口。 **取值范围**：1-65535
+    * @param int $startPort **参数解释**： 起始端口。 **取值范围**： 1-65535
     *
     * @return $this
     */
@@ -215,7 +215,7 @@ class ResPortRange implements ModelInterface, ArrayAccess
 
     /**
     * Gets endPort
-    *  **参数解释**：结束端口。 **取值范围**：1-65535
+    *  **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @return int
     */
@@ -227,7 +227,7 @@ class ResPortRange implements ModelInterface, ArrayAccess
     /**
     * Sets endPort
     *
-    * @param int $endPort **参数解释**：结束端口。 **取值范围**：1-65535
+    * @param int $endPort **参数解释**： 结束端口。 **取值范围**： 1-65535
     *
     * @return $this
     */

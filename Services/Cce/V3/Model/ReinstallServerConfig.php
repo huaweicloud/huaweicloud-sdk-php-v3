@@ -21,24 +21,28 @@ class ReinstallServerConfig implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * userTags  **参数解释**： 云服务器标签（资源标签），键必须唯一，CCE支持的最大用户自定义标签数量依region而定，自定义标签数上限为8个。 **约束限制**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * rootVolume  rootVolume
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'userTags' => '\HuaweiCloud\SDK\Cce\V3\Model\UserTag[]',
+            'enabledCesMonitoring' => 'bool',
             'rootVolume' => '\HuaweiCloud\SDK\Cce\V3\Model\ReinstallVolumeSpec'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * userTags  **参数解释**： 云服务器标签（资源标签），键必须唯一，CCE支持的最大用户自定义标签数量依region而定，自定义标签数上限为8个。 **约束限制**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * rootVolume  rootVolume
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'userTags' => null,
+        'enabledCesMonitoring' => null,
         'rootVolume' => null
     ];
 
@@ -66,36 +70,42 @@ class ReinstallServerConfig implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * userTags  **参数解释**： 云服务器标签（资源标签），键必须唯一，CCE支持的最大用户自定义标签数量依region而定，自定义标签数上限为8个。 **约束限制**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * rootVolume  rootVolume
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'userTags' => 'userTags',
+            'enabledCesMonitoring' => 'enabledCESMonitoring',
             'rootVolume' => 'rootVolume'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * userTags  **参数解释**： 云服务器标签（资源标签），键必须唯一，CCE支持的最大用户自定义标签数量依region而定，自定义标签数上限为8个。 **约束限制**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * rootVolume  rootVolume
     *
     * @var string[]
     */
     protected static $setters = [
             'userTags' => 'setUserTags',
+            'enabledCesMonitoring' => 'setEnabledCesMonitoring',
             'rootVolume' => 'setRootVolume'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * userTags  **参数解释**： 云服务器标签（资源标签），键必须唯一，CCE支持的最大用户自定义标签数量依region而定，自定义标签数上限为8个。 **约束限制**： 不涉及
+    * enabledCesMonitoring  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
     * rootVolume  rootVolume
     *
     * @var string[]
     */
     protected static $getters = [
             'userTags' => 'getUserTags',
+            'enabledCesMonitoring' => 'getEnabledCesMonitoring',
             'rootVolume' => 'getRootVolume'
     ];
 
@@ -158,6 +168,7 @@ class ReinstallServerConfig implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['userTags'] = isset($data['userTags']) ? $data['userTags'] : null;
+        $this->container['enabledCesMonitoring'] = isset($data['enabledCesMonitoring']) ? $data['enabledCesMonitoring'] : null;
         $this->container['rootVolume'] = isset($data['rootVolume']) ? $data['rootVolume'] : null;
     }
 
@@ -204,6 +215,30 @@ class ReinstallServerConfig implements ModelInterface, ArrayAccess
     public function setUserTags($userTags)
     {
         $this->container['userTags'] = $userTags;
+        return $this;
+    }
+
+    /**
+    * Gets enabledCesMonitoring
+    *  **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+    *
+    * @return bool|null
+    */
+    public function getEnabledCesMonitoring()
+    {
+        return $this->container['enabledCesMonitoring'];
+    }
+
+    /**
+    * Sets enabledCesMonitoring
+    *
+    * @param bool|null $enabledCesMonitoring **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 对于自定义节点池，重置或纳管节点时该参数不生效，节点将自动继承节点池配置中的对应设置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+    *
+    * @return $this
+    */
+    public function setEnabledCesMonitoring($enabledCesMonitoring)
+    {
+        $this->container['enabledCesMonitoring'] = $enabledCesMonitoring;
         return $this;
     }
 

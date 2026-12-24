@@ -20,24 +20,28 @@ class UpdateTaskRulesetRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
+    * xLanguage  **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
     * taskId  任务ID
     * body  **参数解释：** 规则集信息。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
+            'xLanguage' => 'string',
             'taskId' => 'string',
             'body' => '\HuaweiCloud\SDK\CodeArtsCheck\V2\Model\UpdateTaskRulesetItem[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
+    * xLanguage  **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
     * taskId  任务ID
     * body  **参数解释：** 规则集信息。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
+        'xLanguage' => null,
         'taskId' => null,
         'body' => null
     ];
@@ -65,36 +69,42 @@ class UpdateTaskRulesetRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
+    * xLanguage  **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
     * taskId  任务ID
     * body  **参数解释：** 规则集信息。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
     protected static $attributeMap = [
+            'xLanguage' => 'X-Language',
             'taskId' => 'task_id',
             'body' => 'body'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
+    * xLanguage  **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
     * taskId  任务ID
     * body  **参数解释：** 规则集信息。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
     protected static $setters = [
+            'xLanguage' => 'setXLanguage',
             'taskId' => 'setTaskId',
             'body' => 'setBody'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
+    * xLanguage  **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
     * taskId  任务ID
     * body  **参数解释：** 规则集信息。 **约束限制：** 不涉及。
     *
     * @var string[]
     */
     protected static $getters = [
+            'xLanguage' => 'getXLanguage',
             'taskId' => 'getTaskId',
             'body' => 'getBody'
     ];
@@ -157,6 +167,7 @@ class UpdateTaskRulesetRequest implements ModelInterface, ArrayAccess
     */
     public function __construct(array $data = null)
     {
+        $this->container['xLanguage'] = isset($data['xLanguage']) ? $data['xLanguage'] : null;
         $this->container['taskId'] = isset($data['taskId']) ? $data['taskId'] : null;
         $this->container['body'] = isset($data['body']) ? $data['body'] : null;
     }
@@ -169,6 +180,12 @@ class UpdateTaskRulesetRequest implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            if (!is_null($this->container['xLanguage']) && (mb_strlen($this->container['xLanguage']) > 5)) {
+                $invalidProperties[] = "invalid value for 'xLanguage', the character length must be smaller than or equal to 5.";
+            }
+            if (!is_null($this->container['xLanguage']) && (mb_strlen($this->container['xLanguage']) < 0)) {
+                $invalidProperties[] = "invalid value for 'xLanguage', the character length must be bigger than or equal to 0.";
+            }
         if ($this->container['taskId'] === null) {
             $invalidProperties[] = "'taskId' can't be null";
         }
@@ -184,6 +201,30 @@ class UpdateTaskRulesetRequest implements ModelInterface, ArrayAccess
     public function valid()
     {
         return count($this->listInvalidProperties()) === 0;
+    }
+
+    /**
+    * Gets xLanguage
+    *  **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+    *
+    * @return string|null
+    */
+    public function getXLanguage()
+    {
+        return $this->container['xLanguage'];
+    }
+
+    /**
+    * Sets xLanguage
+    *
+    * @param string|null $xLanguage **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+    *
+    * @return $this
+    */
+    public function setXLanguage($xLanguage)
+    {
+        $this->container['xLanguage'] = $xLanguage;
+        return $this;
     }
 
     /**

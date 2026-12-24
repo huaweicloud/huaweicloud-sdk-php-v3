@@ -35,6 +35,9 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
     * measureId  度量单位，免费资源套餐额度度量单位。您可以调用查询度量单位列表接口获取。
     * effectiveTime  资源使用的开始时间，UTC时间。
     * expireTime  资源使用的结束时间，UTC时间。
+    * commonPackageExchangeRatio  抵扣系数
+    * deductUsageAmount  资源实例原始用量
+    * usageMeasureId  资源实例原始用量度量单位
     *
     * @var string[]
     */
@@ -53,7 +56,10 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
             'usedAmount' => 'string',
             'measureId' => 'int',
             'effectiveTime' => 'string',
-            'expireTime' => 'string'
+            'expireTime' => 'string',
+            'commonPackageExchangeRatio' => 'string',
+            'deductUsageAmount' => 'string',
+            'usageMeasureId' => 'int'
     ];
 
     /**
@@ -73,6 +79,9 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
     * measureId  度量单位，免费资源套餐额度度量单位。您可以调用查询度量单位列表接口获取。
     * effectiveTime  资源使用的开始时间，UTC时间。
     * expireTime  资源使用的结束时间，UTC时间。
+    * commonPackageExchangeRatio  抵扣系数
+    * deductUsageAmount  资源实例原始用量
+    * usageMeasureId  资源实例原始用量度量单位
     *
     * @var string[]
     */
@@ -91,7 +100,10 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
         'usedAmount' => null,
         'measureId' => 'int32',
         'effectiveTime' => null,
-        'expireTime' => null
+        'expireTime' => null,
+        'commonPackageExchangeRatio' => null,
+        'deductUsageAmount' => null,
+        'usageMeasureId' => 'int32'
     ];
 
     /**
@@ -132,6 +144,9 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
     * measureId  度量单位，免费资源套餐额度度量单位。您可以调用查询度量单位列表接口获取。
     * effectiveTime  资源使用的开始时间，UTC时间。
     * expireTime  资源使用的结束时间，UTC时间。
+    * commonPackageExchangeRatio  抵扣系数
+    * deductUsageAmount  资源实例原始用量
+    * usageMeasureId  资源实例原始用量度量单位
     *
     * @var string[]
     */
@@ -150,7 +165,10 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
             'usedAmount' => 'used_amount',
             'measureId' => 'measure_id',
             'effectiveTime' => 'effective_time',
-            'expireTime' => 'expire_time'
+            'expireTime' => 'expire_time',
+            'commonPackageExchangeRatio' => 'common_package_exchange_ratio',
+            'deductUsageAmount' => 'deduct_usage_amount',
+            'usageMeasureId' => 'usage_measure_id'
     ];
 
     /**
@@ -170,6 +188,9 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
     * measureId  度量单位，免费资源套餐额度度量单位。您可以调用查询度量单位列表接口获取。
     * effectiveTime  资源使用的开始时间，UTC时间。
     * expireTime  资源使用的结束时间，UTC时间。
+    * commonPackageExchangeRatio  抵扣系数
+    * deductUsageAmount  资源实例原始用量
+    * usageMeasureId  资源实例原始用量度量单位
     *
     * @var string[]
     */
@@ -188,7 +209,10 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
             'usedAmount' => 'setUsedAmount',
             'measureId' => 'setMeasureId',
             'effectiveTime' => 'setEffectiveTime',
-            'expireTime' => 'setExpireTime'
+            'expireTime' => 'setExpireTime',
+            'commonPackageExchangeRatio' => 'setCommonPackageExchangeRatio',
+            'deductUsageAmount' => 'setDeductUsageAmount',
+            'usageMeasureId' => 'setUsageMeasureId'
     ];
 
     /**
@@ -208,6 +232,9 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
     * measureId  度量单位，免费资源套餐额度度量单位。您可以调用查询度量单位列表接口获取。
     * effectiveTime  资源使用的开始时间，UTC时间。
     * expireTime  资源使用的结束时间，UTC时间。
+    * commonPackageExchangeRatio  抵扣系数
+    * deductUsageAmount  资源实例原始用量
+    * usageMeasureId  资源实例原始用量度量单位
     *
     * @var string[]
     */
@@ -226,7 +253,10 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
             'usedAmount' => 'getUsedAmount',
             'measureId' => 'getMeasureId',
             'effectiveTime' => 'getEffectiveTime',
-            'expireTime' => 'getExpireTime'
+            'expireTime' => 'getExpireTime',
+            'commonPackageExchangeRatio' => 'getCommonPackageExchangeRatio',
+            'deductUsageAmount' => 'getDeductUsageAmount',
+            'usageMeasureId' => 'getUsageMeasureId'
     ];
 
     /**
@@ -302,6 +332,9 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
         $this->container['measureId'] = isset($data['measureId']) ? $data['measureId'] : null;
         $this->container['effectiveTime'] = isset($data['effectiveTime']) ? $data['effectiveTime'] : null;
         $this->container['expireTime'] = isset($data['expireTime']) ? $data['expireTime'] : null;
+        $this->container['commonPackageExchangeRatio'] = isset($data['commonPackageExchangeRatio']) ? $data['commonPackageExchangeRatio'] : null;
+        $this->container['deductUsageAmount'] = isset($data['deductUsageAmount']) ? $data['deductUsageAmount'] : null;
+        $this->container['usageMeasureId'] = isset($data['usageMeasureId']) ? $data['usageMeasureId'] : null;
     }
 
     /**
@@ -683,6 +716,78 @@ class FreeResourceRecord implements ModelInterface, ArrayAccess
     public function setExpireTime($expireTime)
     {
         $this->container['expireTime'] = $expireTime;
+        return $this;
+    }
+
+    /**
+    * Gets commonPackageExchangeRatio
+    *  抵扣系数
+    *
+    * @return string|null
+    */
+    public function getCommonPackageExchangeRatio()
+    {
+        return $this->container['commonPackageExchangeRatio'];
+    }
+
+    /**
+    * Sets commonPackageExchangeRatio
+    *
+    * @param string|null $commonPackageExchangeRatio 抵扣系数
+    *
+    * @return $this
+    */
+    public function setCommonPackageExchangeRatio($commonPackageExchangeRatio)
+    {
+        $this->container['commonPackageExchangeRatio'] = $commonPackageExchangeRatio;
+        return $this;
+    }
+
+    /**
+    * Gets deductUsageAmount
+    *  资源实例原始用量
+    *
+    * @return string|null
+    */
+    public function getDeductUsageAmount()
+    {
+        return $this->container['deductUsageAmount'];
+    }
+
+    /**
+    * Sets deductUsageAmount
+    *
+    * @param string|null $deductUsageAmount 资源实例原始用量
+    *
+    * @return $this
+    */
+    public function setDeductUsageAmount($deductUsageAmount)
+    {
+        $this->container['deductUsageAmount'] = $deductUsageAmount;
+        return $this;
+    }
+
+    /**
+    * Gets usageMeasureId
+    *  资源实例原始用量度量单位
+    *
+    * @return int|null
+    */
+    public function getUsageMeasureId()
+    {
+        return $this->container['usageMeasureId'];
+    }
+
+    /**
+    * Sets usageMeasureId
+    *
+    * @param int|null $usageMeasureId 资源实例原始用量度量单位
+    *
+    * @return $this
+    */
+    public function setUsageMeasureId($usageMeasureId)
+    {
+        $this->container['usageMeasureId'] = $usageMeasureId;
         return $this;
     }
 

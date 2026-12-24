@@ -27,6 +27,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
     * extendParams  extendParams
     * os  os
     * dataVolumes  dataVolumes
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * volumeGroupConfigs  volumeGroupConfigs
     *
     * @var string[]
@@ -39,6 +40,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
             'extendParams' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolSpecModelExtendParams',
             'os' => '\HuaweiCloud\SDK\ModelArts\V1\Model\Os',
             'dataVolumes' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolSpecModelDataVolumes',
+            'variant' => 'string',
             'volumeGroupConfigs' => '\HuaweiCloud\SDK\ModelArts\V1\Model\PoolSpecModelVolumeGroupConfigs'
     ];
 
@@ -51,6 +53,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
     * extendParams  extendParams
     * os  os
     * dataVolumes  dataVolumes
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * volumeGroupConfigs  volumeGroupConfigs
     *
     * @var string[]
@@ -63,6 +66,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
         'extendParams' => null,
         'os' => null,
         'dataVolumes' => null,
+        'variant' => null,
         'volumeGroupConfigs' => null
     ];
 
@@ -96,6 +100,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
     * extendParams  extendParams
     * os  os
     * dataVolumes  dataVolumes
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * volumeGroupConfigs  volumeGroupConfigs
     *
     * @var string[]
@@ -108,6 +113,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
             'extendParams' => 'extendParams',
             'os' => 'os',
             'dataVolumes' => 'dataVolumes',
+            'variant' => 'variant',
             'volumeGroupConfigs' => 'volumeGroupConfigs'
     ];
 
@@ -120,6 +126,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
     * extendParams  extendParams
     * os  os
     * dataVolumes  dataVolumes
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * volumeGroupConfigs  volumeGroupConfigs
     *
     * @var string[]
@@ -132,6 +139,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
             'extendParams' => 'setExtendParams',
             'os' => 'setOs',
             'dataVolumes' => 'setDataVolumes',
+            'variant' => 'setVariant',
             'volumeGroupConfigs' => 'setVolumeGroupConfigs'
     ];
 
@@ -144,6 +152,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
     * extendParams  extendParams
     * os  os
     * dataVolumes  dataVolumes
+    * variant  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * volumeGroupConfigs  volumeGroupConfigs
     *
     * @var string[]
@@ -156,6 +165,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
             'extendParams' => 'getExtendParams',
             'os' => 'getOs',
             'dataVolumes' => 'getDataVolumes',
+            'variant' => 'getVariant',
             'volumeGroupConfigs' => 'getVolumeGroupConfigs'
     ];
 
@@ -224,6 +234,7 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
         $this->container['extendParams'] = isset($data['extendParams']) ? $data['extendParams'] : null;
         $this->container['os'] = isset($data['os']) ? $data['os'] : null;
         $this->container['dataVolumes'] = isset($data['dataVolumes']) ? $data['dataVolumes'] : null;
+        $this->container['variant'] = isset($data['variant']) ? $data['variant'] : null;
         $this->container['volumeGroupConfigs'] = isset($data['volumeGroupConfigs']) ? $data['volumeGroupConfigs'] : null;
     }
 
@@ -420,6 +431,30 @@ class PoolSpecModelResources implements ModelInterface, ArrayAccess
     public function setDataVolumes($dataVolumes)
     {
         $this->container['dataVolumes'] = $dataVolumes;
+        return $this;
+    }
+
+    /**
+    * Gets variant
+    *  **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getVariant()
+    {
+        return $this->container['variant'];
+    }
+
+    /**
+    * Sets variant
+    *
+    * @param string|null $variant **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return $this
+    */
+    public function setVariant($variant)
+    {
+        $this->container['variant'] = $variant;
         return $this;
     }
 

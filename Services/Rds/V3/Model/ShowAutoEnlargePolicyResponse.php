@@ -25,6 +25,7 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
     * limitSize  扩容上限，单位GB
     * triggerThreshold  可用空间百分比，小于等于此值或者10GB时触发扩容
     * stepPercent  每次自动扩容的百分比步长，开启自定义步长功能时返回。
+    * considerStandbyDisk  备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
     *
     * @var string[]
     */
@@ -32,7 +33,8 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
             'switchOption' => 'bool',
             'limitSize' => 'int',
             'triggerThreshold' => 'int',
-            'stepPercent' => 'int'
+            'stepPercent' => 'int',
+            'considerStandbyDisk' => 'bool'
     ];
 
     /**
@@ -41,6 +43,7 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
     * limitSize  扩容上限，单位GB
     * triggerThreshold  可用空间百分比，小于等于此值或者10GB时触发扩容
     * stepPercent  每次自动扩容的百分比步长，开启自定义步长功能时返回。
+    * considerStandbyDisk  备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
     *
     * @var string[]
     */
@@ -48,7 +51,8 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
         'switchOption' => null,
         'limitSize' => 'int32',
         'triggerThreshold' => 'int32',
-        'stepPercent' => 'int32'
+        'stepPercent' => 'int32',
+        'considerStandbyDisk' => null
     ];
 
     /**
@@ -78,6 +82,7 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
     * limitSize  扩容上限，单位GB
     * triggerThreshold  可用空间百分比，小于等于此值或者10GB时触发扩容
     * stepPercent  每次自动扩容的百分比步长，开启自定义步长功能时返回。
+    * considerStandbyDisk  备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
     *
     * @var string[]
     */
@@ -85,7 +90,8 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
             'switchOption' => 'switch_option',
             'limitSize' => 'limit_size',
             'triggerThreshold' => 'trigger_threshold',
-            'stepPercent' => 'step_percent'
+            'stepPercent' => 'step_percent',
+            'considerStandbyDisk' => 'consider_standby_disk'
     ];
 
     /**
@@ -94,6 +100,7 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
     * limitSize  扩容上限，单位GB
     * triggerThreshold  可用空间百分比，小于等于此值或者10GB时触发扩容
     * stepPercent  每次自动扩容的百分比步长，开启自定义步长功能时返回。
+    * considerStandbyDisk  备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
     *
     * @var string[]
     */
@@ -101,7 +108,8 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
             'switchOption' => 'setSwitchOption',
             'limitSize' => 'setLimitSize',
             'triggerThreshold' => 'setTriggerThreshold',
-            'stepPercent' => 'setStepPercent'
+            'stepPercent' => 'setStepPercent',
+            'considerStandbyDisk' => 'setConsiderStandbyDisk'
     ];
 
     /**
@@ -110,6 +118,7 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
     * limitSize  扩容上限，单位GB
     * triggerThreshold  可用空间百分比，小于等于此值或者10GB时触发扩容
     * stepPercent  每次自动扩容的百分比步长，开启自定义步长功能时返回。
+    * considerStandbyDisk  备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
     *
     * @var string[]
     */
@@ -117,7 +126,8 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
             'switchOption' => 'getSwitchOption',
             'limitSize' => 'getLimitSize',
             'triggerThreshold' => 'getTriggerThreshold',
-            'stepPercent' => 'getStepPercent'
+            'stepPercent' => 'getStepPercent',
+            'considerStandbyDisk' => 'getConsiderStandbyDisk'
     ];
 
     /**
@@ -182,6 +192,7 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
         $this->container['limitSize'] = isset($data['limitSize']) ? $data['limitSize'] : null;
         $this->container['triggerThreshold'] = isset($data['triggerThreshold']) ? $data['triggerThreshold'] : null;
         $this->container['stepPercent'] = isset($data['stepPercent']) ? $data['stepPercent'] : null;
+        $this->container['considerStandbyDisk'] = isset($data['considerStandbyDisk']) ? $data['considerStandbyDisk'] : null;
     }
 
     /**
@@ -299,6 +310,30 @@ class ShowAutoEnlargePolicyResponse implements ModelInterface, ArrayAccess
     public function setStepPercent($stepPercent)
     {
         $this->container['stepPercent'] = $stepPercent;
+        return $this;
+    }
+
+    /**
+    * Gets considerStandbyDisk
+    *  备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
+    *
+    * @return bool|null
+    */
+    public function getConsiderStandbyDisk()
+    {
+        return $this->container['considerStandbyDisk'];
+    }
+
+    /**
+    * Sets considerStandbyDisk
+    *
+    * @param bool|null $considerStandbyDisk 备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
+    *
+    * @return $this
+    */
+    public function setConsiderStandbyDisk($considerStandbyDisk)
+    {
+        $this->container['considerStandbyDisk'] = $considerStandbyDisk;
         return $this;
     }
 

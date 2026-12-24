@@ -21,8 +21,8 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * id  证书ID。
-    * retStatus  对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * retStatus  **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -35,8 +35,8 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * id  证书ID。
-    * retStatus  对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * retStatus  **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -70,8 +70,8 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * id  证书ID。
-    * retStatus  对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * retStatus  **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -84,8 +84,8 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * id  证书ID。
-    * retStatus  对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * retStatus  **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -98,8 +98,8 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * id  证书ID。
-    * retStatus  对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * retStatus  **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -226,7 +226,7 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets retStatus
-    *  对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
+    *  **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
     *
     * @return string
     */
@@ -238,7 +238,7 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     /**
     * Sets retStatus
     *
-    * @param string $retStatus 对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
+    * @param string $retStatus **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
     *
     * @return $this
     */
@@ -250,7 +250,7 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets retCode
-    *  错误码，删除失败时返回此字段
+    *  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -262,7 +262,7 @@ class BatchDeleteCertificatesResp implements ModelInterface, ArrayAccess
     /**
     * Sets retCode
     *
-    * @param string|null $retCode 错误码，删除失败时返回此字段
+    * @param string|null $retCode **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @return $this
     */

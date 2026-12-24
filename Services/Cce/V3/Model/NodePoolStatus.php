@@ -27,6 +27,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     * repairingNode  **参数解释**： 当前节点池中修复中的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * repairFailedNode  **参数解释**： 当前节点池中修复失败的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * configurationSyncedNodeCount  **参数解释** 当前节点池中已经同步了节点池配置参数的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * postPaidNodeCount  **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * prePaidNodeCount  **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
     * phase  节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） > 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： > - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 > - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\"Scalable\"可替代SoldOut语义。 - Deleting：删除中 - Error：错误
     * jobId  对节点池执行操作时的 JobID。
     * conditions  节点池当前详细状态列表，详情参见Condition类型定义。
@@ -42,6 +44,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
             'repairingNode' => 'int',
             'repairFailedNode' => 'int',
             'configurationSyncedNodeCount' => 'int',
+            'postPaidNodeCount' => 'int',
+            'prePaidNodeCount' => 'int',
             'phase' => 'string',
             'jobId' => 'string',
             'conditions' => '\HuaweiCloud\SDK\Cce\V3\Model\NodePoolCondition[]',
@@ -57,6 +61,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     * repairingNode  **参数解释**： 当前节点池中修复中的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * repairFailedNode  **参数解释**： 当前节点池中修复失败的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * configurationSyncedNodeCount  **参数解释** 当前节点池中已经同步了节点池配置参数的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * postPaidNodeCount  **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * prePaidNodeCount  **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
     * phase  节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） > 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： > - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 > - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\"Scalable\"可替代SoldOut语义。 - Deleting：删除中 - Error：错误
     * jobId  对节点池执行操作时的 JobID。
     * conditions  节点池当前详细状态列表，详情参见Condition类型定义。
@@ -72,6 +78,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
         'repairingNode' => 'int32',
         'repairFailedNode' => 'int32',
         'configurationSyncedNodeCount' => 'int32',
+        'postPaidNodeCount' => 'int32',
+        'prePaidNodeCount' => 'int32',
         'phase' => null,
         'jobId' => null,
         'conditions' => null,
@@ -108,6 +116,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     * repairingNode  **参数解释**： 当前节点池中修复中的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * repairFailedNode  **参数解释**： 当前节点池中修复失败的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * configurationSyncedNodeCount  **参数解释** 当前节点池中已经同步了节点池配置参数的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * postPaidNodeCount  **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * prePaidNodeCount  **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
     * phase  节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） > 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： > - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 > - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\"Scalable\"可替代SoldOut语义。 - Deleting：删除中 - Error：错误
     * jobId  对节点池执行操作时的 JobID。
     * conditions  节点池当前详细状态列表，详情参见Condition类型定义。
@@ -123,6 +133,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
             'repairingNode' => 'repairingNode',
             'repairFailedNode' => 'repairFailedNode',
             'configurationSyncedNodeCount' => 'configurationSyncedNodeCount',
+            'postPaidNodeCount' => 'postPaidNodeCount',
+            'prePaidNodeCount' => 'prePaidNodeCount',
             'phase' => 'phase',
             'jobId' => 'jobId',
             'conditions' => 'conditions',
@@ -138,6 +150,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     * repairingNode  **参数解释**： 当前节点池中修复中的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * repairFailedNode  **参数解释**： 当前节点池中修复失败的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * configurationSyncedNodeCount  **参数解释** 当前节点池中已经同步了节点池配置参数的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * postPaidNodeCount  **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * prePaidNodeCount  **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
     * phase  节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） > 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： > - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 > - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\"Scalable\"可替代SoldOut语义。 - Deleting：删除中 - Error：错误
     * jobId  对节点池执行操作时的 JobID。
     * conditions  节点池当前详细状态列表，详情参见Condition类型定义。
@@ -153,6 +167,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
             'repairingNode' => 'setRepairingNode',
             'repairFailedNode' => 'setRepairFailedNode',
             'configurationSyncedNodeCount' => 'setConfigurationSyncedNodeCount',
+            'postPaidNodeCount' => 'setPostPaidNodeCount',
+            'prePaidNodeCount' => 'setPrePaidNodeCount',
             'phase' => 'setPhase',
             'jobId' => 'setJobId',
             'conditions' => 'setConditions',
@@ -168,6 +184,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     * repairingNode  **参数解释**： 当前节点池中修复中的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * repairFailedNode  **参数解释**： 当前节点池中修复失败的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * configurationSyncedNodeCount  **参数解释** 当前节点池中已经同步了节点池配置参数的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * postPaidNodeCount  **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    * prePaidNodeCount  **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
     * phase  节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） > 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： > - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 > - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\"Scalable\"可替代SoldOut语义。 - Deleting：删除中 - Error：错误
     * jobId  对节点池执行操作时的 JobID。
     * conditions  节点池当前详细状态列表，详情参见Condition类型定义。
@@ -183,6 +201,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
             'repairingNode' => 'getRepairingNode',
             'repairFailedNode' => 'getRepairFailedNode',
             'configurationSyncedNodeCount' => 'getConfigurationSyncedNodeCount',
+            'postPaidNodeCount' => 'getPostPaidNodeCount',
+            'prePaidNodeCount' => 'getPrePaidNodeCount',
             'phase' => 'getPhase',
             'jobId' => 'getJobId',
             'conditions' => 'getConditions',
@@ -275,6 +295,8 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
         $this->container['repairingNode'] = isset($data['repairingNode']) ? $data['repairingNode'] : null;
         $this->container['repairFailedNode'] = isset($data['repairFailedNode']) ? $data['repairFailedNode'] : null;
         $this->container['configurationSyncedNodeCount'] = isset($data['configurationSyncedNodeCount']) ? $data['configurationSyncedNodeCount'] : null;
+        $this->container['postPaidNodeCount'] = isset($data['postPaidNodeCount']) ? $data['postPaidNodeCount'] : null;
+        $this->container['prePaidNodeCount'] = isset($data['prePaidNodeCount']) ? $data['prePaidNodeCount'] : null;
         $this->container['phase'] = isset($data['phase']) ? $data['phase'] : null;
         $this->container['jobId'] = isset($data['jobId']) ? $data['jobId'] : null;
         $this->container['conditions'] = isset($data['conditions']) ? $data['conditions'] : null;
@@ -476,6 +498,54 @@ class NodePoolStatus implements ModelInterface, ArrayAccess
     public function setConfigurationSyncedNodeCount($configurationSyncedNodeCount)
     {
         $this->container['configurationSyncedNodeCount'] = $configurationSyncedNodeCount;
+        return $this;
+    }
+
+    /**
+    * Gets postPaidNodeCount
+    *  **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    *
+    * @return int|null
+    */
+    public function getPostPaidNodeCount()
+    {
+        return $this->container['postPaidNodeCount'];
+    }
+
+    /**
+    * Sets postPaidNodeCount
+    *
+    * @param int|null $postPaidNodeCount **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    *
+    * @return $this
+    */
+    public function setPostPaidNodeCount($postPaidNodeCount)
+    {
+        $this->container['postPaidNodeCount'] = $postPaidNodeCount;
+        return $this;
+    }
+
+    /**
+    * Gets prePaidNodeCount
+    *  **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    *
+    * @return int|null
+    */
+    public function getPrePaidNodeCount()
+    {
+        return $this->container['prePaidNodeCount'];
+    }
+
+    /**
+    * Sets prePaidNodeCount
+    *
+    * @param int|null $prePaidNodeCount **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+    *
+    * @return $this
+    */
+    public function setPrePaidNodeCount($prePaidNodeCount)
+    {
+        $this->container['prePaidNodeCount'] = $prePaidNodeCount;
         return $this;
     }
 

@@ -20,11 +20,11 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：转发策略id。  **取值范围**：不涉及
-    * name  **参数解释**：转发策略名称。  **取值范围**：不涉及
-    * priority  **参数解释**：转发策略优先级。  **取值范围**：不涉及
-    * action  **参数解释**：转发策略action。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    * id  **参数解释**： 转发策略ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 转发策略名称。  **取值范围**： 不涉及
+    * priority  **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
+    * action  **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     * rules  **参数解释**：规则对象列表。
     *
     * @var string[]
@@ -40,11 +40,11 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：转发策略id。  **取值范围**：不涉及
-    * name  **参数解释**：转发策略名称。  **取值范围**：不涉及
-    * priority  **参数解释**：转发策略优先级。  **取值范围**：不涉及
-    * action  **参数解释**：转发策略action。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    * id  **参数解释**： 转发策略ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 转发策略名称。  **取值范围**： 不涉及
+    * priority  **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
+    * action  **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     * rules  **参数解释**：规则对象列表。
     *
     * @var string[]
@@ -81,11 +81,11 @@ class PolicyLabel implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：转发策略id。  **取值范围**：不涉及
-    * name  **参数解释**：转发策略名称。  **取值范围**：不涉及
-    * priority  **参数解释**：转发策略优先级。  **取值范围**：不涉及
-    * action  **参数解释**：转发策略action。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    * id  **参数解释**： 转发策略ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 转发策略名称。  **取值范围**： 不涉及
+    * priority  **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
+    * action  **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     * rules  **参数解释**：规则对象列表。
     *
     * @var string[]
@@ -101,11 +101,11 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：转发策略id。  **取值范围**：不涉及
-    * name  **参数解释**：转发策略名称。  **取值范围**：不涉及
-    * priority  **参数解释**：转发策略优先级。  **取值范围**：不涉及
-    * action  **参数解释**：转发策略action。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    * id  **参数解释**： 转发策略ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 转发策略名称。  **取值范围**： 不涉及
+    * priority  **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
+    * action  **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     * rules  **参数解释**：规则对象列表。
     *
     * @var string[]
@@ -121,11 +121,11 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：转发策略id。  **取值范围**：不涉及
-    * name  **参数解释**：转发策略名称。  **取值范围**：不涉及
-    * priority  **参数解释**：转发策略优先级。  **取值范围**：不涉及
-    * action  **参数解释**：转发策略action。  **取值范围**：不涉及
-    * adminStateUp  **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    * id  **参数解释**： 转发策略ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 转发策略名称。  **取值范围**： 不涉及
+    * priority  **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
+    * action  **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
+    * adminStateUp  **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     * rules  **参数解释**：规则对象列表。
     *
     * @var string[]
@@ -244,7 +244,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：转发策略id。  **取值范围**：不涉及
+    *  **参数解释**： 转发策略ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -256,7 +256,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：转发策略id。  **取值范围**：不涉及
+    * @param string $id **参数解释**： 转发策略ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -268,7 +268,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：转发策略名称。  **取值范围**：不涉及
+    *  **参数解释**： 转发策略名称。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -280,7 +280,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：转发策略名称。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 转发策略名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -292,7 +292,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Gets priority
-    *  **参数解释**：转发策略优先级。  **取值范围**：不涉及
+    *  **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -304,7 +304,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
     /**
     * Sets priority
     *
-    * @param int|null $priority **参数解释**：转发策略优先级。  **取值范围**：不涉及
+    * @param int|null $priority **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -316,7 +316,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Gets action
-    *  **参数解释**：转发策略action。  **取值范围**：不涉及
+    *  **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -328,7 +328,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
     /**
     * Sets action
     *
-    * @param string $action **参数解释**：转发策略action。  **取值范围**：不涉及
+    * @param string $action **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -340,7 +340,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
 
     /**
     * Gets adminStateUp
-    *  **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    *  **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     *
     * @return bool
     */
@@ -352,7 +352,7 @@ class PolicyLabel implements ModelInterface, ArrayAccess
     /**
     * Sets adminStateUp
     *
-    * @param bool $adminStateUp **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+    * @param bool $adminStateUp **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
     *
     * @return $this
     */

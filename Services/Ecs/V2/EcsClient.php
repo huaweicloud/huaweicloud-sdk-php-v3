@@ -1188,6 +1188,67 @@ class EcsClient extends Client
     }
 
     /**
+     * 取消计划事件操作
+     *
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function cancelScheduledEvent($request)
+    {
+        return $this->cancelScheduledEventWithHttpInfo($request);
+    }
+
+    public function cancelScheduledEventWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/{project_id}/instance-scheduled-events/{id}/actions/cancel';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['id'] !== null) {
+            $pathParams['id'] = $localVarParams['id'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\CancelScheduledEventResponse',
+            $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\CancelScheduledEventRequest');
+    }
+
+    /**
      * 更换云服务器计费模式
      *
      * 更换云服务器的计费模式
@@ -1579,6 +1640,68 @@ class EcsClient extends Client
     }
 
     /**
+     * 创建模板版本
+     *
+     * 创建启动模板版本。将在指定的一个模板下创建一个全新的版本，版本号自动递增。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function createLaunchTemplateVersion($request)
+    {
+        return $this->createLaunchTemplateVersionWithHttpInfo($request);
+    }
+
+    public function createLaunchTemplateVersionWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/{project_id}/launch-template-versions';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json;charset=UTF-8']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json;charset=UTF-8'],
+                ['application/json;charset=UTF-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\CreateLaunchTemplateVersionResponse',
+            $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\CreateLaunchTemplateVersionRequest');
+    }
+
+    /**
      * 创建云服务器(按需)
      *
      * 创建一台或多台[按需付费](https://support.huaweicloud.com/productdesc-ecs/ecs_01_0065.html)方式的云服务器。
@@ -1654,6 +1777,71 @@ class EcsClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\CreatePostPaidServersResponse',
             $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\CreatePostPaidServersRequest');
+    }
+
+    /**
+     * 创建计划事件
+     *
+     * 创建计划事件
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function createScheduledEvent($request)
+    {
+        return $this->createScheduledEventWithHttpInfo($request);
+    }
+
+    public function createScheduledEventWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/{project_id}/instances/{instance_id}/scheduled-events';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['instanceId'] !== null) {
+            $pathParams['instance_id'] = $localVarParams['instanceId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                ['application/json;charset=UTF-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\CreateScheduledEventResponse',
+            $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\CreateScheduledEventRequest');
     }
 
     /**
@@ -1805,6 +1993,68 @@ class EcsClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\CreateServersResponse',
             $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\CreateServersRequest');
+    }
+
+    /**
+     * 删除模板版本
+     *
+     * 删除一个指定的启动模板下的一个指定版本。不能删除默认版本
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function deleteLaunchTemplateVersions($request)
+    {
+        return $this->deleteLaunchTemplateVersionsWithHttpInfo($request);
+    }
+
+    public function deleteLaunchTemplateVersionsWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/{project_id}/launch-template-versions/{template_version_id}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['templateVersionId'] !== null) {
+            $pathParams['template_version_id'] = $localVarParams['templateVersionId'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='DELETE',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\DeleteLaunchTemplateVersionsResponse',
+            $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\DeleteLaunchTemplateVersionsRequest');
     }
 
     /**
@@ -6308,6 +6558,71 @@ class EcsClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\ShowServerTagsResponse',
             $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\ShowServerTagsRequest');
+    }
+
+    /**
+     * 修改模板默认版本
+     *
+     * 修改启动模板默认版本。通过该接口，可以将指定模板下的某个版本指定为默认版本。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function updateLaunchTemplateDefaultVersion($request)
+    {
+        return $this->updateLaunchTemplateDefaultVersionWithHttpInfo($request);
+    }
+
+    public function updateLaunchTemplateDefaultVersionWithHttpInfo($request)
+    {
+        $resourcePath = '/v3/{project_id}/launch-templates/{launch_template_id}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['launchTemplateId'] !== null) {
+            $pathParams['launch_template_id'] = $localVarParams['launchTemplateId'];
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                []
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                [],
+                ['application/json;charset=UTF-8']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='PUT',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\Ecs\V2\Model\UpdateLaunchTemplateDefaultVersionResponse',
+            $requestType='\HuaweiCloud\SDK\Ecs\V2\Model\UpdateLaunchTemplateDefaultVersionRequest');
     }
 
     /**

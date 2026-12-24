@@ -21,7 +21,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * primaryNic  primaryNic
-    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。
+    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @var string[]
     */
@@ -33,7 +33,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * primaryNic  primaryNic
-    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。
+    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @var string[]
     */
@@ -66,7 +66,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * primaryNic  primaryNic
-    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。
+    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @var string[]
     */
@@ -78,7 +78,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * primaryNic  primaryNic
-    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。
+    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @var string[]
     */
@@ -90,7 +90,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * primaryNic  primaryNic
-    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。
+    * extNics  扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @var string[]
     */
@@ -209,7 +209,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets extNics
-    *  扩展网卡 >创建节点池添加节点时不支持该参数。
+    *  扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @return \HuaweiCloud\SDK\Cce\V3\Model\NicSpec[]|null
     */
@@ -221,7 +221,7 @@ class NodeNicSpec implements ModelInterface, ArrayAccess
     /**
     * Sets extNics
     *
-    * @param \HuaweiCloud\SDK\Cce\V3\Model\NicSpec[]|null $extNics 扩展网卡 >创建节点池添加节点时不支持该参数。
+    * @param \HuaweiCloud\SDK\Cce\V3\Model\NicSpec[]|null $extNics 扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
     *
     * @return $this
     */

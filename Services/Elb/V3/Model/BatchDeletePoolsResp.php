@@ -20,9 +20,9 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  被删除的后端服务器组id。
-    * retStatus  对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * id  **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
+    * retStatus  **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -34,9 +34,9 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  被删除的后端服务器组id。
-    * retStatus  对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * id  **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
+    * retStatus  **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -69,9 +69,9 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  被删除的后端服务器组id。
-    * retStatus  对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * id  **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
+    * retStatus  **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -83,9 +83,9 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  被删除的后端服务器组id。
-    * retStatus  对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * id  **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
+    * retStatus  **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -97,9 +97,9 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  被删除的后端服务器组id。
-    * retStatus  对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
-    * retCode  错误码，删除失败时返回此字段
+    * id  **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
+    * retStatus  **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
+    * retCode  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -202,7 +202,7 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  被删除的后端服务器组id。
+    *  **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
     *
     * @return string
     */
@@ -214,7 +214,7 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id 被删除的后端服务器组id。
+    * @param string $id **参数解释**： 被删除的后端服务器组ID。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -226,7 +226,7 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets retStatus
-    *  对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
+    *  **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
     *
     * @return string
     */
@@ -238,7 +238,7 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
     /**
     * Sets retStatus
     *
-    * @param string $retStatus 对应id的后端服务器组删除后的结果，not found表示后端服务器组不存在，successful表示删除成功
+    * @param string $retStatus **参数解释**： 对应id的后端服务器组删除后的结果。 **取值范围**： - not found：后端服务器组不存在。 - successful：删除成功。
     *
     * @return $this
     */
@@ -250,7 +250,7 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
 
     /**
     * Gets retCode
-    *  错误码，删除失败时返回此字段
+    *  **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -262,7 +262,7 @@ class BatchDeletePoolsResp implements ModelInterface, ArrayAccess
     /**
     * Sets retCode
     *
-    * @param string|null $retCode 错误码，删除失败时返回此字段
+    * @param string|null $retCode **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
     *
     * @return $this
     */

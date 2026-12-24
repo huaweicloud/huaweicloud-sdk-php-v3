@@ -20,7 +20,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * pools  待删除的后端服务器组id列表。
+    * pools  **参数解释**：待删除的后端服务器组id列表。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * pools  待删除的后端服务器组id列表。
+    * pools  **参数解释**：待删除的后端服务器组id列表。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * pools  待删除的后端服务器组id列表。
+    * pools  **参数解释**：待删除的后端服务器组id列表。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * pools  待删除的后端服务器组id列表。
+    * pools  **参数解释**：待删除的后端服务器组id列表。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * pools  待删除的后端服务器组id列表。
+    * pools  **参数解释**：待删除的后端服务器组id列表。
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets pools
-    *  待删除的后端服务器组id列表。
+    *  **参数解释**：待删除的后端服务器组id列表。
     *
     * @return string[]
     */
@@ -189,7 +189,7 @@ class BatchDeletePoolsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets pools
     *
-    * @param string[] $pools 待删除的后端服务器组id列表。
+    * @param string[] $pools **参数解释**：待删除的后端服务器组id列表。
     *
     * @return $this
     */

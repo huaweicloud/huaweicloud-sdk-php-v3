@@ -20,7 +20,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * ips  **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * ips  **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * ips  **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * ips  **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * ips  **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * ips  **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * ips  **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * ips  **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * ips  **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * ips  **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets ips
-    *  **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\DnsIp[]
     */
@@ -189,7 +189,7 @@ class BatchEnableDomainIPsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets ips
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\DnsIp[] $ips **参数解释**：需要加入到负载均衡器域名解析中的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\DnsIp[] $ips **参数解释**： 需要加入到负载均衡器域名解析中的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
     *
     * @return $this
     */

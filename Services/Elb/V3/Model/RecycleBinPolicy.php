@@ -20,8 +20,8 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * recycleThresholdHour  **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
-    * retentionHour  **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    * recycleThresholdHour  **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
+    * retentionHour  **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * recycleThresholdHour  **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
-    * retentionHour  **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    * recycleThresholdHour  **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
+    * retentionHour  **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * recycleThresholdHour  **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
-    * retentionHour  **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    * recycleThresholdHour  **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
+    * retentionHour  **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * recycleThresholdHour  **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
-    * retentionHour  **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    * recycleThresholdHour  **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
+    * retentionHour  **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * recycleThresholdHour  **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
-    * retentionHour  **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    * recycleThresholdHour  **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
+    * retentionHour  **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @var string[]
     */
@@ -185,7 +185,7 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets recycleThresholdHour
-    *  **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
+    *  **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @return int|null
     */
@@ -197,7 +197,7 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets recycleThresholdHour
     *
-    * @param int|null $recycleThresholdHour **参数解释**：允许进入回收站的最小创建时间，不足此时长则删除时不满足进入回收站的条件。  **取值范围**：不涉及
+    * @param int|null $recycleThresholdHour **参数解释**： 允许进入回收站的最小创建时间（单位：小时），不足此时长则删除时不满足进入回收站的条件。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @return $this
     */
@@ -209,7 +209,7 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets retentionHour
-    *  **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    *  **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @return int|null
     */
@@ -221,7 +221,7 @@ class RecycleBinPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets retentionHour
     *
-    * @param int|null $retentionHour **参数解释**：进入回收站的最大保留时长。  **取值范围**：不涉及
+    * @param int|null $retentionHour **参数解释**： 进入回收站的最大保留时长。（单位：小时） **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 24。
     *
     * @return $this
     */

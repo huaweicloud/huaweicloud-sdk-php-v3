@@ -27,6 +27,7 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     * deleteObs  是否删除obs（对象存储卷）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * deleteSfs30  是否删除sfs3.0（文件存储卷3.0）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * ltsReclaimPolicy  是否删除LTS资源（日志组/日志流）。 枚举取值： - Delete_Log_Group：删除日志组，失败则忽略，并继续执行后续流程。 - Delete_Master_Log_Stream：删除Master接入日志流，失败则忽略，并继续执行后续流程，默认选项。 - Retain：跳过删除流程。
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -37,7 +38,8 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
             'deleteNet' => 'string',
             'deleteObs' => 'string',
             'deleteSfs30' => 'string',
-            'ltsReclaimPolicy' => 'string'
+            'ltsReclaimPolicy' => 'string',
+            'deleteBackups' => 'string'
     ];
 
     /**
@@ -49,6 +51,7 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     * deleteObs  是否删除obs（对象存储卷）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * deleteSfs30  是否删除sfs3.0（文件存储卷3.0）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * ltsReclaimPolicy  是否删除LTS资源（日志组/日志流）。 枚举取值： - Delete_Log_Group：删除日志组，失败则忽略，并继续执行后续流程。 - Delete_Master_Log_Stream：删除Master接入日志流，失败则忽略，并继续执行后续流程，默认选项。 - Retain：跳过删除流程。
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -59,7 +62,8 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
         'deleteNet' => null,
         'deleteObs' => null,
         'deleteSfs30' => null,
-        'ltsReclaimPolicy' => null
+        'ltsReclaimPolicy' => null,
+        'deleteBackups' => null
     ];
 
     /**
@@ -92,6 +96,7 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     * deleteObs  是否删除obs（对象存储卷）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * deleteSfs30  是否删除sfs3.0（文件存储卷3.0）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * ltsReclaimPolicy  是否删除LTS资源（日志组/日志流）。 枚举取值： - Delete_Log_Group：删除日志组，失败则忽略，并继续执行后续流程。 - Delete_Master_Log_Stream：删除Master接入日志流，失败则忽略，并继续执行后续流程，默认选项。 - Retain：跳过删除流程。
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -102,7 +107,8 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
             'deleteNet' => 'delete_net',
             'deleteObs' => 'delete_obs',
             'deleteSfs30' => 'delete_sfs30',
-            'ltsReclaimPolicy' => 'lts_reclaim_policy'
+            'ltsReclaimPolicy' => 'lts_reclaim_policy',
+            'deleteBackups' => 'delete_backups'
     ];
 
     /**
@@ -114,6 +120,7 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     * deleteObs  是否删除obs（对象存储卷）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * deleteSfs30  是否删除sfs3.0（文件存储卷3.0）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * ltsReclaimPolicy  是否删除LTS资源（日志组/日志流）。 枚举取值： - Delete_Log_Group：删除日志组，失败则忽略，并继续执行后续流程。 - Delete_Master_Log_Stream：删除Master接入日志流，失败则忽略，并继续执行后续流程，默认选项。 - Retain：跳过删除流程。
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -124,7 +131,8 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
             'deleteNet' => 'setDeleteNet',
             'deleteObs' => 'setDeleteObs',
             'deleteSfs30' => 'setDeleteSfs30',
-            'ltsReclaimPolicy' => 'setLtsReclaimPolicy'
+            'ltsReclaimPolicy' => 'setLtsReclaimPolicy',
+            'deleteBackups' => 'setDeleteBackups'
     ];
 
     /**
@@ -136,6 +144,7 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     * deleteObs  是否删除obs（对象存储卷）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * deleteSfs30  是否删除sfs3.0（文件存储卷3.0）， 枚举取值： - true或block (执行删除流程，失败则阻塞后续流程) - try (执行删除流程，失败则忽略，并继续执行后续流程) - false或skip (跳过删除流程，默认选项)
     * ltsReclaimPolicy  是否删除LTS资源（日志组/日志流）。 枚举取值： - Delete_Log_Group：删除日志组，失败则忽略，并继续执行后续流程。 - Delete_Master_Log_Stream：删除Master接入日志流，失败则忽略，并继续执行后续流程，默认选项。 - Retain：跳过删除流程。
+    * deleteBackups  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
     *
     * @var string[]
     */
@@ -146,7 +155,8 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
             'deleteNet' => 'getDeleteNet',
             'deleteObs' => 'getDeleteObs',
             'deleteSfs30' => 'getDeleteSfs30',
-            'ltsReclaimPolicy' => 'getLtsReclaimPolicy'
+            'ltsReclaimPolicy' => 'getLtsReclaimPolicy',
+            'deleteBackups' => 'getDeleteBackups'
     ];
 
     /**
@@ -217,6 +227,11 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     const LTS_RECLAIM_POLICY_DELETE_LOG_GROUP = 'Delete_Log_Group';
     const LTS_RECLAIM_POLICY_DELETE_MASTER_LOG_STREAM = 'Delete_Master_Log_Stream';
     const LTS_RECLAIM_POLICY_RETAIN = 'Retain';
+    const DELETE_BACKUPS_TRUE = 'true';
+    const DELETE_BACKUPS_BLOCK = 'block';
+    const DELETE_BACKUPS__TRY = 'try';
+    const DELETE_BACKUPS_FALSE = 'false';
+    const DELETE_BACKUPS_SKIP = 'skip';
     
 
     /**
@@ -313,6 +328,22 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
         ];
     }
 
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getDeleteBackupsAllowableValues()
+    {
+        return [
+            self::DELETE_BACKUPS_TRUE,
+            self::DELETE_BACKUPS_BLOCK,
+            self::DELETE_BACKUPS__TRY,
+            self::DELETE_BACKUPS_FALSE,
+            self::DELETE_BACKUPS_SKIP,
+        ];
+    }
+
 
     /**
     * Associative array for storing property values
@@ -336,6 +367,7 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
         $this->container['deleteObs'] = isset($data['deleteObs']) ? $data['deleteObs'] : null;
         $this->container['deleteSfs30'] = isset($data['deleteSfs30']) ? $data['deleteSfs30'] : null;
         $this->container['ltsReclaimPolicy'] = isset($data['ltsReclaimPolicy']) ? $data['ltsReclaimPolicy'] : null;
+        $this->container['deleteBackups'] = isset($data['deleteBackups']) ? $data['deleteBackups'] : null;
     }
 
     /**
@@ -396,6 +428,14 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
                 if (!is_null($this->container['ltsReclaimPolicy']) && !in_array($this->container['ltsReclaimPolicy'], $allowedValues, true)) {
                 $invalidProperties[] = sprintf(
                 "invalid value for 'ltsReclaimPolicy', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
+            $allowedValues = $this->getDeleteBackupsAllowableValues();
+                if (!is_null($this->container['deleteBackups']) && !in_array($this->container['deleteBackups'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'deleteBackups', must be one of '%s'",
                 implode("', '", $allowedValues)
                 );
             }
@@ -579,6 +619,30 @@ class DeleteAutopilotClusterRequest implements ModelInterface, ArrayAccess
     public function setLtsReclaimPolicy($ltsReclaimPolicy)
     {
         $this->container['ltsReclaimPolicy'] = $ltsReclaimPolicy;
+        return $this;
+    }
+
+    /**
+    * Gets deleteBackups
+    *  **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+    *
+    * @return string|null
+    */
+    public function getDeleteBackups()
+    {
+        return $this->container['deleteBackups'];
+    }
+
+    /**
+    * Sets deleteBackups
+    *
+    * @param string|null $deleteBackups **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+    *
+    * @return $this
+    */
+    public function setDeleteBackups($deleteBackups)
+    {
+        $this->container['deleteBackups'] = $deleteBackups;
         return $this;
     }
 

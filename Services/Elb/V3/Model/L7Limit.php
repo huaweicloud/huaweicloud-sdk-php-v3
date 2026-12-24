@@ -20,8 +20,8 @@ class L7Limit implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * connection  **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
-    * cps  **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    * connection  **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
+    * cps  **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class L7Limit implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * connection  **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
-    * cps  **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    * connection  **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
+    * cps  **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class L7Limit implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * connection  **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
-    * cps  **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    * connection  **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
+    * cps  **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class L7Limit implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * connection  **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
-    * cps  **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    * connection  **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
+    * cps  **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class L7Limit implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * connection  **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
-    * cps  **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    * connection  **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
+    * cps  **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -185,7 +185,7 @@ class L7Limit implements ModelInterface, ArrayAccess
 
     /**
     * Gets connection
-    *  **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
+    *  **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -197,7 +197,7 @@ class L7Limit implements ModelInterface, ArrayAccess
     /**
     * Sets connection
     *
-    * @param int|null $connection **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
+    * @param int|null $connection **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -209,7 +209,7 @@ class L7Limit implements ModelInterface, ArrayAccess
 
     /**
     * Gets cps
-    *  **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    *  **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -221,7 +221,7 @@ class L7Limit implements ModelInterface, ArrayAccess
     /**
     * Sets cps
     *
-    * @param int|null $cps **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+    * @param int|null $cps **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
     *
     * @return $this
     */

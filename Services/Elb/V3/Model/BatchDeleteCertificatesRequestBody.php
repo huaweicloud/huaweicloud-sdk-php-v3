@@ -20,7 +20,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * certificates  待删除的证书id列表。
+    * certificates  待删除的证书ID列表。
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * certificates  待删除的证书id列表。
+    * certificates  待删除的证书ID列表。
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * certificates  待删除的证书id列表。
+    * certificates  待删除的证书ID列表。
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * certificates  待删除的证书id列表。
+    * certificates  待删除的证书ID列表。
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * certificates  待删除的证书id列表。
+    * certificates  待删除的证书ID列表。
     *
     * @var string[]
     */
@@ -174,7 +174,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets certificates
-    *  待删除的证书id列表。
+    *  待删除的证书ID列表。
     *
     * @return string[]|null
     */
@@ -186,7 +186,7 @@ class BatchDeleteCertificatesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets certificates
     *
-    * @param string[]|null $certificates 待删除的证书id列表。
+    * @param string[]|null $certificates 待删除的证书ID列表。
     *
     * @return $this
     */

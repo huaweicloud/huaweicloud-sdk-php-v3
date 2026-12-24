@@ -20,16 +20,16 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
-    * name  **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
-    * description  **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    * id  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
+    * description  **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     * listeners  **参数解释**：关联的监听器。
-    * protocols  **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
-    * ciphers  **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * protocols  **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
+    * ciphers  **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @var string[]
     */
@@ -48,16 +48,16 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
-    * name  **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
-    * description  **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    * id  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
+    * description  **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     * listeners  **参数解释**：关联的监听器。
-    * protocols  **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
-    * ciphers  **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * protocols  **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
+    * ciphers  **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @var string[]
     */
@@ -97,16 +97,16 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
-    * name  **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
-    * description  **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    * id  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
+    * description  **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     * listeners  **参数解释**：关联的监听器。
-    * protocols  **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
-    * ciphers  **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * protocols  **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
+    * ciphers  **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @var string[]
     */
@@ -125,16 +125,16 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
-    * name  **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
-    * description  **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    * id  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
+    * description  **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     * listeners  **参数解释**：关联的监听器。
-    * protocols  **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
-    * ciphers  **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * protocols  **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
+    * ciphers  **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @var string[]
     */
@@ -153,16 +153,16 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
-    * name  **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
-    * description  **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    * id  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
+    * description  **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     * listeners  **参数解释**：关联的监听器。
-    * protocols  **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
-    * ciphers  **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * protocols  **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
+    * ciphers  **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @var string[]
     */
@@ -300,7 +300,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -312,7 +312,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
+    * @param string $id **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -324,7 +324,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -336,7 +336,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string $projectId **参数解释**：自定义安全策略的项目ID。  **取值范围**：不涉及
+    * @param string $projectId **参数解释**： 自定义安全策略的项目ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -348,7 +348,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -360,7 +360,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：自定义安全策略的名称。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 自定义安全策略的名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -372,7 +372,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -384,7 +384,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string $description **参数解释**：自定义安全策略的描述。  **取值范围**：不涉及
+    * @param string $description **参数解释**： 自定义安全策略的描述。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -420,7 +420,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocols
-    *  **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
     *
     * @return string[]
     */
@@ -432,7 +432,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets protocols
     *
-    * @param string[] $protocols **参数解释**：自定义安全策略的TLS协议列表。  **取值范围**：不涉及
+    * @param string[] $protocols **参数解释**： 自定义安全策略的TLS协议列表。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -444,7 +444,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets ciphers
-    *  **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
     *
     * @return string[]
     */
@@ -456,7 +456,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets ciphers
     *
-    * @param string[] $ciphers **参数解释**：自定义安全策略的加密套件列表。  **取值范围**：不涉及
+    * @param string[] $ciphers **参数解释**： 自定义安全策略的加密套件列表。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -468,7 +468,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    *  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @return string|null
     */
@@ -480,7 +480,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * @param string|null $enterpriseProjectId **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @return $this
     */
@@ -492,7 +492,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    *  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return string
     */
@@ -504,7 +504,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string $createdAt **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * @param string $createdAt **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return $this
     */
@@ -516,7 +516,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    *  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return string
     */
@@ -528,7 +528,7 @@ class SecurityPolicy implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string $updatedAt **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * @param string $updatedAt **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return $this
     */

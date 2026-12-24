@@ -2112,6 +2112,9 @@ class VpcepAsyncClient extends Client
         if ($localVarParams['vpcEndpointServiceId'] !== null) {
             $pathParams['vpc_endpoint_service_id'] = $localVarParams['vpcEndpointServiceId'];
         }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
 
         if ($multipart) {
             $headers = $this->headerSelector->selectHeadersForMultipart(
@@ -2120,7 +2123,7 @@ class VpcepAsyncClient extends Client
         } else {
             $headers = $this->headerSelector->selectHeaders(
                 [],
-                []
+                ['application/json;charset=UTF-8']
             );
         }
         $headers = array_merge(

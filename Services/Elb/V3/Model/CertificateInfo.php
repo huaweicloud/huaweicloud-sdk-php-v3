@@ -20,28 +20,28 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * adminStateUp  **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
-    * certificate  **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
-    * description  **参数解释**：证书的描述。  **取值范围**：0-255个字符。
-    * domain  **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
-    * id  **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
-    * name  **参数解释**：证书的名称。  **取值范围**：0-255个字符。
-    * privateKey  **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * type  **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * expireTime  **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * projectId  **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
-    * encCertificate  **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
-    * encPrivateKey  **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * scmCertificateId  **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
-    * commonName  **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
-    * fingerprint  **参数解释**：证书指纹。  **取值范围**：不涉及
-    * subjectAlternativeNames  **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
-    * source  **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
-    * protectionReason  **参数解释**：修改保护的原因。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * adminStateUp  **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    * certificate  **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
+    * description  **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
+    * domain  **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    * id  **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
+    * name  **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
+    * privateKey  **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * type  **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * expireTime  **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * projectId  **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
+    * encCertificate  **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
+    * encPrivateKey  **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * scmCertificateId  **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
+    * commonName  **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
+    * fingerprint  **参数解释**： 证书指纹。  **取值范围**： 不涉及
+    * subjectAlternativeNames  **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
+    * source  **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
+    * protectionReason  **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @var string[]
     */
@@ -72,28 +72,28 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * adminStateUp  **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
-    * certificate  **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
-    * description  **参数解释**：证书的描述。  **取值范围**：0-255个字符。
-    * domain  **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
-    * id  **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
-    * name  **参数解释**：证书的名称。  **取值范围**：0-255个字符。
-    * privateKey  **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * type  **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * expireTime  **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * projectId  **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
-    * encCertificate  **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
-    * encPrivateKey  **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * scmCertificateId  **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
-    * commonName  **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
-    * fingerprint  **参数解释**：证书指纹。  **取值范围**：不涉及
-    * subjectAlternativeNames  **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
-    * source  **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
-    * protectionReason  **参数解释**：修改保护的原因。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * adminStateUp  **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    * certificate  **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
+    * description  **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
+    * domain  **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    * id  **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
+    * name  **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
+    * privateKey  **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * type  **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * expireTime  **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * projectId  **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
+    * encCertificate  **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
+    * encPrivateKey  **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * scmCertificateId  **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
+    * commonName  **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
+    * fingerprint  **参数解释**： 证书指纹。  **取值范围**： 不涉及
+    * subjectAlternativeNames  **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
+    * source  **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
+    * protectionReason  **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @var string[]
     */
@@ -145,28 +145,28 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * adminStateUp  **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
-    * certificate  **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
-    * description  **参数解释**：证书的描述。  **取值范围**：0-255个字符。
-    * domain  **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
-    * id  **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
-    * name  **参数解释**：证书的名称。  **取值范围**：0-255个字符。
-    * privateKey  **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * type  **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * expireTime  **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * projectId  **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
-    * encCertificate  **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
-    * encPrivateKey  **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * scmCertificateId  **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
-    * commonName  **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
-    * fingerprint  **参数解释**：证书指纹。  **取值范围**：不涉及
-    * subjectAlternativeNames  **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
-    * source  **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
-    * protectionReason  **参数解释**：修改保护的原因。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * adminStateUp  **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    * certificate  **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
+    * description  **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
+    * domain  **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    * id  **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
+    * name  **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
+    * privateKey  **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * type  **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * expireTime  **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * projectId  **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
+    * encCertificate  **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
+    * encPrivateKey  **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * scmCertificateId  **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
+    * commonName  **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
+    * fingerprint  **参数解释**： 证书指纹。  **取值范围**： 不涉及
+    * subjectAlternativeNames  **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
+    * source  **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
+    * protectionReason  **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @var string[]
     */
@@ -197,28 +197,28 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * adminStateUp  **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
-    * certificate  **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
-    * description  **参数解释**：证书的描述。  **取值范围**：0-255个字符。
-    * domain  **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
-    * id  **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
-    * name  **参数解释**：证书的名称。  **取值范围**：0-255个字符。
-    * privateKey  **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * type  **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * expireTime  **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * projectId  **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
-    * encCertificate  **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
-    * encPrivateKey  **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * scmCertificateId  **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
-    * commonName  **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
-    * fingerprint  **参数解释**：证书指纹。  **取值范围**：不涉及
-    * subjectAlternativeNames  **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
-    * source  **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
-    * protectionReason  **参数解释**：修改保护的原因。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * adminStateUp  **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    * certificate  **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
+    * description  **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
+    * domain  **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    * id  **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
+    * name  **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
+    * privateKey  **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * type  **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * expireTime  **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * projectId  **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
+    * encCertificate  **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
+    * encPrivateKey  **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * scmCertificateId  **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
+    * commonName  **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
+    * fingerprint  **参数解释**： 证书指纹。  **取值范围**： 不涉及
+    * subjectAlternativeNames  **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
+    * source  **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
+    * protectionReason  **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @var string[]
     */
@@ -249,28 +249,28 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * adminStateUp  **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
-    * certificate  **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
-    * description  **参数解释**：证书的描述。  **取值范围**：0-255个字符。
-    * domain  **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
-    * id  **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
-    * name  **参数解释**：证书的名称。  **取值范围**：0-255个字符。
-    * privateKey  **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * type  **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
-    * createdAt  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * updatedAt  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * expireTime  **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
-    * projectId  **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
-    * encCertificate  **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
-    * encPrivateKey  **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
-    * scmCertificateId  **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
-    * commonName  **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
-    * fingerprint  **参数解释**：证书指纹。  **取值范围**：不涉及
-    * subjectAlternativeNames  **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
-    * source  **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
-    * protectionReason  **参数解释**：修改保护的原因。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * adminStateUp  **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    * certificate  **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
+    * description  **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
+    * domain  **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    * id  **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
+    * name  **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
+    * privateKey  **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * type  **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * updatedAt  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * expireTime  **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * projectId  **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
+    * encCertificate  **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
+    * encPrivateKey  **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
+    * scmCertificateId  **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
+    * commonName  **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
+    * fingerprint  **参数解释**： 证书指纹。  **取值范围**： 不涉及
+    * subjectAlternativeNames  **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
+    * source  **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
+    * protectionReason  **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @var string[]
     */
@@ -482,7 +482,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets adminStateUp
-    *  **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    *  **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
     *
     * @return bool
     */
@@ -494,7 +494,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets adminStateUp
     *
-    * @param bool $adminStateUp **参数解释**：证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
+    * @param bool $adminStateUp **参数解释**： 证书的管理状态。该字段当前无用，设置为true或者false都不影响证书使用。  **取值范围**： - true：表示证书可用。 - false：表示证书不可用。
     *
     * @return $this
     */
@@ -506,7 +506,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets certificate
-    *  **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
+    *  **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
     *
     * @return string
     */
@@ -518,7 +518,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets certificate
     *
-    * @param string $certificate **参数解释**：证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式，最大长度20000个字符。
+    * @param string $certificate **参数解释**： 证书内容。支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式，最大长度20000个字符。
     *
     * @return $this
     */
@@ -530,7 +530,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**：证书的描述。  **取值范围**：0-255个字符。
+    *  **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
     *
     * @return string
     */
@@ -542,7 +542,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string $description **参数解释**：证书的描述。  **取值范围**：0-255个字符。
+    * @param string $description **参数解释**： 证书的描述。  **取值范围**： 长度不超过255个字符，允许除< 和 >外的字符。
     *
     * @return $this
     */
@@ -554,7 +554,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets domain
-    *  **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    *  **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
     *
     * @return string
     */
@@ -566,7 +566,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets domain
     *
-    * @param string $domain **参数解释**：服务器证书所签域名。  **取值范围**：总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
+    * @param string $domain **参数解释**： 服务器证书所签域名。  **取值范围**： 总长度为0-10000，由若干普通域名或泛域名组成，域名之间以\",\"分隔，不超过100个域名。 - 普通域名：由若干字符串组成，字符串间以\".\"分隔，单个字符串长度不超过63个字符，只能包含英文字母、数字或\"-\"，且必须以字母或数字开头和结尾。例：www.test.com。 - 泛域名：在普通域名的基础上仅允许首字母为\"\\*\"。例：\\*.test.com。
     *
     * @return $this
     */
@@ -578,7 +578,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
+    *  **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
     *
     * @return string
     */
@@ -590,7 +590,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：ELB证书管理对象ID。  **取值范围**：由32位数字和小写字母组成。
+    * @param string $id **参数解释**： ELB证书管理对象ID。  **取值范围**： 由32位数字和小写字母组成。
     *
     * @return $this
     */
@@ -602,7 +602,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：证书的名称。  **取值范围**：0-255个字符。
+    *  **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
     *
     * @return string
     */
@@ -614,7 +614,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：证书的名称。  **取值范围**：0-255个字符。
+    * @param string $name **参数解释**： 证书的名称。  **取值范围**： 长度不超过255个字符，允许字母、数字、空格、()&/:*-_. 及中文。
     *
     * @return $this
     */
@@ -626,7 +626,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets privateKey
-    *  **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
+    *  **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
     *
     * @return string
     */
@@ -638,7 +638,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets privateKey
     *
-    * @param string $privateKey **参数解释**：服务器证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
+    * @param string $privateKey **参数解释**： 服务器证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
     *
     * @return $this
     */
@@ -650,7 +650,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    *  **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
     *
     * @return string
     */
@@ -662,7 +662,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type **参数解释**：证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
+    * @param string $type **参数解释**： 证书的类型。  **取值范围**： - server：服务器证书。 - client：CA证书。 - server_sm：服务器SM双证书。
     *
     * @return $this
     */
@@ -674,7 +674,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    *  **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return string
     */
@@ -686,7 +686,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string $createdAt **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * @param string $createdAt **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return $this
     */
@@ -698,7 +698,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    *  **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return string
     */
@@ -710,7 +710,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string $updatedAt **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * @param string $updatedAt **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return $this
     */
@@ -722,7 +722,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets expireTime
-    *  **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    *  **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return string
     */
@@ -734,7 +734,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets expireTime
     *
-    * @param string $expireTime **参数解释**：证书有效期的截止时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
+    * @param string $expireTime **参数解释**： 证书有效期的截止时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。
     *
     * @return $this
     */
@@ -746,7 +746,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
+    *  **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
     *
     * @return string
     */
@@ -758,7 +758,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string $projectId **参数解释**：项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**：长度为32个字符，由小写字母和数字组成。
+    * @param string $projectId **参数解释**： 项目ID。获取方式请参见[获取项目ID](elb_fl_0008.xml)。  **取值范围**： 长度为32个字符，由小写字母和数字组成。
     *
     * @return $this
     */
@@ -770,7 +770,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets encCertificate
-    *  **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
+    *  **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
     *
     * @return string|null
     */
@@ -782,7 +782,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets encCertificate
     *
-    * @param string|null $encCertificate **参数解释**：服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**：PEM编码格式。最大长度20000字符。
+    * @param string|null $encCertificate **参数解释**： 服务器SM双证书的证书内容。 支持最大11层证书链(含证书和证书链)。  **取值范围**： PEM编码格式。最大长度20000字符。
     *
     * @return $this
     */
@@ -794,7 +794,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets encPrivateKey
-    *  **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
+    *  **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
     *
     * @return string|null
     */
@@ -806,7 +806,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets encPrivateKey
     *
-    * @param string|null $encPrivateKey **参数解释**：服务器SM双证书的私钥。  **取值范围**：PEM编码格式，最大长度8192个字符。
+    * @param string|null $encPrivateKey **参数解释**： 服务器SM双证书的私钥。  **取值范围**： PEM编码格式，最大长度8192个字符。
     *
     * @return $this
     */
@@ -818,7 +818,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets scmCertificateId
-    *  **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
+    *  **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -830,7 +830,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets scmCertificateId
     *
-    * @param string|null $scmCertificateId **参数解释**：云证书与管理服务（CCM）中的证书ID。  **取值范围**：不涉及
+    * @param string|null $scmCertificateId **参数解释**： 云证书与管理服务（CCM）中的证书ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -842,7 +842,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets commonName
-    *  **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
+    *  **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -854,7 +854,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets commonName
     *
-    * @param string|null $commonName **参数解释**：证书绑定的主域名。  **取值范围**：不涉及
+    * @param string|null $commonName **参数解释**： 证书绑定的主域名。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -866,7 +866,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets fingerprint
-    *  **参数解释**：证书指纹。  **取值范围**：不涉及
+    *  **参数解释**： 证书指纹。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -878,7 +878,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets fingerprint
     *
-    * @param string|null $fingerprint **参数解释**：证书指纹。  **取值范围**：不涉及
+    * @param string|null $fingerprint **参数解释**： 证书指纹。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -890,7 +890,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets subjectAlternativeNames
-    *  **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
+    *  **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
     *
     * @return string[]|null
     */
@@ -902,7 +902,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets subjectAlternativeNames
     *
-    * @param string[]|null $subjectAlternativeNames **参数解释**：证书绑定的域名列表。  **取值范围**：不涉及
+    * @param string[]|null $subjectAlternativeNames **参数解释**： 证书绑定的域名列表。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -914,7 +914,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets source
-    *  **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    *  **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
     *
     * @return string|null
     */
@@ -926,7 +926,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets source
     *
-    * @param string|null $source **参数解释**：标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
+    * @param string|null $source **参数解释**： 标记当前证书来源。  **取值范围**： - scm：表示关联云证书与管理服务（CCM）中的证书。 - 空值：表示自有证书。
     *
     * @return $this
     */
@@ -938,7 +938,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets protectionStatus
-    *  **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
+    *  **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
     *
     * @return string|null
     */
@@ -950,7 +950,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets protectionStatus
     *
-    * @param string|null $protectionStatus **参数解释**：修改保护状态。  **取值范围**：  - nonProtection: 不保护 - consoleProtection: 控制台修改保护，即禁止通过控制台修改。
+    * @param string|null $protectionStatus **参数解释**： 修改保护状态。  **取值范围**：  - nonProtection：不保护。 - consoleProtection：控制台修改保护，即禁止通过控制台修改。
     *
     * @return $this
     */
@@ -962,7 +962,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets protectionReason
-    *  **参数解释**：修改保护的原因。  **取值范围**：不涉及
+    *  **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -974,7 +974,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets protectionReason
     *
-    * @param string|null $protectionReason **参数解释**：修改保护的原因。  **取值范围**：不涉及
+    * @param string|null $protectionReason **参数解释**： 修改保护的原因。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -986,7 +986,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    *  **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @return string|null
     */
@@ -998,7 +998,7 @@ class CertificateInfo implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string|null $enterpriseProjectId **参数解释**：资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+    * @param string|null $enterpriseProjectId **参数解释**： 资源所属的企业项目ID。  **取值范围**： - \"0\"：表示资源属于default企业项目。 - UUID格式的字符串，表示非默认企业项目。  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
     *
     * @return $this
     */

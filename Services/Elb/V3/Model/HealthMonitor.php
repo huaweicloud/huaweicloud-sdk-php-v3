@@ -20,23 +20,23 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
-    * delay  **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
-    * domainName  **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
-    * expectedCodes  **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
-    * httpMethod  **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
-    * id  **参数解释**：健康检查ID。  **取值范围**：不涉及
-    * maxRetries  **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
-    * maxRetriesDown  **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
-    * monitorPort  **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
-    * name  **参数解释**：健康检查名称。  **取值范围**：不涉及
-    * pools  **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
-    * timeout  **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
-    * type  **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
-    * urlPath  **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
-    * createdAt  **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
+    * delay  **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
+    * domainName  **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    * expectedCodes  **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    * httpMethod  **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
+    * id  **参数解释**： 健康检查ID。  **取值范围**： 不涉及
+    * maxRetries  **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
+    * maxRetriesDown  **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
+    * monitorPort  **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
+    * name  **参数解释**： 健康检查名称。  **取值范围**： 不涉及
+    * pools  **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
+    * timeout  **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
+    * type  **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    * urlPath  **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -62,23 +62,23 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
-    * delay  **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
-    * domainName  **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
-    * expectedCodes  **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
-    * httpMethod  **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
-    * id  **参数解释**：健康检查ID。  **取值范围**：不涉及
-    * maxRetries  **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
-    * maxRetriesDown  **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
-    * monitorPort  **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
-    * name  **参数解释**：健康检查名称。  **取值范围**：不涉及
-    * pools  **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
-    * timeout  **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
-    * type  **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
-    * urlPath  **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
-    * createdAt  **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
+    * delay  **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
+    * domainName  **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    * expectedCodes  **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    * httpMethod  **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
+    * id  **参数解释**： 健康检查ID。  **取值范围**： 不涉及
+    * maxRetries  **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
+    * maxRetriesDown  **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
+    * monitorPort  **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
+    * name  **参数解释**： 健康检查名称。  **取值范围**： 不涉及
+    * pools  **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
+    * timeout  **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
+    * type  **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    * urlPath  **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -125,23 +125,23 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
-    * delay  **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
-    * domainName  **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
-    * expectedCodes  **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
-    * httpMethod  **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
-    * id  **参数解释**：健康检查ID。  **取值范围**：不涉及
-    * maxRetries  **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
-    * maxRetriesDown  **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
-    * monitorPort  **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
-    * name  **参数解释**：健康检查名称。  **取值范围**：不涉及
-    * pools  **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
-    * timeout  **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
-    * type  **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
-    * urlPath  **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
-    * createdAt  **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
+    * delay  **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
+    * domainName  **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    * expectedCodes  **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    * httpMethod  **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
+    * id  **参数解释**： 健康检查ID。  **取值范围**： 不涉及
+    * maxRetries  **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
+    * maxRetriesDown  **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
+    * monitorPort  **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
+    * name  **参数解释**： 健康检查名称。  **取值范围**： 不涉及
+    * pools  **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
+    * timeout  **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
+    * type  **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    * urlPath  **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -167,23 +167,23 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
-    * delay  **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
-    * domainName  **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
-    * expectedCodes  **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
-    * httpMethod  **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
-    * id  **参数解释**：健康检查ID。  **取值范围**：不涉及
-    * maxRetries  **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
-    * maxRetriesDown  **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
-    * monitorPort  **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
-    * name  **参数解释**：健康检查名称。  **取值范围**：不涉及
-    * pools  **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
-    * timeout  **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
-    * type  **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
-    * urlPath  **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
-    * createdAt  **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
+    * delay  **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
+    * domainName  **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    * expectedCodes  **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    * httpMethod  **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
+    * id  **参数解释**： 健康检查ID。  **取值范围**： 不涉及
+    * maxRetries  **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
+    * maxRetriesDown  **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
+    * monitorPort  **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
+    * name  **参数解释**： 健康检查名称。  **取值范围**： 不涉及
+    * pools  **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
+    * timeout  **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
+    * type  **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    * urlPath  **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -209,23 +209,23 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
-    * delay  **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
-    * domainName  **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
-    * expectedCodes  **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
-    * httpMethod  **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
-    * id  **参数解释**：健康检查ID。  **取值范围**：不涉及
-    * maxRetries  **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
-    * maxRetriesDown  **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
-    * monitorPort  **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
-    * name  **参数解释**：健康检查名称。  **取值范围**：不涉及
-    * pools  **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
-    * projectId  **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
-    * timeout  **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
-    * type  **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
-    * urlPath  **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
-    * createdAt  **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
-    * updatedAt  **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * adminStateUp  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
+    * delay  **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
+    * domainName  **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    * expectedCodes  **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    * httpMethod  **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
+    * id  **参数解释**： 健康检查ID。  **取值范围**： 不涉及
+    * maxRetries  **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
+    * maxRetriesDown  **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
+    * monitorPort  **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
+    * name  **参数解释**： 健康检查名称。  **取值范围**： 不涉及
+    * pools  **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
+    * timeout  **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
+    * type  **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    * urlPath  **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
+    * createdAt  **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * updatedAt  **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @var string[]
     */
@@ -425,7 +425,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets adminStateUp
-    *  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
+    *  健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
     *
     * @return bool
     */
@@ -437,7 +437,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets adminStateUp
     *
-    * @param bool $adminStateUp 健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
+    * @param bool $adminStateUp 健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
     *
     * @return $this
     */
@@ -449,7 +449,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets delay
-    *  **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
+    *  **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
     *
     * @return int
     */
@@ -461,7 +461,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets delay
     *
-    * @param int $delay **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
+    * @param int $delay **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
     *
     * @return $this
     */
@@ -473,7 +473,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets domainName
-    *  **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    *  **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
     *
     * @return string
     */
@@ -485,7 +485,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets domainName
     *
-    * @param string $domainName **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
+    * @param string $domainName **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
     *
     * @return $this
     */
@@ -497,7 +497,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets expectedCodes
-    *  **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    *  **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
     *
     * @return string
     */
@@ -509,7 +509,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets expectedCodes
     *
-    * @param string $expectedCodes **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+    * @param string $expectedCodes **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
     *
     * @return $this
     */
@@ -521,7 +521,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets httpMethod
-    *  **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
+    *  **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
     *
     * @return string
     */
@@ -533,7 +533,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets httpMethod
     *
-    * @param string $httpMethod **参数解释**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
+    * @param string $httpMethod **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
     *
     * @return $this
     */
@@ -545,7 +545,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：健康检查ID。  **取值范围**：不涉及
+    *  **参数解释**： 健康检查ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -557,7 +557,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：健康检查ID。  **取值范围**：不涉及
+    * @param string $id **参数解释**： 健康检查ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -569,7 +569,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets maxRetries
-    *  **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
+    *  **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
     *
     * @return int
     */
@@ -581,7 +581,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets maxRetries
     *
-    * @param int $maxRetries **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
+    * @param int $maxRetries **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
     *
     * @return $this
     */
@@ -593,7 +593,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets maxRetriesDown
-    *  **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
+    *  **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
     *
     * @return int
     */
@@ -605,7 +605,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets maxRetriesDown
     *
-    * @param int $maxRetriesDown **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
+    * @param int $maxRetriesDown **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
     *
     * @return $this
     */
@@ -617,7 +617,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets monitorPort
-    *  **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
+    *  **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
     *
     * @return int
     */
@@ -629,7 +629,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets monitorPort
     *
-    * @param int $monitorPort **参数解释**：健康检查端口号。  **取值范围**：1-65535和null，传null表示使用后端服务器端口号。
+    * @param int $monitorPort **参数解释**： 健康检查端口号。  **取值范围**： 1-65535和null，传null表示使用后端服务器端口号。
     *
     * @return $this
     */
@@ -641,7 +641,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：健康检查名称。  **取值范围**：不涉及
+    *  **参数解释**： 健康检查名称。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -653,7 +653,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：健康检查名称。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 健康检查名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -665,7 +665,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets pools
-    *  **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
+    *  **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\PoolRef[]
     */
@@ -677,7 +677,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets pools
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\PoolRef[] $pools **参数解释**：健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**：不涉及
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\PoolRef[] $pools **参数解释**： 健康检查所在的后端服务器组ID列表。实际只会有一个后端服务器组ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -689,7 +689,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
+    *  **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -701,7 +701,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string $projectId **参数解释**：健康检查所在的项目ID。  **取值范围**：不涉及
+    * @param string $projectId **参数解释**： 健康检查所在的项目ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -713,7 +713,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets timeout
-    *  **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
+    *  **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
     *
     * @return int
     */
@@ -725,7 +725,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets timeout
     *
-    * @param int $timeout **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
+    * @param int $timeout **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -737,7 +737,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    *  **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
     *
     * @return string
     */
@@ -749,7 +749,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type **参数解释**： 健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
+    * @param string $type **参数解释**：  健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。UDP_CONNECT即UDP协议。
     *
     * @return $this
     */
@@ -761,7 +761,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets urlPath
-    *  **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
+    *  **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
     *
     * @return string
     */
@@ -773,7 +773,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets urlPath
     *
-    * @param string $urlPath **参数解释**：健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&）以及扩展字符集_;~!()*[]@$^:',+
+    * @param string $urlPath **参数解释**： 健康检查请求的请求路径。以\"/\"开头，默认为\"/\"。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&）以及扩展字符集_;~!()*[]@$^:' ,+
     *
     * @return $this
     */
@@ -785,7 +785,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    *  **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @return string|null
     */
@@ -797,7 +797,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string|null $createdAt **参数解释**：创建时间。  **取值范围**：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * @param string|null $createdAt **参数解释**： 创建时间。  **取值范围**： yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @return $this
     */
@@ -809,7 +809,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    *  **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @return string|null
     */
@@ -821,7 +821,7 @@ class HealthMonitor implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string|null $updatedAt **参数解释**： 更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
+    * @param string|null $updatedAt **参数解释**：  更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,srg,fcs,dt,hk_tm)
     *
     * @return $this
     */

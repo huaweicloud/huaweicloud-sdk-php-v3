@@ -22,14 +22,15 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * id  ID标识，来源于请求中的ID。
     * productId  包年/包月产品的ID。
-    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * discountAmount  可选折扣优惠额，如商务折扣、伙伴折扣、促销折扣和折扣券选用时的优惠额。
     * measureId  价格度量单位标识。 1：元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。  说明： 暂只支持CloudPond产品。
-    * installmentOfficialDiscountAmount  分期金额的折扣价。  说明： 暂只支持CloudPond产品。
-    * installmentAmount  分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentOfficialDiscountAmount  固定分期价格场景下，分期金额的折扣价。
+    * installmentAmount  固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
+    * installmentPeriodType  分期付款的周期类型。 2：月 3：年
+    * segmentInstallmentAmounts  不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
     *
     * @var string[]
     */
@@ -43,21 +44,23 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
             'installmentOfficialWebsiteAmount' => 'string',
             'installmentOfficialDiscountAmount' => 'string',
             'installmentAmount' => 'string',
-            'installmentPeriodType' => 'int'
+            'installmentPeriodType' => 'int',
+            'segmentInstallmentAmounts' => '\HuaweiCloud\SDK\Bss\V2\Model\SegmentInstallmentAmount[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * id  ID标识，来源于请求中的ID。
     * productId  包年/包月产品的ID。
-    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * discountAmount  可选折扣优惠额，如商务折扣、伙伴折扣、促销折扣和折扣券选用时的优惠额。
     * measureId  价格度量单位标识。 1：元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。  说明： 暂只支持CloudPond产品。
-    * installmentOfficialDiscountAmount  分期金额的折扣价。  说明： 暂只支持CloudPond产品。
-    * installmentAmount  分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentOfficialDiscountAmount  固定分期价格场景下，分期金额的折扣价。
+    * installmentAmount  固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
+    * installmentPeriodType  分期付款的周期类型。 2：月 3：年
+    * segmentInstallmentAmounts  不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
     *
     * @var string[]
     */
@@ -71,7 +74,8 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
         'installmentOfficialWebsiteAmount' => null,
         'installmentOfficialDiscountAmount' => null,
         'installmentAmount' => null,
-        'installmentPeriodType' => 'int32'
+        'installmentPeriodType' => 'int32',
+        'segmentInstallmentAmounts' => null
     ];
 
     /**
@@ -99,14 +103,15 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     * and the value is the original name
     * id  ID标识，来源于请求中的ID。
     * productId  包年/包月产品的ID。
-    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * discountAmount  可选折扣优惠额，如商务折扣、伙伴折扣、促销折扣和折扣券选用时的优惠额。
     * measureId  价格度量单位标识。 1：元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。  说明： 暂只支持CloudPond产品。
-    * installmentOfficialDiscountAmount  分期金额的折扣价。  说明： 暂只支持CloudPond产品。
-    * installmentAmount  分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentOfficialDiscountAmount  固定分期价格场景下，分期金额的折扣价。
+    * installmentAmount  固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
+    * installmentPeriodType  分期付款的周期类型。 2：月 3：年
+    * segmentInstallmentAmounts  不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
     *
     * @var string[]
     */
@@ -120,21 +125,23 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
             'installmentOfficialWebsiteAmount' => 'installment_official_website_amount',
             'installmentOfficialDiscountAmount' => 'installment_official_discount_amount',
             'installmentAmount' => 'installment_amount',
-            'installmentPeriodType' => 'installment_period_type'
+            'installmentPeriodType' => 'installment_period_type',
+            'segmentInstallmentAmounts' => 'segment_installment_amounts'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * id  ID标识，来源于请求中的ID。
     * productId  包年/包月产品的ID。
-    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * discountAmount  可选折扣优惠额，如商务折扣、伙伴折扣、促销折扣和折扣券选用时的优惠额。
     * measureId  价格度量单位标识。 1：元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。  说明： 暂只支持CloudPond产品。
-    * installmentOfficialDiscountAmount  分期金额的折扣价。  说明： 暂只支持CloudPond产品。
-    * installmentAmount  分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentOfficialDiscountAmount  固定分期价格场景下，分期金额的折扣价。
+    * installmentAmount  固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
+    * installmentPeriodType  分期付款的周期类型。 2：月 3：年
+    * segmentInstallmentAmounts  不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
     *
     * @var string[]
     */
@@ -148,21 +155,23 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
             'installmentOfficialWebsiteAmount' => 'setInstallmentOfficialWebsiteAmount',
             'installmentOfficialDiscountAmount' => 'setInstallmentOfficialDiscountAmount',
             'installmentAmount' => 'setInstallmentAmount',
-            'installmentPeriodType' => 'setInstallmentPeriodType'
+            'installmentPeriodType' => 'setInstallmentPeriodType',
+            'segmentInstallmentAmounts' => 'setSegmentInstallmentAmounts'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * id  ID标识，来源于请求中的ID。
     * productId  包年/包月产品的ID。
-    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    * amount  总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * discountAmount  可选折扣优惠额，如商务折扣、伙伴折扣、促销折扣和折扣券选用时的优惠额。
     * measureId  价格度量单位标识。 1：元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。  说明： 暂只支持CloudPond产品。
-    * installmentOfficialDiscountAmount  分期金额的折扣价。  说明： 暂只支持CloudPond产品。
-    * installmentAmount  分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentOfficialDiscountAmount  固定分期价格场景下，分期金额的折扣价。
+    * installmentAmount  固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
+    * installmentPeriodType  分期付款的周期类型。 2：月 3：年
+    * segmentInstallmentAmounts  不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
     *
     * @var string[]
     */
@@ -176,7 +185,8 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
             'installmentOfficialWebsiteAmount' => 'getInstallmentOfficialWebsiteAmount',
             'installmentOfficialDiscountAmount' => 'getInstallmentOfficialDiscountAmount',
             'installmentAmount' => 'getInstallmentAmount',
-            'installmentPeriodType' => 'getInstallmentPeriodType'
+            'installmentPeriodType' => 'getInstallmentPeriodType',
+            'segmentInstallmentAmounts' => 'getSegmentInstallmentAmounts'
     ];
 
     /**
@@ -247,6 +257,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
         $this->container['installmentOfficialDiscountAmount'] = isset($data['installmentOfficialDiscountAmount']) ? $data['installmentOfficialDiscountAmount'] : null;
         $this->container['installmentAmount'] = isset($data['installmentAmount']) ? $data['installmentAmount'] : null;
         $this->container['installmentPeriodType'] = isset($data['installmentPeriodType']) ? $data['installmentPeriodType'] : null;
+        $this->container['segmentInstallmentAmounts'] = isset($data['segmentInstallmentAmounts']) ? $data['segmentInstallmentAmounts'] : null;
     }
 
     /**
@@ -333,7 +344,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets amount
-    *  总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    *  总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     *
     * @return float|null
     */
@@ -345,7 +356,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets amount
     *
-    * @param float|null $amount 总额，即最终优惠后的金额。 amount= official_website_amount - discountAmount。
+    * @param float|null $amount 总额，即最终优惠后的金额。 amount= official_website_amount - discount_amount。
     *
     * @return $this
     */
@@ -429,7 +440,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets installmentOfficialWebsiteAmount
-    *  分期金额的官网价。  说明： 暂只支持CloudPond产品。
+    *  固定分期价格场景下，分期金额的官网价。
     *
     * @return string|null
     */
@@ -441,7 +452,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets installmentOfficialWebsiteAmount
     *
-    * @param string|null $installmentOfficialWebsiteAmount 分期金额的官网价。  说明： 暂只支持CloudPond产品。
+    * @param string|null $installmentOfficialWebsiteAmount 固定分期价格场景下，分期金额的官网价。
     *
     * @return $this
     */
@@ -453,7 +464,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets installmentOfficialDiscountAmount
-    *  分期金额的折扣价。  说明： 暂只支持CloudPond产品。
+    *  固定分期价格场景下，分期金额的折扣价。
     *
     * @return string|null
     */
@@ -465,7 +476,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets installmentOfficialDiscountAmount
     *
-    * @param string|null $installmentOfficialDiscountAmount 分期金额的折扣价。  说明： 暂只支持CloudPond产品。
+    * @param string|null $installmentOfficialDiscountAmount 固定分期价格场景下，分期金额的折扣价。
     *
     * @return $this
     */
@@ -477,7 +488,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets installmentAmount
-    *  分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
+    *  固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
     *
     * @return string|null
     */
@@ -489,7 +500,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets installmentAmount
     *
-    * @param string|null $installmentAmount 分期金额的成交价。  说明： 分期金额的成交价=分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
+    * @param string|null $installmentAmount 固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价=分期金额的官网价-分期金额的折扣价。
     *
     * @return $this
     */
@@ -501,7 +512,7 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets installmentPeriodType
-    *  分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    *  分期付款的周期类型。 2：月 3：年
     *
     * @return int|null
     */
@@ -513,13 +524,37 @@ class PeriodProductRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets installmentPeriodType
     *
-    * @param int|null $installmentPeriodType 分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+    * @param int|null $installmentPeriodType 分期付款的周期类型。 2：月 3：年
     *
     * @return $this
     */
     public function setInstallmentPeriodType($installmentPeriodType)
     {
         $this->container['installmentPeriodType'] = $installmentPeriodType;
+        return $this;
+    }
+
+    /**
+    * Gets segmentInstallmentAmounts
+    *  不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
+    *
+    * @return \HuaweiCloud\SDK\Bss\V2\Model\SegmentInstallmentAmount[]|null
+    */
+    public function getSegmentInstallmentAmounts()
+    {
+        return $this->container['segmentInstallmentAmounts'];
+    }
+
+    /**
+    * Sets segmentInstallmentAmounts
+    *
+    * @param \HuaweiCloud\SDK\Bss\V2\Model\SegmentInstallmentAmount[]|null $segmentInstallmentAmounts 不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
+    *
+    * @return $this
+    */
+    public function setSegmentInstallmentAmounts($segmentInstallmentAmounts)
+    {
+        $this->container['segmentInstallmentAmounts'] = $segmentInstallmentAmounts;
         return $this;
     }
 

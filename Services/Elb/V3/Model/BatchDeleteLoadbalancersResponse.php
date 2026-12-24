@@ -21,9 +21,9 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  批量删除任务id
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -35,9 +35,9 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  批量删除任务id
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -70,9 +70,9 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  批量删除任务id
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -84,9 +84,9 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  批量删除任务id
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -98,9 +98,9 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * requestId  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
-    * jobId  批量删除任务id
-    * loadbalancerIds  待删除的负载均衡器id列表。
+    * requestId  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * jobId  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
+    * loadbalancerIds  **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @var string[]
     */
@@ -197,7 +197,7 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets requestId
-    *  **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    *  **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @return string|null
     */
@@ -209,7 +209,7 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets requestId
     *
-    * @param string|null $requestId **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+    * @param string|null $requestId **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
     *
     * @return $this
     */
@@ -221,7 +221,7 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobId
-    *  批量删除任务id
+    *  **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -233,7 +233,7 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets jobId
     *
-    * @param string|null $jobId 批量删除任务id
+    * @param string|null $jobId **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -245,7 +245,7 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets loadbalancerIds
-    *  待删除的负载均衡器id列表。
+    *  **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @return string[]|null
     */
@@ -257,7 +257,7 @@ class BatchDeleteLoadbalancersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets loadbalancerIds
     *
-    * @param string[]|null $loadbalancerIds 待删除的负载均衡器id列表。
+    * @param string[]|null $loadbalancerIds **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
     *
     * @return $this
     */

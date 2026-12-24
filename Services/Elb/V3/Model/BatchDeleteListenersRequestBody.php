@@ -20,7 +20,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * listenerIds  **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * listenerIds  **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * listenerIds  **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * listenerIds  **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * listenerIds  **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    * listenerIds  **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -177,7 +177,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets listenerIds
-    *  **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    *  **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @return string[]
     */
@@ -189,7 +189,7 @@ class BatchDeleteListenersRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets listenerIds
     *
-    * @param string[] $listenerIds **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+    * @param string[] $listenerIds **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
     *
     * @return $this
     */

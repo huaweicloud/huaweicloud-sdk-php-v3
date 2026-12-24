@@ -20,8 +20,8 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * action  **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
-    * tags  **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    * action  **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
+    * tags  **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * action  **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
-    * tags  **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    * action  **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
+    * tags  **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * action  **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
-    * tags  **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    * action  **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
+    * tags  **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * action  **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
-    * tags  **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    * action  **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
+    * tags  **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * action  **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
-    * tags  **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    * action  **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
+    * tags  **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @var string[]
     */
@@ -214,7 +214,7 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets action
-    *  **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+    *  **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
     *
     * @return string
     */
@@ -226,7 +226,7 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets action
     *
-    * @param string $action **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+    * @param string $action **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
     *
     * @return $this
     */
@@ -238,7 +238,7 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets tags
-    *  **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    *  **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\ChangeResourceTagOption[]
     */
@@ -250,7 +250,7 @@ class ChangeLoadbalancerTagsRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets tags
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\ChangeResourceTagOption[] $tags **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\ChangeResourceTagOption[] $tags **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
     *
     * @return $this
     */

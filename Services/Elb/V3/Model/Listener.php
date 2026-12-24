@@ -20,45 +20,45 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * adminStateUp  **参数解释**：监听器的管理状态。  **取值范围**：true
-    * clientCaTlsContainerRef  **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
-    * connectionLimit  **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
-    * createdAt  **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * defaultPoolId  **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
-    * defaultTlsContainerRef  **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
-    * description  **参数解释**：监听器的描述信息。  **取值范围**：不涉及
-    * http2Enable  **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
-    * id  **参数解释**：监听器ID。  **取值范围**：不涉及
+    * adminStateUp  **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
+    * clientCaTlsContainerRef  **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
+    * connectionLimit  **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
+    * createdAt  **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * defaultPoolId  **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
+    * defaultTlsContainerRef  **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
+    * description  **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
+    * http2Enable  **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     * insertHeaders  insertHeaders
     * loadbalancers  **参数解释**：监听器所属的负载均衡器的ID列表。实际上一个监听器只支持关联到一个LB。
-    * name  **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
-    * projectId  **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：企业项目ID。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
-    * protocolPort  **参数解释**：监听器的监听端口。  **取值范围**：不涉及
-    * sniContainerRefs  **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
-    * sniMatchAlgo  **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    * name  **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    * protocolPort  **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
+    * sniContainerRefs  **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
+    * sniMatchAlgo  **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     * tags  **参数解释**：标签列表。
-    * updatedAt  **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * tlsCiphersPolicy  **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
-    * securityPolicyId  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * enableMemberRetry  **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
-    * keepaliveTimeout  **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
-    * clientTimeout  **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
-    * memberTimeout  **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    * updatedAt  **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * tlsCiphersPolicy  **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    * securityPolicyId  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * enableMemberRetry  **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
+    * keepaliveTimeout  **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
+    * clientTimeout  **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
+    * memberTimeout  **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     * ipgroup  ipgroup
-    * transparentClientIpEnable  **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
-    * proxyProtocolEnable  **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
-    * enhanceL7policyEnable  **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    * transparentClientIpEnable  **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    * proxyProtocolEnable  **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
+    * enhanceL7policyEnable  **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     * quicConfig  quicConfig
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
-    * protectionReason  **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
-    * gzipEnable  **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)。
-    * sslEarlyDataEnable  **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
-    * cps  **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * connection  **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * nat64Enable  **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
+    * protectionReason  **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    * gzipEnable  **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
+    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间）。
+    * sslEarlyDataEnable  **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
+    * cps  **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
+    * connection  **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
+    * nat64Enable  **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @var string[]
     */
@@ -106,45 +106,45 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * adminStateUp  **参数解释**：监听器的管理状态。  **取值范围**：true
-    * clientCaTlsContainerRef  **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
-    * connectionLimit  **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
-    * createdAt  **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * defaultPoolId  **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
-    * defaultTlsContainerRef  **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
-    * description  **参数解释**：监听器的描述信息。  **取值范围**：不涉及
-    * http2Enable  **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
-    * id  **参数解释**：监听器ID。  **取值范围**：不涉及
+    * adminStateUp  **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
+    * clientCaTlsContainerRef  **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
+    * connectionLimit  **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
+    * createdAt  **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * defaultPoolId  **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
+    * defaultTlsContainerRef  **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
+    * description  **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
+    * http2Enable  **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     * insertHeaders  insertHeaders
     * loadbalancers  **参数解释**：监听器所属的负载均衡器的ID列表。实际上一个监听器只支持关联到一个LB。
-    * name  **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
-    * projectId  **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：企业项目ID。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
-    * protocolPort  **参数解释**：监听器的监听端口。  **取值范围**：不涉及
-    * sniContainerRefs  **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
-    * sniMatchAlgo  **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    * name  **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    * protocolPort  **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
+    * sniContainerRefs  **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
+    * sniMatchAlgo  **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     * tags  **参数解释**：标签列表。
-    * updatedAt  **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * tlsCiphersPolicy  **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
-    * securityPolicyId  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * enableMemberRetry  **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
-    * keepaliveTimeout  **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
-    * clientTimeout  **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
-    * memberTimeout  **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    * updatedAt  **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * tlsCiphersPolicy  **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    * securityPolicyId  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * enableMemberRetry  **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
+    * keepaliveTimeout  **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
+    * clientTimeout  **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
+    * memberTimeout  **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     * ipgroup  ipgroup
-    * transparentClientIpEnable  **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
-    * proxyProtocolEnable  **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
-    * enhanceL7policyEnable  **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    * transparentClientIpEnable  **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    * proxyProtocolEnable  **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
+    * enhanceL7policyEnable  **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     * quicConfig  quicConfig
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
-    * protectionReason  **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
-    * gzipEnable  **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)。
-    * sslEarlyDataEnable  **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
-    * cps  **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * connection  **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * nat64Enable  **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
+    * protectionReason  **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    * gzipEnable  **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
+    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间）。
+    * sslEarlyDataEnable  **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
+    * cps  **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
+    * connection  **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
+    * nat64Enable  **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @var string[]
     */
@@ -213,45 +213,45 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * adminStateUp  **参数解释**：监听器的管理状态。  **取值范围**：true
-    * clientCaTlsContainerRef  **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
-    * connectionLimit  **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
-    * createdAt  **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * defaultPoolId  **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
-    * defaultTlsContainerRef  **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
-    * description  **参数解释**：监听器的描述信息。  **取值范围**：不涉及
-    * http2Enable  **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
-    * id  **参数解释**：监听器ID。  **取值范围**：不涉及
+    * adminStateUp  **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
+    * clientCaTlsContainerRef  **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
+    * connectionLimit  **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
+    * createdAt  **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * defaultPoolId  **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
+    * defaultTlsContainerRef  **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
+    * description  **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
+    * http2Enable  **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     * insertHeaders  insertHeaders
     * loadbalancers  **参数解释**：监听器所属的负载均衡器的ID列表。实际上一个监听器只支持关联到一个LB。
-    * name  **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
-    * projectId  **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：企业项目ID。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
-    * protocolPort  **参数解释**：监听器的监听端口。  **取值范围**：不涉及
-    * sniContainerRefs  **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
-    * sniMatchAlgo  **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    * name  **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    * protocolPort  **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
+    * sniContainerRefs  **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
+    * sniMatchAlgo  **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     * tags  **参数解释**：标签列表。
-    * updatedAt  **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * tlsCiphersPolicy  **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
-    * securityPolicyId  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * enableMemberRetry  **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
-    * keepaliveTimeout  **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
-    * clientTimeout  **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
-    * memberTimeout  **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    * updatedAt  **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * tlsCiphersPolicy  **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    * securityPolicyId  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * enableMemberRetry  **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
+    * keepaliveTimeout  **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
+    * clientTimeout  **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
+    * memberTimeout  **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     * ipgroup  ipgroup
-    * transparentClientIpEnable  **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
-    * proxyProtocolEnable  **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
-    * enhanceL7policyEnable  **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    * transparentClientIpEnable  **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    * proxyProtocolEnable  **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
+    * enhanceL7policyEnable  **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     * quicConfig  quicConfig
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
-    * protectionReason  **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
-    * gzipEnable  **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)。
-    * sslEarlyDataEnable  **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
-    * cps  **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * connection  **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * nat64Enable  **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
+    * protectionReason  **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    * gzipEnable  **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
+    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间）。
+    * sslEarlyDataEnable  **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
+    * cps  **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
+    * connection  **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
+    * nat64Enable  **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @var string[]
     */
@@ -299,45 +299,45 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * adminStateUp  **参数解释**：监听器的管理状态。  **取值范围**：true
-    * clientCaTlsContainerRef  **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
-    * connectionLimit  **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
-    * createdAt  **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * defaultPoolId  **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
-    * defaultTlsContainerRef  **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
-    * description  **参数解释**：监听器的描述信息。  **取值范围**：不涉及
-    * http2Enable  **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
-    * id  **参数解释**：监听器ID。  **取值范围**：不涉及
+    * adminStateUp  **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
+    * clientCaTlsContainerRef  **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
+    * connectionLimit  **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
+    * createdAt  **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * defaultPoolId  **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
+    * defaultTlsContainerRef  **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
+    * description  **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
+    * http2Enable  **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     * insertHeaders  insertHeaders
     * loadbalancers  **参数解释**：监听器所属的负载均衡器的ID列表。实际上一个监听器只支持关联到一个LB。
-    * name  **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
-    * projectId  **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：企业项目ID。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
-    * protocolPort  **参数解释**：监听器的监听端口。  **取值范围**：不涉及
-    * sniContainerRefs  **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
-    * sniMatchAlgo  **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    * name  **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    * protocolPort  **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
+    * sniContainerRefs  **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
+    * sniMatchAlgo  **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     * tags  **参数解释**：标签列表。
-    * updatedAt  **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * tlsCiphersPolicy  **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
-    * securityPolicyId  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * enableMemberRetry  **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
-    * keepaliveTimeout  **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
-    * clientTimeout  **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
-    * memberTimeout  **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    * updatedAt  **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * tlsCiphersPolicy  **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    * securityPolicyId  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * enableMemberRetry  **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
+    * keepaliveTimeout  **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
+    * clientTimeout  **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
+    * memberTimeout  **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     * ipgroup  ipgroup
-    * transparentClientIpEnable  **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
-    * proxyProtocolEnable  **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
-    * enhanceL7policyEnable  **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    * transparentClientIpEnable  **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    * proxyProtocolEnable  **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
+    * enhanceL7policyEnable  **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     * quicConfig  quicConfig
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
-    * protectionReason  **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
-    * gzipEnable  **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)。
-    * sslEarlyDataEnable  **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
-    * cps  **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * connection  **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * nat64Enable  **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
+    * protectionReason  **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    * gzipEnable  **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
+    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间）。
+    * sslEarlyDataEnable  **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
+    * cps  **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
+    * connection  **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
+    * nat64Enable  **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @var string[]
     */
@@ -385,45 +385,45 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * adminStateUp  **参数解释**：监听器的管理状态。  **取值范围**：true
-    * clientCaTlsContainerRef  **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
-    * connectionLimit  **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
-    * createdAt  **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * defaultPoolId  **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
-    * defaultTlsContainerRef  **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
-    * description  **参数解释**：监听器的描述信息。  **取值范围**：不涉及
-    * http2Enable  **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
-    * id  **参数解释**：监听器ID。  **取值范围**：不涉及
+    * adminStateUp  **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
+    * clientCaTlsContainerRef  **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
+    * connectionLimit  **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
+    * createdAt  **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * defaultPoolId  **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
+    * defaultTlsContainerRef  **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
+    * description  **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
+    * http2Enable  **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
+    * id  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     * insertHeaders  insertHeaders
     * loadbalancers  **参数解释**：监听器所属的负载均衡器的ID列表。实际上一个监听器只支持关联到一个LB。
-    * name  **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
-    * projectId  **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
-    * enterpriseProjectId  **参数解释**：企业项目ID。  **取值范围**：不涉及
-    * protocol  **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
-    * protocolPort  **参数解释**：监听器的监听端口。  **取值范围**：不涉及
-    * sniContainerRefs  **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
-    * sniMatchAlgo  **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    * name  **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
+    * projectId  **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
+    * enterpriseProjectId  **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
+    * protocol  **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    * protocolPort  **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
+    * sniContainerRefs  **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
+    * sniMatchAlgo  **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     * tags  **参数解释**：标签列表。
-    * updatedAt  **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
-    * tlsCiphersPolicy  **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
-    * securityPolicyId  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
-    * enableMemberRetry  **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
-    * keepaliveTimeout  **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
-    * clientTimeout  **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
-    * memberTimeout  **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    * updatedAt  **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * tlsCiphersPolicy  **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    * securityPolicyId  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
+    * enableMemberRetry  **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
+    * keepaliveTimeout  **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
+    * clientTimeout  **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
+    * memberTimeout  **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     * ipgroup  ipgroup
-    * transparentClientIpEnable  **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
-    * proxyProtocolEnable  **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
-    * enhanceL7policyEnable  **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    * transparentClientIpEnable  **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    * proxyProtocolEnable  **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
+    * enhanceL7policyEnable  **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     * quicConfig  quicConfig
-    * protectionStatus  **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
-    * protectionReason  **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
-    * gzipEnable  **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
-    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间)。
-    * sslEarlyDataEnable  **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
-    * cps  **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * connection  **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
-    * nat64Enable  **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    * protectionStatus  **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
+    * protectionReason  **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    * gzipEnable  **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
+    * portRanges  **参数解释**：全端口监听，指定端口监听范围（闭区间）。
+    * sslEarlyDataEnable  **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
+    * cps  **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
+    * connection  **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
+    * nat64Enable  **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @var string[]
     */
@@ -714,7 +714,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets adminStateUp
-    *  **参数解释**：监听器的管理状态。  **取值范围**：true
+    *  **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
     *
     * @return bool
     */
@@ -726,7 +726,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets adminStateUp
     *
-    * @param bool $adminStateUp **参数解释**：监听器的管理状态。  **取值范围**：true
+    * @param bool $adminStateUp **参数解释**： 监听器的管理状态。  **取值范围**： - true：开启监听器的管理状态。 - false：关闭监听器的管理状态。  **约束限制**： 当前仅支持设置为true
     *
     * @return $this
     */
@@ -738,7 +738,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets clientCaTlsContainerRef
-    *  **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
+    *  **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -750,7 +750,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets clientCaTlsContainerRef
     *
-    * @param string $clientCaTlsContainerRef **参数解释**：监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**：不涉及
+    * @param string $clientCaTlsContainerRef **参数解释**： 监听器使用的CA证书ID。当且仅当type=client时，才会使用该字段对应的证书。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -762,7 +762,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets connectionLimit
-    *  **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
+    *  **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
     *
     * @return int
     */
@@ -774,7 +774,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets connectionLimit
     *
-    * @param int $connectionLimit **参数解释**：监听器的最大连接数。  **取值范围**：大于等于-1的整数。
+    * @param int $connectionLimit **参数解释**： 监听器的最大连接数。  **取值范围**： 大于等于-1的整数。
     *
     * @return $this
     */
@@ -786,7 +786,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets createdAt
-    *  **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    *  **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
     *
     * @return string
     */
@@ -798,7 +798,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets createdAt
     *
-    * @param string $createdAt **参数解释**：监听器的创建时间。  **取值范围**：不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * @param string $createdAt **参数解释**： 监听器的创建时间。  **取值范围**： 不涉及 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
     *
     * @return $this
     */
@@ -810,7 +810,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets defaultPoolId
-    *  **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
+    *  **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -822,7 +822,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets defaultPoolId
     *
-    * @param string $defaultPoolId **参数解释**：监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**：不涉及
+    * @param string $defaultPoolId **参数解释**： 监听器的默认后端服务器组ID。当请求没有匹配的转发策略时，转发到默认后端服务器组上处理。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -834,7 +834,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets defaultTlsContainerRef
-    *  **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
+    *  **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -846,7 +846,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets defaultTlsContainerRef
     *
-    * @param string $defaultTlsContainerRef **参数解释**：监听器使用的服务器证书ID。  **取值范围**：不涉及
+    * @param string $defaultTlsContainerRef **参数解释**： 监听器使用的服务器证书ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -858,7 +858,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**：监听器的描述信息。  **取值范围**：不涉及
+    *  **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -870,7 +870,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string $description **参数解释**：监听器的描述信息。  **取值范围**：不涉及
+    * @param string $description **参数解释**： 监听器的描述信息。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -882,7 +882,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets http2Enable
-    *  **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
+    *  **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
     *
     * @return bool
     */
@@ -894,7 +894,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets http2Enable
     *
-    * @param bool $http2Enable **参数解释**：客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**：不涉及
+    * @param bool $http2Enable **参数解释**： 客户端与LB之间的HTTPS请求的HTTP2功能的开启状态。 开启后，可提升客户端与LB间的访问性能，但LB与后端服务器间仍采用HTTP1.X协议。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -906,7 +906,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：监听器ID。  **取值范围**：不涉及
+    *  **参数解释**： 监听器ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -918,7 +918,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：监听器ID。  **取值范围**：不涉及
+    * @param string $id **参数解释**： 监听器ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -978,7 +978,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
+    *  **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -990,7 +990,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 监听器的名称。若名称为空，则在控制台的监听器列表无法选择并查看监听器详情。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -1002,7 +1002,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
+    *  **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -1014,7 +1014,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string $projectId **参数解释**：监听器所在的项目ID。  **取值范围**：不涉及
+    * @param string $projectId **参数解释**： 监听器所在的项目ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -1026,7 +1026,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets enterpriseProjectId
-    *  **参数解释**：企业项目ID。  **取值范围**：不涉及
+    *  **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -1038,7 +1038,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets enterpriseProjectId
     *
-    * @param string $enterpriseProjectId **参数解释**：企业项目ID。  **取值范围**：不涉及
+    * @param string $enterpriseProjectId **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -1050,7 +1050,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocol
-    *  **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    *  **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
     *
     * @return string
     */
@@ -1062,7 +1062,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets protocol
     *
-    * @param string $protocol **参数解释**：监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
+    * @param string $protocol **参数解释**： 监听器的监听协议。  [**取值范围**：TCP、UDP、HTTP、HTTPS、TERMINATED_HTTPS、QUIC、TLS、IP。IP为网关型LB上的监听器独有的协议。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt) [**取值范围**：TCP、UDP、HTTP、HTTPS。](tag:hcso_dt) [**取值范围**：TCP、UDP、IP、HTTP、HTTPS。IP为网关型LB上的监听器独有的协议。](tag:hws_eu)
     *
     * @return $this
     */
@@ -1074,7 +1074,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets protocolPort
-    *  **参数解释**：监听器的监听端口。  **取值范围**：不涉及
+    *  **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
     *
     * @return int
     */
@@ -1086,7 +1086,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets protocolPort
     *
-    * @param int $protocolPort **参数解释**：监听器的监听端口。  **取值范围**：不涉及
+    * @param int $protocolPort **参数解释**： 监听器的监听端口。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -1098,7 +1098,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets sniContainerRefs
-    *  **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
+    *  **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
     *
     * @return string[]
     */
@@ -1110,7 +1110,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets sniContainerRefs
     *
-    * @param string[] $sniContainerRefs **参数解释**：监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**：不涉及
+    * @param string[] $sniContainerRefs **参数解释**： 监听器使用的SNI证书（带域名的服务器证书）ID列表。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -1122,7 +1122,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets sniMatchAlgo
-    *  **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    *  **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     *
     * @return string
     */
@@ -1134,7 +1134,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets sniMatchAlgo
     *
-    * @param string $sniMatchAlgo **参数解释**：监听器使用的SNI证书泛域名匹配方式。  **取值范围**：longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
+    * @param string $sniMatchAlgo **参数解释**： 监听器使用的SNI证书泛域名匹配方式。  **取值范围**： longest_suffix表示最长尾缀匹配；wildcard表示标准域名分级匹配。
     *
     * @return $this
     */
@@ -1170,7 +1170,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets updatedAt
-    *  **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    *  **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
     *
     * @return string
     */
@@ -1182,7 +1182,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets updatedAt
     *
-    * @param string $updatedAt **参数解释**：监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
+    * @param string $updatedAt **参数解释**： 监听器的更新时间。  **取值范围**：  格式：yyyy-MM-dd'T'HH:mm:ss'Z'，如：2021-07-30T12:03:44Z
     *
     * @return $this
     */
@@ -1194,7 +1194,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets tlsCiphersPolicy
-    *  **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    *  **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
     *
     * @return string
     */
@@ -1206,7 +1206,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets tlsCiphersPolicy
     *
-    * @param string $tlsCiphersPolicy **参数解释**：监听器使用的安全策略。  [**取值范围**：tls-1-0-inherit、tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict、tls-1-2-fs、tls-1-0-with-1-3、tls-1-2-fs-with-1-3、hybrid-policy-1-0、tls-1-2-strict-no-cbc，默认：tls-1-2。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：tls-1-0、tls-1-1、tls-1-2、tls-1-2-strict，默认：tls-1-2。](tag:hws_eu,g42,hk_g42,hcso_dt)  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
+    * @param string $tlsCiphersPolicy **参数解释**： 监听器使用的安全策略。  [**取值范围**：](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-inherit：兼容所有OpenSSL支持的TLS协议版本和加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs：支持TLS1.2及以上协议版本和带PFS（完全前向安全）的加密套件，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-0-with-1-3：兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-fs-with-1-3：支持TLS1.2及以上协议版本和带PFS的加密套件，同时支持TLS1.3协议，服务器优先。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - hybrid-policy-1-0：开放所有算法套件，兼容TLS1.0及以上协议版本，同时支持TLS1.3协议。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt) [ - tls-1-2-strict-no-cbc：支持TLS1.2及以上协议版本，且不含CBC算法的套件。](tag:hws,hws_hk,ocb,tlf,ctc,hcso,ct,sbc,tm,cmcc,dt)  [**取值范围**：](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-0：支持TLS1.0及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-1：支持TLS1.1及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2：支持TLS1.2及以上协议版本和常见加密套件，客户端优先。](tag:hws_eu,g42,hk_g42,hcso_dt) [ - tls-1-2-strict：仅支持TLS1.2及以上协议版本和部分加密套件（不含CBC算法套件），服务器优先。](tag:hws_eu,g42,hk_g42,hcso_dt)  **默认取值**： tls-1-2  [不支持tls1.3协议的套件。](tag:tm,hws_eu,g42,hk_g42)
     *
     * @return $this
     */
@@ -1218,7 +1218,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets securityPolicyId
-    *  **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
+    *  **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -1230,7 +1230,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets securityPolicyId
     *
-    * @param string $securityPolicyId **参数解释**：自定义安全策略的ID。  **取值范围**：不涉及
+    * @param string $securityPolicyId **参数解释**： 自定义安全策略的ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -1242,7 +1242,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets enableMemberRetry
-    *  **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
+    *  **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
     *
     * @return bool
     */
@@ -1254,7 +1254,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets enableMemberRetry
     *
-    * @param bool $enableMemberRetry **参数解释**：是否开启后端服务器的重试。  **取值范围**：true 开启重试，false 不开启重试。
+    * @param bool $enableMemberRetry **参数解释**： 是否开启后端服务器的重试。  **取值范围**： true 开启重试，false 不开启重试。
     *
     * @return $this
     */
@@ -1266,7 +1266,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets keepaliveTimeout
-    *  **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
+    *  **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
     *
     * @return int
     */
@@ -1278,7 +1278,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets keepaliveTimeout
     *
-    * @param int $keepaliveTimeout **参数解释**：客户端连接空闲超时时间。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s，默认值为300s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s，默认值为60s。
+    * @param int $keepaliveTimeout **参数解释**： 客户端连接空闲超时时间，单位：秒。在超过keepalive_timeout时长一直没有请求，负载均衡会暂时中断当前连接，直到下一次请求时重新建立新的连接。  **取值范围**： - TCP、UDP和IP监听器：10-4000s。 - HTTP、HTTPS和TERMINATED_HTTPS监听器：0-4000s。
     *
     * @return $this
     */
@@ -1290,7 +1290,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets clientTimeout
-    *  **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
+    *  **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
     *
     * @return int
     */
@@ -1302,7 +1302,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets clientTimeout
     *
-    * @param int $clientTimeout **参数解释**：等待客户端请求超时时间，包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**：1-300，单位：秒。
+    * @param int $clientTimeout **参数解释**： 等待客户端请求超时时间，单位：秒。包括两种情况： - 读取整个客户端请求头的超时时长：如果客户端未在超时时长内发送完整个请求头，则请求将被中断 - 两个连续body体的数据包到达LB的时间间隔，超出client_timeout将会断开连接。  **取值范围**： 1-300，单位：秒。
     *
     * @return $this
     */
@@ -1314,7 +1314,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets memberTimeout
-    *  **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    *  **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     *
     * @return int
     */
@@ -1326,7 +1326,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets memberTimeout
     *
-    * @param int $memberTimeout **参数解释**：等待后端服务器响应超时时间。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**：1-300，单位：秒。
+    * @param int $memberTimeout **参数解释**： 等待后端服务器响应超时时间，单位：秒。请求转发后端服务器后，在等待超时member_timeout时长没有响应，负载均衡将终止等待，并返回HTTP504错误码。  **取值范围**： 1-300，单位：秒。
     *
     * @return $this
     */
@@ -1362,7 +1362,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets transparentClientIpEnable
-    *  **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    *  **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
     *
     * @return bool
     */
@@ -1374,7 +1374,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets transparentClientIpEnable
     *
-    * @param bool $transparentClientIpEnable **参数解释**：是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
+    * @param bool $transparentClientIpEnable **参数解释**： 是否透传客户端IP地址。开启后客户端IP地址将透传到后端服务器。 [仅作用于共享型LB的TCP/UDP监听器。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt)  **取值范围**： - 共享型LB的TCP/UDP监听器可设置为true或false，不传默认为false。 - 共享型LB的HTTP/HTTPS监听器只支持设置为true，不传默认为true。 - 独享型负载均衡器所有协议的监听器只支持设置为true，不传默认为true。
     *
     * @return $this
     */
@@ -1386,7 +1386,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets proxyProtocolEnable
-    *  **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
+    *  **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
     *
     * @return bool|null
     */
@@ -1398,7 +1398,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets proxyProtocolEnable
     *
-    * @param bool|null $proxyProtocolEnable **参数解释**：是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**：true 开启，false 不开启。
+    * @param bool|null $proxyProtocolEnable **参数解释**： 是否开启proxy_protocol。仅TLS监听器可指定，其他协议的监听器该字段不生效，proxy_protocol不开启。  **取值范围**： true 开启，false 不开启。
     *
     * @return $this
     */
@@ -1410,7 +1410,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets enhanceL7policyEnable
-    *  **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    *  **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     *
     * @return bool
     */
@@ -1422,7 +1422,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets enhanceL7policyEnable
     *
-    * @param bool $enhanceL7policyEnable **参数解释**：是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**：true开启，false不开启。
+    * @param bool $enhanceL7policyEnable **参数解释**： 是否开启高级转发策略功能。开启高级转发策略后，支持更灵活的转发策略和转发规则设置。 开启后支持如下场景： - 转发策略的action字段支持指定为REDIRECT_TO_URL、FIXED_RESPONSE，即支持URL重定向和响应固定的内容给客户端。 - 转发策略支持指定priority、redirect_url_config、fixed_response_config字段。 - 转发规则rule的type可以指定METHOD, HEADER, QUERY_STRING, SOURCE_IP这几种取值。 - 转发规则rule的type为HOST_NAME时，转发规则rule的value支持通配符*。 - 转发规则支持指定conditions字段。  **取值范围**： true开启，false不开启。
     *
     * @return $this
     */
@@ -1458,7 +1458,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets protectionStatus
-    *  **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
+    *  **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
     *
     * @return string|null
     */
@@ -1470,7 +1470,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets protectionStatus
     *
-    * @param string|null $protectionStatus **参数解释**：修改保护状态。  **取值范围**： - nonProtection: 不保护。 - consoleProtection: 控制台修改保护。
+    * @param string|null $protectionStatus **参数解释**： 修改保护状态。  **取值范围**： - nonProtection：不保护。 - consoleProtection：控制台修改保护。
     *
     * @return $this
     */
@@ -1482,7 +1482,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets protectionReason
-    *  **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    *  **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
     *
     * @return string|null
     */
@@ -1494,7 +1494,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets protectionReason
     *
-    * @param string|null $protectionReason **参数解释**：设置保护的原因。作为protection_status的转态设置的原因。  **取值范围**：除'<'和'>'外通用Unicode字符集字符，最大255个字符。
+    * @param string|null $protectionReason **参数解释**： 设置保护的原因。作为protection_status的状态设置的原因。  **取值范围**： 除'<'和'>'外通用Unicode字符集字符，最大255个字符。
     *
     * @return $this
     */
@@ -1506,7 +1506,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets gzipEnable
-    *  **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
+    *  **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
     *
     * @return bool|null
     */
@@ -1518,7 +1518,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets gzipEnable
     *
-    * @param bool|null $gzipEnable **参数解释**：ELB是否开启gzip压缩。  **取值范围**：true开启，false不开启。
+    * @param bool|null $gzipEnable **参数解释**： ELB是否开启gzip压缩。  **取值范围**： true开启，false不开启。
     *
     * @return $this
     */
@@ -1530,7 +1530,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets portRanges
-    *  **参数解释**：全端口监听，指定端口监听范围（闭区间)。
+    *  **参数解释**：全端口监听，指定端口监听范围（闭区间）。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\PortRange[]|null
     */
@@ -1542,7 +1542,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets portRanges
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\PortRange[]|null $portRanges **参数解释**：全端口监听，指定端口监听范围（闭区间)。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\PortRange[]|null $portRanges **参数解释**：全端口监听，指定端口监听范围（闭区间）。
     *
     * @return $this
     */
@@ -1554,7 +1554,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets sslEarlyDataEnable
-    *  **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
+    *  **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
     *
     * @return bool|null
     */
@@ -1566,7 +1566,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets sslEarlyDataEnable
     *
-    * @param bool|null $sslEarlyDataEnable **参数解释**：监听器0-RTT能力开关  **约束限制**：仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。
+    * @param bool|null $sslEarlyDataEnable **参数解释**： 监听器0-RTT能力开关。  **约束限制**： 仅HTTPS类型监听器支持配置，需要依赖TLSv1.3安全策略协议。  **取值范围**： - true：开启监听器0-RTT能力。 - false：关闭监听器0-RTT能力。
     *
     * @return $this
     */
@@ -1578,7 +1578,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets cps
-    *  **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
+    *  **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
     *
     * @return int|null
     */
@@ -1590,7 +1590,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets cps
     *
-    * @param int|null $cps **参数解释**：监听器新建限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
+    * @param int|null $cps **参数解释**： 监听器新建限速，单位：个/秒。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个/秒。
     *
     * @return $this
     */
@@ -1602,7 +1602,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets connection
-    *  **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
+    *  **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
     *
     * @return int|null
     */
@@ -1614,7 +1614,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets connection
     *
-    * @param int|null $connection **参数解释**：监听器并发限速。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**：0-1000000
+    * @param int|null $connection **参数解释**： 监听器并发限速，单位：个。当该限速值大于LB的限速值时，以LB的限速值生效。  **取值范围**： 0-1000000，单位：个。
     *
     * @return $this
     */
@@ -1626,7 +1626,7 @@ class Listener implements ModelInterface, ArrayAccess
 
     /**
     * Gets nat64Enable
-    *  **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    *  **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @return bool|null
     */
@@ -1638,7 +1638,7 @@ class Listener implements ModelInterface, ArrayAccess
     /**
     * Sets nat64Enable
     *
-    * @param bool|null $nat64Enable **参数解释**：监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
+    * @param bool|null $nat64Enable **参数解释**： 监听器地址转换能力开关，可以实现客户端通过访问LB的IPv4或者IPv6地址，来访问IPv4后端和IPv6后端。  **取值范围**： - true：开启地址转换功能。 - false：关闭地址转换功能。
     *
     * @return $this
     */

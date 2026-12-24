@@ -35,6 +35,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     * interruptionPolicy  竞价实例中断策略，当前支持immediate。  - 当interruption_policy=immediate时表示释放策略为立即释放。
     * cbCsbsBackup  云备份策略和云备份存储库详情，取值包含：备份策略ID和云备份存储库ID。
     * spotDurationCount  表示购买的“竞价实例时长”的个数。  - 仅spot_duration_hours>0 时该字段有效。 - spot_duration_hours小于6时，spot_duration_count值必须为1。 - spot_duration_hours等于6时，spot_duration_count大于等于1。  spot_duration_count的最大值由预测系统给出可以从flavor的extra_specs的cond:spot_block:operation:longest_duration_count字段中查询。
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -53,7 +54,8 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
             'spotDurationHours' => 'int',
             'interruptionPolicy' => 'string',
             'cbCsbsBackup' => 'string',
-            'spotDurationCount' => 'int'
+            'spotDurationCount' => 'int',
+            'feeInstallMode' => 'string'
     ];
 
     /**
@@ -73,6 +75,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     * interruptionPolicy  竞价实例中断策略，当前支持immediate。  - 当interruption_policy=immediate时表示释放策略为立即释放。
     * cbCsbsBackup  云备份策略和云备份存储库详情，取值包含：备份策略ID和云备份存储库ID。
     * spotDurationCount  表示购买的“竞价实例时长”的个数。  - 仅spot_duration_hours>0 时该字段有效。 - spot_duration_hours小于6时，spot_duration_count值必须为1。 - spot_duration_hours等于6时，spot_duration_count大于等于1。  spot_duration_count的最大值由预测系统给出可以从flavor的extra_specs的cond:spot_block:operation:longest_duration_count字段中查询。
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -91,7 +94,8 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
         'spotDurationHours' => 'int32',
         'interruptionPolicy' => null,
         'cbCsbsBackup' => null,
-        'spotDurationCount' => 'int32'
+        'spotDurationCount' => 'int32',
+        'feeInstallMode' => null
     ];
 
     /**
@@ -132,6 +136,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     * interruptionPolicy  竞价实例中断策略，当前支持immediate。  - 当interruption_policy=immediate时表示释放策略为立即释放。
     * cbCsbsBackup  云备份策略和云备份存储库详情，取值包含：备份策略ID和云备份存储库ID。
     * spotDurationCount  表示购买的“竞价实例时长”的个数。  - 仅spot_duration_hours>0 时该字段有效。 - spot_duration_hours小于6时，spot_duration_count值必须为1。 - spot_duration_hours等于6时，spot_duration_count大于等于1。  spot_duration_count的最大值由预测系统给出可以从flavor的extra_specs的cond:spot_block:operation:longest_duration_count字段中查询。
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -150,7 +155,8 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
             'spotDurationHours' => 'spot_duration_hours',
             'interruptionPolicy' => 'interruption_policy',
             'cbCsbsBackup' => 'CB_CSBS_BACKUP',
-            'spotDurationCount' => 'spot_duration_count'
+            'spotDurationCount' => 'spot_duration_count',
+            'feeInstallMode' => 'fee_install_mode'
     ];
 
     /**
@@ -170,6 +176,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     * interruptionPolicy  竞价实例中断策略，当前支持immediate。  - 当interruption_policy=immediate时表示释放策略为立即释放。
     * cbCsbsBackup  云备份策略和云备份存储库详情，取值包含：备份策略ID和云备份存储库ID。
     * spotDurationCount  表示购买的“竞价实例时长”的个数。  - 仅spot_duration_hours>0 时该字段有效。 - spot_duration_hours小于6时，spot_duration_count值必须为1。 - spot_duration_hours等于6时，spot_duration_count大于等于1。  spot_duration_count的最大值由预测系统给出可以从flavor的extra_specs的cond:spot_block:operation:longest_duration_count字段中查询。
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -188,7 +195,8 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
             'spotDurationHours' => 'setSpotDurationHours',
             'interruptionPolicy' => 'setInterruptionPolicy',
             'cbCsbsBackup' => 'setCbCsbsBackup',
-            'spotDurationCount' => 'setSpotDurationCount'
+            'spotDurationCount' => 'setSpotDurationCount',
+            'feeInstallMode' => 'setFeeInstallMode'
     ];
 
     /**
@@ -208,6 +216,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     * interruptionPolicy  竞价实例中断策略，当前支持immediate。  - 当interruption_policy=immediate时表示释放策略为立即释放。
     * cbCsbsBackup  云备份策略和云备份存储库详情，取值包含：备份策略ID和云备份存储库ID。
     * spotDurationCount  表示购买的“竞价实例时长”的个数。  - 仅spot_duration_hours>0 时该字段有效。 - spot_duration_hours小于6时，spot_duration_count值必须为1。 - spot_duration_hours等于6时，spot_duration_count大于等于1。  spot_duration_count的最大值由预测系统给出可以从flavor的extra_specs的cond:spot_block:operation:longest_duration_count字段中查询。
+    * feeInstallMode  费用分期模式。
     *
     * @var string[]
     */
@@ -226,7 +235,8 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
             'spotDurationHours' => 'getSpotDurationHours',
             'interruptionPolicy' => 'getInterruptionPolicy',
             'cbCsbsBackup' => 'getCbCsbsBackup',
-            'spotDurationCount' => 'getSpotDurationCount'
+            'spotDurationCount' => 'getSpotDurationCount',
+            'feeInstallMode' => 'getFeeInstallMode'
     ];
 
     /**
@@ -278,6 +288,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     const IS_AUTO_PAY_TRUE = 'true';
     const IS_AUTO_PAY_FALSE = 'false';
     const INTERRUPTION_POLICY_IMMEDIATE = 'immediate';
+    const FEE_INSTALL_MODE_ZERO_PAY = 'zero_pay';
     
 
     /**
@@ -344,6 +355,18 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
         ];
     }
 
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getFeeInstallModeAllowableValues()
+    {
+        return [
+            self::FEE_INSTALL_MODE_ZERO_PAY,
+        ];
+    }
+
 
     /**
     * Associative array for storing property values
@@ -375,6 +398,7 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
         $this->container['interruptionPolicy'] = isset($data['interruptionPolicy']) ? $data['interruptionPolicy'] : null;
         $this->container['cbCsbsBackup'] = isset($data['cbCsbsBackup']) ? $data['cbCsbsBackup'] : null;
         $this->container['spotDurationCount'] = isset($data['spotDurationCount']) ? $data['spotDurationCount'] : null;
+        $this->container['feeInstallMode'] = isset($data['feeInstallMode']) ? $data['feeInstallMode'] : null;
     }
 
     /**
@@ -427,6 +451,14 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
                 if (!is_null($this->container['interruptionPolicy']) && !in_array($this->container['interruptionPolicy'], $allowedValues, true)) {
                 $invalidProperties[] = sprintf(
                 "invalid value for 'interruptionPolicy', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
+            $allowedValues = $this->getFeeInstallModeAllowableValues();
+                if (!is_null($this->container['feeInstallMode']) && !in_array($this->container['feeInstallMode'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'feeInstallMode', must be one of '%s'",
                 implode("', '", $allowedValues)
                 );
             }
@@ -802,6 +834,30 @@ class PrePaidServerExtendParam implements ModelInterface, ArrayAccess
     public function setSpotDurationCount($spotDurationCount)
     {
         $this->container['spotDurationCount'] = $spotDurationCount;
+        return $this;
+    }
+
+    /**
+    * Gets feeInstallMode
+    *  费用分期模式。
+    *
+    * @return string|null
+    */
+    public function getFeeInstallMode()
+    {
+        return $this->container['feeInstallMode'];
+    }
+
+    /**
+    * Sets feeInstallMode
+    *
+    * @param string|null $feeInstallMode 费用分期模式。
+    *
+    * @return $this
+    */
+    public function setFeeInstallMode($feeInstallMode)
+    {
+        $this->container['feeInstallMode'] = $feeInstallMode;
         return $this;
     }
 

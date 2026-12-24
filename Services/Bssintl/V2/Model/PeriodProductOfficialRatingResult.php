@@ -24,8 +24,9 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     * productId  包年/包月产品的ID。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * measureId  价格度量单位标识。 1：美元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。 说明：暂只支持ECS产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentPeriodType  分期付款的周期类型。 2：月
+    * segmentInstallmentOfficialWebsiteAmounts  不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
     *
     * @var string[]
     */
@@ -35,7 +36,8 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
             'officialWebsiteAmount' => 'float',
             'measureId' => 'int',
             'installmentOfficialWebsiteAmount' => 'string',
-            'installmentPeriodType' => 'int'
+            'installmentPeriodType' => 'int',
+            'segmentInstallmentOfficialWebsiteAmounts' => '\HuaweiCloud\SDK\Bssintl\V2\Model\SegmentInstallmentOfficialWebsiteAmount[]'
     ];
 
     /**
@@ -44,8 +46,9 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     * productId  包年/包月产品的ID。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * measureId  价格度量单位标识。 1：美元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。 说明：暂只支持ECS产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentPeriodType  分期付款的周期类型。 2：月
+    * segmentInstallmentOfficialWebsiteAmounts  不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
     *
     * @var string[]
     */
@@ -55,7 +58,8 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
         'officialWebsiteAmount' => 'bigdecimal',
         'measureId' => 'int32',
         'installmentOfficialWebsiteAmount' => null,
-        'installmentPeriodType' => 'int32'
+        'installmentPeriodType' => 'int32',
+        'segmentInstallmentOfficialWebsiteAmounts' => null
     ];
 
     /**
@@ -85,8 +89,9 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     * productId  包年/包月产品的ID。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * measureId  价格度量单位标识。 1：美元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。 说明：暂只支持ECS产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentPeriodType  分期付款的周期类型。 2：月
+    * segmentInstallmentOfficialWebsiteAmounts  不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
     *
     * @var string[]
     */
@@ -96,7 +101,8 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
             'officialWebsiteAmount' => 'official_website_amount',
             'measureId' => 'measure_id',
             'installmentOfficialWebsiteAmount' => 'installment_official_website_amount',
-            'installmentPeriodType' => 'installment_period_type'
+            'installmentPeriodType' => 'installment_period_type',
+            'segmentInstallmentOfficialWebsiteAmounts' => 'segment_installment_official_website_amounts'
     ];
 
     /**
@@ -105,8 +111,9 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     * productId  包年/包月产品的ID。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * measureId  价格度量单位标识。 1：美元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。 说明：暂只支持ECS产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentPeriodType  分期付款的周期类型。 2：月
+    * segmentInstallmentOfficialWebsiteAmounts  不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
     *
     * @var string[]
     */
@@ -116,7 +123,8 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
             'officialWebsiteAmount' => 'setOfficialWebsiteAmount',
             'measureId' => 'setMeasureId',
             'installmentOfficialWebsiteAmount' => 'setInstallmentOfficialWebsiteAmount',
-            'installmentPeriodType' => 'setInstallmentPeriodType'
+            'installmentPeriodType' => 'setInstallmentPeriodType',
+            'segmentInstallmentOfficialWebsiteAmounts' => 'setSegmentInstallmentOfficialWebsiteAmounts'
     ];
 
     /**
@@ -125,8 +133,9 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     * productId  包年/包月产品的ID。
     * officialWebsiteAmount  包年/包月产品的官网价。
     * measureId  价格度量单位标识。 1：美元
-    * installmentOfficialWebsiteAmount  分期金额的官网价。 说明：暂只支持ECS产品。
-    * installmentPeriodType  分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    * installmentOfficialWebsiteAmount  固定分期价格场景下，分期金额的官网价。
+    * installmentPeriodType  分期付款的周期类型。 2：月
+    * segmentInstallmentOfficialWebsiteAmounts  不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
     *
     * @var string[]
     */
@@ -136,7 +145,8 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
             'officialWebsiteAmount' => 'getOfficialWebsiteAmount',
             'measureId' => 'getMeasureId',
             'installmentOfficialWebsiteAmount' => 'getInstallmentOfficialWebsiteAmount',
-            'installmentPeriodType' => 'getInstallmentPeriodType'
+            'installmentPeriodType' => 'getInstallmentPeriodType',
+            'segmentInstallmentOfficialWebsiteAmounts' => 'getSegmentInstallmentOfficialWebsiteAmounts'
     ];
 
     /**
@@ -203,6 +213,7 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
         $this->container['measureId'] = isset($data['measureId']) ? $data['measureId'] : null;
         $this->container['installmentOfficialWebsiteAmount'] = isset($data['installmentOfficialWebsiteAmount']) ? $data['installmentOfficialWebsiteAmount'] : null;
         $this->container['installmentPeriodType'] = isset($data['installmentPeriodType']) ? $data['installmentPeriodType'] : null;
+        $this->container['segmentInstallmentOfficialWebsiteAmounts'] = isset($data['segmentInstallmentOfficialWebsiteAmounts']) ? $data['segmentInstallmentOfficialWebsiteAmounts'] : null;
     }
 
     /**
@@ -337,7 +348,7 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets installmentOfficialWebsiteAmount
-    *  分期金额的官网价。 说明：暂只支持ECS产品。
+    *  固定分期价格场景下，分期金额的官网价。
     *
     * @return string|null
     */
@@ -349,7 +360,7 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets installmentOfficialWebsiteAmount
     *
-    * @param string|null $installmentOfficialWebsiteAmount 分期金额的官网价。 说明：暂只支持ECS产品。
+    * @param string|null $installmentOfficialWebsiteAmount 固定分期价格场景下，分期金额的官网价。
     *
     * @return $this
     */
@@ -361,7 +372,7 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
 
     /**
     * Gets installmentPeriodType
-    *  分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    *  分期付款的周期类型。 2：月
     *
     * @return int|null
     */
@@ -373,13 +384,37 @@ class PeriodProductOfficialRatingResult implements ModelInterface, ArrayAccess
     /**
     * Sets installmentPeriodType
     *
-    * @param int|null $installmentPeriodType 分期付款的周期类型。 2：月。说明：暂只支持ECS产品。
+    * @param int|null $installmentPeriodType 分期付款的周期类型。 2：月
     *
     * @return $this
     */
     public function setInstallmentPeriodType($installmentPeriodType)
     {
         $this->container['installmentPeriodType'] = $installmentPeriodType;
+        return $this;
+    }
+
+    /**
+    * Gets segmentInstallmentOfficialWebsiteAmounts
+    *  不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+    *
+    * @return \HuaweiCloud\SDK\Bssintl\V2\Model\SegmentInstallmentOfficialWebsiteAmount[]|null
+    */
+    public function getSegmentInstallmentOfficialWebsiteAmounts()
+    {
+        return $this->container['segmentInstallmentOfficialWebsiteAmounts'];
+    }
+
+    /**
+    * Sets segmentInstallmentOfficialWebsiteAmounts
+    *
+    * @param \HuaweiCloud\SDK\Bssintl\V2\Model\SegmentInstallmentOfficialWebsiteAmount[]|null $segmentInstallmentOfficialWebsiteAmounts 不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+    *
+    * @return $this
+    */
+    public function setSegmentInstallmentOfficialWebsiteAmounts($segmentInstallmentOfficialWebsiteAmounts)
+    {
+        $this->container['segmentInstallmentOfficialWebsiteAmounts'] = $segmentInstallmentOfficialWebsiteAmounts;
         return $this;
     }
 

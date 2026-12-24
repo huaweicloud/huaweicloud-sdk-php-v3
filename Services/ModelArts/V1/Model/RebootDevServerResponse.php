@@ -54,7 +54,7 @@ class RebootDevServerResponse implements ModelInterface, ArrayAccess
             'orderId' => 'string',
             'status' => 'string',
             'vpcId' => 'string',
-            'endpoints' => '\HuaweiCloud\SDK\ModelArts\V1\Model\EndpointsRes[]',
+            'endpoints' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ServerEndpoint[]',
             'volumes' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ServerVolume[]',
             'image' => '\HuaweiCloud\SDK\ModelArts\V1\Model\ServerImageResponse',
             'category' => 'string',
@@ -772,7 +772,7 @@ class RebootDevServerResponse implements ModelInterface, ArrayAccess
     * Gets endpoints
     *  **参数解释**：服务器私有IP信息。
     *
-    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\EndpointsRes[]|null
+    * @return \HuaweiCloud\SDK\ModelArts\V1\Model\ServerEndpoint[]|null
     */
     public function getEndpoints()
     {
@@ -782,7 +782,7 @@ class RebootDevServerResponse implements ModelInterface, ArrayAccess
     /**
     * Sets endpoints
     *
-    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\EndpointsRes[]|null $endpoints **参数解释**：服务器私有IP信息。
+    * @param \HuaweiCloud\SDK\ModelArts\V1\Model\ServerEndpoint[]|null $endpoints **参数解释**：服务器私有IP信息。
     *
     * @return $this
     */

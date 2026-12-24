@@ -20,12 +20,12 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * allowOrigin  **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
-    * allowMethods  **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowHeaders  **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * exposeHeaders  **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowCredentials  **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
-    * maxAge  **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    * allowOrigin  **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
+    * allowMethods  **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
+    * allowHeaders  **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * exposeHeaders  **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * allowCredentials  **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
+    * maxAge  **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -40,12 +40,12 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * allowOrigin  **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
-    * allowMethods  **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowHeaders  **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * exposeHeaders  **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowCredentials  **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
-    * maxAge  **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    * allowOrigin  **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
+    * allowMethods  **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
+    * allowHeaders  **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * exposeHeaders  **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * allowCredentials  **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
+    * maxAge  **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -81,12 +81,12 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * allowOrigin  **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
-    * allowMethods  **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowHeaders  **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * exposeHeaders  **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowCredentials  **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
-    * maxAge  **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    * allowOrigin  **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
+    * allowMethods  **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
+    * allowHeaders  **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * exposeHeaders  **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * allowCredentials  **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
+    * maxAge  **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -101,12 +101,12 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * allowOrigin  **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
-    * allowMethods  **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowHeaders  **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * exposeHeaders  **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowCredentials  **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
-    * maxAge  **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    * allowOrigin  **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
+    * allowMethods  **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
+    * allowHeaders  **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * exposeHeaders  **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * allowCredentials  **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
+    * maxAge  **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -121,12 +121,12 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * allowOrigin  **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
-    * allowMethods  **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowHeaders  **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * exposeHeaders  **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
-    * allowCredentials  **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
-    * maxAge  **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    * allowOrigin  **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
+    * allowMethods  **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
+    * allowHeaders  **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * exposeHeaders  **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
+    * allowCredentials  **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
+    * maxAge  **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @var string[]
     */
@@ -235,7 +235,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets allowOrigin
-    *  **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
+    *  **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
     *
     * @return string[]|null
     */
@@ -247,7 +247,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Sets allowOrigin
     *
-    * @param string[]|null $allowOrigin **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **默认取值**：不涉及
+    * @param string[]|null $allowOrigin **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://_*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -259,7 +259,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets allowMethods
-    *  **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
     *
     * @return string[]|null
     */
@@ -271,7 +271,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Sets allowMethods
     *
-    * @param string[]|null $allowMethods **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string[]|null $allowMethods **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -283,7 +283,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets allowHeaders
-    *  **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
     *
     * @return string[]|null
     */
@@ -295,7 +295,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Sets allowHeaders
     *
-    * @param string[]|null $allowHeaders **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string[]|null $allowHeaders **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -307,7 +307,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets exposeHeaders
-    *  **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    *  **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
     *
     * @return string[]|null
     */
@@ -319,7 +319,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Sets exposeHeaders
     *
-    * @param string[]|null $exposeHeaders **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+    * @param string[]|null $exposeHeaders **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -331,7 +331,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets allowCredentials
-    *  **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
+    *  **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
     *
     * @return bool|null
     */
@@ -343,7 +343,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Sets allowCredentials
     *
-    * @param bool|null $allowCredentials **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
+    * @param bool|null $allowCredentials **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -355,7 +355,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
 
     /**
     * Gets maxAge
-    *  **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    *  **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @return int|null
     */
@@ -367,7 +367,7 @@ class CreateCorsConfig implements ModelInterface, ArrayAccess
     /**
     * Sets maxAge
     *
-    * @param int|null $maxAge **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+    * @param int|null $maxAge **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
     *
     * @return $this
     */

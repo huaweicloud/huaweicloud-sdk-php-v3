@@ -20,10 +20,10 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * loadbalancers  **取值范围**：拓扑LB节点信息。
-    * eips  **取值范围**：拓扑EIP节点信息。
-    * listeners  **取值范围**：拓扑监听器节点信息。
-    * pools  **取值范围**：拓扑后端服务器组节点信息。
+    * loadbalancers  **参数解释**：拓扑LB节点信息。
+    * eips  **参数解释**：拓扑EIP节点信息。
+    * listeners  **参数解释**：拓扑监听器节点信息。
+    * pools  **参数解释**：拓扑后端服务器组节点信息。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * loadbalancers  **取值范围**：拓扑LB节点信息。
-    * eips  **取值范围**：拓扑EIP节点信息。
-    * listeners  **取值范围**：拓扑监听器节点信息。
-    * pools  **取值范围**：拓扑后端服务器组节点信息。
+    * loadbalancers  **参数解释**：拓扑LB节点信息。
+    * eips  **参数解释**：拓扑EIP节点信息。
+    * listeners  **参数解释**：拓扑监听器节点信息。
+    * pools  **参数解释**：拓扑后端服务器组节点信息。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class TopologyNodes implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * loadbalancers  **取值范围**：拓扑LB节点信息。
-    * eips  **取值范围**：拓扑EIP节点信息。
-    * listeners  **取值范围**：拓扑监听器节点信息。
-    * pools  **取值范围**：拓扑后端服务器组节点信息。
+    * loadbalancers  **参数解释**：拓扑LB节点信息。
+    * eips  **参数解释**：拓扑EIP节点信息。
+    * listeners  **参数解释**：拓扑监听器节点信息。
+    * pools  **参数解释**：拓扑后端服务器组节点信息。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * loadbalancers  **取值范围**：拓扑LB节点信息。
-    * eips  **取值范围**：拓扑EIP节点信息。
-    * listeners  **取值范围**：拓扑监听器节点信息。
-    * pools  **取值范围**：拓扑后端服务器组节点信息。
+    * loadbalancers  **参数解释**：拓扑LB节点信息。
+    * eips  **参数解释**：拓扑EIP节点信息。
+    * listeners  **参数解释**：拓扑监听器节点信息。
+    * pools  **参数解释**：拓扑后端服务器组节点信息。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * loadbalancers  **取值范围**：拓扑LB节点信息。
-    * eips  **取值范围**：拓扑EIP节点信息。
-    * listeners  **取值范围**：拓扑监听器节点信息。
-    * pools  **取值范围**：拓扑后端服务器组节点信息。
+    * loadbalancers  **参数解释**：拓扑LB节点信息。
+    * eips  **参数解释**：拓扑EIP节点信息。
+    * listeners  **参数解释**：拓扑监听器节点信息。
+    * pools  **参数解释**：拓扑后端服务器组节点信息。
     *
     * @var string[]
     */
@@ -219,7 +219,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Gets loadbalancers
-    *  **取值范围**：拓扑LB节点信息。
+    *  **参数解释**：拓扑LB节点信息。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\LoadBalancerNode[]
     */
@@ -231,7 +231,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
     /**
     * Sets loadbalancers
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\LoadBalancerNode[] $loadbalancers **取值范围**：拓扑LB节点信息。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\LoadBalancerNode[] $loadbalancers **参数解释**：拓扑LB节点信息。
     *
     * @return $this
     */
@@ -243,7 +243,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Gets eips
-    *  **取值范围**：拓扑EIP节点信息。
+    *  **参数解释**：拓扑EIP节点信息。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\EipNode[]
     */
@@ -255,7 +255,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
     /**
     * Sets eips
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\EipNode[] $eips **取值范围**：拓扑EIP节点信息。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\EipNode[] $eips **参数解释**：拓扑EIP节点信息。
     *
     * @return $this
     */
@@ -267,7 +267,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Gets listeners
-    *  **取值范围**：拓扑监听器节点信息。
+    *  **参数解释**：拓扑监听器节点信息。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\ListenerNode[]
     */
@@ -279,7 +279,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
     /**
     * Sets listeners
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\ListenerNode[] $listeners **取值范围**：拓扑监听器节点信息。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\ListenerNode[] $listeners **参数解释**：拓扑监听器节点信息。
     *
     * @return $this
     */
@@ -291,7 +291,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
 
     /**
     * Gets pools
-    *  **取值范围**：拓扑后端服务器组节点信息。
+    *  **参数解释**：拓扑后端服务器组节点信息。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\PoolNode[]
     */
@@ -303,7 +303,7 @@ class TopologyNodes implements ModelInterface, ArrayAccess
     /**
     * Sets pools
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\PoolNode[] $pools **取值范围**：拓扑后端服务器组节点信息。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\PoolNode[] $pools **参数解释**：拓扑后端服务器组节点信息。
     *
     * @return $this
     */

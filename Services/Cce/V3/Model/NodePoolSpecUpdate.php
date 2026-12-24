@@ -29,7 +29,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
     * customSecurityGroups  节点池自定义安全组相关配置。支持节点池新扩容节点绑定指定的安全组。  - 未指定安全组ID，新建节点将添加Node节点默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)
     * taintPolicyOnExistingNodes  **参数解释：** 是否同步K8S污点。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S污点的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池K8S污点将不会同步更新到存量节点上。  **默认取值：** 无
     * labelPolicyOnExistingNodes  **参数解释：** 是否同步K8S标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S标签的改动将会被同步更新到存量节点上。 - 填写为ignore，K8S标签将不会同步更新到存量节点上。  **默认取值：** 无
-    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     * extensionScaleGroups  节点池扩展伸缩组配置列表，详情参见ExtensionScaleGroup类型定义
     *
     * @var string[]
@@ -59,7 +59,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
     * customSecurityGroups  节点池自定义安全组相关配置。支持节点池新扩容节点绑定指定的安全组。  - 未指定安全组ID，新建节点将添加Node节点默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)
     * taintPolicyOnExistingNodes  **参数解释：** 是否同步K8S污点。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S污点的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池K8S污点将不会同步更新到存量节点上。  **默认取值：** 无
     * labelPolicyOnExistingNodes  **参数解释：** 是否同步K8S标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S标签的改动将会被同步更新到存量节点上。 - 填写为ignore，K8S标签将不会同步更新到存量节点上。  **默认取值：** 无
-    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     * extensionScaleGroups  节点池扩展伸缩组配置列表，详情参见ExtensionScaleGroup类型定义
     *
     * @var string[]
@@ -110,7 +110,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
     * customSecurityGroups  节点池自定义安全组相关配置。支持节点池新扩容节点绑定指定的安全组。  - 未指定安全组ID，新建节点将添加Node节点默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)
     * taintPolicyOnExistingNodes  **参数解释：** 是否同步K8S污点。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S污点的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池K8S污点将不会同步更新到存量节点上。  **默认取值：** 无
     * labelPolicyOnExistingNodes  **参数解释：** 是否同步K8S标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S标签的改动将会被同步更新到存量节点上。 - 填写为ignore，K8S标签将不会同步更新到存量节点上。  **默认取值：** 无
-    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     * extensionScaleGroups  节点池扩展伸缩组配置列表，详情参见ExtensionScaleGroup类型定义
     *
     * @var string[]
@@ -140,7 +140,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
     * customSecurityGroups  节点池自定义安全组相关配置。支持节点池新扩容节点绑定指定的安全组。  - 未指定安全组ID，新建节点将添加Node节点默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)
     * taintPolicyOnExistingNodes  **参数解释：** 是否同步K8S污点。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S污点的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池K8S污点将不会同步更新到存量节点上。  **默认取值：** 无
     * labelPolicyOnExistingNodes  **参数解释：** 是否同步K8S标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S标签的改动将会被同步更新到存量节点上。 - 填写为ignore，K8S标签将不会同步更新到存量节点上。  **默认取值：** 无
-    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     * extensionScaleGroups  节点池扩展伸缩组配置列表，详情参见ExtensionScaleGroup类型定义
     *
     * @var string[]
@@ -170,7 +170,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
     * customSecurityGroups  节点池自定义安全组相关配置。支持节点池新扩容节点绑定指定的安全组。  - 未指定安全组ID，新建节点将添加Node节点默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)
     * taintPolicyOnExistingNodes  **参数解释：** 是否同步K8S污点。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S污点的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池K8S污点将不会同步更新到存量节点上。  **默认取值：** 无
     * labelPolicyOnExistingNodes  **参数解释：** 是否同步K8S标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S标签的改动将会被同步更新到存量节点上。 - 填写为ignore，K8S标签将不会同步更新到存量节点上。  **默认取值：** 无
-    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    * userTagsPolicyOnExistingNodes  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     * extensionScaleGroups  节点池扩展伸缩组配置列表，详情参见ExtensionScaleGroup类型定义
     *
     * @var string[]
@@ -503,7 +503,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
 
     /**
     * Gets userTagsPolicyOnExistingNodes
-    *  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    *  **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     *
     * @return string|null
     */
@@ -515,7 +515,7 @@ class NodePoolSpecUpdate implements ModelInterface, ArrayAccess
     /**
     * Sets userTagsPolicyOnExistingNodes
     *
-    * @param string|null $userTagsPolicyOnExistingNodes **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+    * @param string|null $userTagsPolicyOnExistingNodes **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
     *
     * @return $this
     */

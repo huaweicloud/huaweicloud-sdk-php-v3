@@ -20,14 +20,14 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：负载均衡器id。  **取值范围**：不涉及
-    * name  **参数解释**：负载均衡器名称。  **取值范围**：不涉及
-    * guaranteed  **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
-    * l4FlavorId  **参数解释**：网络型规格ID。  **取值范围**：不涉及
-    * l7FlavorId  **参数解释**：应用型规格ID。  **取值范围**：不涉及
-    * vipAddress  **参数解释**：ipv4地址。  **取值范围**：不涉及
-    * ipv6VipAddress  **参数解释**：ipv6地址。  **取值范围**：不涉及
-    * availabilityZoneList  **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    * id  **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
+    * guaranteed  **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    * l4FlavorId  **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
+    * l7FlavorId  **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
+    * vipAddress  **参数解释**： IPv4地址。  **取值范围**： 不涉及
+    * ipv6VipAddress  **参数解释**： IPv6地址。  **取值范围**： 不涉及
+    * availabilityZoneList  **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -44,14 +44,14 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：负载均衡器id。  **取值范围**：不涉及
-    * name  **参数解释**：负载均衡器名称。  **取值范围**：不涉及
-    * guaranteed  **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
-    * l4FlavorId  **参数解释**：网络型规格ID。  **取值范围**：不涉及
-    * l7FlavorId  **参数解释**：应用型规格ID。  **取值范围**：不涉及
-    * vipAddress  **参数解释**：ipv4地址。  **取值范围**：不涉及
-    * ipv6VipAddress  **参数解释**：ipv6地址。  **取值范围**：不涉及
-    * availabilityZoneList  **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    * id  **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
+    * guaranteed  **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    * l4FlavorId  **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
+    * l7FlavorId  **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
+    * vipAddress  **参数解释**： IPv4地址。  **取值范围**： 不涉及
+    * ipv6VipAddress  **参数解释**： IPv6地址。  **取值范围**： 不涉及
+    * availabilityZoneList  **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -89,14 +89,14 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：负载均衡器id。  **取值范围**：不涉及
-    * name  **参数解释**：负载均衡器名称。  **取值范围**：不涉及
-    * guaranteed  **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
-    * l4FlavorId  **参数解释**：网络型规格ID。  **取值范围**：不涉及
-    * l7FlavorId  **参数解释**：应用型规格ID。  **取值范围**：不涉及
-    * vipAddress  **参数解释**：ipv4地址。  **取值范围**：不涉及
-    * ipv6VipAddress  **参数解释**：ipv6地址。  **取值范围**：不涉及
-    * availabilityZoneList  **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    * id  **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
+    * guaranteed  **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    * l4FlavorId  **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
+    * l7FlavorId  **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
+    * vipAddress  **参数解释**： IPv4地址。  **取值范围**： 不涉及
+    * ipv6VipAddress  **参数解释**： IPv6地址。  **取值范围**： 不涉及
+    * availabilityZoneList  **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -113,14 +113,14 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：负载均衡器id。  **取值范围**：不涉及
-    * name  **参数解释**：负载均衡器名称。  **取值范围**：不涉及
-    * guaranteed  **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
-    * l4FlavorId  **参数解释**：网络型规格ID。  **取值范围**：不涉及
-    * l7FlavorId  **参数解释**：应用型规格ID。  **取值范围**：不涉及
-    * vipAddress  **参数解释**：ipv4地址。  **取值范围**：不涉及
-    * ipv6VipAddress  **参数解释**：ipv6地址。  **取值范围**：不涉及
-    * availabilityZoneList  **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    * id  **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
+    * guaranteed  **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    * l4FlavorId  **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
+    * l7FlavorId  **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
+    * vipAddress  **参数解释**： IPv4地址。  **取值范围**： 不涉及
+    * ipv6VipAddress  **参数解释**： IPv6地址。  **取值范围**： 不涉及
+    * availabilityZoneList  **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -137,14 +137,14 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：负载均衡器id。  **取值范围**：不涉及
-    * name  **参数解释**：负载均衡器名称。  **取值范围**：不涉及
-    * guaranteed  **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
-    * l4FlavorId  **参数解释**：网络型规格ID。  **取值范围**：不涉及
-    * l7FlavorId  **参数解释**：应用型规格ID。  **取值范围**：不涉及
-    * vipAddress  **参数解释**：ipv4地址。  **取值范围**：不涉及
-    * ipv6VipAddress  **参数解释**：ipv6地址。  **取值范围**：不涉及
-    * availabilityZoneList  **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    * id  **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
+    * name  **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
+    * guaranteed  **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    * l4FlavorId  **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
+    * l7FlavorId  **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
+    * vipAddress  **参数解释**： IPv4地址。  **取值范围**： 不涉及
+    * ipv6VipAddress  **参数解释**： IPv6地址。  **取值范围**： 不涉及
+    * availabilityZoneList  **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -260,7 +260,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：负载均衡器id。  **取值范围**：不涉及
+    *  **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -272,7 +272,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string $id **参数解释**：负载均衡器id。  **取值范围**：不涉及
+    * @param string $id **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -284,7 +284,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets name
-    *  **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+    *  **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -296,7 +296,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string $name **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+    * @param string $name **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -308,7 +308,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets guaranteed
-    *  **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    *  **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
     *
     * @return bool
     */
@@ -320,7 +320,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets guaranteed
     *
-    * @param bool $guaranteed **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+    * @param bool $guaranteed **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
     *
     * @return $this
     */
@@ -332,7 +332,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets l4FlavorId
-    *  **参数解释**：网络型规格ID。  **取值范围**：不涉及
+    *  **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -344,7 +344,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets l4FlavorId
     *
-    * @param string|null $l4FlavorId **参数解释**：网络型规格ID。  **取值范围**：不涉及
+    * @param string|null $l4FlavorId **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -356,7 +356,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets l7FlavorId
-    *  **参数解释**：应用型规格ID。  **取值范围**：不涉及
+    *  **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -368,7 +368,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets l7FlavorId
     *
-    * @param string|null $l7FlavorId **参数解释**：应用型规格ID。  **取值范围**：不涉及
+    * @param string|null $l7FlavorId **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -380,7 +380,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets vipAddress
-    *  **参数解释**：ipv4地址。  **取值范围**：不涉及
+    *  **参数解释**： IPv4地址。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -392,7 +392,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets vipAddress
     *
-    * @param string|null $vipAddress **参数解释**：ipv4地址。  **取值范围**：不涉及
+    * @param string|null $vipAddress **参数解释**： IPv4地址。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -404,7 +404,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipv6VipAddress
-    *  **参数解释**：ipv6地址。  **取值范围**：不涉及
+    *  **参数解释**： IPv6地址。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -416,7 +416,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets ipv6VipAddress
     *
-    * @param string|null $ipv6VipAddress **参数解释**：ipv6地址。  **取值范围**：不涉及
+    * @param string|null $ipv6VipAddress **参数解释**： IPv6地址。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -428,7 +428,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
 
     /**
     * Gets availabilityZoneList
-    *  **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    *  **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @return string[]|null
     */
@@ -440,7 +440,7 @@ class LoadBalancerNode implements ModelInterface, ArrayAccess
     /**
     * Sets availabilityZoneList
     *
-    * @param string[]|null $availabilityZoneList **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+    * @param string[]|null $availabilityZoneList **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
     *
     * @return $this
     */

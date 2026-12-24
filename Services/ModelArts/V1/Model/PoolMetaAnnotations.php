@@ -33,6 +33,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
     * osModelartsPoolSchedulerQueueStrategy  **参数解释**：资源池调度队列的策略，用于定义任务调度的规则。 **取值范围**：枚举：FIFO、Range、Step、Rank。
     * osModelartsPoolSchedulerQueueStrategyConfig  **参数解释**：资源池的调度策略配置。 **约束限制**：仅当调度策略为Step或Rank时生效。 **取值范围**：Json字符串，自行配置，示例如下： - Step: {\"step_config\":{\"timeout\":300}} - Rank: {\"rank_config\":[{\"max_priority\":3,\"min_priority\":3,\"rank_strategy\":\"Step\",\"step_config\":{\"timeout\":300}},{\"max_priority\":2,\"min_priority\":1,\"rank_strategy\":\"Range\"}]} **默认取值**：不涉及。
     * osModelartsPoolSubpoolsCount  **参数解释**：资源池包含的逻辑子池的数量。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsIoPoolElasticQuota  **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsTenantDomainName  **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsPoolScopeExternalDependencyTrain  **参数解释**：训练外部依赖标识 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
@@ -52,6 +53,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
             'osModelartsPoolSchedulerQueueStrategy' => 'string',
             'osModelartsPoolSchedulerQueueStrategyConfig' => 'string',
             'osModelartsPoolSubpoolsCount' => 'string',
+            'osModelartsIoPoolElasticQuota' => 'string',
             'osModelartsTenantDomainName' => 'string',
             'osModelartsPoolScopeExternalDependencyTrain' => 'string'
     ];
@@ -71,6 +73,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
     * osModelartsPoolSchedulerQueueStrategy  **参数解释**：资源池调度队列的策略，用于定义任务调度的规则。 **取值范围**：枚举：FIFO、Range、Step、Rank。
     * osModelartsPoolSchedulerQueueStrategyConfig  **参数解释**：资源池的调度策略配置。 **约束限制**：仅当调度策略为Step或Rank时生效。 **取值范围**：Json字符串，自行配置，示例如下： - Step: {\"step_config\":{\"timeout\":300}} - Rank: {\"rank_config\":[{\"max_priority\":3,\"min_priority\":3,\"rank_strategy\":\"Step\",\"step_config\":{\"timeout\":300}},{\"max_priority\":2,\"min_priority\":1,\"rank_strategy\":\"Range\"}]} **默认取值**：不涉及。
     * osModelartsPoolSubpoolsCount  **参数解释**：资源池包含的逻辑子池的数量。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsIoPoolElasticQuota  **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsTenantDomainName  **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsPoolScopeExternalDependencyTrain  **参数解释**：训练外部依赖标识 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
@@ -90,6 +93,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
         'osModelartsPoolSchedulerQueueStrategy' => null,
         'osModelartsPoolSchedulerQueueStrategyConfig' => null,
         'osModelartsPoolSubpoolsCount' => null,
+        'osModelartsIoPoolElasticQuota' => null,
         'osModelartsTenantDomainName' => null,
         'osModelartsPoolScopeExternalDependencyTrain' => null
     ];
@@ -130,6 +134,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
     * osModelartsPoolSchedulerQueueStrategy  **参数解释**：资源池调度队列的策略，用于定义任务调度的规则。 **取值范围**：枚举：FIFO、Range、Step、Rank。
     * osModelartsPoolSchedulerQueueStrategyConfig  **参数解释**：资源池的调度策略配置。 **约束限制**：仅当调度策略为Step或Rank时生效。 **取值范围**：Json字符串，自行配置，示例如下： - Step: {\"step_config\":{\"timeout\":300}} - Rank: {\"rank_config\":[{\"max_priority\":3,\"min_priority\":3,\"rank_strategy\":\"Step\",\"step_config\":{\"timeout\":300}},{\"max_priority\":2,\"min_priority\":1,\"rank_strategy\":\"Range\"}]} **默认取值**：不涉及。
     * osModelartsPoolSubpoolsCount  **参数解释**：资源池包含的逻辑子池的数量。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsIoPoolElasticQuota  **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsTenantDomainName  **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsPoolScopeExternalDependencyTrain  **参数解释**：训练外部依赖标识 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
@@ -149,6 +154,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
             'osModelartsPoolSchedulerQueueStrategy' => 'os.modelarts.pool/scheduler.queue.strategy',
             'osModelartsPoolSchedulerQueueStrategyConfig' => 'os.modelarts.pool/scheduler.queue.strategy.config',
             'osModelartsPoolSubpoolsCount' => 'os.modelarts.pool/subpools.count',
+            'osModelartsIoPoolElasticQuota' => 'os.modelarts.io/pool.elastic.quota',
             'osModelartsTenantDomainName' => 'os.modelarts/tenant.domain.name',
             'osModelartsPoolScopeExternalDependencyTrain' => 'os.modelarts.pool/scope.external.dependency.train'
     ];
@@ -168,6 +174,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
     * osModelartsPoolSchedulerQueueStrategy  **参数解释**：资源池调度队列的策略，用于定义任务调度的规则。 **取值范围**：枚举：FIFO、Range、Step、Rank。
     * osModelartsPoolSchedulerQueueStrategyConfig  **参数解释**：资源池的调度策略配置。 **约束限制**：仅当调度策略为Step或Rank时生效。 **取值范围**：Json字符串，自行配置，示例如下： - Step: {\"step_config\":{\"timeout\":300}} - Rank: {\"rank_config\":[{\"max_priority\":3,\"min_priority\":3,\"rank_strategy\":\"Step\",\"step_config\":{\"timeout\":300}},{\"max_priority\":2,\"min_priority\":1,\"rank_strategy\":\"Range\"}]} **默认取值**：不涉及。
     * osModelartsPoolSubpoolsCount  **参数解释**：资源池包含的逻辑子池的数量。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsIoPoolElasticQuota  **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsTenantDomainName  **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsPoolScopeExternalDependencyTrain  **参数解释**：训练外部依赖标识 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
@@ -187,6 +194,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
             'osModelartsPoolSchedulerQueueStrategy' => 'setOsModelartsPoolSchedulerQueueStrategy',
             'osModelartsPoolSchedulerQueueStrategyConfig' => 'setOsModelartsPoolSchedulerQueueStrategyConfig',
             'osModelartsPoolSubpoolsCount' => 'setOsModelartsPoolSubpoolsCount',
+            'osModelartsIoPoolElasticQuota' => 'setOsModelartsIoPoolElasticQuota',
             'osModelartsTenantDomainName' => 'setOsModelartsTenantDomainName',
             'osModelartsPoolScopeExternalDependencyTrain' => 'setOsModelartsPoolScopeExternalDependencyTrain'
     ];
@@ -206,6 +214,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
     * osModelartsPoolSchedulerQueueStrategy  **参数解释**：资源池调度队列的策略，用于定义任务调度的规则。 **取值范围**：枚举：FIFO、Range、Step、Rank。
     * osModelartsPoolSchedulerQueueStrategyConfig  **参数解释**：资源池的调度策略配置。 **约束限制**：仅当调度策略为Step或Rank时生效。 **取值范围**：Json字符串，自行配置，示例如下： - Step: {\"step_config\":{\"timeout\":300}} - Rank: {\"rank_config\":[{\"max_priority\":3,\"min_priority\":3,\"rank_strategy\":\"Step\",\"step_config\":{\"timeout\":300}},{\"max_priority\":2,\"min_priority\":1,\"rank_strategy\":\"Range\"}]} **默认取值**：不涉及。
     * osModelartsPoolSubpoolsCount  **参数解释**：资源池包含的逻辑子池的数量。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * osModelartsIoPoolElasticQuota  **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsTenantDomainName  **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * osModelartsPoolScopeExternalDependencyTrain  **参数解释**：训练外部依赖标识 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     *
@@ -225,6 +234,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
             'osModelartsPoolSchedulerQueueStrategy' => 'getOsModelartsPoolSchedulerQueueStrategy',
             'osModelartsPoolSchedulerQueueStrategyConfig' => 'getOsModelartsPoolSchedulerQueueStrategyConfig',
             'osModelartsPoolSubpoolsCount' => 'getOsModelartsPoolSubpoolsCount',
+            'osModelartsIoPoolElasticQuota' => 'getOsModelartsIoPoolElasticQuota',
             'osModelartsTenantDomainName' => 'getOsModelartsTenantDomainName',
             'osModelartsPoolScopeExternalDependencyTrain' => 'getOsModelartsPoolScopeExternalDependencyTrain'
     ];
@@ -300,6 +310,7 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
         $this->container['osModelartsPoolSchedulerQueueStrategy'] = isset($data['osModelartsPoolSchedulerQueueStrategy']) ? $data['osModelartsPoolSchedulerQueueStrategy'] : null;
         $this->container['osModelartsPoolSchedulerQueueStrategyConfig'] = isset($data['osModelartsPoolSchedulerQueueStrategyConfig']) ? $data['osModelartsPoolSchedulerQueueStrategyConfig'] : null;
         $this->container['osModelartsPoolSubpoolsCount'] = isset($data['osModelartsPoolSubpoolsCount']) ? $data['osModelartsPoolSubpoolsCount'] : null;
+        $this->container['osModelartsIoPoolElasticQuota'] = isset($data['osModelartsIoPoolElasticQuota']) ? $data['osModelartsIoPoolElasticQuota'] : null;
         $this->container['osModelartsTenantDomainName'] = isset($data['osModelartsTenantDomainName']) ? $data['osModelartsTenantDomainName'] : null;
         $this->container['osModelartsPoolScopeExternalDependencyTrain'] = isset($data['osModelartsPoolScopeExternalDependencyTrain']) ? $data['osModelartsPoolScopeExternalDependencyTrain'] : null;
     }
@@ -635,6 +646,30 @@ class PoolMetaAnnotations implements ModelInterface, ArrayAccess
     public function setOsModelartsPoolSubpoolsCount($osModelartsPoolSubpoolsCount)
     {
         $this->container['osModelartsPoolSubpoolsCount'] = $osModelartsPoolSubpoolsCount;
+        return $this;
+    }
+
+    /**
+    * Gets osModelartsIoPoolElasticQuota
+    *  **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getOsModelartsIoPoolElasticQuota()
+    {
+        return $this->container['osModelartsIoPoolElasticQuota'];
+    }
+
+    /**
+    * Sets osModelartsIoPoolElasticQuota
+    *
+    * @param string|null $osModelartsIoPoolElasticQuota **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return $this
+    */
+    public function setOsModelartsIoPoolElasticQuota($osModelartsIoPoolElasticQuota)
+    {
+        $this->container['osModelartsIoPoolElasticQuota'] = $osModelartsIoPoolElasticQuota;
         return $this;
     }
 

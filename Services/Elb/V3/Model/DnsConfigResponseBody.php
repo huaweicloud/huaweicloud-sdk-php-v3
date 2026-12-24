@@ -20,19 +20,19 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * id  **参数解释**：自定义域名解析配置ID。
-    * vipAddress  **参数解释**：负载均衡器的IPv4虚拟IP地址。
-    * ipv6VipAddress  **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
-    * eips  **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    * id  **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
+    * vipAddress  **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
+    * ipv6VipAddress  **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
+    * eips  **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     * globalEips  **参数解释**：负载均衡器绑定的GEIP。
-    * publicDomainNameEnable  **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
-    * publicDnsZoneName  **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
-    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    * publicDomainNameEnable  **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    * publicDnsZoneName  **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     * publicDnsRecordSetTtl  参数解释:   公网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     * privateDomainNameEnable  **参数解释**：   是否配置私网域名。 **取值范围**：   true：开启私网域名   false：关闭私网域名
-    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
-    * privateDomainName  **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
-    * privateDnsZoneType  **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
+    * privateDomainName  **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
+    * privateDnsZoneType  **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     * privateDnsRecordSetTtl  **参数解释**：   私网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     *
     * @var string[]
@@ -56,19 +56,19 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * id  **参数解释**：自定义域名解析配置ID。
-    * vipAddress  **参数解释**：负载均衡器的IPv4虚拟IP地址。
-    * ipv6VipAddress  **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
-    * eips  **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    * id  **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
+    * vipAddress  **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
+    * ipv6VipAddress  **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
+    * eips  **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     * globalEips  **参数解释**：负载均衡器绑定的GEIP。
-    * publicDomainNameEnable  **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
-    * publicDnsZoneName  **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
-    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    * publicDomainNameEnable  **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    * publicDnsZoneName  **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     * publicDnsRecordSetTtl  参数解释:   公网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     * privateDomainNameEnable  **参数解释**：   是否配置私网域名。 **取值范围**：   true：开启私网域名   false：关闭私网域名
-    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
-    * privateDomainName  **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
-    * privateDnsZoneType  **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
+    * privateDomainName  **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
+    * privateDnsZoneType  **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     * privateDnsRecordSetTtl  **参数解释**：   私网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     *
     * @var string[]
@@ -113,19 +113,19 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * id  **参数解释**：自定义域名解析配置ID。
-    * vipAddress  **参数解释**：负载均衡器的IPv4虚拟IP地址。
-    * ipv6VipAddress  **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
-    * eips  **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    * id  **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
+    * vipAddress  **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
+    * ipv6VipAddress  **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
+    * eips  **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     * globalEips  **参数解释**：负载均衡器绑定的GEIP。
-    * publicDomainNameEnable  **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
-    * publicDnsZoneName  **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
-    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    * publicDomainNameEnable  **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    * publicDnsZoneName  **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     * publicDnsRecordSetTtl  参数解释:   公网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     * privateDomainNameEnable  **参数解释**：   是否配置私网域名。 **取值范围**：   true：开启私网域名   false：关闭私网域名
-    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
-    * privateDomainName  **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
-    * privateDnsZoneType  **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
+    * privateDomainName  **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
+    * privateDnsZoneType  **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     * privateDnsRecordSetTtl  **参数解释**：   私网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     *
     * @var string[]
@@ -149,19 +149,19 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * id  **参数解释**：自定义域名解析配置ID。
-    * vipAddress  **参数解释**：负载均衡器的IPv4虚拟IP地址。
-    * ipv6VipAddress  **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
-    * eips  **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    * id  **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
+    * vipAddress  **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
+    * ipv6VipAddress  **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
+    * eips  **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     * globalEips  **参数解释**：负载均衡器绑定的GEIP。
-    * publicDomainNameEnable  **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
-    * publicDnsZoneName  **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
-    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    * publicDomainNameEnable  **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    * publicDnsZoneName  **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     * publicDnsRecordSetTtl  参数解释:   公网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     * privateDomainNameEnable  **参数解释**：   是否配置私网域名。 **取值范围**：   true：开启私网域名   false：关闭私网域名
-    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
-    * privateDomainName  **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
-    * privateDnsZoneType  **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
+    * privateDomainName  **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
+    * privateDnsZoneType  **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     * privateDnsRecordSetTtl  **参数解释**：   私网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     *
     * @var string[]
@@ -185,19 +185,19 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * id  **参数解释**：自定义域名解析配置ID。
-    * vipAddress  **参数解释**：负载均衡器的IPv4虚拟IP地址。
-    * ipv6VipAddress  **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
-    * eips  **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    * id  **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
+    * vipAddress  **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
+    * ipv6VipAddress  **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
+    * eips  **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     * globalEips  **参数解释**：负载均衡器绑定的GEIP。
-    * publicDomainNameEnable  **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
-    * publicDnsZoneName  **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
-    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    * publicDomainNameEnable  **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    * publicDnsZoneName  **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    * publicDomainName  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     * publicDnsRecordSetTtl  参数解释:   公网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     * privateDomainNameEnable  **参数解释**：   是否配置私网域名。 **取值范围**：   true：开启私网域名   false：关闭私网域名
-    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
-    * privateDomainName  **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
-    * privateDnsZoneType  **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    * privateDnsZoneName  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
+    * privateDomainName  **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
+    * privateDnsZoneType  **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     * privateDnsRecordSetTtl  **参数解释**：   私网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
     *
     * @var string[]
@@ -317,7 +317,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets id
-    *  **参数解释**：自定义域名解析配置ID。
+    *  **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -329,7 +329,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id **参数解释**：自定义域名解析配置ID。
+    * @param string|null $id **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -341,7 +341,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets vipAddress
-    *  **参数解释**：负载均衡器的IPv4虚拟IP地址。
+    *  **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -353,7 +353,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets vipAddress
     *
-    * @param string|null $vipAddress **参数解释**：负载均衡器的IPv4虚拟IP地址。
+    * @param string|null $vipAddress **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -365,7 +365,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets ipv6VipAddress
-    *  **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
+    *  **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
     *
     * @return string|null
     */
@@ -377,7 +377,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets ipv6VipAddress
     *
-    * @param string|null $ipv6VipAddress **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
+    * @param string|null $ipv6VipAddress **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
     *
     * @return $this
     */
@@ -389,7 +389,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets eips
-    *  **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    *  **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     *
     * @return \HuaweiCloud\SDK\Elb\V3\Model\EipInfo[]|null
     */
@@ -401,7 +401,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets eips
     *
-    * @param \HuaweiCloud\SDK\Elb\V3\Model\EipInfo[]|null $eips **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+    * @param \HuaweiCloud\SDK\Elb\V3\Model\EipInfo[]|null $eips **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -437,7 +437,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicDomainNameEnable
-    *  **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    *  **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
     *
     * @return bool|null
     */
@@ -449,7 +449,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets publicDomainNameEnable
     *
-    * @param bool|null $publicDomainNameEnable **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+    * @param bool|null $publicDomainNameEnable **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
     *
     * @return $this
     */
@@ -461,7 +461,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicDnsZoneName
-    *  **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    *  **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
     *
     * @return string|null
     */
@@ -473,7 +473,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets publicDnsZoneName
     *
-    * @param string|null $publicDnsZoneName **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+    * @param string|null $publicDnsZoneName **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
     *
     * @return $this
     */
@@ -485,7 +485,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets publicDomainName
-    *  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    *  **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -497,7 +497,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets publicDomainName
     *
-    * @param string|null $publicDomainName **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+    * @param string|null $publicDomainName **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -557,7 +557,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets privateDnsZoneName
-    *  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
+    *  **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -569,7 +569,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets privateDnsZoneName
     *
-    * @param string|null $privateDnsZoneName **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
+    * @param string|null $privateDnsZoneName **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -581,7 +581,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets privateDomainName
-    *  **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
+    *  **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     *
     * @return string|null
     */
@@ -593,7 +593,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets privateDomainName
     *
-    * @param string|null $privateDomainName **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
+    * @param string|null $privateDomainName **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
     *
     * @return $this
     */
@@ -605,7 +605,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets privateDnsZoneType
-    *  **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    *  **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     *
     * @return string|null
     */
@@ -617,7 +617,7 @@ class DnsConfigResponseBody implements ModelInterface, ArrayAccess
     /**
     * Sets privateDnsZoneType
     *
-    * @param string|null $privateDnsZoneType **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+    * @param string|null $privateDnsZoneType **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
     *
     * @return $this
     */

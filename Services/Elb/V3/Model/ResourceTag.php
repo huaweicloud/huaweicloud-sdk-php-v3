@@ -20,8 +20,8 @@ class ResourceTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
-    * value  **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * value  **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ResourceTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
-    * value  **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * value  **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ResourceTag implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
-    * value  **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * value  **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ResourceTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
-    * value  **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * value  **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ResourceTag implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * key  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
-    * value  **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * key  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * value  **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @var string[]
     */
@@ -191,7 +191,7 @@ class ResourceTag implements ModelInterface, ArrayAccess
 
     /**
     * Gets key
-    *  **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    *  **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @return string
     */
@@ -203,7 +203,7 @@ class ResourceTag implements ModelInterface, ArrayAccess
     /**
     * Sets key
     *
-    * @param string $key **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * @param string $key **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @return $this
     */
@@ -215,7 +215,7 @@ class ResourceTag implements ModelInterface, ArrayAccess
 
     /**
     * Gets value
-    *  **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    *  **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @return string
     */
@@ -227,7 +227,7 @@ class ResourceTag implements ModelInterface, ArrayAccess
     /**
     * Sets value
     *
-    * @param string $value **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+    * @param string $value **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
     *
     * @return $this
     */

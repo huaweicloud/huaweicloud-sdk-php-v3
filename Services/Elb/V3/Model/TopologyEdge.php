@@ -20,12 +20,12 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * source  **参数解释**：边起点id。  **取值范围**：不涉及
-    * target  **参数解释**：边终点id。  **取值范围**：不涉及
-    * sourceType  **参数解释**：边起点类型。  **取值范围**：不涉及
-    * targetType  **参数解释**：边终点类型。  **取值范围**：不涉及
-    * label  **参数解释**：边label信息。  **取值范围**：不涉及
-    * labelId  **参数解释**：label id。  **取值范围**：不涉及
+    * source  **参数解释**： 边起点ID。  **取值范围**： 不涉及
+    * target  **参数解释**： 边终点ID。  **取值范围**： 不涉及
+    * sourceType  **参数解释**： 边起点类型。  **取值范围**： 不涉及
+    * targetType  **参数解释**： 边终点类型。  **取值范围**： 不涉及
+    * label  **参数解释**： 边标签信息。  **取值范围**： 不涉及
+    * labelId  **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -40,12 +40,12 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * source  **参数解释**：边起点id。  **取值范围**：不涉及
-    * target  **参数解释**：边终点id。  **取值范围**：不涉及
-    * sourceType  **参数解释**：边起点类型。  **取值范围**：不涉及
-    * targetType  **参数解释**：边终点类型。  **取值范围**：不涉及
-    * label  **参数解释**：边label信息。  **取值范围**：不涉及
-    * labelId  **参数解释**：label id。  **取值范围**：不涉及
+    * source  **参数解释**： 边起点ID。  **取值范围**： 不涉及
+    * target  **参数解释**： 边终点ID。  **取值范围**： 不涉及
+    * sourceType  **参数解释**： 边起点类型。  **取值范围**： 不涉及
+    * targetType  **参数解释**： 边终点类型。  **取值范围**： 不涉及
+    * label  **参数解释**： 边标签信息。  **取值范围**： 不涉及
+    * labelId  **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -81,12 +81,12 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * source  **参数解释**：边起点id。  **取值范围**：不涉及
-    * target  **参数解释**：边终点id。  **取值范围**：不涉及
-    * sourceType  **参数解释**：边起点类型。  **取值范围**：不涉及
-    * targetType  **参数解释**：边终点类型。  **取值范围**：不涉及
-    * label  **参数解释**：边label信息。  **取值范围**：不涉及
-    * labelId  **参数解释**：label id。  **取值范围**：不涉及
+    * source  **参数解释**： 边起点ID。  **取值范围**： 不涉及
+    * target  **参数解释**： 边终点ID。  **取值范围**： 不涉及
+    * sourceType  **参数解释**： 边起点类型。  **取值范围**： 不涉及
+    * targetType  **参数解释**： 边终点类型。  **取值范围**： 不涉及
+    * label  **参数解释**： 边标签信息。  **取值范围**： 不涉及
+    * labelId  **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -101,12 +101,12 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * source  **参数解释**：边起点id。  **取值范围**：不涉及
-    * target  **参数解释**：边终点id。  **取值范围**：不涉及
-    * sourceType  **参数解释**：边起点类型。  **取值范围**：不涉及
-    * targetType  **参数解释**：边终点类型。  **取值范围**：不涉及
-    * label  **参数解释**：边label信息。  **取值范围**：不涉及
-    * labelId  **参数解释**：label id。  **取值范围**：不涉及
+    * source  **参数解释**： 边起点ID。  **取值范围**： 不涉及
+    * target  **参数解释**： 边终点ID。  **取值范围**： 不涉及
+    * sourceType  **参数解释**： 边起点类型。  **取值范围**： 不涉及
+    * targetType  **参数解释**： 边终点类型。  **取值范围**： 不涉及
+    * label  **参数解释**： 边标签信息。  **取值范围**： 不涉及
+    * labelId  **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -121,12 +121,12 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * source  **参数解释**：边起点id。  **取值范围**：不涉及
-    * target  **参数解释**：边终点id。  **取值范围**：不涉及
-    * sourceType  **参数解释**：边起点类型。  **取值范围**：不涉及
-    * targetType  **参数解释**：边终点类型。  **取值范围**：不涉及
-    * label  **参数解释**：边label信息。  **取值范围**：不涉及
-    * labelId  **参数解释**：label id。  **取值范围**：不涉及
+    * source  **参数解释**： 边起点ID。  **取值范围**： 不涉及
+    * target  **参数解释**： 边终点ID。  **取值范围**： 不涉及
+    * sourceType  **参数解释**： 边起点类型。  **取值范围**： 不涉及
+    * targetType  **参数解释**： 边终点类型。  **取值范围**： 不涉及
+    * label  **参数解释**： 边标签信息。  **取值范围**： 不涉及
+    * labelId  **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -241,7 +241,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Gets source
-    *  **参数解释**：边起点id。  **取值范围**：不涉及
+    *  **参数解释**： 边起点ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -253,7 +253,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Sets source
     *
-    * @param string $source **参数解释**：边起点id。  **取值范围**：不涉及
+    * @param string $source **参数解释**： 边起点ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -265,7 +265,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Gets target
-    *  **参数解释**：边终点id。  **取值范围**：不涉及
+    *  **参数解释**： 边终点ID。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -277,7 +277,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Sets target
     *
-    * @param string $target **参数解释**：边终点id。  **取值范围**：不涉及
+    * @param string $target **参数解释**： 边终点ID。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -289,7 +289,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Gets sourceType
-    *  **参数解释**：边起点类型。  **取值范围**：不涉及
+    *  **参数解释**： 边起点类型。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -301,7 +301,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Sets sourceType
     *
-    * @param string $sourceType **参数解释**：边起点类型。  **取值范围**：不涉及
+    * @param string $sourceType **参数解释**： 边起点类型。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -313,7 +313,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Gets targetType
-    *  **参数解释**：边终点类型。  **取值范围**：不涉及
+    *  **参数解释**： 边终点类型。  **取值范围**： 不涉及
     *
     * @return string
     */
@@ -325,7 +325,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Sets targetType
     *
-    * @param string $targetType **参数解释**：边终点类型。  **取值范围**：不涉及
+    * @param string $targetType **参数解释**： 边终点类型。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -337,7 +337,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Gets label
-    *  **参数解释**：边label信息。  **取值范围**：不涉及
+    *  **参数解释**： 边标签信息。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -349,7 +349,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Sets label
     *
-    * @param string|null $label **参数解释**：边label信息。  **取值范围**：不涉及
+    * @param string|null $label **参数解释**： 边标签信息。  **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -361,7 +361,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
 
     /**
     * Gets labelId
-    *  **参数解释**：label id。  **取值范围**：不涉及
+    *  **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -373,7 +373,7 @@ class TopologyEdge implements ModelInterface, ArrayAccess
     /**
     * Sets labelId
     *
-    * @param string|null $labelId **参数解释**：label id。  **取值范围**：不涉及
+    * @param string|null $labelId **参数解释**： 标签ID。  **取值范围**： 不涉及
     *
     * @return $this
     */

@@ -21,21 +21,25 @@ class NodeSpecUpdateNodeNicSpecUpdate implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * primaryNic  primaryNic
+    * extNics  **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $openAPITypes = [
-            'primaryNic' => '\HuaweiCloud\SDK\Cce\V3\Model\NodeSpecUpdateNodeNicSpecUpdatePrimaryNic'
+            'primaryNic' => '\HuaweiCloud\SDK\Cce\V3\Model\NodeSpecUpdateNodeNicSpecUpdatePrimaryNic',
+            'extNics' => '\HuaweiCloud\SDK\Cce\V3\Model\NicSpec[]'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * primaryNic  primaryNic
+    * extNics  **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
-        'primaryNic' => null
+        'primaryNic' => null,
+        'extNics' => null
     ];
 
     /**
@@ -62,31 +66,37 @@ class NodeSpecUpdateNodeNicSpecUpdate implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * primaryNic  primaryNic
+    * extNics  **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $attributeMap = [
-            'primaryNic' => 'primaryNic'
+            'primaryNic' => 'primaryNic',
+            'extNics' => 'extNics'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * primaryNic  primaryNic
+    * extNics  **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $setters = [
-            'primaryNic' => 'setPrimaryNic'
+            'primaryNic' => 'setPrimaryNic',
+            'extNics' => 'setExtNics'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * primaryNic  primaryNic
+    * extNics  **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
     *
     * @var string[]
     */
     protected static $getters = [
-            'primaryNic' => 'getPrimaryNic'
+            'primaryNic' => 'getPrimaryNic',
+            'extNics' => 'getExtNics'
     ];
 
     /**
@@ -148,6 +158,7 @@ class NodeSpecUpdateNodeNicSpecUpdate implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['primaryNic'] = isset($data['primaryNic']) ? $data['primaryNic'] : null;
+        $this->container['extNics'] = isset($data['extNics']) ? $data['extNics'] : null;
     }
 
     /**
@@ -193,6 +204,30 @@ class NodeSpecUpdateNodeNicSpecUpdate implements ModelInterface, ArrayAccess
     public function setPrimaryNic($primaryNic)
     {
         $this->container['primaryNic'] = $primaryNic;
+        return $this;
+    }
+
+    /**
+    * Gets extNics
+    *  **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
+    *
+    * @return \HuaweiCloud\SDK\Cce\V3\Model\NicSpec[]|null
+    */
+    public function getExtNics()
+    {
+        return $this->container['extNics'];
+    }
+
+    /**
+    * Sets extNics
+    *
+    * @param \HuaweiCloud\SDK\Cce\V3\Model\NicSpec[]|null $extNics **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
+    *
+    * @return $this
+    */
+    public function setExtNics($extNics)
+    {
+        $this->container['extNics'] = $extNics;
         return $this;
     }
 

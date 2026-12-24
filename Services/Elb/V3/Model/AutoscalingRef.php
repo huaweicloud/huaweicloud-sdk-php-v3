@@ -20,8 +20,8 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * enable  **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
-    * minL7FlavorId  **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    * enable  **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    * minL7FlavorId  **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * enable  **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
-    * minL7FlavorId  **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    * enable  **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    * minL7FlavorId  **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * enable  **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
-    * minL7FlavorId  **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    * enable  **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    * minL7FlavorId  **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * enable  **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
-    * minL7FlavorId  **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    * enable  **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    * minL7FlavorId  **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * enable  **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
-    * minL7FlavorId  **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    * enable  **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    * minL7FlavorId  **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @var string[]
     */
@@ -194,7 +194,7 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
 
     /**
     * Gets enable
-    *  **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    *  **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
     *
     * @return bool
     */
@@ -206,7 +206,7 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
     /**
     * Sets enable
     *
-    * @param bool $enable **参数解释**：当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
+    * @param bool $enable **参数解释**： 当前负载均衡器是否开启弹性扩缩容。  **取值范围**： - true：开启。 - false：不开启。
     *
     * @return $this
     */
@@ -218,7 +218,7 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
 
     /**
     * Gets minL7FlavorId
-    *  **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    *  **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @return string|null
     */
@@ -230,7 +230,7 @@ class AutoscalingRef implements ModelInterface, ArrayAccess
     /**
     * Sets minL7FlavorId
     *
-    * @param string|null $minL7FlavorId **参数解释**：弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。  **取值范围**：不涉及
+    * @param string|null $minL7FlavorId **参数解释**： 弹性扩缩容的最小七层规格ID（规格类型L7_elastic）。获取方式请参见查询规格列表，可以通过GET https://{ELB_Endpoint}/v3/{project_id}/elb/flavors?type=L7 响应参数中的id得到。  **取值范围**： 不涉及
     *
     * @return $this
     */
