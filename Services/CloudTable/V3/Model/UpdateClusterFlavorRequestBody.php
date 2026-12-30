@@ -20,8 +20,8 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * targetFlavor  **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
-    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    * targetFlavor  **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
+    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * targetFlavor  **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
-    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    * targetFlavor  **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
+    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * targetFlavor  **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
-    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    * targetFlavor  **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
+    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * targetFlavor  **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
-    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    * targetFlavor  **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
+    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * targetFlavor  **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
-    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    * targetFlavor  **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
+    * restartMode  **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @var string[]
     */
@@ -220,7 +220,7 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets targetFlavor
-    *  **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
+    *  **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -232,7 +232,7 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets targetFlavor
     *
-    * @param string $targetFlavor **参数解释**：变更后的节点规格，例如 8U32G。 **约束限制**：必填，不允许空白；须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：长度 1-255，只允许字母和数字。 **默认取值**：不涉及。
+    * @param string $targetFlavor **参数解释**：变更后的节点规格，例如8U32G。 **约束限制**：须为当前引擎支持的规格，非法取值返回错误。 **取值范围**：只能由英文字母和数字组成，且长度为1-255个字符。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -244,7 +244,7 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets restartMode
-    *  **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    *  **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @return string|null
     */
@@ -256,7 +256,7 @@ class UpdateClusterFlavorRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets restartMode
     *
-    * @param string|null $restartMode **参数解释**：规格变更完成后的重启方式。 **约束限制**：可选，不传等价于 full_restart。 各引擎支持情况：clickhouse 仅支持 full_restart，传 rolling_restart 返回 CloudTable.0001， 错误信息中会指明当前引擎不支持滚动规格变更，建议改用 full_restart 或省略本字段； doris、hbase、starrocks 支持 rolling_restart。 使用 rolling_restart 时还受以下限制：存算分离模式（compute_storage_mode 为 cloud）不支持，返回 CloudTable.0001， 错误信息中会指明存算分离模式不支持滚动规格变更； starrocks 需项目级滚动规格变更开关已开启，节点数不满足滚动要求时返回 CloudTable.4439；hbase 的 hmaster 备节点不参与规格变更。 **取值范围**：full_restart（一次性重启集群全部节点）、rolling_restart（逐节点重启，重启期间其余节点继续对外提供服务）。 **默认取值**：full_restart。
+    * @param string|null $restartMode **参数解释**：规格变更完成后的重启方式。 **约束限制**：不传默认full_restart。各引擎支持情况：ClickHouse仅支持full_restart。Doris、HBase、StarRocks支持rolling_restart。使用rolling_restart时受以下限制：存算分离模式（compute_storage_mode为cloud）不支持。 **取值范围**： - full_restart：一次性重启集群全部节点 - rolling_restart：逐节点重启，重启期间其余节点继续对外提供服务  **默认取值**：full_restart。
     *
     * @return $this
     */

@@ -20,14 +20,14 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * type  **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
-    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * type  **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
+    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
+    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
+    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
+    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
+    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
+    * description  **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -44,14 +44,14 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * type  **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
-    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * type  **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
+    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
+    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
+    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
+    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
+    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
+    * description  **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,14 +89,14 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * type  **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
-    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * type  **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
+    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
+    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
+    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
+    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
+    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
+    * description  **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -113,14 +113,14 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * type  **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
-    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * type  **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
+    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
+    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
+    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
+    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
+    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
+    * description  **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -137,14 +137,14 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * type  **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
-    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * type  **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
+    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
+    * databaseObjects  **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    * startTime  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
+    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
+    * retentionCount  **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
+    * isEnabled  **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
+    * description  **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -316,7 +316,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
+    *  **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
     *
     * @return string
     */
@@ -328,7 +328,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
+    * @param string $type **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
     *
     * @return $this
     */
@@ -340,7 +340,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobName
-    *  **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
+    *  **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -352,7 +352,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets jobName
     *
-    * @param string $jobName **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
+    * @param string $jobName **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -364,7 +364,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets databaseObjects
-    *  **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    *  **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseObject[]|null
     */
@@ -376,7 +376,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets databaseObjects
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseObject[]|null $databaseObjects **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseObject[]|null $databaseObjects **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
     *
     * @return $this
     */
@@ -388,7 +388,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets startTime
-    *  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
+    *  **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -400,7 +400,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets startTime
     *
-    * @param string|null $startTime **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
+    * @param string|null $startTime **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -412,7 +412,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets intervalDays
-    *  **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
+    *  **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
     *
     * @return int|null
     */
@@ -424,7 +424,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets intervalDays
     *
-    * @param int|null $intervalDays **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
+    * @param int|null $intervalDays **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -436,7 +436,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets retentionCount
-    *  **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
+    *  **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
     *
     * @return int|null
     */
@@ -448,7 +448,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets retentionCount
     *
-    * @param int|null $retentionCount **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
+    * @param int|null $retentionCount **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -460,7 +460,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets isEnabled
-    *  **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
+    *  **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
     *
     * @return bool|null
     */
@@ -472,7 +472,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets isEnabled
     *
-    * @param bool|null $isEnabled **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
+    * @param bool|null $isEnabled **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
     *
     * @return $this
     */
@@ -484,7 +484,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -496,7 +496,7 @@ class CreateBackupJobRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $description **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
     *
     * @return $this
     */

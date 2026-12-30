@@ -20,16 +20,16 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * clusterId  **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
-    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
-    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
-    * offset  **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
-    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
-    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * clusterId  **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
+    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
+    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
+    * offset  **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
+    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
+    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
+    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @var string[]
     */
@@ -48,16 +48,16 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * clusterId  **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
-    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
-    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
-    * offset  **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
-    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
-    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * clusterId  **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
+    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
+    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
+    * offset  **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
+    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
+    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
+    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @var string[]
     */
@@ -97,16 +97,16 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * clusterId  **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
-    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
-    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
-    * offset  **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
-    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
-    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * clusterId  **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
+    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
+    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
+    * offset  **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
+    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
+    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
+    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @var string[]
     */
@@ -125,16 +125,16 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * clusterId  **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
-    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
-    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
-    * offset  **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
-    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
-    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * clusterId  **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
+    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
+    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
+    * offset  **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
+    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
+    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
+    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @var string[]
     */
@@ -153,16 +153,16 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * clusterId  **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
-    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
-    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
-    * offset  **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
-    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
-    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    * projectId  **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * clusterId  **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * xLanguage  **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
+    * contentType  **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
+    * limit  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
+    * offset  **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
+    * taskType  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
+    * taskId  **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * sortKey  **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
+    * sortDir  **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @var string[]
     */
@@ -417,7 +417,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets projectId
-    *  **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -429,7 +429,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets projectId
     *
-    * @param string $projectId **参数解释**：项目编号。获取方法，请参见[获取项目ID](cloudtable_api_0013.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string $projectId **参数解释**：项目编号。获取方法，请参见[获取项目ID](https://support.huaweicloud.com/api-cloudtable/cloudtable_api_0013.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -441,7 +441,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets clusterId
-    *  **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -453,7 +453,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets clusterId
     *
-    * @param string $clusterId **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string $clusterId **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -465,7 +465,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets xLanguage
-    *  **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+    *  **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
     *
     * @return string|null
     */
@@ -477,7 +477,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets xLanguage
     *
-    * @param string|null $xLanguage **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+    * @param string|null $xLanguage **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
     *
     * @return $this
     */
@@ -489,7 +489,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets contentType
-    *  **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
+    *  **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -501,7 +501,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets contentType
     *
-    * @param string $contentType **参数解释**：请求内容类型。 **约束限制**：不涉及。 **取值范围**：application/json。 **默认取值**：application/json。
+    * @param string $contentType **参数解释**：请求内容类型。 **约束限制**：不涉及 **取值范围**：application/json。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -513,7 +513,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets limit
-    *  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+    *  **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
     *
     * @return int|null
     */
@@ -525,7 +525,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets limit
     *
-    * @param int|null $limit **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+    * @param int|null $limit **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
     *
     * @return $this
     */
@@ -537,7 +537,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets offset
-    *  **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+    *  **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
     *
     * @return int|null
     */
@@ -549,7 +549,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets offset
     *
-    * @param int|null $offset **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+    * @param int|null $offset **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
     *
     * @return $this
     */
@@ -561,7 +561,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskType
-    *  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -573,7 +573,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets taskType
     *
-    * @param string|null $taskType **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $taskType **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
     *
     * @return $this
     */
@@ -585,7 +585,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskId
-    *  **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -597,7 +597,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets taskId
     *
-    * @param string|null $taskId **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $taskId **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -609,7 +609,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets sortKey
-    *  **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
+    *  **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
     *
     * @return string|null
     */
@@ -621,7 +621,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets sortKey
     *
-    * @param string|null $sortKey **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
+    * @param string|null $sortKey **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
     *
     * @return $this
     */
@@ -633,7 +633,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
 
     /**
     * Gets sortDir
-    *  **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    *  **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @return string|null
     */
@@ -645,7 +645,7 @@ class ListBackupRestoreTasksRequest implements ModelInterface, ArrayAccess
     /**
     * Sets sortDir
     *
-    * @param string|null $sortDir **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+    * @param string|null $sortDir **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
     *
     * @return $this
     */

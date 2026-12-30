@@ -20,8 +20,8 @@ class Nics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * netId  **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
-    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * netId  **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
+    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class Nics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * netId  **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
-    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * netId  **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
+    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class Nics implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * netId  **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
-    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * netId  **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
+    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class Nics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * netId  **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
-    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * netId  **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
+    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class Nics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * netId  **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
-    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * netId  **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
+    * securityGroupId  **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -209,7 +209,7 @@ class Nics implements ModelInterface, ArrayAccess
 
     /**
     * Gets netId
-    *  **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    *  **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -221,7 +221,7 @@ class Nics implements ModelInterface, ArrayAccess
     /**
     * Sets netId
     *
-    * @param string $netId **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * @param string $netId **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -233,7 +233,7 @@ class Nics implements ModelInterface, ArrayAccess
 
     /**
     * Gets securityGroupId
-    *  **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    *  **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -245,7 +245,7 @@ class Nics implements ModelInterface, ArrayAccess
     /**
     * Sets securityGroupId
     *
-    * @param string $securityGroupId **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+    * @param string $securityGroupId **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
     *
     * @return $this
     */

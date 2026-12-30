@@ -29,7 +29,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
     * name  name
     * offset  offset
     * tags  tags
-    * tagsKey  tagsKey
+    * sortKey  sortKey
     *
     * @var string[]
     */
@@ -43,7 +43,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
             'name' => 'string',
             'offset' => 'string',
             'tags' => 'string[]',
-            'tagsKey' => 'string[]'
+            'sortKey' => 'string[]'
     ];
 
     /**
@@ -57,7 +57,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
     * name  name
     * offset  offset
     * tags  tags
-    * tagsKey  tagsKey
+    * sortKey  sortKey
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
         'name' => null,
         'offset' => null,
         'tags' => null,
-        'tagsKey' => null
+        'sortKey' => null
     ];
 
     /**
@@ -106,7 +106,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
     * name  name
     * offset  offset
     * tags  tags
-    * tagsKey  tagsKey
+    * sortKey  sortKey
     *
     * @var string[]
     */
@@ -120,7 +120,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
             'name' => 'name',
             'offset' => 'offset',
             'tags' => 'tags',
-            'tagsKey' => 'tags_key'
+            'sortKey' => 'sort_key'
     ];
 
     /**
@@ -134,7 +134,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
     * name  name
     * offset  offset
     * tags  tags
-    * tagsKey  tagsKey
+    * sortKey  sortKey
     *
     * @var string[]
     */
@@ -148,7 +148,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
             'name' => 'setName',
             'offset' => 'setOffset',
             'tags' => 'setTags',
-            'tagsKey' => 'setTagsKey'
+            'sortKey' => 'setSortKey'
     ];
 
     /**
@@ -162,7 +162,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
     * name  name
     * offset  offset
     * tags  tags
-    * tagsKey  tagsKey
+    * sortKey  sortKey
     *
     * @var string[]
     */
@@ -176,7 +176,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
             'name' => 'getName',
             'offset' => 'getOffset',
             'tags' => 'getTags',
-            'tagsKey' => 'getTagsKey'
+            'sortKey' => 'getSortKey'
     ];
 
     /**
@@ -291,7 +291,7 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
         $this->container['offset'] = isset($data['offset']) ? $data['offset'] : null;
         $this->container['tags'] = isset($data['tags']) ? $data['tags'] : null;
-        $this->container['tagsKey'] = isset($data['tagsKey']) ? $data['tagsKey'] : null;
+        $this->container['sortKey'] = isset($data['sortKey']) ? $data['sortKey'] : null;
     }
 
     /**
@@ -544,26 +544,26 @@ class ListRecycleBinServersRequest implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets tagsKey
-    *  tagsKey
+    * Gets sortKey
+    *  sortKey
     *
     * @return string[]|null
     */
-    public function getTagsKey()
+    public function getSortKey()
     {
-        return $this->container['tagsKey'];
+        return $this->container['sortKey'];
     }
 
     /**
-    * Sets tagsKey
+    * Sets sortKey
     *
-    * @param string[]|null $tagsKey tagsKey
+    * @param string[]|null $sortKey sortKey
     *
     * @return $this
     */
-    public function setTagsKey($tagsKey)
+    public function setSortKey($sortKey)
     {
-        $this->container['tagsKey'] = $tagsKey;
+        $this->container['sortKey'] = $sortKey;
         return $this;
     }
 

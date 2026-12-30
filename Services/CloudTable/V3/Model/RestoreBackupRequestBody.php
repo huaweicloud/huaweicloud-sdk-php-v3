@@ -20,8 +20,8 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
-    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
-    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
-    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
-    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
-    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    * clusterId  **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
+    * databaseMappings  **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -194,7 +194,7 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets clusterId
-    *  **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
+    *  **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -206,7 +206,7 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets clusterId
     *
-    * @param string|null $clusterId **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
+    * @param string|null $clusterId **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -218,7 +218,7 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets databaseMappings
-    *  **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    *  **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseMapping[]|null
     */
@@ -230,7 +230,7 @@ class RestoreBackupRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets databaseMappings
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseMapping[]|null $databaseMappings **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseMapping[]|null $databaseMappings **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
     *
     * @return $this
     */

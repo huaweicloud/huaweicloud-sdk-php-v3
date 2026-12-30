@@ -20,8 +20,8 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * sgIdList  **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
-    * clusterAlias  **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    * sgIdList  **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
+    * clusterAlias  **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * sgIdList  **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
-    * clusterAlias  **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    * sgIdList  **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
+    * clusterAlias  **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * sgIdList  **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
-    * clusterAlias  **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    * sgIdList  **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
+    * clusterAlias  **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * sgIdList  **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
-    * clusterAlias  **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    * sgIdList  **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
+    * clusterAlias  **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * sgIdList  **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
-    * clusterAlias  **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    * sgIdList  **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
+    * clusterAlias  **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -194,7 +194,7 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets sgIdList
-    *  **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
+    *  **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
     *
     * @return string[]|null
     */
@@ -206,7 +206,7 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets sgIdList
     *
-    * @param string[]|null $sgIdList **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
+    * @param string[]|null $sgIdList **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -218,7 +218,7 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets clusterAlias
-    *  **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    *  **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -230,7 +230,7 @@ class UpdateClusterInfoRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets clusterAlias
     *
-    * @param string|null $clusterAlias **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+    * @param string|null $clusterAlias **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
     *
     * @return $this
     */

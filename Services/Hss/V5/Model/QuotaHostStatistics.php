@@ -20,7 +20,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
@@ -38,7 +38,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
@@ -77,7 +77,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
@@ -95,7 +95,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
@@ -113,7 +113,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * version  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * version  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     * totalNum  **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647
     * aboutToExpireNum  **参数解释**: 即将过期数量 **取值范围**: 最小值0，最大值2147483647
     * idleNum  **参数解释**: 空闲数量 **取值范围**: 最小值0，最大值2147483647
@@ -169,7 +169,32 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     {
         return self::$openAPIModelName;
     }
+    const VERSION_HSS_VERSION_BASIC = 'hss.version.basic';
+    const VERSION_HSS_VERSION_ADVANCED = 'hss.version.advanced';
+    const VERSION_HSS_VERSION_ENTERPRISE = 'hss.version.enterprise';
+    const VERSION_HSS_VERSION_PREMIUM = 'hss.version.premium';
+    const VERSION_HSS_VERSION_CONTAINER_ENTERPRISE = 'hss.version.container.enterprise';
+    const VERSION_HSS_VERSION_WTP = 'hss.version.wtp';
+    const VERSION_HSS_VERSION_CONTAINER_WTP = 'hss.version.container.wtp';
     
+
+    /**
+    * Gets allowable values of the enum
+    *
+    * @return string[]
+    */
+    public function getVersionAllowableValues()
+    {
+        return [
+            self::VERSION_HSS_VERSION_BASIC,
+            self::VERSION_HSS_VERSION_ADVANCED,
+            self::VERSION_HSS_VERSION_ENTERPRISE,
+            self::VERSION_HSS_VERSION_PREMIUM,
+            self::VERSION_HSS_VERSION_CONTAINER_ENTERPRISE,
+            self::VERSION_HSS_VERSION_WTP,
+            self::VERSION_HSS_VERSION_CONTAINER_WTP,
+        ];
+    }
 
 
     /**
@@ -202,6 +227,14 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            $allowedValues = $this->getVersionAllowableValues();
+                if (!is_null($this->container['version']) && !in_array($this->container['version'], $allowedValues, true)) {
+                $invalidProperties[] = sprintf(
+                "invalid value for 'version', must be one of '%s'",
+                implode("', '", $allowedValues)
+                );
+            }
+
             if (!is_null($this->container['totalNum']) && ($this->container['totalNum'] > 2147483647)) {
                 $invalidProperties[] = "invalid value for 'totalNum', must be smaller than or equal to 2147483647.";
             }
@@ -242,7 +275,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
 
     /**
     * Gets version
-    *  **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    *  **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     *
     * @return string|null
     */
@@ -254,7 +287,7 @@ class QuotaHostStatistics implements ModelInterface, ArrayAccess
     /**
     * Sets version
     *
-    * @param string|null $version **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版
+    * @param string|null $version **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版
     *
     * @return $this
     */

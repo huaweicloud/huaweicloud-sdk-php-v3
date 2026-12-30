@@ -21,7 +21,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    * clusterInstanceDetails  **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -192,7 +192,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets clusterInstanceDetails
-    *  **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    *  **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\ClusterInstanceDetail[]|null
     */
@@ -204,7 +204,7 @@ class ListClusterInstancesResponse implements ModelInterface, ArrayAccess
     /**
     * Sets clusterInstanceDetails
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClusterInstanceDetail[]|null $clusterInstanceDetails **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClusterInstanceDetail[]|null $clusterInstanceDetails **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
     *
     * @return $this
     */

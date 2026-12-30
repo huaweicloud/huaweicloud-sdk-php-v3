@@ -20,22 +20,22 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * jobId  **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * type  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupScope  **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
-    * startTime  **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * backupCount  **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * createTime  **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * updateTime  **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * lastTaskId  **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
-    * lastExecuteTime  **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * nextExecuteTime  **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * jobId  **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * type  **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
+    * jobName  **参数解释**：任务名称。 **取值范围**：不涉及
+    * backupScope  **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
+    * startTime  **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
+    * intervalDays  **参数解释**：执行间隔天数。 **取值范围**：1-999。
+    * backupCount  **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
+    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
+    * description  **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
+    * isEnabled  **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
+    * createTime  **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * updateTime  **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
+    * errorMsg  **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
+    * lastTaskId  **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * lastExecuteTime  **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
+    * nextExecuteTime  **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @var string[]
     */
@@ -60,22 +60,22 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * jobId  **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * type  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupScope  **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
-    * startTime  **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * backupCount  **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * createTime  **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * updateTime  **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * lastTaskId  **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
-    * lastExecuteTime  **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * nextExecuteTime  **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * jobId  **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * type  **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
+    * jobName  **参数解释**：任务名称。 **取值范围**：不涉及
+    * backupScope  **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
+    * startTime  **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
+    * intervalDays  **参数解释**：执行间隔天数。 **取值范围**：1-999。
+    * backupCount  **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
+    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
+    * description  **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
+    * isEnabled  **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
+    * createTime  **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * updateTime  **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
+    * errorMsg  **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
+    * lastTaskId  **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * lastExecuteTime  **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
+    * nextExecuteTime  **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @var string[]
     */
@@ -121,22 +121,22 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * jobId  **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * type  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupScope  **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
-    * startTime  **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * backupCount  **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * createTime  **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * updateTime  **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * lastTaskId  **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
-    * lastExecuteTime  **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * nextExecuteTime  **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * jobId  **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * type  **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
+    * jobName  **参数解释**：任务名称。 **取值范围**：不涉及
+    * backupScope  **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
+    * startTime  **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
+    * intervalDays  **参数解释**：执行间隔天数。 **取值范围**：1-999。
+    * backupCount  **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
+    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
+    * description  **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
+    * isEnabled  **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
+    * createTime  **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * updateTime  **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
+    * errorMsg  **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
+    * lastTaskId  **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * lastExecuteTime  **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
+    * nextExecuteTime  **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @var string[]
     */
@@ -161,22 +161,22 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * jobId  **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * type  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupScope  **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
-    * startTime  **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * backupCount  **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * createTime  **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * updateTime  **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * lastTaskId  **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
-    * lastExecuteTime  **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * nextExecuteTime  **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * jobId  **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * type  **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
+    * jobName  **参数解释**：任务名称。 **取值范围**：不涉及
+    * backupScope  **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
+    * startTime  **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
+    * intervalDays  **参数解释**：执行间隔天数。 **取值范围**：1-999。
+    * backupCount  **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
+    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
+    * description  **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
+    * isEnabled  **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
+    * createTime  **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * updateTime  **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
+    * errorMsg  **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
+    * lastTaskId  **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * lastExecuteTime  **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
+    * nextExecuteTime  **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @var string[]
     */
@@ -201,22 +201,22 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * jobId  **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * type  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
-    * jobName  **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupScope  **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
-    * startTime  **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
-    * intervalDays  **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
-    * backupCount  **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
-    * description  **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * isEnabled  **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
-    * createTime  **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * updateTime  **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * lastTaskId  **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
-    * lastExecuteTime  **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * nextExecuteTime  **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * jobId  **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * type  **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
+    * jobName  **参数解释**：任务名称。 **取值范围**：不涉及
+    * backupScope  **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
+    * startTime  **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
+    * intervalDays  **参数解释**：执行间隔天数。 **取值范围**：1-999。
+    * backupCount  **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
+    * retentionCount  **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
+    * description  **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
+    * isEnabled  **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
+    * createTime  **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * updateTime  **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
+    * errorMsg  **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
+    * lastTaskId  **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * lastExecuteTime  **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
+    * nextExecuteTime  **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @var string[]
     */
@@ -504,7 +504,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobId
-    *  **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string
     */
@@ -516,7 +516,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets jobId
     *
-    * @param string $jobId **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $jobId **参数解释**：任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -528,7 +528,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
+    *  **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
     *
     * @return string
     */
@@ -540,7 +540,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：SCHEDULED（定时任务）、ONE_TIME（一次性任务）。 **默认取值**：不涉及。
+    * @param string $type **参数解释**：任务类型。 **取值范围**： - SCHEDULED：定时任务 - ONE_TIME：即时任务
     *
     * @return $this
     */
@@ -552,7 +552,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobName
-    *  **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务名称。 **取值范围**：不涉及
     *
     * @return string
     */
@@ -564,7 +564,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets jobName
     *
-    * @param string $jobName **参数解释**：任务名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * @param string $jobName **参数解释**：任务名称。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -576,7 +576,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupScope
-    *  **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
+    *  **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
     *
     * @return string|null
     */
@@ -588,7 +588,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets backupScope
     *
-    * @param string|null $backupScope **参数解释**：备份范围，由 database_objects 的形态推导。 **约束限制**：不涉及。 **取值范围**：CLUSTER、DATABASE、TABLES。 **默认取值**：不涉及，按 database_objects 自动推导。
+    * @param string|null $backupScope **参数解释**：备份范围，由database_objects的形态推导。 **取值范围**： - CLUSTER：备份整个集群 - DATABASE：备份指定数据库 - TABLES：备份指定的库表
     *
     * @return $this
     */
@@ -600,7 +600,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets startTime
-    *  **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
+    *  **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
     *
     * @return string|null
     */
@@ -612,7 +612,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets startTime
     *
-    * @param string|null $startTime **参数解释**：首次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间，入参按 yyyy-MM-dd'T'HH:mm:ss'Z' 解析。 **默认取值**：不涉及。
+    * @param string|null $startTime **参数解释**：首次执行时间。 **取值范围**：符合date-time格式的UTC时间，入参按yyyy-MM-dd'T'HH:mm:ss'Z'解析。
     *
     * @return $this
     */
@@ -624,7 +624,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets intervalDays
-    *  **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
+    *  **参数解释**：执行间隔天数。 **取值范围**：1-999。
     *
     * @return int|null
     */
@@ -636,7 +636,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets intervalDays
     *
-    * @param int|null $intervalDays **参数解释**：执行间隔天数。 **约束限制**：不涉及。 **取值范围**：1-999。 **默认取值**：不涉及。
+    * @param int|null $intervalDays **参数解释**：执行间隔天数。 **取值范围**：1-999。
     *
     * @return $this
     */
@@ -648,7 +648,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupCount
-    *  **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+    *  **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
     *
     * @return int|null
     */
@@ -660,7 +660,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets backupCount
     *
-    * @param int|null $backupCount **参数解释**：已备份数量。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+    * @param int|null $backupCount **参数解释**：已备份数量。 **取值范围**：大于等于0的整数。
     *
     * @return $this
     */
@@ -672,7 +672,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets retentionCount
-    *  **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
+    *  **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
     *
     * @return int|null
     */
@@ -684,7 +684,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets retentionCount
     *
-    * @param int|null $retentionCount **参数解释**：保留数量，仅对该任务生成的备份生效。 **约束限制**：不涉及。 **取值范围**：1-100。 **默认取值**：不涉及。
+    * @param int|null $retentionCount **参数解释**：保留数量，仅对该任务生成的备份生效。 **取值范围**：1-100。
     *
     * @return $this
     */
@@ -696,7 +696,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
     *
     * @return string|null
     */
@@ -708,7 +708,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description **参数解释**：任务描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $description **参数解释**：任务描述。 **取值范围**：长度为0-255个字符。
     *
     * @return $this
     */
@@ -720,7 +720,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets isEnabled
-    *  **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
+    *  **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
     *
     * @return bool
     */
@@ -732,7 +732,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets isEnabled
     *
-    * @param bool $isEnabled **参数解释**：任务启用状态。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：不涉及。
+    * @param bool $isEnabled **参数解释**：任务启用状态。 **取值范围**： - true：任务已启动 - false：任务未启动
     *
     * @return $this
     */
@@ -744,7 +744,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    *  **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string
     */
@@ -756,7 +756,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string $createTime **参数解释**：创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * @param string $createTime **参数解释**：创建时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -768,7 +768,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets updateTime
-    *  **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    *  **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string
     */
@@ -780,7 +780,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets updateTime
     *
-    * @param string $updateTime **参数解释**：更新时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * @param string $updateTime **参数解释**：更新时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -792,7 +792,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets errorMsg
-    *  **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
     *
     * @return string|null
     */
@@ -804,7 +804,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets errorMsg
     *
-    * @param string|null $errorMsg **参数解释**：最近一次执行失败的原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $errorMsg **参数解释**：最近一次执行失败的原因。 **取值范围**：长度为1-255个字符。
     *
     * @return $this
     */
@@ -816,7 +816,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets lastTaskId
-    *  **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
+    *  **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -828,7 +828,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets lastTaskId
     *
-    * @param string|null $lastTaskId **参数解释**：最近执行的任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，任务尚未执行时不返回。
+    * @param string|null $lastTaskId **参数解释**：最近执行的任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -840,7 +840,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets lastExecuteTime
-    *  **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    *  **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string|null
     */
@@ -852,7 +852,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets lastExecuteTime
     *
-    * @param string|null $lastExecuteTime **参数解释**：上次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * @param string|null $lastExecuteTime **参数解释**：上次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -864,7 +864,7 @@ class BackupJob implements ModelInterface, ArrayAccess
 
     /**
     * Gets nextExecuteTime
-    *  **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    *  **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string|null
     */
@@ -876,7 +876,7 @@ class BackupJob implements ModelInterface, ArrayAccess
     /**
     * Sets nextExecuteTime
     *
-    * @param string|null $nextExecuteTime **参数解释**：下次执行时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * @param string|null $nextExecuteTime **参数解释**：下次执行时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */

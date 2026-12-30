@@ -35,6 +35,7 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
     * priority  功能说明：镜像规则优先级 取值范围：1~65535，数字越小，优先级越高
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
+    * type  **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -53,7 +54,8 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
             'action' => 'string',
             'priority' => 'int',
             'createdAt' => '\DateTime',
-            'updatedAt' => '\DateTime'
+            'updatedAt' => '\DateTime',
+            'type' => 'string'
     ];
 
     /**
@@ -73,6 +75,7 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
     * priority  功能说明：镜像规则优先级 取值范围：1~65535，数字越小，优先级越高
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
+    * type  **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -91,7 +94,8 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
         'action' => null,
         'priority' => 'int32',
         'createdAt' => 'date-time',
-        'updatedAt' => 'date-time'
+        'updatedAt' => 'date-time',
+        'type' => null
     ];
 
     /**
@@ -132,6 +136,7 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
     * priority  功能说明：镜像规则优先级 取值范围：1~65535，数字越小，优先级越高
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
+    * type  **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -150,7 +155,8 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
             'action' => 'action',
             'priority' => 'priority',
             'createdAt' => 'created_at',
-            'updatedAt' => 'updated_at'
+            'updatedAt' => 'updated_at',
+            'type' => 'type'
     ];
 
     /**
@@ -170,6 +176,7 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
     * priority  功能说明：镜像规则优先级 取值范围：1~65535，数字越小，优先级越高
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
+    * type  **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -188,7 +195,8 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
             'action' => 'setAction',
             'priority' => 'setPriority',
             'createdAt' => 'setCreatedAt',
-            'updatedAt' => 'setUpdatedAt'
+            'updatedAt' => 'setUpdatedAt',
+            'type' => 'setType'
     ];
 
     /**
@@ -208,6 +216,7 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
     * priority  功能说明：镜像规则优先级 取值范围：1~65535，数字越小，优先级越高
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
+    * type  **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -226,7 +235,8 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
             'action' => 'getAction',
             'priority' => 'getPriority',
             'createdAt' => 'getCreatedAt',
-            'updatedAt' => 'getUpdatedAt'
+            'updatedAt' => 'getUpdatedAt',
+            'type' => 'getType'
     ];
 
     /**
@@ -302,6 +312,7 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
         $this->container['priority'] = isset($data['priority']) ? $data['priority'] : null;
         $this->container['createdAt'] = isset($data['createdAt']) ? $data['createdAt'] : null;
         $this->container['updatedAt'] = isset($data['updatedAt']) ? $data['updatedAt'] : null;
+        $this->container['type'] = isset($data['type']) ? $data['type'] : null;
     }
 
     /**
@@ -356,6 +367,9 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
         }
         if ($this->container['updatedAt'] === null) {
             $invalidProperties[] = "'updatedAt' can't be null";
+        }
+        if ($this->container['type'] === null) {
+            $invalidProperties[] = "'type' can't be null";
         }
         return $invalidProperties;
     }
@@ -728,6 +742,30 @@ class TrafficMirrorFilterRule implements ModelInterface, ArrayAccess
     public function setUpdatedAt($updatedAt)
     {
         $this->container['updatedAt'] = $updatedAt;
+        return $this;
+    }
+
+    /**
+    * Gets type
+    *  **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
+    *
+    * @return string
+    */
+    public function getType()
+    {
+        return $this->container['type'];
+    }
+
+    /**
+    * Sets type
+    *
+    * @param string $type **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
+    *
+    * @return $this
+    */
+    public function setType($type)
+    {
+        $this->container['type'] = $type;
         return $this;
     }
 

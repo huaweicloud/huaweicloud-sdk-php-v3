@@ -20,10 +20,10 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceType  **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
-    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
-    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
-    * flavors  **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
+    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
+    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
+    * flavors  **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceType  **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
-    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
-    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
-    * flavors  **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
+    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
+    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
+    * flavors  **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceType  **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
-    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
-    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
-    * flavors  **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
+    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
+    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
+    * flavors  **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceType  **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
-    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
-    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
-    * flavors  **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
+    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
+    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
+    * flavors  **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceType  **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
-    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
-    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
-    * flavors  **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
+    * instanceNumRange  **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
+    * volumeTypes  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
+    * flavors  **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @var string[]
     */
@@ -259,7 +259,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceType
-    *  **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
+    *  **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
     *
     * @return string
     */
@@ -271,7 +271,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
     /**
     * Sets instanceType
     *
-    * @param string $instanceType **参数解释**：节点类型，与创建集群请求中 cluster_instance_info.instance_type 取值一致。 **约束限制**：不涉及。 **取值范围**：hbase 为 hmaster、regionserver；doris 与 starrocks 为 frontend、backend； clickhouse 为 server、zookeeper。 **默认取值**：不涉及。
+    * @param string $instanceType **参数解释**：节点类型。 **取值范围**：hbase的节点类型为hmaster、regionserverdoris的节点类型为frontend、backendstarrocks的节点类型为frontend、backendclickhouse的节点类型为server、zookeeper
     *
     * @return $this
     */
@@ -283,7 +283,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceNumRange
-    *  **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
+    *  **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
     *
     * @return string
     */
@@ -295,7 +295,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
     /**
     * Sets instanceNumRange
     *
-    * @param string $instanceNumRange **参数解释**：该节点类型可创建的节点数量范围，与创建集群请求中 cluster_instance_info.instance_num 对应。 **约束限制**：不涉及。范围由引擎的副本与集群规模规则决定，实际可创建数量还受租户配额限制。 **取值范围**：形如 3-100 的区间字符串。 **默认取值**：不涉及。
+    * @param string $instanceNumRange **参数解释**：该节点类型可创建的节点数量范围。 **取值范围**：例如“3-100”的区间字符串。
     *
     * @return $this
     */
@@ -307,7 +307,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Gets volumeTypes
-    *  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
+    *  **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\VolumeTypeDetail[]
     */
@@ -319,7 +319,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
     /**
     * Sets volumeTypes
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\VolumeTypeDetail[] $volumeTypes **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **约束限制**：不涉及。不同节点类型可选的磁盘类型可能不同，例如 clickhouse 的 zookeeper 节点仅支持部分磁盘类型。 **取值范围**：数组元素个数 0-32。 **默认取值**：不涉及，无可用磁盘类型时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\VolumeTypeDetail[] $volumeTypes **参数解释**：该节点类型可选的磁盘类型列表，每种类型带有各可用区的售卖状态。 **取值范围**：数组元素个数0-32。
     *
     * @return $this
     */
@@ -331,7 +331,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
 
     /**
     * Gets flavors
-    *  **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    *  **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\FlavorDetail[]
     */
@@ -343,7 +343,7 @@ class InstanceTypeFlavorGroup implements ModelInterface, ArrayAccess
     /**
     * Sets flavors
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\FlavorDetail[] $flavors **参数解释**：该节点类型下的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\FlavorDetail[] $flavors **参数解释**：该节点类型下的规格列表。 **取值范围**：数组元素个数0-1024。
     *
     * @return $this
     */

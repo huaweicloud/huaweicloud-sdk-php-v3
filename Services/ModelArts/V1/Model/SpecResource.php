@@ -24,6 +24,7 @@ class SpecResource implements ModelInterface, ArrayAccess
     * nodeCount  **参数解释**：资源池创建训练作业使用节点数。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：默认单节点。
     * poolId  **参数解释**：专属资源池id。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * poolGroupId  **参数解释**：资源池联邦id。 **约束限制**：当kind为federated_pool_job时，该字段必填。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * poolResourceFlavor  **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * mainContainerCustomizedFlavor  mainContainerCustomizedFlavor
     *
     * @var string[]
@@ -33,6 +34,7 @@ class SpecResource implements ModelInterface, ArrayAccess
             'nodeCount' => 'int',
             'poolId' => 'string',
             'poolGroupId' => 'string',
+            'poolResourceFlavor' => 'string',
             'mainContainerCustomizedFlavor' => '\HuaweiCloud\SDK\ModelArts\V1\Model\MainContainerCustomizedFlavor'
     ];
 
@@ -42,6 +44,7 @@ class SpecResource implements ModelInterface, ArrayAccess
     * nodeCount  **参数解释**：资源池创建训练作业使用节点数。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：默认单节点。
     * poolId  **参数解释**：专属资源池id。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * poolGroupId  **参数解释**：资源池联邦id。 **约束限制**：当kind为federated_pool_job时，该字段必填。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * poolResourceFlavor  **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * mainContainerCustomizedFlavor  mainContainerCustomizedFlavor
     *
     * @var string[]
@@ -51,6 +54,7 @@ class SpecResource implements ModelInterface, ArrayAccess
         'nodeCount' => 'int32',
         'poolId' => null,
         'poolGroupId' => null,
+        'poolResourceFlavor' => null,
         'mainContainerCustomizedFlavor' => null
     ];
 
@@ -81,6 +85,7 @@ class SpecResource implements ModelInterface, ArrayAccess
     * nodeCount  **参数解释**：资源池创建训练作业使用节点数。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：默认单节点。
     * poolId  **参数解释**：专属资源池id。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * poolGroupId  **参数解释**：资源池联邦id。 **约束限制**：当kind为federated_pool_job时，该字段必填。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * poolResourceFlavor  **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * mainContainerCustomizedFlavor  mainContainerCustomizedFlavor
     *
     * @var string[]
@@ -90,6 +95,7 @@ class SpecResource implements ModelInterface, ArrayAccess
             'nodeCount' => 'node_count',
             'poolId' => 'pool_id',
             'poolGroupId' => 'pool_group_id',
+            'poolResourceFlavor' => 'pool_resource_flavor',
             'mainContainerCustomizedFlavor' => 'main_container_customized_flavor'
     ];
 
@@ -99,6 +105,7 @@ class SpecResource implements ModelInterface, ArrayAccess
     * nodeCount  **参数解释**：资源池创建训练作业使用节点数。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：默认单节点。
     * poolId  **参数解释**：专属资源池id。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * poolGroupId  **参数解释**：资源池联邦id。 **约束限制**：当kind为federated_pool_job时，该字段必填。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * poolResourceFlavor  **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * mainContainerCustomizedFlavor  mainContainerCustomizedFlavor
     *
     * @var string[]
@@ -108,6 +115,7 @@ class SpecResource implements ModelInterface, ArrayAccess
             'nodeCount' => 'setNodeCount',
             'poolId' => 'setPoolId',
             'poolGroupId' => 'setPoolGroupId',
+            'poolResourceFlavor' => 'setPoolResourceFlavor',
             'mainContainerCustomizedFlavor' => 'setMainContainerCustomizedFlavor'
     ];
 
@@ -117,6 +125,7 @@ class SpecResource implements ModelInterface, ArrayAccess
     * nodeCount  **参数解释**：资源池创建训练作业使用节点数。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：默认单节点。
     * poolId  **参数解释**：专属资源池id。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * poolGroupId  **参数解释**：资源池联邦id。 **约束限制**：当kind为federated_pool_job时，该字段必填。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    * poolResourceFlavor  **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
     * mainContainerCustomizedFlavor  mainContainerCustomizedFlavor
     *
     * @var string[]
@@ -126,6 +135,7 @@ class SpecResource implements ModelInterface, ArrayAccess
             'nodeCount' => 'getNodeCount',
             'poolId' => 'getPoolId',
             'poolGroupId' => 'getPoolGroupId',
+            'poolResourceFlavor' => 'getPoolResourceFlavor',
             'mainContainerCustomizedFlavor' => 'getMainContainerCustomizedFlavor'
     ];
 
@@ -191,6 +201,7 @@ class SpecResource implements ModelInterface, ArrayAccess
         $this->container['nodeCount'] = isset($data['nodeCount']) ? $data['nodeCount'] : null;
         $this->container['poolId'] = isset($data['poolId']) ? $data['poolId'] : null;
         $this->container['poolGroupId'] = isset($data['poolGroupId']) ? $data['poolGroupId'] : null;
+        $this->container['poolResourceFlavor'] = isset($data['poolResourceFlavor']) ? $data['poolResourceFlavor'] : null;
         $this->container['mainContainerCustomizedFlavor'] = isset($data['mainContainerCustomizedFlavor']) ? $data['mainContainerCustomizedFlavor'] : null;
     }
 
@@ -312,6 +323,30 @@ class SpecResource implements ModelInterface, ArrayAccess
     public function setPoolGroupId($poolGroupId)
     {
         $this->container['poolGroupId'] = $poolGroupId;
+        return $this;
+    }
+
+    /**
+    * Gets poolResourceFlavor
+    *  **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return string|null
+    */
+    public function getPoolResourceFlavor()
+    {
+        return $this->container['poolResourceFlavor'];
+    }
+
+    /**
+    * Sets poolResourceFlavor
+    *
+    * @param string|null $poolResourceFlavor **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
+    *
+    * @return $this
+    */
+    public function setPoolResourceFlavor($poolResourceFlavor)
+    {
+        $this->container['poolResourceFlavor'] = $poolResourceFlavor;
         return $this;
     }
 

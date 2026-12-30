@@ -21,19 +21,19 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * taskId  **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * taskType  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
-    * taskStatus  **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
-    * taskProgress  **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
-    * targetClusterId  **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * targetClusterName  **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupId  **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupJobId  **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * startTime  **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
-    * metadata  **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    * taskId  **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * taskType  **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
+    * taskStatus  **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
+    * taskProgress  **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
+    * targetClusterId  **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * targetClusterName  **参数解释**：目标集群名称。 **取值范围**：不涉及
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * backupJobId  **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * errorMsg  **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
+    * startTime  **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
+    * metadata  **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -57,19 +57,19 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * taskId  **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * taskType  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
-    * taskStatus  **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
-    * taskProgress  **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
-    * targetClusterId  **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * targetClusterName  **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupId  **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupJobId  **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * startTime  **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
-    * metadata  **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    * taskId  **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * taskType  **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
+    * taskStatus  **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
+    * taskProgress  **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
+    * targetClusterId  **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * targetClusterName  **参数解释**：目标集群名称。 **取值范围**：不涉及
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * backupJobId  **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * errorMsg  **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
+    * startTime  **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
+    * metadata  **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -114,19 +114,19 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * taskId  **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * taskType  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
-    * taskStatus  **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
-    * taskProgress  **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
-    * targetClusterId  **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * targetClusterName  **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupId  **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupJobId  **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * startTime  **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
-    * metadata  **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    * taskId  **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * taskType  **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
+    * taskStatus  **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
+    * taskProgress  **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
+    * targetClusterId  **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * targetClusterName  **参数解释**：目标集群名称。 **取值范围**：不涉及
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * backupJobId  **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * errorMsg  **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
+    * startTime  **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
+    * metadata  **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -150,19 +150,19 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * taskId  **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * taskType  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
-    * taskStatus  **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
-    * taskProgress  **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
-    * targetClusterId  **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * targetClusterName  **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupId  **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupJobId  **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * startTime  **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
-    * metadata  **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    * taskId  **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * taskType  **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
+    * taskStatus  **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
+    * taskProgress  **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
+    * targetClusterId  **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * targetClusterName  **参数解释**：目标集群名称。 **取值范围**：不涉及
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * backupJobId  **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * errorMsg  **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
+    * startTime  **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
+    * metadata  **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -186,19 +186,19 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * taskId  **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * taskType  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
-    * taskStatus  **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
-    * taskProgress  **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
-    * targetClusterId  **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * targetClusterName  **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupId  **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * backupJobId  **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * errorMsg  **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * startTime  **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
-    * metadata  **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    * taskId  **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * taskType  **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
+    * taskStatus  **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
+    * taskProgress  **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
+    * targetClusterId  **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * targetClusterName  **参数解释**：目标集群名称。 **取值范围**：不涉及
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * backupJobId  **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
+    * errorMsg  **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
+    * startTime  **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
+    * metadata  **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -461,7 +461,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskId
-    *  **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string
     */
@@ -473,7 +473,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets taskId
     *
-    * @param string $taskId **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $taskId **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -485,7 +485,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskType
-    *  **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
+    *  **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
     *
     * @return string
     */
@@ -497,7 +497,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets taskType
     *
-    * @param string $taskType **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
+    * @param string $taskType **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
     *
     * @return $this
     */
@@ -509,7 +509,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskStatus
-    *  **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
+    *  **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
     *
     * @return string
     */
@@ -521,7 +521,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets taskStatus
     *
-    * @param string $taskStatus **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
+    * @param string $taskStatus **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
     *
     * @return $this
     */
@@ -533,7 +533,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskProgress
-    *  **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
+    *  **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
     *
     * @return string|null
     */
@@ -545,7 +545,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets taskProgress
     *
-    * @param string|null $taskProgress **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
+    * @param string|null $taskProgress **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
     *
     * @return $this
     */
@@ -557,7 +557,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets targetClusterId
-    *  **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -569,7 +569,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets targetClusterId
     *
-    * @param string|null $targetClusterId **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string|null $targetClusterId **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -581,7 +581,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets targetClusterName
-    *  **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：目标集群名称。 **取值范围**：不涉及
     *
     * @return string|null
     */
@@ -593,7 +593,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets targetClusterName
     *
-    * @param string|null $targetClusterName **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string|null $targetClusterName **参数解释**：目标集群名称。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -605,7 +605,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupId
-    *  **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -617,7 +617,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupId
     *
-    * @param string|null $backupId **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string|null $backupId **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -629,7 +629,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupName
-    *  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份名称。 **取值范围**：不涉及
     *
     * @return string|null
     */
@@ -641,7 +641,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupName
     *
-    * @param string|null $backupName **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * @param string|null $backupName **参数解释**：备份名称。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -653,7 +653,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupJobId
-    *  **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -665,7 +665,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupJobId
     *
-    * @param string|null $backupJobId **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string|null $backupJobId **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -677,7 +677,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets errorMsg
-    *  **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
     *
     * @return string|null
     */
@@ -689,7 +689,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets errorMsg
     *
-    * @param string|null $errorMsg **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $errorMsg **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
     *
     * @return $this
     */
@@ -701,7 +701,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets startTime
-    *  **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    *  **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string
     */
@@ -713,7 +713,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets startTime
     *
-    * @param string $startTime **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * @param string $startTime **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -725,7 +725,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets endTime
-    *  **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
+    *  **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string|null
     */
@@ -737,7 +737,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets endTime
     *
-    * @param string|null $endTime **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
+    * @param string|null $endTime **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -749,7 +749,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets metadata
-    *  **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    *  **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseMapping[]|null
     */
@@ -761,7 +761,7 @@ class ShowBackupRestoreTaskResponse implements ModelInterface, ArrayAccess
     /**
     * Sets metadata
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseMapping[]|null $metadata **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseMapping[]|null $metadata **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
     *
     * @return $this
     */

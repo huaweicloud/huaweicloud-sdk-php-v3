@@ -16440,6 +16440,68 @@ class CodeArtsRepoClient extends Client
     }
 
     /**
+     * 创建用户个人的临时访问令牌
+     *
+     * 创建用户个人的临时访问令牌
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function createUsersImpersonationBearerToken($request)
+    {
+        return $this->createUsersImpersonationBearerTokenWithHttpInfo($request);
+    }
+
+    public function createUsersImpersonationBearerTokenWithHttpInfo($request)
+    {
+        $resourcePath = '/v4/users/impersonation-bearer-tokens';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['body'] !== null) {
+            $httpBody= $localVarParams['body'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                ['application/json']
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='POST',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\CodeArtsRepo\V4\Model\CreateUsersImpersonationBearerTokenResponse',
+            $requestType='\HuaweiCloud\SDK\CodeArtsRepo\V4\Model\CreateUsersImpersonationBearerTokenRequest');
+    }
+
+    /**
      * 删除ssh公钥
      *
      * 删除ssh公钥
@@ -16700,6 +16762,77 @@ class CodeArtsRepoClient extends Client
             $postParams=$formParams,
             $responseType='\HuaweiCloud\SDK\CodeArtsRepo\V4\Model\ListUserKeysResponse',
             $requestType='\HuaweiCloud\SDK\CodeArtsRepo\V4\Model\ListUserKeysRequest');
+    }
+
+    /**
+     * 获取用户个人的临时访问令牌
+     *
+     * 获取用户个人的临时访问令牌
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listUsersImpersonationBearerTokens($request)
+    {
+        return $this->listUsersImpersonationBearerTokensWithHttpInfo($request);
+    }
+
+    public function listUsersImpersonationBearerTokensWithHttpInfo($request)
+    {
+        $resourcePath = '/v4/users/impersonation-bearer-tokens';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['state'] !== null) {
+            $queryParams['state'] = $localVarParams['state'];
+        }
+        if ($localVarParams['search'] !== null) {
+            $queryParams['search'] = $localVarParams['search'];
+        }
+        if ($localVarParams['offset'] !== null) {
+            $queryParams['offset'] = $localVarParams['offset'];
+        }
+        if ($localVarParams['limit'] !== null) {
+            $queryParams['limit'] = $localVarParams['limit'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\CodeArtsRepo\V4\Model\ListUsersImpersonationBearerTokensResponse',
+            $requestType='\HuaweiCloud\SDK\CodeArtsRepo\V4\Model\ListUsersImpersonationBearerTokensRequest');
     }
 
     /**

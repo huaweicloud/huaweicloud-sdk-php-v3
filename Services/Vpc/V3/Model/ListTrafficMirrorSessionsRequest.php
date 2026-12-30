@@ -39,17 +39,17 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     */
     protected static $openAPITypes = [
             'projectId' => 'string',
-            'id' => 'string',
-            'name' => 'string',
-            'description' => 'string',
-            'trafficMirrorFilterId' => 'string',
-            'trafficMirrorTargetId' => 'string',
-            'trafficMirrorTargetType' => 'string',
-            'virtualNetworkId' => 'string',
-            'packetLength' => 'string',
-            'priority' => 'string',
-            'enabled' => 'string',
-            'type' => 'string',
+            'id' => 'string[]',
+            'name' => 'string[]',
+            'description' => 'string[]',
+            'trafficMirrorFilterId' => 'string[]',
+            'trafficMirrorTargetId' => 'string[]',
+            'trafficMirrorTargetType' => 'string[]',
+            'virtualNetworkId' => 'int[]',
+            'packetLength' => 'int[]',
+            'priority' => 'int[]',
+            'enabled' => 'bool',
+            'type' => 'string[]',
             'limit' => 'int',
             'marker' => 'string'
     ];
@@ -81,9 +81,9 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
         'trafficMirrorFilterId' => null,
         'trafficMirrorTargetId' => null,
         'trafficMirrorTargetType' => null,
-        'virtualNetworkId' => null,
-        'packetLength' => null,
-        'priority' => null,
+        'virtualNetworkId' => 'int32',
+        'packetLength' => 'int32',
+        'priority' => 'int32',
         'enabled' => null,
         'type' => null,
         'limit' => 'int32',
@@ -346,7 +346,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets id
     *  使用镜像会话ID过滤或排序
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getId()
     {
@@ -356,7 +356,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 使用镜像会话ID过滤或排序
+    * @param string[]|null $id 使用镜像会话ID过滤或排序
     *
     * @return $this
     */
@@ -370,7 +370,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets name
     *  使用镜像会话名称过滤或排序
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getName()
     {
@@ -380,7 +380,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets name
     *
-    * @param string|null $name 使用镜像会话名称过滤或排序
+    * @param string[]|null $name 使用镜像会话名称过滤或排序
     *
     * @return $this
     */
@@ -394,7 +394,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets description
     *  使用镜像会话描述过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getDescription()
     {
@@ -404,7 +404,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 使用镜像会话描述过滤
+    * @param string[]|null $description 使用镜像会话描述过滤
     *
     * @return $this
     */
@@ -418,7 +418,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets trafficMirrorFilterId
     *  使用筛选条件ID过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getTrafficMirrorFilterId()
     {
@@ -428,7 +428,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets trafficMirrorFilterId
     *
-    * @param string|null $trafficMirrorFilterId 使用筛选条件ID过滤
+    * @param string[]|null $trafficMirrorFilterId 使用筛选条件ID过滤
     *
     * @return $this
     */
@@ -442,7 +442,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets trafficMirrorTargetId
     *  使用镜像目的ID过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getTrafficMirrorTargetId()
     {
@@ -452,7 +452,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets trafficMirrorTargetId
     *
-    * @param string|null $trafficMirrorTargetId 使用镜像目的ID过滤
+    * @param string[]|null $trafficMirrorTargetId 使用镜像目的ID过滤
     *
     * @return $this
     */
@@ -466,7 +466,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets trafficMirrorTargetType
     *  使用镜像目的类型过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getTrafficMirrorTargetType()
     {
@@ -476,7 +476,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets trafficMirrorTargetType
     *
-    * @param string|null $trafficMirrorTargetType 使用镜像目的类型过滤
+    * @param string[]|null $trafficMirrorTargetType 使用镜像目的类型过滤
     *
     * @return $this
     */
@@ -490,7 +490,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets virtualNetworkId
     *  使用VNI过滤
     *
-    * @return string|null
+    * @return int[]|null
     */
     public function getVirtualNetworkId()
     {
@@ -500,7 +500,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets virtualNetworkId
     *
-    * @param string|null $virtualNetworkId 使用VNI过滤
+    * @param int[]|null $virtualNetworkId 使用VNI过滤
     *
     * @return $this
     */
@@ -514,7 +514,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets packetLength
     *  使用最大传输单元MTU过滤
     *
-    * @return string|null
+    * @return int[]|null
     */
     public function getPacketLength()
     {
@@ -524,7 +524,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets packetLength
     *
-    * @param string|null $packetLength 使用最大传输单元MTU过滤
+    * @param int[]|null $packetLength 使用最大传输单元MTU过滤
     *
     * @return $this
     */
@@ -538,7 +538,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets priority
     *  使用镜像会话优先级过滤
     *
-    * @return string|null
+    * @return int[]|null
     */
     public function getPriority()
     {
@@ -548,7 +548,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets priority
     *
-    * @param string|null $priority 使用镜像会话优先级过滤
+    * @param int[]|null $priority 使用镜像会话优先级过滤
     *
     * @return $this
     */
@@ -562,7 +562,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets enabled
     *  使用enabled过滤
     *
-    * @return string|null
+    * @return bool|null
     */
     public function getEnabled()
     {
@@ -572,7 +572,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets enabled
     *
-    * @param string|null $enabled 使用enabled过滤
+    * @param bool|null $enabled 使用enabled过滤
     *
     * @return $this
     */
@@ -586,7 +586,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     * Gets type
     *  使用镜像源类型过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getType()
     {
@@ -596,7 +596,7 @@ class ListTrafficMirrorSessionsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string|null $type 使用镜像源类型过滤
+    * @param string[]|null $type 使用镜像源类型过滤
     *
     * @return $this
     */

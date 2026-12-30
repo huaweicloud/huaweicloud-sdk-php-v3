@@ -21,16 +21,16 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * backupId  **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * description  **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * backupStatus  **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
-    * backupSize  **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
-    * createTime  **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
-    * backupSource  **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
-    * taskId  **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * description  **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
+    * backupStatus  **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
+    * backupSize  **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
+    * createTime  **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
+    * backupSource  **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
+    * taskId  **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -51,16 +51,16 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * backupId  **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * description  **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * backupStatus  **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
-    * backupSize  **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
-    * createTime  **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
-    * backupSource  **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
-    * taskId  **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * description  **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
+    * backupStatus  **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
+    * backupSize  **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
+    * createTime  **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
+    * backupSource  **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
+    * taskId  **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -102,16 +102,16 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * backupId  **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * description  **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * backupStatus  **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
-    * backupSize  **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
-    * createTime  **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
-    * backupSource  **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
-    * taskId  **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * description  **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
+    * backupStatus  **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
+    * backupSize  **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
+    * createTime  **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
+    * backupSource  **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
+    * taskId  **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -132,16 +132,16 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * backupId  **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * description  **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * backupStatus  **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
-    * backupSize  **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
-    * createTime  **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
-    * backupSource  **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
-    * taskId  **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * description  **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
+    * backupStatus  **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
+    * backupSize  **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
+    * createTime  **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
+    * backupSource  **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
+    * taskId  **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -162,16 +162,16 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * backupId  **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * backupName  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
-    * description  **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
-    * backupStatus  **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
-    * backupSize  **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
-    * createTime  **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
-    * endTime  **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
-    * backupSource  **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
-    * taskId  **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    * backupId  **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * backupName  **参数解释**：备份名称。 **取值范围**：不涉及
+    * description  **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
+    * backupStatus  **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
+    * backupSize  **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
+    * createTime  **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
+    * endTime  **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
+    * backupSource  **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
+    * taskId  **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
+    * databaseObjects  **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -411,7 +411,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupId
-    *  **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
     *
     * @return string
     */
@@ -423,7 +423,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupId
     *
-    * @param string $backupId **参数解释**：备份ID，取自查询备份列表接口返回的 backup_list[].backup_id。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $backupId **参数解释**：备份ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -435,7 +435,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupName
-    *  **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份名称。 **取值范围**：不涉及
     *
     * @return string
     */
@@ -447,7 +447,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupName
     *
-    * @param string $backupName **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * @param string $backupName **参数解释**：备份名称。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -459,7 +459,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets description
-    *  **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
     *
     * @return string|null
     */
@@ -471,7 +471,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description **参数解释**：备份描述。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+    * @param string|null $description **参数解释**：备份描述。 **取值范围**：长度0-255个字符。
     *
     * @return $this
     */
@@ -483,7 +483,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupStatus
-    *  **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
+    *  **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
     *
     * @return string
     */
@@ -495,7 +495,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupStatus
     *
-    * @param string $backupStatus **参数解释**：备份状态。 **约束限制**：不涉及。 **取值范围**：BACKUPING（备份中）、AVAILABLE（已就绪）、UNAVAILABLE（不可用）。 **默认取值**：创建备份时写入 BACKUPING。
+    * @param string $backupStatus **参数解释**：备份状态。 **取值范围**： - BACKUPING：备份中 - AVAILABLE：已就绪 - UNAVAILABLE：不可用
     *
     * @return $this
     */
@@ -507,7 +507,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupSize
-    *  **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
+    *  **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
     *
     * @return int|null
     */
@@ -519,7 +519,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupSize
     *
-    * @param int|null $backupSize **参数解释**：备份占用大小，单位字节。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数，由各备份对象大小累加得出。 **默认取值**：不涉及，非 AVAILABLE 状态不返回。
+    * @param int|null $backupSize **参数解释**：备份占用大小，单位字节。 **取值范围**：大于等于0的整数，由各备份对象大小累加得出。
     *
     * @return $this
     */
@@ -531,7 +531,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets createTime
-    *  **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    *  **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string
     */
@@ -543,7 +543,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets createTime
     *
-    * @param string $createTime **参数解释**：备份创建时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+    * @param string $createTime **参数解释**：备份创建时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -555,7 +555,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets endTime
-    *  **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
+    *  **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return string|null
     */
@@ -567,7 +567,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets endTime
     *
-    * @param string|null $endTime **参数解释**：备份完成时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，备份未完成时不返回该字段。
+    * @param string|null $endTime **参数解释**：备份完成时间。 **取值范围**：符合date-time格式的UTC时间。
     *
     * @return $this
     */
@@ -579,7 +579,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets backupSource
-    *  **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
+    *  **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
     *
     * @return string|null
     */
@@ -591,7 +591,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets backupSource
     *
-    * @param string|null $backupSource **参数解释**：备份来源。 **约束限制**：不涉及。 **取值范围**：AUTO、MANUAL。 **默认取值**：不涉及。
+    * @param string|null $backupSource **参数解释**：备份来源。 **取值范围**： - AUTO：自动备份 - MANUAL：手动备份
     *
     * @return $this
     */
@@ -603,7 +603,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskId
-    *  **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -615,7 +615,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets taskId
     *
-    * @param string|null $taskId **参数解释**：关联的备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string|null $taskId **参数解释**：关联的备份任务ID。 **取值范围**：由英文字母、数字及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -627,7 +627,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets databaseObjects
-    *  **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    *  **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseObject[]
     */
@@ -639,7 +639,7 @@ class ShowBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets databaseObjects
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseObject[] $databaseObjects **参数解释**：备份包含的数据库对象列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupDatabaseObject[] $databaseObjects **参数解释**：备份包含的数据库对象列表。 **取值范围**：不涉及
     *
     * @return $this
     */

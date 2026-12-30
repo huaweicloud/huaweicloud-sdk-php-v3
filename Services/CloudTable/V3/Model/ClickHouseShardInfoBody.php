@@ -20,15 +20,15 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * firstNodeIp  **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * secondNodeIp  **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
-    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * firstNodeIp  **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
+    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
+    * secondNodeIp  **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
+    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
+    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @var string[]
     */
@@ -46,15 +46,15 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * firstNodeIp  **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * secondNodeIp  **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
-    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * firstNodeIp  **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
+    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
+    * secondNodeIp  **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
+    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
+    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @var string[]
     */
@@ -93,15 +93,15 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * firstNodeIp  **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * secondNodeIp  **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
-    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * firstNodeIp  **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
+    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
+    * secondNodeIp  **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
+    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
+    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @var string[]
     */
@@ -119,15 +119,15 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * firstNodeIp  **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * secondNodeIp  **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
-    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * firstNodeIp  **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
+    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
+    * secondNodeIp  **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
+    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
+    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @var string[]
     */
@@ -145,15 +145,15 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * firstNodeIp  **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
-    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * secondNodeIp  **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
-    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * firstNodeIp  **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * firstNodeName  **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
+    * firstNodeId  **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
+    * secondNodeIp  **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
+    * secondNodeName  **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
+    * secondNodeId  **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
+    * isLastDecommissed  **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * isTargetNode  **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @var string[]
     */
@@ -334,7 +334,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets firstNodeIp
-    *  **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+    *  **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
     *
     * @return string
     */
@@ -346,7 +346,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets firstNodeIp
     *
-    * @param string $firstNodeIp **参数解释**：分片第一个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+    * @param string $firstNodeIp **参数解释**：分片第一个节点的IP。 **取值范围**：IPv4点分十进制地址。
     *
     * @return $this
     */
@@ -358,7 +358,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets firstNodeName
-    *  **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
     *
     * @return string
     */
@@ -370,7 +370,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets firstNodeName
     *
-    * @param string $firstNodeName **参数解释**：分片第一个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+    * @param string $firstNodeName **参数解释**：分片第一个节点的节点名。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -382,7 +382,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets firstNodeId
-    *  **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
     *
     * @return string
     */
@@ -394,7 +394,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets firstNodeId
     *
-    * @param string $firstNodeId **参数解释**：分片第一个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $firstNodeId **参数解释**：分片第一个节点的实例ID。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -406,7 +406,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets secondNodeIp
-    *  **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
+    *  **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
     *
     * @return string|null
     */
@@ -418,7 +418,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets secondNodeIp
     *
-    * @param string|null $secondNodeIp **参数解释**：分片第二个节点的 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及，单副本部署不返回。
+    * @param string|null $secondNodeIp **参数解释**：分片第二个节点的IP。 **取值范围**：IPv4点分十进制地址。
     *
     * @return $this
     */
@@ -430,7 +430,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets secondNodeName
-    *  **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
+    *  **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
     *
     * @return string|null
     */
@@ -442,7 +442,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets secondNodeName
     *
-    * @param string|null $secondNodeName **参数解释**：分片第二个节点的节点名。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及，单副本部署不返回。
+    * @param string|null $secondNodeName **参数解释**：分片第二个节点的节点名。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -454,7 +454,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets secondNodeId
-    *  **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
+    *  **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
     *
     * @return string|null
     */
@@ -466,7 +466,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets secondNodeId
     *
-    * @param string|null $secondNodeId **参数解释**：分片第二个节点的实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，单副本部署不返回。
+    * @param string|null $secondNodeId **参数解释**：分片第二个节点的实例ID。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -478,7 +478,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets lastDecommissedStatus
-    *  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
+    *  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @return string|null
     */
@@ -490,7 +490,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets lastDecommissedStatus
     *
-    * @param string|null $lastDecommissedStatus **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：100（缩容中）、150（等待校验）、200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及，无缩容记录时为空串。
+    * @param string|null $lastDecommissedStatus **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @return $this
     */
@@ -502,7 +502,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets isLastDecommissed
-    *  **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    *  **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
     *
     * @return bool|null
     */
@@ -514,7 +514,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets isLastDecommissed
     *
-    * @param bool|null $isLastDecommissed **参数解释**：该分片节点是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * @param bool|null $isLastDecommissed **参数解释**：该分片节点是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
     *
     * @return $this
     */
@@ -526,7 +526,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets isTargetNode
-    *  **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    *  **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @return bool|null
     */
@@ -538,7 +538,7 @@ class ClickHouseShardInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets isTargetNode
     *
-    * @param bool|null $isTargetNode **参数解释**：该分片节点是否为缩容的目标节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * @param bool|null $isTargetNode **参数解释**：该分片节点是否为缩容的目标节点。 **取值范围**： - true：缩容的目标节点 - false：非缩容的目标节点
     *
     * @return $this
     */

@@ -20,12 +20,12 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * flavor  **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
-    * cpu  **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
-    * memoryGb  **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
-    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
-    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
-    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    * flavor  **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
+    * cpu  **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
+    * memoryGb  **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
+    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
+    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
+    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @var string[]
     */
@@ -40,12 +40,12 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * flavor  **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
-    * cpu  **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
-    * memoryGb  **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
-    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
-    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
-    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    * flavor  **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
+    * cpu  **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
+    * memoryGb  **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
+    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
+    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
+    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @var string[]
     */
@@ -81,12 +81,12 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * flavor  **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
-    * cpu  **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
-    * memoryGb  **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
-    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
-    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
-    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    * flavor  **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
+    * cpu  **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
+    * memoryGb  **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
+    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
+    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
+    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @var string[]
     */
@@ -101,12 +101,12 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * flavor  **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
-    * cpu  **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
-    * memoryGb  **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
-    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
-    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
-    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    * flavor  **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
+    * cpu  **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
+    * memoryGb  **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
+    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
+    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
+    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @var string[]
     */
@@ -121,12 +121,12 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * flavor  **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
-    * cpu  **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
-    * memoryGb  **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
-    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
-    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
-    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    * flavor  **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
+    * cpu  **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
+    * memoryGb  **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
+    * flavorDiskType  **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
+    * volumeSizeRange  **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
+    * azStatus  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @var string[]
     */
@@ -289,7 +289,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets flavor
-    *  **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
+    *  **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     *
     * @return string
     */
@@ -301,7 +301,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Sets flavor
     *
-    * @param string $flavor **参数解释**：节点规格，与创建集群请求中 cluster_instance_info.flavor 取值一致，可直接展示，例如 8U32G 表示 8 核 32 GB。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，只允许字母与数字。 **默认取值**：不涉及。
+    * @param string $flavor **参数解释**：节点规格，可直接展示，例如8U32G表示8核32GB。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     *
     * @return $this
     */
@@ -313,7 +313,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets cpu
-    *  **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
+    *  **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
     *
     * @return int
     */
@@ -325,7 +325,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Sets cpu
     *
-    * @param int $cpu **参数解释**：vCPU 核数，用于按规格大小排序或筛选。 **约束限制**：不涉及。 **取值范围**：1-1024。 **默认取值**：不涉及。
+    * @param int $cpu **参数解释**：vCPU核数，用于按规格大小排序或筛选。 **取值范围**：1-1024。
     *
     * @return $this
     */
@@ -337,7 +337,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets memoryGb
-    *  **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
+    *  **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
     *
     * @return int
     */
@@ -349,7 +349,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Sets memoryGb
     *
-    * @param int $memoryGb **参数解释**：内存大小，单位 GB，与 cpu 共同构成 flavor。 **约束限制**：不涉及。 **取值范围**：1-8192。 **默认取值**：不涉及。
+    * @param int $memoryGb **参数解释**：内存大小，单位GB，与cpu共同构成flavor。 **取值范围**：1-8192。
     *
     * @return $this
     */
@@ -361,7 +361,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets flavorDiskType
-    *  **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
+    *  **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
     *
     * @return string
     */
@@ -373,7 +373,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Sets flavorDiskType
     *
-    * @param string $flavorDiskType **参数解释**：存储类型，对应页面上的存储类型选项，与创建集群请求中 feature_map.flavor_disk_type 取值一致。 **约束限制**：不涉及。 **取值范围**：evs_type（云存储）。 **默认取值**：不涉及。
+    * @param string $flavorDiskType **参数解释**：存储类型，对应页面上的存储类型选项。 **取值范围**：evs_type：云存储。
     *
     * @return $this
     */
@@ -385,7 +385,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets volumeSizeRange
-    *  **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
+    *  **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
     *
     * @return string
     */
@@ -397,7 +397,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Sets volumeSizeRange
     *
-    * @param string $volumeSizeRange **参数解释**：单节点磁盘容量的可选范围，单位 GB，与创建集群请求中 cluster_instance_info.volume_size 对应。 **约束限制**：不涉及。规格在该区间内自由取值。 **取值范围**：形如 40-32000 的区间字符串。 **默认取值**：不涉及。
+    * @param string $volumeSizeRange **参数解释**：单节点磁盘容量的可选范围，单位GB。 **取值范围**：例如“40-32000”的区间字符串。
     *
     * @return $this
     */
@@ -409,7 +409,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets azStatus
-    *  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    *  **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @return map[string,string][]
     */
@@ -421,7 +421,7 @@ class FlavorDetail implements ModelInterface, ArrayAccess
     /**
     * Sets azStatus
     *
-    * @param map[string,string][] $azStatus **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **约束限制**：不涉及。数组覆盖本区域全部可用区，未返回该规格的可用区状态为 sellout。 **取值范围**：数组元素个数 1-64；值取 normal（可售）、sellout（当前不可售）。 **默认取值**：不涉及。
+    * @param map[string,string][] $azStatus **参数解释**：该规格在本区域各可用区的售卖状态，每个元素是以可用区编码为键、售卖状态为值的对象。 **取值范围**：数组元素个数1-64。 - normal：可售 - sellout：当前不可售
     *
     * @return $this
     */

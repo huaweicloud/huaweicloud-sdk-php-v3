@@ -21,9 +21,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * lastDays  **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
     * beginTime  **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
     * endTime  **参数解释**: 结束时间，13位时间戳 **约束限制**: 需大于等于begin_time，未传begin_time时默认从时间戳0开始查询 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
+    * lastDays  **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
     * category  **参数解释**: 事件类别 **约束限制**: 不涉及 **取值范围**: - host：主机安全事件 - container：容器安全事件 - serverless：serverless - ai：AI Defender  **默认取值**: host
     * hostName  **参数解释**: 服务器名称 **约束限制**: 不涉及 **取值范围**: 字符长度1-256位 **默认取值**: 不涉及
     * hostId  **参数解释**: 服务器的唯一标识ID **约束限制**: 不涉及 **取值范围**: 字符长度1-64位 **默认取值**: 不涉及
@@ -47,9 +47,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     */
     protected static $openAPITypes = [
             'enterpriseProjectId' => 'string',
-            'lastDays' => 'int',
             'beginTime' => 'int',
             'endTime' => 'int',
+            'lastDays' => 'int',
             'category' => 'string',
             'hostName' => 'string',
             'hostId' => 'string',
@@ -73,9 +73,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * lastDays  **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
     * beginTime  **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
     * endTime  **参数解释**: 结束时间，13位时间戳 **约束限制**: 需大于等于begin_time，未传begin_time时默认从时间戳0开始查询 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
+    * lastDays  **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
     * category  **参数解释**: 事件类别 **约束限制**: 不涉及 **取值范围**: - host：主机安全事件 - container：容器安全事件 - serverless：serverless - ai：AI Defender  **默认取值**: host
     * hostName  **参数解释**: 服务器名称 **约束限制**: 不涉及 **取值范围**: 字符长度1-256位 **默认取值**: 不涉及
     * hostId  **参数解释**: 服务器的唯一标识ID **约束限制**: 不涉及 **取值范围**: 字符长度1-64位 **默认取值**: 不涉及
@@ -99,9 +99,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     */
     protected static $openAPIFormats = [
         'enterpriseProjectId' => null,
-        'lastDays' => 'int32',
         'beginTime' => 'int64',
         'endTime' => 'int64',
+        'lastDays' => 'int32',
         'category' => null,
         'hostName' => null,
         'hostId' => null,
@@ -146,9 +146,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * lastDays  **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
     * beginTime  **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
     * endTime  **参数解释**: 结束时间，13位时间戳 **约束限制**: 需大于等于begin_time，未传begin_time时默认从时间戳0开始查询 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
+    * lastDays  **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
     * category  **参数解释**: 事件类别 **约束限制**: 不涉及 **取值范围**: - host：主机安全事件 - container：容器安全事件 - serverless：serverless - ai：AI Defender  **默认取值**: host
     * hostName  **参数解释**: 服务器名称 **约束限制**: 不涉及 **取值范围**: 字符长度1-256位 **默认取值**: 不涉及
     * hostId  **参数解释**: 服务器的唯一标识ID **约束限制**: 不涉及 **取值范围**: 字符长度1-64位 **默认取值**: 不涉及
@@ -172,9 +172,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     */
     protected static $attributeMap = [
             'enterpriseProjectId' => 'enterprise_project_id',
-            'lastDays' => 'last_days',
             'beginTime' => 'begin_time',
             'endTime' => 'end_time',
+            'lastDays' => 'last_days',
             'category' => 'category',
             'hostName' => 'host_name',
             'hostId' => 'host_id',
@@ -198,9 +198,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * lastDays  **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
     * beginTime  **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
     * endTime  **参数解释**: 结束时间，13位时间戳 **约束限制**: 需大于等于begin_time，未传begin_time时默认从时间戳0开始查询 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
+    * lastDays  **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
     * category  **参数解释**: 事件类别 **约束限制**: 不涉及 **取值范围**: - host：主机安全事件 - container：容器安全事件 - serverless：serverless - ai：AI Defender  **默认取值**: host
     * hostName  **参数解释**: 服务器名称 **约束限制**: 不涉及 **取值范围**: 字符长度1-256位 **默认取值**: 不涉及
     * hostId  **参数解释**: 服务器的唯一标识ID **约束限制**: 不涉及 **取值范围**: 字符长度1-64位 **默认取值**: 不涉及
@@ -224,9 +224,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     */
     protected static $setters = [
             'enterpriseProjectId' => 'setEnterpriseProjectId',
-            'lastDays' => 'setLastDays',
             'beginTime' => 'setBeginTime',
             'endTime' => 'setEndTime',
+            'lastDays' => 'setLastDays',
             'category' => 'setCategory',
             'hostName' => 'setHostName',
             'hostId' => 'setHostId',
@@ -250,9 +250,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * enterpriseProjectId  **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。
-    * lastDays  **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
     * beginTime  **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
     * endTime  **参数解释**: 结束时间，13位时间戳 **约束限制**: 需大于等于begin_time，未传begin_time时默认从时间戳0开始查询 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
+    * lastDays  **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
     * category  **参数解释**: 事件类别 **约束限制**: 不涉及 **取值范围**: - host：主机安全事件 - container：容器安全事件 - serverless：serverless - ai：AI Defender  **默认取值**: host
     * hostName  **参数解释**: 服务器名称 **约束限制**: 不涉及 **取值范围**: 字符长度1-256位 **默认取值**: 不涉及
     * hostId  **参数解释**: 服务器的唯一标识ID **约束限制**: 不涉及 **取值范围**: 字符长度1-64位 **默认取值**: 不涉及
@@ -276,9 +276,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     */
     protected static $getters = [
             'enterpriseProjectId' => 'getEnterpriseProjectId',
-            'lastDays' => 'getLastDays',
             'beginTime' => 'getBeginTime',
             'endTime' => 'getEndTime',
+            'lastDays' => 'getLastDays',
             'category' => 'getCategory',
             'hostName' => 'getHostName',
             'hostId' => 'getHostId',
@@ -358,9 +358,9 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['enterpriseProjectId'] = isset($data['enterpriseProjectId']) ? $data['enterpriseProjectId'] : null;
-        $this->container['lastDays'] = isset($data['lastDays']) ? $data['lastDays'] : null;
         $this->container['beginTime'] = isset($data['beginTime']) ? $data['beginTime'] : null;
         $this->container['endTime'] = isset($data['endTime']) ? $data['endTime'] : null;
+        $this->container['lastDays'] = isset($data['lastDays']) ? $data['lastDays'] : null;
         $this->container['category'] = isset($data['category']) ? $data['category'] : null;
         $this->container['hostName'] = isset($data['hostName']) ? $data['hostName'] : null;
         $this->container['hostId'] = isset($data['hostId']) ? $data['hostId'] : null;
@@ -398,12 +398,6 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
             if (!is_null($this->container['enterpriseProjectId']) && !preg_match("/^.*$/", $this->container['enterpriseProjectId'])) {
                 $invalidProperties[] = "invalid value for 'enterpriseProjectId', must be conform to the pattern /^.*$/.";
             }
-            if (!is_null($this->container['lastDays']) && ($this->container['lastDays'] > 30)) {
-                $invalidProperties[] = "invalid value for 'lastDays', must be smaller than or equal to 30.";
-            }
-            if (!is_null($this->container['lastDays']) && ($this->container['lastDays'] < 1)) {
-                $invalidProperties[] = "invalid value for 'lastDays', must be bigger than or equal to 1.";
-            }
             if (!is_null($this->container['beginTime']) && ($this->container['beginTime'] > 9223372036854775807)) {
                 $invalidProperties[] = "invalid value for 'beginTime', must be smaller than or equal to 9223372036854775807.";
             }
@@ -415,6 +409,12 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
             }
             if (!is_null($this->container['endTime']) && ($this->container['endTime'] < 0)) {
                 $invalidProperties[] = "invalid value for 'endTime', must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['lastDays']) && ($this->container['lastDays'] > 30)) {
+                $invalidProperties[] = "invalid value for 'lastDays', must be smaller than or equal to 30.";
+            }
+            if (!is_null($this->container['lastDays']) && ($this->container['lastDays'] < 1)) {
+                $invalidProperties[] = "invalid value for 'lastDays', must be bigger than or equal to 1.";
             }
             if (!is_null($this->container['hostName']) && (mb_strlen($this->container['hostName']) > 256)) {
                 $invalidProperties[] = "invalid value for 'hostName', the character length must be smaller than or equal to 256.";
@@ -551,30 +551,6 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets lastDays
-    *  **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
-    *
-    * @return int|null
-    */
-    public function getLastDays()
-    {
-        return $this->container['lastDays'];
-    }
-
-    /**
-    * Sets lastDays
-    *
-    * @param int|null $lastDays **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及
-    *
-    * @return $this
-    */
-    public function setLastDays($lastDays)
-    {
-        $this->container['lastDays'] = $lastDays;
-        return $this;
-    }
-
-    /**
     * Gets beginTime
     *  **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及
     *
@@ -619,6 +595,30 @@ class ShowEventStatisticsRequest implements ModelInterface, ArrayAccess
     public function setEndTime($endTime)
     {
         $this->container['endTime'] = $endTime;
+        return $this;
+    }
+
+    /**
+    * Gets lastDays
+    *  **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
+    *
+    * @return int|null
+    */
+    public function getLastDays()
+    {
+        return $this->container['lastDays'];
+    }
+
+    /**
+    * Sets lastDays
+    *
+    * @param int|null $lastDays **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及
+    *
+    * @return $this
+    */
+    public function setLastDays($lastDays)
+    {
+        $this->container['lastDays'] = $lastDays;
         return $this;
     }
 

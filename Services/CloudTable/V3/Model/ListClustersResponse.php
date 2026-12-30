@@ -21,8 +21,8 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * totalCount  **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * clusters  **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * totalCount  **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
+    * clusters  **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -35,8 +35,8 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * totalCount  **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * clusters  **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * totalCount  **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
+    * clusters  **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -70,8 +70,8 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * totalCount  **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * clusters  **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * totalCount  **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
+    * clusters  **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -84,8 +84,8 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * totalCount  **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * clusters  **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * totalCount  **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
+    * clusters  **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -98,8 +98,8 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * totalCount  **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
-    * clusters  **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * totalCount  **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
+    * clusters  **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -209,7 +209,7 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets totalCount
-    *  **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+    *  **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
     *
     * @return int|null
     */
@@ -221,7 +221,7 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets totalCount
     *
-    * @param int|null $totalCount **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+    * @param int|null $totalCount **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
     *
     * @return $this
     */
@@ -233,7 +233,7 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets clusters
-    *  **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    *  **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\ClusterSummary[]|null
     */
@@ -245,7 +245,7 @@ class ListClustersResponse implements ModelInterface, ArrayAccess
     /**
     * Sets clusters
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClusterSummary[]|null $clusters **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClusterSummary[]|null $clusters **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
     *
     * @return $this
     */

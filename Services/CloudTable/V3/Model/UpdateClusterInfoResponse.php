@@ -21,7 +21,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * jobId  **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    * jobId  **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -33,7 +33,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * jobId  **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    * jobId  **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -66,7 +66,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * jobId  **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    * jobId  **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -78,7 +78,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * jobId  **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    * jobId  **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -90,7 +90,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * jobId  **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    * jobId  **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -201,7 +201,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets jobId
-    *  **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    *  **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -213,7 +213,7 @@ class UpdateClusterInfoResponse implements ModelInterface, ArrayAccess
     /**
     * Sets jobId
     *
-    * @param string|null $jobId **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+    * @param string|null $jobId **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
     *
     * @return $this
     */

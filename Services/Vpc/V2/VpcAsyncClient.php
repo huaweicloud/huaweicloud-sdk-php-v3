@@ -2236,6 +2236,9 @@ class VpcAsyncClient extends Client
         if ($localVarParams['enterpriseProjectId'] !== null) {
             $queryParams['enterprise_project_id'] = $localVarParams['enterpriseProjectId'];
         }
+        if ($localVarParams['remoteAddressGroupId'] !== null) {
+            $queryParams['remote_address_group_id'] = $localVarParams['remoteAddressGroupId'];
+        }
         if ($localVarParams['projectId'] !== null) {
             $pathParams['project_id'] = $localVarParams['projectId'];
         }

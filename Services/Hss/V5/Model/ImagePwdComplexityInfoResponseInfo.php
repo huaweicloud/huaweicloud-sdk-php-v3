@@ -25,7 +25,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-65535位
     * imageVersion  **参数解释**: 镜像版本名称 **取值范围**: 字符长度0-256位
     * imageType  **参数解释**: 仓库镜像类型 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - cicd : cicd镜像。 - harbor ：Harbor仓库镜像。 - registry : 仓库镜像。
-    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     * minLength  **参数解释**： 口令最小长度 **取值范围**： - true：是。 - false：否。
     * uppercaseLetter  **参数解释**： 大写字母 **取值范围**： - true：是。 - false：否。
     * lowercaseLetter  **参数解释**： 小写字母 **取值范围**： - true：是。 - false：否。
@@ -57,7 +57,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-65535位
     * imageVersion  **参数解释**: 镜像版本名称 **取值范围**: 字符长度0-256位
     * imageType  **参数解释**: 仓库镜像类型 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - cicd : cicd镜像。 - harbor ：Harbor仓库镜像。 - registry : 仓库镜像。
-    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     * minLength  **参数解释**： 口令最小长度 **取值范围**： - true：是。 - false：否。
     * uppercaseLetter  **参数解释**： 大写字母 **取值范围**： - true：是。 - false：否。
     * lowercaseLetter  **参数解释**： 小写字母 **取值范围**： - true：是。 - false：否。
@@ -110,7 +110,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-65535位
     * imageVersion  **参数解释**: 镜像版本名称 **取值范围**: 字符长度0-256位
     * imageType  **参数解释**: 仓库镜像类型 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - cicd : cicd镜像。 - harbor ：Harbor仓库镜像。 - registry : 仓库镜像。
-    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     * minLength  **参数解释**： 口令最小长度 **取值范围**： - true：是。 - false：否。
     * uppercaseLetter  **参数解释**： 大写字母 **取值范围**： - true：是。 - false：否。
     * lowercaseLetter  **参数解释**： 小写字母 **取值范围**： - true：是。 - false：否。
@@ -142,7 +142,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-65535位
     * imageVersion  **参数解释**: 镜像版本名称 **取值范围**: 字符长度0-256位
     * imageType  **参数解释**: 仓库镜像类型 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - cicd : cicd镜像。 - harbor ：Harbor仓库镜像。 - registry : 仓库镜像。
-    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     * minLength  **参数解释**： 口令最小长度 **取值范围**： - true：是。 - false：否。
     * uppercaseLetter  **参数解释**： 大写字母 **取值范围**： - true：是。 - false：否。
     * lowercaseLetter  **参数解释**： 小写字母 **取值范围**： - true：是。 - false：否。
@@ -174,7 +174,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
     * imageName  **参数解释**: 镜像名称 **取值范围**: 字符长度0-65535位
     * imageVersion  **参数解释**: 镜像版本名称 **取值范围**: 字符长度0-256位
     * imageType  **参数解释**: 仓库镜像类型 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - cicd : cicd镜像。 - harbor ：Harbor仓库镜像。 - registry : 仓库镜像。
-    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    * latestScanTime  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     * minLength  **参数解释**： 口令最小长度 **取值范围**： - true：是。 - false：否。
     * uppercaseLetter  **参数解释**： 大写字母 **取值范围**： - true：是。 - false：否。
     * lowercaseLetter  **参数解释**： 小写字母 **取值范围**： - true：是。 - false：否。
@@ -318,8 +318,8 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
             if (!is_null($this->container['imageType']) && (mb_strlen($this->container['imageType']) < 1)) {
                 $invalidProperties[] = "invalid value for 'imageType', the character length must be bigger than or equal to 1.";
             }
-            if (!is_null($this->container['latestScanTime']) && ($this->container['latestScanTime'] > 2147483647)) {
-                $invalidProperties[] = "invalid value for 'latestScanTime', must be smaller than or equal to 2147483647.";
+            if (!is_null($this->container['latestScanTime']) && ($this->container['latestScanTime'] > 9223372036854775807)) {
+                $invalidProperties[] = "invalid value for 'latestScanTime', must be smaller than or equal to 9223372036854775807.";
             }
             if (!is_null($this->container['latestScanTime']) && ($this->container['latestScanTime'] < 0)) {
                 $invalidProperties[] = "invalid value for 'latestScanTime', must be bigger than or equal to 0.";
@@ -466,7 +466,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
 
     /**
     * Gets latestScanTime
-    *  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    *  **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     *
     * @return int|null
     */
@@ -478,7 +478,7 @@ class ImagePwdComplexityInfoResponseInfo implements ModelInterface, ArrayAccess
     /**
     * Sets latestScanTime
     *
-    * @param int|null $latestScanTime **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647
+    * @param int|null $latestScanTime **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807
     *
     * @return $this
     */

@@ -20,10 +20,10 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * featureKey  **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * required  **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
-    * valueType  **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
-    * allowedValues  **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    * featureKey  **参数解释**：feature_map的键名。 **取值范围**：不涉及
+    * required  **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
+    * valueType  **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
+    * allowedValues  **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @var string[]
     */
@@ -36,10 +36,10 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * featureKey  **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * required  **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
-    * valueType  **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
-    * allowedValues  **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    * featureKey  **参数解释**：feature_map的键名。 **取值范围**：不涉及
+    * required  **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
+    * valueType  **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
+    * allowedValues  **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @var string[]
     */
@@ -73,10 +73,10 @@ class FeatureSpec implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * featureKey  **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * required  **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
-    * valueType  **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
-    * allowedValues  **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    * featureKey  **参数解释**：feature_map的键名。 **取值范围**：不涉及
+    * required  **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
+    * valueType  **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
+    * allowedValues  **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @var string[]
     */
@@ -89,10 +89,10 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * featureKey  **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * required  **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
-    * valueType  **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
-    * allowedValues  **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    * featureKey  **参数解释**：feature_map的键名。 **取值范围**：不涉及
+    * required  **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
+    * valueType  **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
+    * allowedValues  **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @var string[]
     */
@@ -105,10 +105,10 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * featureKey  **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * required  **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
-    * valueType  **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
-    * allowedValues  **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    * featureKey  **参数解释**：feature_map的键名。 **取值范围**：不涉及
+    * required  **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
+    * valueType  **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
+    * allowedValues  **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @var string[]
     */
@@ -277,7 +277,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets featureKey
-    *  **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：feature_map的键名。 **取值范围**：不涉及
     *
     * @return string
     */
@@ -289,7 +289,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
     /**
     * Sets featureKey
     *
-    * @param string $featureKey **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $featureKey **参数解释**：feature_map的键名。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -301,7 +301,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets required
-    *  **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
+    *  **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
     *
     * @return string
     */
@@ -313,7 +313,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
     /**
     * Sets required
     *
-    * @param string $required **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
+    * @param string $required **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
     *
     * @return $this
     */
@@ -325,7 +325,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets valueType
-    *  **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
+    *  **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
     *
     * @return string
     */
@@ -337,7 +337,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
     /**
     * Sets valueType
     *
-    * @param string $valueType **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
+    * @param string $valueType **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
     *
     * @return $this
     */
@@ -349,7 +349,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
 
     /**
     * Gets allowedValues
-    *  **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    *  **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @return string[]
     */
@@ -361,7 +361,7 @@ class FeatureSpec implements ModelInterface, ArrayAccess
     /**
     * Sets allowedValues
     *
-    * @param string[] $allowedValues **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+    * @param string[] $allowedValues **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
     *
     * @return $this
     */

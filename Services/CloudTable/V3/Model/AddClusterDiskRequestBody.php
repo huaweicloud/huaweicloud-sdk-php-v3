@@ -20,8 +20,8 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
-    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
+    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
-    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
+    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
-    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
+    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
-    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
+    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
-    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
+    * diskNum  **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -218,7 +218,7 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceType
-    *  **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
+    *  **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -230,7 +230,7 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceType
     *
-    * @param string $instanceType **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
+    * @param string $instanceType **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -242,7 +242,7 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets diskNum
-    *  **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    *  **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @return int
     */
@@ -254,7 +254,7 @@ class AddClusterDiskRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets diskNum
     *
-    * @param int $diskNum **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+    * @param int $diskNum **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
     *
     * @return $this
     */

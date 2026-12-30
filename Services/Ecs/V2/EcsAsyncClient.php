@@ -3312,8 +3312,8 @@ class EcsAsyncClient extends Client
         if ($localVarParams['tags'] !== null) {
             $queryParams['tags'] = $localVarParams['tags'];
         }
-        if ($localVarParams['tagsKey'] !== null) {
-            $queryParams['tags_key'] = $localVarParams['tagsKey'];
+        if ($localVarParams['sortKey'] !== null) {
+            $queryParams['sort_key'] = $localVarParams['sortKey'];
         }
 
         if ($multipart) {

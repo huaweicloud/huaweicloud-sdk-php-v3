@@ -20,8 +20,8 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * vClusterName  **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
-    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    * vClusterName  **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
+    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * vClusterName  **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
-    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    * vClusterName  **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
+    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * vClusterName  **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
-    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    * vClusterName  **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
+    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * vClusterName  **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
-    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    * vClusterName  **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
+    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * vClusterName  **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
-    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    * vClusterName  **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
+    * nodeList  **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @var string[]
     */
@@ -200,7 +200,7 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets vClusterName
-    *  **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
+    *  **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
     *
     * @return string
     */
@@ -212,7 +212,7 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets vClusterName
     *
-    * @param string $vClusterName **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
+    * @param string $vClusterName **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
     *
     * @return $this
     */
@@ -224,7 +224,7 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets nodeList
-    *  **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    *  **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\ClickHouseShardInfoBody[]
     */
@@ -236,7 +236,7 @@ class ClickHouseNodeInfoBody implements ModelInterface, ArrayAccess
     /**
     * Sets nodeList
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClickHouseShardInfoBody[] $nodeList **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClickHouseShardInfoBody[] $nodeList **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
     *
     * @return $this
     */

@@ -21,7 +21,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * taskId  **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * taskId  **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -33,7 +33,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * taskId  **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * taskId  **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -66,7 +66,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * taskId  **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * taskId  **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -78,7 +78,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * taskId  **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * taskId  **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -90,7 +90,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * taskId  **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * taskId  **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -201,7 +201,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets taskId
-    *  **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return string|null
     */
@@ -213,7 +213,7 @@ class RestoreBackupResponse implements ModelInterface, ArrayAccess
     /**
     * Sets taskId
     *
-    * @param string|null $taskId **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string|null $taskId **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
     *
     * @return $this
     */

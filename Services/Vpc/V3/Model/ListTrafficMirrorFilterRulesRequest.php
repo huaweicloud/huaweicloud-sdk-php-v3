@@ -34,24 +34,26 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * priority  使用规则优先级过滤
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
+    * type  **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'projectId' => 'string',
-            'id' => 'string',
-            'description' => 'string',
-            'trafficMirrorFilterId' => 'string',
-            'direction' => 'string',
-            'protocol' => 'string',
-            'sourceCidrBlock' => 'string',
-            'destinationCidrBlock' => 'string',
-            'sourcePortRange' => 'string',
-            'destinationPortRange' => 'string',
-            'action' => 'string',
-            'priority' => 'string',
+            'id' => 'string[]',
+            'description' => 'string[]',
+            'trafficMirrorFilterId' => 'string[]',
+            'direction' => 'string[]',
+            'protocol' => 'string[]',
+            'sourceCidrBlock' => 'string[]',
+            'destinationCidrBlock' => 'string[]',
+            'sourcePortRange' => 'string[]',
+            'destinationPortRange' => 'string[]',
+            'action' => 'string[]',
+            'priority' => 'int[]',
             'limit' => 'int',
-            'marker' => 'string'
+            'marker' => 'string',
+            'type' => 'string[]'
     ];
 
     /**
@@ -70,6 +72,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * priority  使用规则优先级过滤
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
+    * type  **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -85,9 +88,10 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
         'sourcePortRange' => null,
         'destinationPortRange' => null,
         'action' => null,
-        'priority' => null,
+        'priority' => 'int32',
         'limit' => 'int32',
-        'marker' => null
+        'marker' => null,
+        'type' => null
     ];
 
     /**
@@ -127,6 +131,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * priority  使用规则优先级过滤
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
+    * type  **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -144,7 +149,8 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
             'action' => 'action',
             'priority' => 'priority',
             'limit' => 'limit',
-            'marker' => 'marker'
+            'marker' => 'marker',
+            'type' => 'type'
     ];
 
     /**
@@ -163,6 +169,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * priority  使用规则优先级过滤
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
+    * type  **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -180,7 +187,8 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
             'action' => 'setAction',
             'priority' => 'setPriority',
             'limit' => 'setLimit',
-            'marker' => 'setMarker'
+            'marker' => 'setMarker',
+            'type' => 'setType'
     ];
 
     /**
@@ -199,6 +207,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * priority  使用规则优先级过滤
     * limit  功能说明：每页返回的个数 取值范围：0-2000
     * marker  分页查询起始的资源ID，为空时查询第一页
+    * type  **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -216,7 +225,8 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
             'action' => 'getAction',
             'priority' => 'getPriority',
             'limit' => 'getLimit',
-            'marker' => 'getMarker'
+            'marker' => 'getMarker',
+            'type' => 'getType'
     ];
 
     /**
@@ -291,6 +301,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
         $this->container['priority'] = isset($data['priority']) ? $data['priority'] : null;
         $this->container['limit'] = isset($data['limit']) ? $data['limit'] : null;
         $this->container['marker'] = isset($data['marker']) ? $data['marker'] : null;
+        $this->container['type'] = isset($data['type']) ? $data['type'] : null;
     }
 
     /**
@@ -346,7 +357,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets id
     *  使用规则ID过滤或排序
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getId()
     {
@@ -356,7 +367,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets id
     *
-    * @param string|null $id 使用规则ID过滤或排序
+    * @param string[]|null $id 使用规则ID过滤或排序
     *
     * @return $this
     */
@@ -370,7 +381,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets description
     *  使用规则描述过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getDescription()
     {
@@ -380,7 +391,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets description
     *
-    * @param string|null $description 使用规则描述过滤
+    * @param string[]|null $description 使用规则描述过滤
     *
     * @return $this
     */
@@ -394,7 +405,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets trafficMirrorFilterId
     *  使用筛选条件ID过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getTrafficMirrorFilterId()
     {
@@ -404,7 +415,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets trafficMirrorFilterId
     *
-    * @param string|null $trafficMirrorFilterId 使用筛选条件ID过滤
+    * @param string[]|null $trafficMirrorFilterId 使用筛选条件ID过滤
     *
     * @return $this
     */
@@ -418,7 +429,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets direction
     *  使用规则方向过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getDirection()
     {
@@ -428,7 +439,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets direction
     *
-    * @param string|null $direction 使用规则方向过滤
+    * @param string[]|null $direction 使用规则方向过滤
     *
     * @return $this
     */
@@ -442,7 +453,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets protocol
     *  使用规则协议过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getProtocol()
     {
@@ -452,7 +463,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets protocol
     *
-    * @param string|null $protocol 使用规则协议过滤
+    * @param string[]|null $protocol 使用规则协议过滤
     *
     * @return $this
     */
@@ -466,7 +477,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets sourceCidrBlock
     *  使用规则源网段过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getSourceCidrBlock()
     {
@@ -476,7 +487,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets sourceCidrBlock
     *
-    * @param string|null $sourceCidrBlock 使用规则源网段过滤
+    * @param string[]|null $sourceCidrBlock 使用规则源网段过滤
     *
     * @return $this
     */
@@ -490,7 +501,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets destinationCidrBlock
     *  使用规则目的网段过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getDestinationCidrBlock()
     {
@@ -500,7 +511,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets destinationCidrBlock
     *
-    * @param string|null $destinationCidrBlock 使用规则目的网段过滤
+    * @param string[]|null $destinationCidrBlock 使用规则目的网段过滤
     *
     * @return $this
     */
@@ -514,7 +525,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets sourcePortRange
     *  使用规则源端口范围过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getSourcePortRange()
     {
@@ -524,7 +535,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets sourcePortRange
     *
-    * @param string|null $sourcePortRange 使用规则源端口范围过滤
+    * @param string[]|null $sourcePortRange 使用规则源端口范围过滤
     *
     * @return $this
     */
@@ -538,7 +549,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets destinationPortRange
     *  使用规则目的端口范围过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getDestinationPortRange()
     {
@@ -548,7 +559,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets destinationPortRange
     *
-    * @param string|null $destinationPortRange 使用规则目的端口范围过滤
+    * @param string[]|null $destinationPortRange 使用规则目的端口范围过滤
     *
     * @return $this
     */
@@ -562,7 +573,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets action
     *  使用规则action过滤
     *
-    * @return string|null
+    * @return string[]|null
     */
     public function getAction()
     {
@@ -572,7 +583,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets action
     *
-    * @param string|null $action 使用规则action过滤
+    * @param string[]|null $action 使用规则action过滤
     *
     * @return $this
     */
@@ -586,7 +597,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     * Gets priority
     *  使用规则优先级过滤
     *
-    * @return string|null
+    * @return int[]|null
     */
     public function getPriority()
     {
@@ -596,7 +607,7 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     /**
     * Sets priority
     *
-    * @param string|null $priority 使用规则优先级过滤
+    * @param int[]|null $priority 使用规则优先级过滤
     *
     * @return $this
     */
@@ -651,6 +662,30 @@ class ListTrafficMirrorFilterRulesRequest implements ModelInterface, ArrayAccess
     public function setMarker($marker)
     {
         $this->container['marker'] = $marker;
+        return $this;
+    }
+
+    /**
+    * Gets type
+    *  **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
+    *
+    * @return string[]|null
+    */
+    public function getType()
+    {
+        return $this->container['type'];
+    }
+
+    /**
+    * Sets type
+    *
+    * @param string[]|null $type **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
+    *
+    * @return $this
+    */
+    public function setType($type)
+    {
+        $this->container['type'] = $type;
         return $this;
     }
 

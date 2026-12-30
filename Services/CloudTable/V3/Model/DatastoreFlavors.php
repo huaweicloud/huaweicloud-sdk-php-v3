@@ -21,8 +21,8 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * datastore  datastore
-    * supportedFeatures  **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
-    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    * supportedFeatures  **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
+    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @var string[]
     */
@@ -35,8 +35,8 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * datastore  datastore
-    * supportedFeatures  **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
-    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    * supportedFeatures  **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
+    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @var string[]
     */
@@ -70,8 +70,8 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * datastore  datastore
-    * supportedFeatures  **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
-    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    * supportedFeatures  **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
+    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @var string[]
     */
@@ -84,8 +84,8 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * datastore  datastore
-    * supportedFeatures  **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
-    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    * supportedFeatures  **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
+    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @var string[]
     */
@@ -98,8 +98,8 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * datastore  datastore
-    * supportedFeatures  **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
-    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    * supportedFeatures  **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
+    * flavorGroups  **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @var string[]
     */
@@ -229,7 +229,7 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
 
     /**
     * Gets supportedFeatures
-    *  **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
+    *  **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\FeatureSpec[]
     */
@@ -241,7 +241,7 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     /**
     * Sets supportedFeatures
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\FeatureSpec[] $supportedFeatures **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\FeatureSpec[] $supportedFeatures **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
     *
     * @return $this
     */
@@ -253,7 +253,7 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
 
     /**
     * Gets flavorGroups
-    *  **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    *  **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\InstanceTypeFlavorGroup[]
     */
@@ -265,7 +265,7 @@ class DatastoreFlavors implements ModelInterface, ArrayAccess
     /**
     * Sets flavorGroups
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\InstanceTypeFlavorGroup[] $flavorGroups **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\InstanceTypeFlavorGroup[] $flavorGroups **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
     *
     * @return $this
     */

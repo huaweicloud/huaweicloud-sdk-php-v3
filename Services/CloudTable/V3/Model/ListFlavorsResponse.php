@@ -21,7 +21,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * datastores  **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -192,7 +192,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets datastores
-    *  **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    *  **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\DatastoreFlavors[]|null
     */
@@ -204,7 +204,7 @@ class ListFlavorsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets datastores
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\DatastoreFlavors[]|null $datastores **参数解释**：按引擎与版本分组的规格信息。 **约束限制**：不涉及。datastore_type 与 datastore_version 都指定时只有一个元素。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无匹配数据时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\DatastoreFlavors[]|null $datastores **参数解释**：按引擎与版本分组的规格信息。 **取值范围**：数组元素个数0-64。
     *
     * @return $this
     */

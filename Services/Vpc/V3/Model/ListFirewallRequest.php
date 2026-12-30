@@ -28,6 +28,7 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
     * status  ACL的状态
     * adminStateUp  ACL是否启用
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的ACL。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的ACL，请传参all_granted_eps。
+    * type  **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -39,7 +40,8 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
             'name' => 'string[]',
             'status' => 'string',
             'adminStateUp' => 'bool',
-            'enterpriseProjectId' => 'string[]'
+            'enterpriseProjectId' => 'string[]',
+            'type' => 'string'
     ];
 
     /**
@@ -52,6 +54,7 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
     * status  ACL的状态
     * adminStateUp  ACL是否启用
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的ACL。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的ACL，请传参all_granted_eps。
+    * type  **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -63,7 +66,8 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
         'name' => null,
         'status' => null,
         'adminStateUp' => null,
-        'enterpriseProjectId' => null
+        'enterpriseProjectId' => null,
+        'type' => null
     ];
 
     /**
@@ -97,6 +101,7 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
     * status  ACL的状态
     * adminStateUp  ACL是否启用
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的ACL。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的ACL，请传参all_granted_eps。
+    * type  **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -108,7 +113,8 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
             'name' => 'name',
             'status' => 'status',
             'adminStateUp' => 'admin_state_up',
-            'enterpriseProjectId' => 'enterprise_project_id'
+            'enterpriseProjectId' => 'enterprise_project_id',
+            'type' => 'type'
     ];
 
     /**
@@ -121,6 +127,7 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
     * status  ACL的状态
     * adminStateUp  ACL是否启用
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的ACL。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的ACL，请传参all_granted_eps。
+    * type  **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -132,7 +139,8 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
             'name' => 'setName',
             'status' => 'setStatus',
             'adminStateUp' => 'setAdminStateUp',
-            'enterpriseProjectId' => 'setEnterpriseProjectId'
+            'enterpriseProjectId' => 'setEnterpriseProjectId',
+            'type' => 'setType'
     ];
 
     /**
@@ -145,6 +153,7 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
     * status  ACL的状态
     * adminStateUp  ACL是否启用
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的ACL。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的ACL，请传参all_granted_eps。
+    * type  **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
     *
     * @var string[]
     */
@@ -156,7 +165,8 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
             'name' => 'getName',
             'status' => 'getStatus',
             'adminStateUp' => 'getAdminStateUp',
-            'enterpriseProjectId' => 'getEnterpriseProjectId'
+            'enterpriseProjectId' => 'getEnterpriseProjectId',
+            'type' => 'getType'
     ];
 
     /**
@@ -240,6 +250,7 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['adminStateUp'] = isset($data['adminStateUp']) ? $data['adminStateUp'] : null;
         $this->container['enterpriseProjectId'] = isset($data['enterpriseProjectId']) ? $data['enterpriseProjectId'] : null;
+        $this->container['type'] = isset($data['type']) ? $data['type'] : null;
     }
 
     /**
@@ -467,6 +478,30 @@ class ListFirewallRequest implements ModelInterface, ArrayAccess
     public function setEnterpriseProjectId($enterpriseProjectId)
     {
         $this->container['enterpriseProjectId'] = $enterpriseProjectId;
+        return $this;
+    }
+
+    /**
+    * Gets type
+    *  **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
+    *
+    * @return string|null
+    */
+    public function getType()
+    {
+        return $this->container['type'];
+    }
+
+    /**
+    * Sets type
+    *
+    * @param string|null $type **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
+    *
+    * @return $this
+    */
+    public function setType($type)
+    {
+        $this->container['type'] = $type;
         return $this;
     }
 

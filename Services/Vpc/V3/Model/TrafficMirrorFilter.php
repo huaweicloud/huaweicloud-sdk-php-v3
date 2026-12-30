@@ -28,7 +28,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
     * egressRules  功能说明：出方向筛选规则列表
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
-    * type  参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    * type  **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -54,7 +54,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
     * egressRules  功能说明：出方向筛选规则列表
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
-    * type  参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    * type  **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -101,7 +101,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
     * egressRules  功能说明：出方向筛选规则列表
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
-    * type  参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    * type  **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -127,7 +127,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
     * egressRules  功能说明：出方向筛选规则列表
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
-    * type  参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    * type  **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -153,7 +153,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
     * egressRules  功能说明：出方向筛选规则列表
     * createdAt  创建时间戳
     * updatedAt  更新时间戳
-    * type  参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    * type  **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @var string[]
     */
@@ -481,7 +481,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
 
     /**
     * Gets type
-    *  参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    *  **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @return string
     */
@@ -493,7 +493,7 @@ class TrafficMirrorFilter implements ModelInterface, ArrayAccess
     /**
     * Sets type
     *
-    * @param string $type 参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+    * @param string $type **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
     *
     * @return $this
     */

@@ -20,7 +20,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceName  **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -30,7 +30,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceName  **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -61,7 +61,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceName  **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -71,7 +71,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceName  **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -81,7 +81,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceName  **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -186,7 +186,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceName
-    *  **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    *  **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -198,7 +198,7 @@ class RestartInstanceRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceName
     *
-    * @param string $instanceName **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+    * @param string $instanceName **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
     *
     * @return $this
     */

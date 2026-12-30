@@ -22,24 +22,28 @@ class CreateTrafficMirrorFilterOption implements ModelInterface, ArrayAccess
     * Array of property to type mappings. Used for (de)serialization
     * description  功能说明：流量镜像筛选条件的描述信息 取值范围：0-255个字符，不能包含“<”和“>”
     * name  功能说明：流量镜像筛选条件的名称 取值范围：1-64个字符，支持数字、字母、中文、_(下划线)、-（中划线）、.（点）
+    * type  **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
     *
     * @var string[]
     */
     protected static $openAPITypes = [
             'description' => 'string',
-            'name' => 'string'
+            'name' => 'string',
+            'type' => 'string'
     ];
 
     /**
     * Array of property to format mappings. Used for (de)serialization
     * description  功能说明：流量镜像筛选条件的描述信息 取值范围：0-255个字符，不能包含“<”和“>”
     * name  功能说明：流量镜像筛选条件的名称 取值范围：1-64个字符，支持数字、字母、中文、_(下划线)、-（中划线）、.（点）
+    * type  **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
     *
     * @var string[]
     */
     protected static $openAPIFormats = [
         'description' => null,
-        'name' => null
+        'name' => null,
+        'type' => null
     ];
 
     /**
@@ -67,36 +71,42 @@ class CreateTrafficMirrorFilterOption implements ModelInterface, ArrayAccess
     * and the value is the original name
     * description  功能说明：流量镜像筛选条件的描述信息 取值范围：0-255个字符，不能包含“<”和“>”
     * name  功能说明：流量镜像筛选条件的名称 取值范围：1-64个字符，支持数字、字母、中文、_(下划线)、-（中划线）、.（点）
+    * type  **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
     *
     * @var string[]
     */
     protected static $attributeMap = [
             'description' => 'description',
-            'name' => 'name'
+            'name' => 'name',
+            'type' => 'type'
     ];
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * description  功能说明：流量镜像筛选条件的描述信息 取值范围：0-255个字符，不能包含“<”和“>”
     * name  功能说明：流量镜像筛选条件的名称 取值范围：1-64个字符，支持数字、字母、中文、_(下划线)、-（中划线）、.（点）
+    * type  **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
     *
     * @var string[]
     */
     protected static $setters = [
             'description' => 'setDescription',
-            'name' => 'setName'
+            'name' => 'setName',
+            'type' => 'setType'
     ];
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * description  功能说明：流量镜像筛选条件的描述信息 取值范围：0-255个字符，不能包含“<”和“>”
     * name  功能说明：流量镜像筛选条件的名称 取值范围：1-64个字符，支持数字、字母、中文、_(下划线)、-（中划线）、.（点）
+    * type  **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
     *
     * @var string[]
     */
     protected static $getters = [
             'description' => 'getDescription',
-            'name' => 'getName'
+            'name' => 'getName',
+            'type' => 'getType'
     ];
 
     /**
@@ -159,6 +169,7 @@ class CreateTrafficMirrorFilterOption implements ModelInterface, ArrayAccess
     {
         $this->container['description'] = isset($data['description']) ? $data['description'] : null;
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
+        $this->container['type'] = isset($data['type']) ? $data['type'] : null;
     }
 
     /**
@@ -231,6 +242,30 @@ class CreateTrafficMirrorFilterOption implements ModelInterface, ArrayAccess
     public function setName($name)
     {
         $this->container['name'] = $name;
+        return $this;
+    }
+
+    /**
+    * Gets type
+    *  **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
+    *
+    * @return string|null
+    */
+    public function getType()
+    {
+        return $this->container['type'];
+    }
+
+    /**
+    * Sets type
+    *
+    * @param string|null $type **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
+    *
+    * @return $this
+    */
+    public function setType($type)
+    {
+        $this->container['type'] = $type;
         return $this;
     }
 

@@ -20,8 +20,8 @@ class BackupObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * objectType  **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
-    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * objectType  **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
+    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class BackupObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * objectType  **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
-    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * objectType  **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
+    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BackupObject implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * objectType  **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
-    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * objectType  **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
+    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BackupObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * objectType  **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
-    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * objectType  **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
+    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BackupObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * objectType  **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
-    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * objectType  **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
+    * objectName  **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -221,7 +221,7 @@ class BackupObject implements ModelInterface, ArrayAccess
 
     /**
     * Gets objectType
-    *  **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+    *  **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -233,7 +233,7 @@ class BackupObject implements ModelInterface, ArrayAccess
     /**
     * Sets objectType
     *
-    * @param string $objectType **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+    * @param string $objectType **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -245,7 +245,7 @@ class BackupObject implements ModelInterface, ArrayAccess
 
     /**
     * Gets objectName
-    *  **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -257,7 +257,7 @@ class BackupObject implements ModelInterface, ArrayAccess
     /**
     * Sets objectName
     *
-    * @param string $objectName **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+    * @param string $objectName **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
     *
     * @return $this
     */

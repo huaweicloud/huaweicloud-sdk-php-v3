@@ -20,13 +20,13 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceName  **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceIp  **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * instanceId  **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceType  **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
-    * isMasterNode  **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
+    * instanceIp  **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
+    * instanceId  **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
+    * instanceType  **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
+    * isMasterNode  **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
+    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @var string[]
     */
@@ -42,13 +42,13 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceName  **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceIp  **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * instanceId  **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceType  **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
-    * isMasterNode  **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
+    * instanceIp  **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
+    * instanceId  **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
+    * instanceType  **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
+    * isMasterNode  **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
+    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @var string[]
     */
@@ -85,13 +85,13 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceName  **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceIp  **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * instanceId  **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceType  **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
-    * isMasterNode  **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
+    * instanceIp  **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
+    * instanceId  **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
+    * instanceType  **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
+    * isMasterNode  **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
+    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @var string[]
     */
@@ -107,13 +107,13 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceName  **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceIp  **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * instanceId  **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceType  **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
-    * isMasterNode  **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
+    * instanceIp  **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
+    * instanceId  **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
+    * instanceType  **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
+    * isMasterNode  **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
+    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @var string[]
     */
@@ -129,13 +129,13 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceName  **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceIp  **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
-    * instanceId  **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
-    * instanceType  **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
-    * isMasterNode  **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
-    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    * instanceName  **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
+    * instanceIp  **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
+    * instanceId  **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
+    * instanceType  **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
+    * isMasterNode  **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
+    * isLastDecommissed  **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
+    * lastDecommissedStatus  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @var string[]
     */
@@ -322,7 +322,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceName
-    *  **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
     *
     * @return string
     */
@@ -334,7 +334,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets instanceName
     *
-    * @param string $instanceName **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $instanceName **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
     *
     * @return $this
     */
@@ -346,7 +346,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceIp
-    *  **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+    *  **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
     *
     * @return string
     */
@@ -358,7 +358,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets instanceIp
     *
-    * @param string $instanceIp **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+    * @param string $instanceIp **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
     *
     * @return $this
     */
@@ -370,7 +370,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceId
-    *  **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    *  **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
     *
     * @return string
     */
@@ -382,7 +382,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets instanceId
     *
-    * @param string $instanceId **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+    * @param string $instanceId **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
     *
     * @return $this
     */
@@ -394,7 +394,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceType
-    *  **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
+    *  **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
     *
     * @return string
     */
@@ -406,7 +406,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets instanceType
     *
-    * @param string $instanceType **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
+    * @param string $instanceType **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
     *
     * @return $this
     */
@@ -418,7 +418,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets isMasterNode
-    *  **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    *  **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
     *
     * @return bool
     */
@@ -430,7 +430,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets isMasterNode
     *
-    * @param bool $isMasterNode **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * @param bool $isMasterNode **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
     *
     * @return $this
     */
@@ -442,7 +442,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets isLastDecommissed
-    *  **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    *  **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
     *
     * @return bool|null
     */
@@ -454,7 +454,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets isLastDecommissed
     *
-    * @param bool|null $isLastDecommissed **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+    * @param bool|null $isLastDecommissed **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
     *
     * @return $this
     */
@@ -466,7 +466,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
 
     /**
     * Gets lastDecommissedStatus
-    *  **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    *  **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @return string|null
     */
@@ -478,7 +478,7 @@ class ClusterInstanceDetail implements ModelInterface, ArrayAccess
     /**
     * Sets lastDecommissedStatus
     *
-    * @param string|null $lastDecommissedStatus **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+    * @param string|null $lastDecommissedStatus **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
     *
     * @return $this
     */

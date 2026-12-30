@@ -27,7 +27,8 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     * imageType  **参数解释**: 镜像类型 **约束限制**: 不涉及 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - registry : 仓库镜像。 - cicd ：cicd镜像。  **默认取值**: 不涉及
     * namespace  **参数解释**: 组织名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageName  **参数解释**: 镜像名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
-    * tagName  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * imageVersion  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * tagName  **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageId  **参数解释**: 镜像id **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * userName  **参数解释**: 弱口令账号名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-32位 **默认取值**: 不涉及
     * instanceId  **参数解释**: 企业仓库实例ID，swr共享版无需使用该参数 **约束限制**: 不涉及 **取值范围**: 字符长度0-128位 **默认取值**: 不涉及
@@ -42,6 +43,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
             'imageType' => 'string',
             'namespace' => 'string',
             'imageName' => 'string',
+            'imageVersion' => 'string',
             'tagName' => 'string',
             'imageId' => 'string',
             'userName' => 'string',
@@ -57,7 +59,8 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     * imageType  **参数解释**: 镜像类型 **约束限制**: 不涉及 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - registry : 仓库镜像。 - cicd ：cicd镜像。  **默认取值**: 不涉及
     * namespace  **参数解释**: 组织名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageName  **参数解释**: 镜像名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
-    * tagName  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * imageVersion  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * tagName  **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageId  **参数解释**: 镜像id **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * userName  **参数解释**: 弱口令账号名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-32位 **默认取值**: 不涉及
     * instanceId  **参数解释**: 企业仓库实例ID，swr共享版无需使用该参数 **约束限制**: 不涉及 **取值范围**: 字符长度0-128位 **默认取值**: 不涉及
@@ -72,6 +75,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
         'imageType' => null,
         'namespace' => null,
         'imageName' => null,
+        'imageVersion' => null,
         'tagName' => null,
         'imageId' => null,
         'userName' => null,
@@ -108,7 +112,8 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     * imageType  **参数解释**: 镜像类型 **约束限制**: 不涉及 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - registry : 仓库镜像。 - cicd ：cicd镜像。  **默认取值**: 不涉及
     * namespace  **参数解释**: 组织名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageName  **参数解释**: 镜像名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
-    * tagName  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * imageVersion  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * tagName  **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageId  **参数解释**: 镜像id **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * userName  **参数解释**: 弱口令账号名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-32位 **默认取值**: 不涉及
     * instanceId  **参数解释**: 企业仓库实例ID，swr共享版无需使用该参数 **约束限制**: 不涉及 **取值范围**: 字符长度0-128位 **默认取值**: 不涉及
@@ -123,6 +128,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
             'imageType' => 'image_type',
             'namespace' => 'namespace',
             'imageName' => 'image_name',
+            'imageVersion' => 'image_version',
             'tagName' => 'tag_name',
             'imageId' => 'image_id',
             'userName' => 'user_name',
@@ -138,7 +144,8 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     * imageType  **参数解释**: 镜像类型 **约束限制**: 不涉及 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - registry : 仓库镜像。 - cicd ：cicd镜像。  **默认取值**: 不涉及
     * namespace  **参数解释**: 组织名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageName  **参数解释**: 镜像名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
-    * tagName  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * imageVersion  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * tagName  **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageId  **参数解释**: 镜像id **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * userName  **参数解释**: 弱口令账号名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-32位 **默认取值**: 不涉及
     * instanceId  **参数解释**: 企业仓库实例ID，swr共享版无需使用该参数 **约束限制**: 不涉及 **取值范围**: 字符长度0-128位 **默认取值**: 不涉及
@@ -153,6 +160,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
             'imageType' => 'setImageType',
             'namespace' => 'setNamespace',
             'imageName' => 'setImageName',
+            'imageVersion' => 'setImageVersion',
             'tagName' => 'setTagName',
             'imageId' => 'setImageId',
             'userName' => 'setUserName',
@@ -168,7 +176,8 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     * imageType  **参数解释**: 镜像类型 **约束限制**: 不涉及 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - registry : 仓库镜像。 - cicd ：cicd镜像。  **默认取值**: 不涉及
     * namespace  **参数解释**: 组织名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageName  **参数解释**: 镜像名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
-    * tagName  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * imageVersion  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * tagName  **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * imageId  **参数解释**: 镜像id **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     * userName  **参数解释**: 弱口令账号名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-32位 **默认取值**: 不涉及
     * instanceId  **参数解释**: 企业仓库实例ID，swr共享版无需使用该参数 **约束限制**: 不涉及 **取值范围**: 字符长度0-128位 **默认取值**: 不涉及
@@ -183,6 +192,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
             'imageType' => 'getImageType',
             'namespace' => 'getNamespace',
             'imageName' => 'getImageName',
+            'imageVersion' => 'getImageVersion',
             'tagName' => 'getTagName',
             'imageId' => 'getImageId',
             'userName' => 'getUserName',
@@ -254,6 +264,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
         $this->container['imageType'] = isset($data['imageType']) ? $data['imageType'] : null;
         $this->container['namespace'] = isset($data['namespace']) ? $data['namespace'] : null;
         $this->container['imageName'] = isset($data['imageName']) ? $data['imageName'] : null;
+        $this->container['imageVersion'] = isset($data['imageVersion']) ? $data['imageVersion'] : null;
         $this->container['tagName'] = isset($data['tagName']) ? $data['tagName'] : null;
         $this->container['imageId'] = isset($data['imageId']) ? $data['imageId'] : null;
         $this->container['userName'] = isset($data['userName']) ? $data['userName'] : null;
@@ -327,6 +338,15 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
             }
             if (!is_null($this->container['imageName']) && !preg_match("/^.*$/", $this->container['imageName'])) {
                 $invalidProperties[] = "invalid value for 'imageName', must be conform to the pattern /^.*$/.";
+            }
+            if (!is_null($this->container['imageVersion']) && (mb_strlen($this->container['imageVersion']) > 65535)) {
+                $invalidProperties[] = "invalid value for 'imageVersion', the character length must be smaller than or equal to 65535.";
+            }
+            if (!is_null($this->container['imageVersion']) && (mb_strlen($this->container['imageVersion']) < 0)) {
+                $invalidProperties[] = "invalid value for 'imageVersion', the character length must be bigger than or equal to 0.";
+            }
+            if (!is_null($this->container['imageVersion']) && !preg_match("/^.*$/", $this->container['imageVersion'])) {
+                $invalidProperties[] = "invalid value for 'imageVersion', must be conform to the pattern /^.*$/.";
             }
             if (!is_null($this->container['tagName']) && (mb_strlen($this->container['tagName']) > 65535)) {
                 $invalidProperties[] = "invalid value for 'tagName', the character length must be smaller than or equal to 65535.";
@@ -547,8 +567,32 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     }
 
     /**
-    * Gets tagName
+    * Gets imageVersion
     *  **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    *
+    * @return string|null
+    */
+    public function getImageVersion()
+    {
+        return $this->container['imageVersion'];
+    }
+
+    /**
+    * Sets imageVersion
+    *
+    * @param string|null $imageVersion **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    *
+    * @return $this
+    */
+    public function setImageVersion($imageVersion)
+    {
+        $this->container['imageVersion'] = $imageVersion;
+        return $this;
+    }
+
+    /**
+    * Gets tagName
+    *  **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     *
     * @return string|null
     */
@@ -560,7 +604,7 @@ class ListImageWeakPwdUsersRequest implements ModelInterface, ArrayAccess
     /**
     * Sets tagName
     *
-    * @param string|null $tagName **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
+    * @param string|null $tagName **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及
     *
     * @return $this
     */

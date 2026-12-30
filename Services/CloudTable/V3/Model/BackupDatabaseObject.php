@@ -20,8 +20,8 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * databaseName  **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
-    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    * databaseName  **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
+    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * databaseName  **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
-    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    * databaseName  **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
+    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * databaseName  **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
-    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    * databaseName  **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
+    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * databaseName  **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
-    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    * databaseName  **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
+    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * databaseName  **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
-    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    * databaseName  **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
+    * objects  **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @var string[]
     */
@@ -172,8 +172,8 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
         if ($this->container['databaseName'] === null) {
             $invalidProperties[] = "'databaseName' can't be null";
         }
-            if ((mb_strlen($this->container['databaseName']) > 64)) {
-                $invalidProperties[] = "invalid value for 'databaseName', the character length must be smaller than or equal to 64.";
+            if ((mb_strlen($this->container['databaseName']) > 256)) {
+                $invalidProperties[] = "invalid value for 'databaseName', the character length must be smaller than or equal to 256.";
             }
             if ((mb_strlen($this->container['databaseName']) < 1)) {
                 $invalidProperties[] = "invalid value for 'databaseName', the character length must be bigger than or equal to 1.";
@@ -197,7 +197,7 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
 
     /**
     * Gets databaseName
-    *  **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
+    *  **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -209,7 +209,7 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
     /**
     * Sets databaseName
     *
-    * @param string $databaseName **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
+    * @param string $databaseName **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -221,7 +221,7 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
 
     /**
     * Gets objects
-    *  **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    *  **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\BackupObject[]|null
     */
@@ -233,7 +233,7 @@ class BackupDatabaseObject implements ModelInterface, ArrayAccess
     /**
     * Sets objects
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupObject[]|null $objects **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\BackupObject[]|null $objects **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
     *
     * @return $this
     */

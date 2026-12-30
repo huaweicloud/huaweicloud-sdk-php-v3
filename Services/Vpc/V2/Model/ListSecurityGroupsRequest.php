@@ -25,6 +25,7 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
     * marker  分页查询起始的资源ID，为空时查询第一页
     * vpcId  按照vpc_id过滤查询
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的安全组。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的安全组，或者企业项目子账号需要进行安全组列表展示，请传参all_granted_eps。
+    * remoteAddressGroupId  功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
     *
     * @var string[]
     */
@@ -33,7 +34,8 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
             'limit' => 'int',
             'marker' => 'string',
             'vpcId' => 'string',
-            'enterpriseProjectId' => 'string'
+            'enterpriseProjectId' => 'string',
+            'remoteAddressGroupId' => 'string'
     ];
 
     /**
@@ -43,6 +45,7 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
     * marker  分页查询起始的资源ID，为空时查询第一页
     * vpcId  按照vpc_id过滤查询
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的安全组。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的安全组，或者企业项目子账号需要进行安全组列表展示，请传参all_granted_eps。
+    * remoteAddressGroupId  功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
     *
     * @var string[]
     */
@@ -51,7 +54,8 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
         'limit' => 'int32',
         'marker' => null,
         'vpcId' => null,
-        'enterpriseProjectId' => null
+        'enterpriseProjectId' => null,
+        'remoteAddressGroupId' => null
     ];
 
     /**
@@ -82,6 +86,7 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
     * marker  分页查询起始的资源ID，为空时查询第一页
     * vpcId  按照vpc_id过滤查询
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的安全组。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的安全组，或者企业项目子账号需要进行安全组列表展示，请传参all_granted_eps。
+    * remoteAddressGroupId  功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
     *
     * @var string[]
     */
@@ -90,7 +95,8 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
             'limit' => 'limit',
             'marker' => 'marker',
             'vpcId' => 'vpc_id',
-            'enterpriseProjectId' => 'enterprise_project_id'
+            'enterpriseProjectId' => 'enterprise_project_id',
+            'remoteAddressGroupId' => 'remote_address_group_id'
     ];
 
     /**
@@ -100,6 +106,7 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
     * marker  分页查询起始的资源ID，为空时查询第一页
     * vpcId  按照vpc_id过滤查询
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的安全组。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的安全组，或者企业项目子账号需要进行安全组列表展示，请传参all_granted_eps。
+    * remoteAddressGroupId  功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
     *
     * @var string[]
     */
@@ -108,7 +115,8 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
             'limit' => 'setLimit',
             'marker' => 'setMarker',
             'vpcId' => 'setVpcId',
-            'enterpriseProjectId' => 'setEnterpriseProjectId'
+            'enterpriseProjectId' => 'setEnterpriseProjectId',
+            'remoteAddressGroupId' => 'setRemoteAddressGroupId'
     ];
 
     /**
@@ -118,6 +126,7 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
     * marker  分页查询起始的资源ID，为空时查询第一页
     * vpcId  按照vpc_id过滤查询
     * enterpriseProjectId  功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的安全组。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的安全组，或者企业项目子账号需要进行安全组列表展示，请传参all_granted_eps。
+    * remoteAddressGroupId  功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
     *
     * @var string[]
     */
@@ -126,7 +135,8 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
             'limit' => 'getLimit',
             'marker' => 'getMarker',
             'vpcId' => 'getVpcId',
-            'enterpriseProjectId' => 'getEnterpriseProjectId'
+            'enterpriseProjectId' => 'getEnterpriseProjectId',
+            'remoteAddressGroupId' => 'getRemoteAddressGroupId'
     ];
 
     /**
@@ -192,6 +202,7 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
         $this->container['marker'] = isset($data['marker']) ? $data['marker'] : null;
         $this->container['vpcId'] = isset($data['vpcId']) ? $data['vpcId'] : null;
         $this->container['enterpriseProjectId'] = isset($data['enterpriseProjectId']) ? $data['enterpriseProjectId'] : null;
+        $this->container['remoteAddressGroupId'] = isset($data['remoteAddressGroupId']) ? $data['remoteAddressGroupId'] : null;
     }
 
     /**
@@ -351,6 +362,30 @@ class ListSecurityGroupsRequest implements ModelInterface, ArrayAccess
     public function setEnterpriseProjectId($enterpriseProjectId)
     {
         $this->container['enterpriseProjectId'] = $enterpriseProjectId;
+        return $this;
+    }
+
+    /**
+    * Gets remoteAddressGroupId
+    *  功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
+    *
+    * @return string|null
+    */
+    public function getRemoteAddressGroupId()
+    {
+        return $this->container['remoteAddressGroupId'];
+    }
+
+    /**
+    * Sets remoteAddressGroupId
+    *
+    * @param string|null $remoteAddressGroupId 功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
+    *
+    * @return $this
+    */
+    public function setRemoteAddressGroupId($remoteAddressGroupId)
+    {
+        $this->container['remoteAddressGroupId'] = $remoteAddressGroupId;
         return $this;
     }
 

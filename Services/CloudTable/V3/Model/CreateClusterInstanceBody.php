@@ -20,11 +20,11 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceType  **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
-    * instanceNum  **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
-    * flavor  **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
-    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
-    * volumeSize  **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
+    * instanceNum  **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
+    * flavor  **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
+    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
+    * volumeSize  **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     * flavorType  **参数解释**：节点计费规格模式。 **约束限制**：可选。0 表示按规格（flavor）创建，1 表示按计算单元（CU）模式创建。 **取值范围**：0、1。 **默认取值**：0。
     *
     * @var string[]
@@ -40,11 +40,11 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceType  **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
-    * instanceNum  **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
-    * flavor  **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
-    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
-    * volumeSize  **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
+    * instanceNum  **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
+    * flavor  **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
+    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
+    * volumeSize  **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     * flavorType  **参数解释**：节点计费规格模式。 **约束限制**：可选。0 表示按规格（flavor）创建，1 表示按计算单元（CU）模式创建。 **取值范围**：0、1。 **默认取值**：0。
     *
     * @var string[]
@@ -81,11 +81,11 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceType  **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
-    * instanceNum  **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
-    * flavor  **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
-    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
-    * volumeSize  **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
+    * instanceNum  **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
+    * flavor  **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
+    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
+    * volumeSize  **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     * flavorType  **参数解释**：节点计费规格模式。 **约束限制**：可选。0 表示按规格（flavor）创建，1 表示按计算单元（CU）模式创建。 **取值范围**：0、1。 **默认取值**：0。
     *
     * @var string[]
@@ -101,11 +101,11 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceType  **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
-    * instanceNum  **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
-    * flavor  **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
-    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
-    * volumeSize  **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
+    * instanceNum  **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
+    * flavor  **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
+    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
+    * volumeSize  **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     * flavorType  **参数解释**：节点计费规格模式。 **约束限制**：可选。0 表示按规格（flavor）创建，1 表示按计算单元（CU）模式创建。 **取值范围**：0、1。 **默认取值**：0。
     *
     * @var string[]
@@ -121,11 +121,11 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceType  **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
-    * instanceNum  **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
-    * flavor  **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
-    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
-    * volumeSize  **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
+    * instanceNum  **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
+    * flavor  **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
+    * volumeType  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
+    * volumeSize  **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     * flavorType  **参数解释**：节点计费规格模式。 **约束限制**：可选。0 表示按规格（flavor）创建，1 表示按计算单元（CU）模式创建。 **取值范围**：0、1。 **默认取值**：0。
     *
     * @var string[]
@@ -297,13 +297,10 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
             if (!is_null($this->container['volumeType']) && !preg_match("/^[A-Z]{0,255}$/", $this->container['volumeType'])) {
                 $invalidProperties[] = "invalid value for 'volumeType', must be conform to the pattern /^[A-Z]{0,255}$/.";
             }
-        if ($this->container['volumeSize'] === null) {
-            $invalidProperties[] = "'volumeSize' can't be null";
-        }
-            if (($this->container['volumeSize'] > 30000)) {
+            if (!is_null($this->container['volumeSize']) && ($this->container['volumeSize'] > 30000)) {
                 $invalidProperties[] = "invalid value for 'volumeSize', must be smaller than or equal to 30000.";
             }
-            if (($this->container['volumeSize'] < 1)) {
+            if (!is_null($this->container['volumeSize']) && ($this->container['volumeSize'] < 1)) {
                 $invalidProperties[] = "invalid value for 'volumeSize', must be bigger than or equal to 1.";
             }
             if (!is_null($this->container['flavorType']) && !preg_match("/^[0-9]*$/", $this->container['flavorType'])) {
@@ -325,7 +322,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceType
-    *  **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
+    *  **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
     *
     * @return string
     */
@@ -337,7 +334,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceType
     *
-    * @param string $instanceType **参数解释**：节点类型。 **约束限制**：必选，不允许空白；取值随引擎不同，需与集群引擎匹配。 **取值范围**：hbase 取 hmaster、regionserver； - doris 与 starrocks 均取 frontend、backend； - clickhouse 取 server； 元数据节点取 zookeeper。 **默认取值**：不涉及。
+    * @param string $instanceType **参数解释**：节点类型。 **约束限制**：取值随引擎不同，需与集群引擎匹配。 **取值范围**：HBase取hmaster、regionserver。Doris和StarRocks均取frontend、backend。ClickHouse取server、zookeeper。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -349,7 +346,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceNum
-    *  **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
+    *  **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
     *
     * @return int
     */
@@ -361,7 +358,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceNum
     *
-    * @param int $instanceNum **参数解释**：节点数量。 **约束限制**：必选，至少 1 个；具体上下限由所选引擎与节点类型决定，取值来源为规格查询接口返回的 instance_num_range。 创建时按引擎校验：Doris 与 StarRocks 的 FE、BE 下限为 3，Doris 的 BE 上限为 100，ClickHouse 的 server 下限为 2， 各引擎的上限受账号配额限制，可通过规格查询接口获取。 不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100，实际取值受上述引擎约束。 **默认取值**：不涉及。
+    * @param int $instanceNum **参数解释**：节点数量。 **约束限制**：具体上下限由所选引擎与节点类型决定。创建时按引擎校验：Doris与StarRocks的FE、BE下限为3；ClickHouse的Server下限为2。各引擎的上限受账号配额限制，最大不超过100。不同引擎对副本数有奇偶要求，不满足时创建失败。 **取值范围**：1-100。 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -373,7 +370,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets flavor
-    *  **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
+    *  **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
     *
     * @return string
     */
@@ -385,7 +382,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
     /**
     * Sets flavor
     *
-    * @param string $flavor **参数解释**：节点规格，例如 8U32G、16U64G。 **约束限制**：flavor_type 为 0（规格模式）时必填，需在所选引擎的规格清单内。 **取值范围**：形如 8U32G，由 CPU 核数加大写 U、内存大小加大写 G 组成，例如 8U32G、16U64G。 **默认取值**：不涉及。
+    * @param string $flavor **参数解释**：节点规格，例如8U32G、16U64G。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
     *
     * @return $this
     */
@@ -397,7 +394,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets volumeType
-    *  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
+    *  **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
     *
     * @return string|null
     */
@@ -409,7 +406,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
     /**
     * Sets volumeType
     *
-    * @param string|null $volumeType **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定： HBase 的 hmaster 不需要设置该字段； ClickHouse 的 server 节点必须设置，缺失时返回 ClickHouse.4252（volume type is empty）； 命中免费规格的节点必须设置且取值固定，Doris 免费 frontend 要求 instance_num=3、volume_type=HIGH、volume_size=200， 不满足时返回 CloudTable.0255； 其余节点按该字段选择存储介质，取值与规格查询接口返回的 volume_type 一致。 **取值范围**：大写字母串，云盘取值 COMMON、HIGH、NORMALHIGH、ULTRAHIGH、EXTREMEHIGH。 **默认取值**：不涉及。
+    * @param string|null $volumeType **参数解释**：磁盘类型。 **约束限制**：条件必选，按节点类型与规格判定。HBase的HMaster不需要设置该字段。 **取值范围**：COMMON：普通IOHIGH：高IONORMALHIGH：通用型SSDULTRAHIGH：超高IOEXTREMEHIGH：极速型SSD **默认取值**：不涉及
     *
     * @return $this
     */
@@ -421,9 +418,9 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets volumeSize
-    *  **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    *  **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     *
-    * @return int
+    * @return int|null
     */
     public function getVolumeSize()
     {
@@ -433,7 +430,7 @@ class CreateClusterInstanceBody implements ModelInterface, ArrayAccess
     /**
     * Sets volumeSize
     *
-    * @param int $volumeSize **参数解释**：单节点磁盘大小，单位 GB。 **约束限制**：必填，且必须为 100 的整数倍。 创建时按引擎与节点类型校验上下限：Doris 与 StarRocks 的 FE 为 200-2000， Doris 的 BE 与 StarRocks 的 BE 均为 400 至账号配额上限，ClickHouse 的 server 不小于 500 且不超过账号配额上限， ClickHouse 的 zookeeper 不超过 1000，HBase 的 regionserver 不超过 30000； 超出范围时创建失败。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * @param int|null $volumeSize **参数解释**：单节点磁盘大小，单位GB。 **约束限制**：HBase的HMaster不需要设置该字段。创建时按引擎与节点类型校验上下限： - Doris和StarRocks的FE节点为200-2000 - Doris和StarRocks的BE节点为400-账号配额上限 - ClickHouse的Server为500-账号配额上限 - ClickHouse的ZooKeeper不超过1000 - HBase的RegionServer不超过30000  超出范围时创建失败。 **取值范围**：1-30000，必须为100的整数倍，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及
     *
     * @return $this
     */

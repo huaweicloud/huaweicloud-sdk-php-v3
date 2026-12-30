@@ -22,7 +22,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to type mappings. Used for (de)serialization
     * hostTotalNum  **参数解释**: 主机总数量 **取值范围**: 最小值0，最大值2147483647
-    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @var string[]
     */
@@ -34,7 +34,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of property to format mappings. Used for (de)serialization
     * hostTotalNum  **参数解释**: 主机总数量 **取值范围**: 最小值0，最大值2147483647
-    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @var string[]
     */
@@ -67,7 +67,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
     * Array of attributes where the key is the local name,
     * and the value is the original name
     * hostTotalNum  **参数解释**: 主机总数量 **取值范围**: 最小值0，最大值2147483647
-    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @var string[]
     */
@@ -79,7 +79,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to setter functions (for deserialization of responses)
     * hostTotalNum  **参数解释**: 主机总数量 **取值范围**: 最小值0，最大值2147483647
-    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @var string[]
     */
@@ -91,7 +91,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes to getter functions (for serialization of requests)
     * hostTotalNum  **参数解释**: 主机总数量 **取值范围**: 最小值0，最大值2147483647
-    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    * dataList  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @var string[]
     */
@@ -210,7 +210,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets dataList
-    *  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    *  **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @return \HuaweiCloud\SDK\Hss\V5\Model\QuotaHostStatistics[]|null
     */
@@ -222,7 +222,7 @@ class ShowQuotaHostStatisticsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets dataList
     *
-    * @param \HuaweiCloud\SDK\Hss\V5\Model\QuotaHostStatistics[]|null $dataList **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象
+    * @param \HuaweiCloud\SDK\Hss\V5\Model\QuotaHostStatistics[]|null $dataList **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0
     *
     * @return $this
     */

@@ -14083,6 +14083,166 @@ class DataArtsStudioClient extends Client
     }
 
     /**
+     * 查询补数据实例指定天的作业实例列表
+     *
+     * 查询指定补数据实例在指定日期孵化的作业实例列表，支持按状态、作业名称过滤，支持分页查询。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listFactorySupplementDataDayInstances($request)
+    {
+        return $this->listFactorySupplementDataDayInstancesWithHttpInfo($request);
+    }
+
+    public function listFactorySupplementDataDayInstancesWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/factory/supplement-data/{instance_name}/{day}/instances';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['zoneString'] !== null) {
+            $queryParams['zone_string'] = $localVarParams['zoneString'];
+        }
+        if ($localVarParams['status'] !== null) {
+            $queryParams['status'] = $localVarParams['status'];
+        }
+        if ($localVarParams['jobName'] !== null) {
+            $queryParams['job_name'] = $localVarParams['jobName'];
+        }
+        if ($localVarParams['page'] !== null) {
+            $queryParams['page'] = $localVarParams['page'];
+        }
+        if ($localVarParams['size'] !== null) {
+            $queryParams['size'] = $localVarParams['size'];
+        }
+        if ($localVarParams['workspace'] !== null) {
+            $headerParams[$arr['workspace']] = $localVarParams['workspace'];
+        }
+        if ($localVarParams['xProjectId'] !== null) {
+            $headerParams[$arr['xProjectId']] = $localVarParams['xProjectId'];
+        }
+        if ($localVarParams['instanceName'] !== null) {
+            $pathParams['instance_name'] = $localVarParams['instanceName'];
+        }
+        if ($localVarParams['day'] !== null) {
+            $pathParams['day'] = $localVarParams['day'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\ListFactorySupplementDataDayInstancesResponse',
+            $requestType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\ListFactorySupplementDataDayInstancesRequest');
+    }
+
+    /**
+     * 查询补数据实例的天列表
+     *
+     * 查询指定补数据实例的补数据天列表，支持分页查询。
+     * 
+     * Please refer to HUAWEI cloud API Explorer for details.
+     *
+     * @param $request 请求对象
+     * @return response
+     */
+    public function listFactorySupplementDataDays($request)
+    {
+        return $this->listFactorySupplementDataDaysWithHttpInfo($request);
+    }
+
+    public function listFactorySupplementDataDaysWithHttpInfo($request)
+    {
+        $resourcePath = '/v2/{project_id}/factory/supplement-data/{instance_name}/days';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $pathParams = [];
+        $httpBody = null;
+        $multipart = false;
+        $localVarParams = [];
+        $arr = $request::attributeMap();
+        foreach ($arr as $k => $v) {
+            $getter = $request::getters()[$k];
+            $value = $request->$getter();
+            $localVarParams[$k] = $value;
+        }
+        if ($localVarParams['page'] !== null) {
+            $queryParams['page'] = $localVarParams['page'];
+        }
+        if ($localVarParams['size'] !== null) {
+            $queryParams['size'] = $localVarParams['size'];
+        }
+        if ($localVarParams['workspace'] !== null) {
+            $headerParams[$arr['workspace']] = $localVarParams['workspace'];
+        }
+        if ($localVarParams['xProjectId'] !== null) {
+            $headerParams[$arr['xProjectId']] = $localVarParams['xProjectId'];
+        }
+        if ($localVarParams['instanceName'] !== null) {
+            $pathParams['instance_name'] = $localVarParams['instanceName'];
+        }
+        if ($multipart) {
+            $headers = $this->headerSelector->selectHeadersForMultipart(
+                ['application/json']
+            );
+        } else {
+            $headers = $this->headerSelector->selectHeaders(
+                ['application/json'],
+                []
+            );
+        }
+        $headers = array_merge(
+            $headerParams,
+            $headers
+        );
+
+        return $this->callApi(
+            $method='GET',
+            $resourcePath,
+            $pathParams,
+            $queryParams,
+            $headerParams=$headers,
+            $body=$httpBody,
+            $multipart = $multipart,
+            $postParams=$formParams,
+            $responseType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\ListFactorySupplementDataDaysResponse',
+            $requestType='\HuaweiCloud\SDK\DataArtsStudio\V1\Model\ListFactorySupplementDataDaysRequest');
+    }
+
+    /**
      * 查询任务完成情况
      *
      * 查询任务完成情况。包括今天，昨天以及近7天的平均任务完成情况。

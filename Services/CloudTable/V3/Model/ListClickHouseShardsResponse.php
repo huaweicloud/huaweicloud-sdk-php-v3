@@ -21,7 +21,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -33,7 +33,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -66,7 +66,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -78,7 +78,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -90,7 +90,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    * nodeInfo  **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     * xRequestId  xRequestId
     *
     * @var string[]
@@ -192,7 +192,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
 
     /**
     * Gets nodeInfo
-    *  **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    *  **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     *
     * @return \HuaweiCloud\SDK\CloudTable\V3\Model\ClickHouseNodeInfoBody[]|null
     */
@@ -204,7 +204,7 @@ class ListClickHouseShardsResponse implements ModelInterface, ArrayAccess
     /**
     * Sets nodeInfo
     *
-    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClickHouseNodeInfoBody[]|null $nodeInfo **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+    * @param \HuaweiCloud\SDK\CloudTable\V3\Model\ClickHouseNodeInfoBody[]|null $nodeInfo **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
     *
     * @return $this
     */

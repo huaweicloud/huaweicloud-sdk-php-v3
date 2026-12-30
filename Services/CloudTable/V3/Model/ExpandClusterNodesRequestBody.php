@@ -20,8 +20,8 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
-    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
-    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
-    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
-    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
-    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * nodeNum  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -231,7 +231,7 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceType
-    *  **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
+    *  **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
     *
     * @return string
     */
@@ -243,7 +243,7 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceType
     *
-    * @param string $instanceType **参数解释**：扩容的节点类型。 **约束限制**：必填；取值大小写不敏感。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
+    * @param string $instanceType **参数解释**：扩容的节点类型。 **约束限制**：不涉及 **取值范围**： - frontend：Doris、StarRocks的FE节点 - backend：Doris、StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的HMaster节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
     *
     * @return $this
     */
@@ -255,7 +255,7 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets nodeNum
-    *  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    *  **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @return int
     */
@@ -267,7 +267,7 @@ class ExpandClusterNodesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets nodeNum
     *
-    * @param int $nodeNum **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：必填，且必须大于当前节点数，否则请求会被拒绝。 上限由引擎决定：HBase 不超过 100，ClickHouse 的 server 节点不超过账号配额允许的节点数上限，Doris 与 StarRocks 的 FE、 BE 分别不超过各自账号配额允许的节点数上限； Doris 与 StarRocks 的 FE 节点数必须为奇数。 **取值范围**：1-100，实际上限受上述引擎约束。 **默认取值**：不涉及。
+    * @param int $nodeNum **参数解释**：扩容后该组件类型的节点总数，不是本次新增的数量。 **约束限制**：不涉及 **取值范围**：1-100，必须大于当前节点数，否则请求会被拒绝。上限由引擎决定：HBase不超过100。ClickHouse的server节点不超过账号配额允许的节点数上限。Doris与StarRocks的FE、BE分别不超过各自账号配额允许的节点数上限。Doris与StarRocks的FE节点数必须为奇数。 **默认取值**：不涉及
     *
     * @return $this
     */

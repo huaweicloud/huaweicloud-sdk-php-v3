@@ -20,10 +20,10 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * agentName  
-    * detectTime  **参数解释**： 最近检测时间 **取值范围**： 不涉及
-    * securityRiskNum  **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
-    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    * agentName  **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
+    * detectTime  **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
+    * securityRiskNum  **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
+    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     * agentId  **参数解释**： 智能体ID **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     * agentIdList  **参数解释**： 智能体ID列表，支持批量查询 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * runtimeName  **参数解释**： 智能体运行时名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
@@ -56,10 +56,10 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * agentName  
-    * detectTime  **参数解释**： 最近检测时间 **取值范围**： 不涉及
-    * securityRiskNum  **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
-    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    * agentName  **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
+    * detectTime  **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
+    * securityRiskNum  **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
+    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     * agentId  **参数解释**： 智能体ID **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     * agentIdList  **参数解释**： 智能体ID列表，支持批量查询 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * runtimeName  **参数解释**： 智能体运行时名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
@@ -113,10 +113,10 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * agentName  
-    * detectTime  **参数解释**： 最近检测时间 **取值范围**： 不涉及
-    * securityRiskNum  **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
-    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    * agentName  **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
+    * detectTime  **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
+    * securityRiskNum  **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
+    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     * agentId  **参数解释**： 智能体ID **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     * agentIdList  **参数解释**： 智能体ID列表，支持批量查询 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * runtimeName  **参数解释**： 智能体运行时名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
@@ -149,10 +149,10 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * agentName  
-    * detectTime  **参数解释**： 最近检测时间 **取值范围**： 不涉及
-    * securityRiskNum  **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
-    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    * agentName  **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
+    * detectTime  **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
+    * securityRiskNum  **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
+    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     * agentId  **参数解释**： 智能体ID **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     * agentIdList  **参数解释**： 智能体ID列表，支持批量查询 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * runtimeName  **参数解释**： 智能体运行时名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
@@ -185,10 +185,10 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * agentName  
-    * detectTime  **参数解释**： 最近检测时间 **取值范围**： 不涉及
-    * securityRiskNum  **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
-    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    * agentName  **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
+    * detectTime  **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
+    * securityRiskNum  **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
+    * freeHealthCheckTotalHostNum  **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     * agentId  **参数解释**： 智能体ID **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     * agentIdList  **参数解释**： 智能体ID列表，支持批量查询 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
     * runtimeName  **参数解释**： 智能体运行时名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
@@ -320,6 +320,12 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
     public function listInvalidProperties()
     {
         $invalidProperties = [];
+            if (!is_null($this->container['agentName']) && (mb_strlen($this->container['agentName']) > 128)) {
+                $invalidProperties[] = "invalid value for 'agentName', the character length must be smaller than or equal to 128.";
+            }
+            if (!is_null($this->container['agentName']) && (mb_strlen($this->container['agentName']) < 1)) {
+                $invalidProperties[] = "invalid value for 'agentName', the character length must be bigger than or equal to 1.";
+            }
             if (!is_null($this->container['securityRiskNum']) && ($this->container['securityRiskNum'] > 2147483647)) {
                 $invalidProperties[] = "invalid value for 'securityRiskNum', must be smaller than or equal to 2147483647.";
             }
@@ -401,7 +407,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets agentName
-    *  
+    *  **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     *
     * @return string|null
     */
@@ -413,7 +419,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets agentName
     *
-    * @param string|null $agentName 
+    * @param string|null $agentName **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及
     *
     * @return $this
     */
@@ -425,7 +431,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets detectTime
-    *  **参数解释**： 最近检测时间 **取值范围**： 不涉及
+    *  **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
     *
     * @return int|null
     */
@@ -437,7 +443,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets detectTime
     *
-    * @param int|null $detectTime **参数解释**： 最近检测时间 **取值范围**： 不涉及
+    * @param int|null $detectTime **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及
     *
     * @return $this
     */
@@ -449,7 +455,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets securityRiskNum
-    *  **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
+    *  **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     *
     * @return int|null
     */
@@ -461,7 +467,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets securityRiskNum
     *
-    * @param int|null $securityRiskNum **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647
+    * @param int|null $securityRiskNum **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     *
     * @return $this
     */
@@ -473,7 +479,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets freeHealthCheckTotalHostNum
-    *  **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    *  **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     *
     * @return int|null
     */
@@ -485,7 +491,7 @@ class ListAiInstancesRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets freeHealthCheckTotalHostNum
     *
-    * @param int|null $freeHealthCheckTotalHostNum **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647
+    * @param int|null $freeHealthCheckTotalHostNum **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647
     *
     * @return $this
     */

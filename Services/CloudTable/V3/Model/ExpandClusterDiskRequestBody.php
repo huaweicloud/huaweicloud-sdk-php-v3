@@ -20,8 +20,8 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to type mappings. Used for (de)serialization
-    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
-    * diskSize  **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * diskSize  **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -32,8 +32,8 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of property to format mappings. Used for (de)serialization
-    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
-    * diskSize  **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * diskSize  **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -65,8 +65,8 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
     /**
     * Array of attributes where the key is the local name,
     * and the value is the original name
-    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
-    * diskSize  **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * diskSize  **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -77,8 +77,8 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to setter functions (for deserialization of responses)
-    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
-    * diskSize  **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * diskSize  **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -89,8 +89,8 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Array of attributes to getter functions (for serialization of requests)
-    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
-    * diskSize  **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * instanceType  **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
+    * diskSize  **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @var string[]
     */
@@ -226,7 +226,7 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets instanceType
-    *  **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
+    *  **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
     *
     * @return string
     */
@@ -238,7 +238,7 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets instanceType
     *
-    * @param string $instanceType **参数解释**：扩容磁盘的节点类型。 **约束限制**：必填；取值大小写不敏感。HBase 集群仅 regionserver 支持磁盘容量扩容，hmaster 不支持。 **取值范围**：frontend、backend、regionserver、server、zookeeper。 **默认取值**：不涉及。
+    * @param string $instanceType **参数解释**：扩容磁盘的节点类型。 **约束限制**：HBase集群仅regionserver支持磁盘容量扩容，hmaster不支持。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
     *
     * @return $this
     */
@@ -250,7 +250,7 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
 
     /**
     * Gets diskSize
-    *  **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    *  **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @return int
     */
@@ -262,7 +262,7 @@ class ExpandClusterDiskRequestBody implements ModelInterface, ArrayAccess
     /**
     * Sets diskSize
     *
-    * @param int $diskSize **参数解释**：扩容后的单盘容量，单位 GB。 **约束限制**：必填，必须大于当前单盘容量，且必须为 100 的整数倍（已开启增加磁盘能力的集群为 10 的整数倍）。 上限按节点类型区分：frontend 不超过 2000 GB，ClickHouse 的 zookeeper 不超过 1000 GB， HBase 的 regionserver 不超过 30000 GB，Doris 的 backend、StarRocks 的 backend、 ClickHouse 的 server 不超过账号对应的配额上限。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。 **默认取值**：不涉及。
+    * @param int $diskSize **参数解释**：扩容后的单盘容量，单位GB。 **约束限制**：必须大于当前单盘容量，且必须为100的整数倍（已开启增加磁盘能力的集群为10的整数倍）。 **取值范围**：1-30000，实际取值受上述引擎与节点类型约束。上限按节点类型区分：frontend不超过2000GB。ClickHouse的zookeeper不超过1000GB。HBase的regionserver不超过30000GB。Doris的backend、StarRocks的backend、ClickHouse的server不超过账号对应的配额上限。 **默认取值**：不涉及
     *
     * @return $this
     */

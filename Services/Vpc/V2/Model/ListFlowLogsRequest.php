@@ -50,7 +50,7 @@ class ListFlowLogsRequest implements ModelInterface, ArrayAccess
             'logTopicId' => 'string',
             'logStoreType' => 'string',
             'status' => 'string',
-            'limit' => 'string',
+            'limit' => 'int',
             'marker' => 'string'
     ];
 
@@ -739,7 +739,7 @@ class ListFlowLogsRequest implements ModelInterface, ArrayAccess
     * Gets limit
     *  功能说明：每页返回的个数 取值范围：0 ~ intmax
     *
-    * @return string|null
+    * @return int|null
     */
     public function getLimit()
     {
@@ -749,7 +749,7 @@ class ListFlowLogsRequest implements ModelInterface, ArrayAccess
     /**
     * Sets limit
     *
-    * @param string|null $limit 功能说明：每页返回的个数 取值范围：0 ~ intmax
+    * @param int|null $limit 功能说明：每页返回的个数 取值范围：0 ~ intmax
     *
     * @return $this
     */
